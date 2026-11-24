@@ -5,6 +5,9 @@ It is an optional **laminar screening model**, not a qualified drag prediction.
 The [numerical investigation](../../investigations/flat_plate_skin/RESULTS.md)
 uses the current 31.7 m × 317 m exterior. Published configurations retain their
 constant coefficient. No new optimized payoff is claimed here.
+The [separate constrained cycle comparison](../../investigations/flat_plate_skin/OPTIMIZATION.md)
+tests this option numerically with fixed rack fractions; it does not qualify the
+aerodynamic assumptions below.
 
 ## Physical approximation and derivation
 

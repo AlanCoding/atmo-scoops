@@ -61,3 +61,21 @@ def test_propulsion_minimum_is_total_gas_not_smallest_species_or_liquid_surplus(
  from investigations.reduced_optimization.replay import propellant_inventory_metrics
  r=dict(time_s=[-100.,0.,100.],gas_reserve_species_kg=[[80,20,1],[60,30,2],[70,10,3]],margins={'reserve_kg':4})
  assert propellant_inventory_metrics(r)==dict(minimum_reserve_total_kg=83,minimum_reserve_time_s=100.)
+
+
+def test_seed_restoration_uses_signed_bound_probes_and_preserves_design_axes():
+    import numpy as np
+    from investigations.reduced_optimization.restore_seed import correction
+    x=np.array([1.,0.,0.,0.,1.]);f=np.array([.20,.002,.03])
+    J=np.array([[0.,0.,5.,3.,-50.],[0.,0.,-4.,-1.,0.],[0.,0.,0.,-20.,0.]])
+    bounds=[[.25,1.5],[-.5,.5],[-1.5,2.],[-.15,.15],[.9,1.]]
+    manifest=dict(steps=[.0005,.005,.002,.002,.002],bounds=bounds,coordinates=list('abcde'))
+    rows=[dict(x=x.tolist(),eq=f.tolist())]
+    for i,h in enumerate(manifest['steps']):
+        h=h if x[i]+h<=bounds[i][1] else -h
+        z=x.copy();z[i]+=h;rows.append(dict(x=z.tolist(),eq=(f+J[:,i]*h).tolist()))
+    result=correction(manifest,rows,fill_residual_Pa=22.)
+    delta=np.array(result['after_x'])-x
+    np.testing.assert_allclose(f+J@delta,[.22,0,0],atol=1e-12)
+    np.testing.assert_array_equal(delta[:2],[0,0])
+    assert result['signed_steps'][-1]<0

@@ -154,3 +154,11 @@ PYTHONPATH=. OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python investiga
 PYTHONPATH=. OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python investigations/reduced_optimization/replay.py results/transient/reduced_optimization/pressure_wide_closed
 PYTHONPATH=. .venv/bin/python investigations/reduced_optimization/report_widened.py
 ```
+## Dynamic-shear continuation
+
+The [same-variable dynamic-shear comparison](../flat_plate_skin/OPTIMIZATION.md)
+uses the same bounds and fixed rack fractions, with an explicit closure-restored
+restart where needed. [Reproduction](../flat_plate_skin/README.md) records both
+the direct attempt and the accepted-run gate. The generalized `restore_seed.py`
+accepts a source folder, numbered evaluation and interior fill-residual target;
+it handles forward or backward probes at search bounds without changing physics.

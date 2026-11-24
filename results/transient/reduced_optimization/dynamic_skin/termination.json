@@ -1,0 +1,8 @@
+{
+  "success": false,
+  "status": "interrupted_by_agent",
+  "cycles": 33,
+  "completed_only": true,
+  "reason": "Three successive backtracking trials remained outside the extra guarded closure band by grams at effectively unchanged payoff. All completed cycles integrated; original physical constraints passed for the late trials. Preserve this attempt, verify one measured-Jacobian interior seed, then restart the same five-variable problem.",
+  "inflight_work_discarded": true
+}

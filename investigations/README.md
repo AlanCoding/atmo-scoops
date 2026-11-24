@@ -1,6 +1,6 @@
 # Design investigations
 
-- [Flat-plate exterior shear and altitude scaling](flat_plate_skin/RESULTS.md): referenced optional model and compiler comparison; no new cycle optimum.
+- [Flat-plate exterior shear and altitude scaling](flat_plate_skin/RESULTS.md): referenced optional model and compiler comparison. The [constrained cycle comparison](flat_plate_skin/OPTIMIZATION.md) retains fixed rack fractions and documents closure restoration and tighter replay.
 
 - [Incremental total-rack-mass and receiver-pressure optimization](reduced_optimization/RESULTS.md): fixed stage allocation, constrained closure and independent replay gates.
 - [Widened rack-mass and reserve bounds](reduced_optimization/WIDENED_BOUNDS.md): search boundaries, capture limits and numerical resolution checks with stage mass fractions held fixed.
