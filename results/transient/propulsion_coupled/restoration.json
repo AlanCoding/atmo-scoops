@@ -1,0 +1,52 @@
+{
+  "method": "One external Newton correction after explicit warm-capacity resizing; no cycle shooting",
+  "residual_mass_kg_energy_MJ_fill_Pa": [
+    13.0343152096779,
+    -3.309083067323911,
+    -102.25457996324349
+  ],
+  "jacobian": [
+    [
+      -0.4508911142485914,
+      -0.9868631223234772,
+      -295.4702871486476
+    ],
+    [
+      -0.000730345525042253,
+      -1.9812016039683158,
+      -18.513985413931096
+    ],
+    [
+      0.6073786147976534,
+      2.113308411600883,
+      -801.8956234906909
+    ]
+  ],
+  "scaled_condition": 7.794106534213726,
+  "reserve_delta_kg": 77.86609974226495,
+  "temperature_delta_K": -1.0330278227785032,
+  "perigee_delta_km": -0.07126049934109611,
+  "source_sha256": {
+    "results/transient/propulsion_coupled/eta04_thermal/summary.json": "dfbd89969c87630c156be9c7680482e1a4302e5fe2da1cc9e79bc6e56ac01fc1",
+    "results/transient/propulsion_coupled/eta04_mass_probe/summary.json": "170ac23f42644fe6c42fe21e554007fcba119531647a530bf04b172de93b6cb1",
+    "results/transient/propulsion_coupled/eta04_temperature_probe/summary.json": "0594783b4b7f12f96d4373c0591d59e6194c94eee55a86188885a04775f9052b",
+    "results/transient/propulsion_coupled/eta04_perigee_probe/summary.json": "b949123c57d71b323cd67e4f9f435fd048eaf185f9c036a80437a212ae2221e3"
+  },
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "investigations.propulsion_calibration.coupled",
+    "--eta",
+    ".4",
+    "--warm-capacity-multiplier",
+    "1.10",
+    "--reserve-delta-kg",
+    "77.86609974226495",
+    "--temperature-delta-K",
+    "-1.0330278227785032",
+    "--perigee-delta-km",
+    "-0.07126049934109611",
+    "--output",
+    "results/transient/propulsion_coupled/eta04_restored"
+  ]
+}

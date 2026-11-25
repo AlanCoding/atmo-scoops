@@ -168,6 +168,13 @@ distinguishes mechanical work from orbital energy/angular-momentum transfer.
 These static/point-payload calculations are not a combined dynamic sortie,
 and their masses cannot be added to the earlier recoil solution without re-solving it.
 
+The [coupled propulsion capability sensitivity](../investigations/propulsion_calibration/COUPLED.md)
+resizes power/thermal equipment for 40% rather than 60% assumed total efficiency.
+Explicit reserve/perigee correction gives a tolerance-feasible **460.73-day**
+case, versus **355.88 days**, with tighter replay and 99.98% capture. This closes
+a numerical sensitivity under the current approximations; #10's matched
+air-thruster efficiency, lifetime and plume-safe hardware remain unvalidated.
+
 The [pressure-coupled plate trial](../investigations/slit_cycle/README.md) now
 supports an implicit suction/flow/head/motor intersection. The unchanged
 power-only checkpoint reproduces, but the full pressure-coupled trial remains

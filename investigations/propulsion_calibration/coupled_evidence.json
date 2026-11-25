@@ -1,0 +1,154 @@
+{
+  "canonical_equation_sha256": "8f771b91f5adc381bf1c6b41801b3893b69af85c773504d704af745e2656c6ce",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/aerothermal_envelope/wall_primary_source.zip": "aa154c91eaf0fd613d7de36fce0462349d4193dc2d7e47b198b8637b9668f24a"
+  },
+  "checkpoints": {
+    "results/transient/propulsion_coupled/eta04": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "forward_integrations": 1,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/propulsion_calibration/coupled.py": "1ed361392ece7d28b59addc0f6c0d87d0f0938e813e560e0f3949d7ff2668282",
+        "investigations/propulsion_calibration/restore.py": "6ab1c6463a96d14297bef72855a9d6bf72ffbfe17bd76d545d33411da3dcc380",
+        "investigations/propulsion_calibration/budget.py": "e8b4f794f78926a7a8dcf06474b1dc3583c0a27b031a11551b133174ef999bc6",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "investigations/propulsion_calibration/make_coupled_basis.py": "c09747ab7dc9b336a13b599135bff21a38d5debaa87d0ffa537367ef43dbafb7",
+        "results/transient/propulsion_coupled/restoration.json": "8436de0428b65bce472f82696ab340f6018dec19528e4c8ba5438341b2c785c1",
+        "results/transient/propulsion_coupled/eta04/input.json": "1af184038d8cc8ce07aa8baadc40640161c4d0f2037294e81e29711432c4be6c",
+        "results/transient/propulsion_coupled/eta04/summary.json": "c526ea6ab020342ccd72ae748efc8e71ea1d4c1a23617e413232480d888d26cb",
+        "results/transient/propulsion_coupled/eta04/curves.npz": "e62c76b546bd045910c22e8fa01fdcaaf77233475dbb84890fd69413d07ee041"
+      }
+    },
+    "results/transient/propulsion_coupled/eta04_thermal": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "forward_integrations": 1,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/propulsion_calibration/coupled.py": "1ed361392ece7d28b59addc0f6c0d87d0f0938e813e560e0f3949d7ff2668282",
+        "investigations/propulsion_calibration/restore.py": "6ab1c6463a96d14297bef72855a9d6bf72ffbfe17bd76d545d33411da3dcc380",
+        "investigations/propulsion_calibration/budget.py": "e8b4f794f78926a7a8dcf06474b1dc3583c0a27b031a11551b133174ef999bc6",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "investigations/propulsion_calibration/make_coupled_basis.py": "c09747ab7dc9b336a13b599135bff21a38d5debaa87d0ffa537367ef43dbafb7",
+        "results/transient/propulsion_coupled/restoration.json": "8436de0428b65bce472f82696ab340f6018dec19528e4c8ba5438341b2c785c1",
+        "results/transient/propulsion_coupled/eta04_thermal/input.json": "d05beb0e4c28adaab7bca1e70ad69c671d75d52a95f85da0b8d9e353b4b2d864",
+        "results/transient/propulsion_coupled/eta04_thermal/summary.json": "dfbd89969c87630c156be9c7680482e1a4302e5fe2da1cc9e79bc6e56ac01fc1",
+        "results/transient/propulsion_coupled/eta04_thermal/curves.npz": "3d0b86ff91a6320b7058ec006da9dc1a3e68467786d7a5ce644902ea097db6d1"
+      }
+    },
+    "results/transient/propulsion_coupled/eta04_mass_probe": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "forward_integrations": 1,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/propulsion_calibration/coupled.py": "1ed361392ece7d28b59addc0f6c0d87d0f0938e813e560e0f3949d7ff2668282",
+        "investigations/propulsion_calibration/restore.py": "6ab1c6463a96d14297bef72855a9d6bf72ffbfe17bd76d545d33411da3dcc380",
+        "investigations/propulsion_calibration/budget.py": "e8b4f794f78926a7a8dcf06474b1dc3583c0a27b031a11551b133174ef999bc6",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "investigations/propulsion_calibration/make_coupled_basis.py": "c09747ab7dc9b336a13b599135bff21a38d5debaa87d0ffa537367ef43dbafb7",
+        "results/transient/propulsion_coupled/restoration.json": "8436de0428b65bce472f82696ab340f6018dec19528e4c8ba5438341b2c785c1",
+        "results/transient/propulsion_coupled/eta04_mass_probe/input.json": "3bf853657253c25d7dbd04294cd56cf8f6b6ff9da5c5aa6527a91808ec31a09d",
+        "results/transient/propulsion_coupled/eta04_mass_probe/summary.json": "170ac23f42644fe6c42fe21e554007fcba119531647a530bf04b172de93b6cb1",
+        "results/transient/propulsion_coupled/eta04_mass_probe/curves.npz": "04774d8e5297054ad13f78cdbac5a0cfc4803e3819c870bda3570127ef36486b"
+      }
+    },
+    "results/transient/propulsion_coupled/eta04_temperature_probe": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "forward_integrations": 1,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/propulsion_calibration/coupled.py": "1ed361392ece7d28b59addc0f6c0d87d0f0938e813e560e0f3949d7ff2668282",
+        "investigations/propulsion_calibration/restore.py": "6ab1c6463a96d14297bef72855a9d6bf72ffbfe17bd76d545d33411da3dcc380",
+        "investigations/propulsion_calibration/budget.py": "e8b4f794f78926a7a8dcf06474b1dc3583c0a27b031a11551b133174ef999bc6",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "investigations/propulsion_calibration/make_coupled_basis.py": "c09747ab7dc9b336a13b599135bff21a38d5debaa87d0ffa537367ef43dbafb7",
+        "results/transient/propulsion_coupled/restoration.json": "8436de0428b65bce472f82696ab340f6018dec19528e4c8ba5438341b2c785c1",
+        "results/transient/propulsion_coupled/eta04_temperature_probe/input.json": "55249f7baa23839eed0ca28844f8ec562f05cabbf600a6ae453d2b28dd9d464f",
+        "results/transient/propulsion_coupled/eta04_temperature_probe/summary.json": "0594783b4b7f12f96d4373c0591d59e6194c94eee55a86188885a04775f9052b",
+        "results/transient/propulsion_coupled/eta04_temperature_probe/curves.npz": "b34047b7070a1b4dc54286cd2f5056641e5244d5a7f005b39474d8ba13c6ddee"
+      }
+    },
+    "results/transient/propulsion_coupled/eta04_perigee_probe": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "forward_integrations": 1,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/propulsion_calibration/coupled.py": "1ed361392ece7d28b59addc0f6c0d87d0f0938e813e560e0f3949d7ff2668282",
+        "investigations/propulsion_calibration/restore.py": "6ab1c6463a96d14297bef72855a9d6bf72ffbfe17bd76d545d33411da3dcc380",
+        "investigations/propulsion_calibration/budget.py": "e8b4f794f78926a7a8dcf06474b1dc3583c0a27b031a11551b133174ef999bc6",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "investigations/propulsion_calibration/make_coupled_basis.py": "c09747ab7dc9b336a13b599135bff21a38d5debaa87d0ffa537367ef43dbafb7",
+        "results/transient/propulsion_coupled/restoration.json": "8436de0428b65bce472f82696ab340f6018dec19528e4c8ba5438341b2c785c1",
+        "results/transient/propulsion_coupled/eta04_perigee_probe/input.json": "5449148218eb6368e4410b841499152e15dc53314f88b38a6a44fa8295073091",
+        "results/transient/propulsion_coupled/eta04_perigee_probe/summary.json": "b949123c57d71b323cd67e4f9f435fd048eaf185f9c036a80437a212ae2221e3",
+        "results/transient/propulsion_coupled/eta04_perigee_probe/curves.npz": "268ca049084186c88f1a5306d5a157c3f1e49ebb5a83bcbab8edda8ef897b5e3"
+      }
+    },
+    "results/transient/propulsion_coupled/eta04_restored": {
+      "original_validation": {
+        "feasible": true,
+        "qualified": false,
+        "forward_integrations": 1,
+        "operating_payoff_days": 460.73137203756676
+      },
+      "artifact_files": {
+        "investigations/propulsion_calibration/coupled.py": "1ed361392ece7d28b59addc0f6c0d87d0f0938e813e560e0f3949d7ff2668282",
+        "investigations/propulsion_calibration/restore.py": "6ab1c6463a96d14297bef72855a9d6bf72ffbfe17bd76d545d33411da3dcc380",
+        "investigations/propulsion_calibration/budget.py": "e8b4f794f78926a7a8dcf06474b1dc3583c0a27b031a11551b133174ef999bc6",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "investigations/propulsion_calibration/make_coupled_basis.py": "c09747ab7dc9b336a13b599135bff21a38d5debaa87d0ffa537367ef43dbafb7",
+        "results/transient/propulsion_coupled/restoration.json": "8436de0428b65bce472f82696ab340f6018dec19528e4c8ba5438341b2c785c1",
+        "results/transient/propulsion_coupled/eta04_restored/input.json": "06d2686975350c06dbea640f31d737d8fe2f96d65044894778dfe17fdad718f7",
+        "results/transient/propulsion_coupled/eta04_restored/summary.json": "6197dcfc31bb639b71d8990f0d061eeec9d631443e3ad7aba500c709dbac5cc9",
+        "results/transient/propulsion_coupled/eta04_restored/curves.npz": "aac6ed21cbb81a048b25eb5a6be7c9ace4601eaaf5616bdef75662b53a4a5786"
+      }
+    },
+    "results/transient/propulsion_coupled/eta04_tighter": {
+      "original_validation": {
+        "feasible": true,
+        "qualified": false,
+        "forward_integrations": 1,
+        "operating_payoff_days": 460.731408707046
+      },
+      "artifact_files": {
+        "investigations/propulsion_calibration/coupled.py": "1ed361392ece7d28b59addc0f6c0d87d0f0938e813e560e0f3949d7ff2668282",
+        "investigations/propulsion_calibration/restore.py": "6ab1c6463a96d14297bef72855a9d6bf72ffbfe17bd76d545d33411da3dcc380",
+        "investigations/propulsion_calibration/budget.py": "e8b4f794f78926a7a8dcf06474b1dc3583c0a27b031a11551b133174ef999bc6",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "investigations/propulsion_calibration/make_coupled_basis.py": "c09747ab7dc9b336a13b599135bff21a38d5debaa87d0ffa537367ef43dbafb7",
+        "results/transient/propulsion_coupled/restoration.json": "8436de0428b65bce472f82696ab340f6018dec19528e4c8ba5438341b2c785c1",
+        "results/transient/propulsion_coupled/eta04_tighter/input.json": "97dc9ee654c3be08fc947d90831723a203542b4c741e23685298948758672847",
+        "results/transient/propulsion_coupled/eta04_tighter/summary.json": "239251756124165af9f9763943999a6999e2a3619abbf72b23dd632159f847df",
+        "results/transient/propulsion_coupled/eta04_tighter/curves.npz": "ba5b7916ca48b7b2aa440dd81c44478e7dc14ffcab7ec77736cf20d16e2a5f41"
+      }
+    }
+  },
+  "meaning": "Archived-equation numerical sensitivity; no measured propulsion efficiency map or qualified hardware."
+}

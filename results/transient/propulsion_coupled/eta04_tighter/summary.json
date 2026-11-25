@@ -1,0 +1,101 @@
+{
+  "eta": 0.4,
+  "qualified": false,
+  "feasible": true,
+  "operating_payoff_days": 460.731408707046,
+  "diagnostic_payoff_days": 460.731408707046,
+  "dry_kg": 22988105.56086317,
+  "net_liquid_kg": 3673.763718668021,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      1.4551915228366852e-11,
+      -7.275957614183426e-11,
+      -2.9103830456733704e-11,
+      -9.236391633749008e-06,
+      -1.4711986295878887e-08
+    ],
+    "battery_MJ": -1.5464615712407976,
+    "warm_MJ": 1.4910523631842807,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 1.8007621188016855e-11,
+    "thrust_relative": -1.4088730182493236e-13,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      0.08029223619314507,
+      0.024672581187815013,
+      0.0013825153251758593
+    ],
+    "gas_reserve_MJ": 0.044625513800156114,
+    "missed_capture_kg": 1.4536078855526284,
+    "receiver_fill_Pa": 0.10060931944735785
+  },
+  "margins": {
+    "reserve_kg": 47.75892834268427,
+    "material_K": 47.45759535944984,
+    "pressure_Pa": 1260.751953520431,
+    "warm_K": 2.6901968609345204,
+    "SOC": 0.03922997500009073,
+    "liquid_kg": 0.0,
+    "tank_m3": 16.12559603046185,
+    "Bi": 0.0994536752169904,
+    "gas_K": 1051.5232167755248,
+    "unmet_MJ": 1.0,
+    "product_kg": 3673.763718668021,
+    "periodic": 0.19707763806854928,
+    "gas_buffer_Pa": 2032.415728501871,
+    "gas_buffer_K": 122.97765139997182,
+    "gas_buffer_inventory_kg": 25.587855762335785,
+    "full_capture": 0.0007981920245909785,
+    "receiver_fill_Pa": 49.89939068055264,
+    "plate_Re": 886.059831723475
+  },
+  "audits": {
+    "species_kg": 4.615685611497611e-11,
+    "energy_MJ": 6.868503987789154e-09,
+    "min_gas_kg": -4.459475245254415e-11,
+    "forward_integrations": 1,
+    "rhs_evaluations": 167092
+  },
+  "capture_fraction": 0.999798192024591,
+  "failed": {},
+  "propellant_kg": 3525.571552978363,
+  "masses_kg": {
+    "racks": 454795.6212851,
+    "rack_mechanisms": 106698.86972402572,
+    "dive_compressors": 3878045.8977012797,
+    "coast_compressors": 143648.5066117906,
+    "refrigerator": 149827.86321528134,
+    "external_exchangers": 2288.8187919859242,
+    "separator": 2665.806164953017,
+    "solar": 4778075.642757484,
+    "battery": 3508639.7074569017,
+    "bus": 1218916.5155711912,
+    "thrusters": 2253221.9127990217,
+    "warm_store": 947264.8943023913,
+    "warm_radiator": 555717.9043170944,
+    "liquid_tanks": 6103.516778629131,
+    "auxiliary": 5000.0,
+    "gas_reserve_system": 2500.0,
+    "pressure_vessels": 250794.76954677462,
+    "hull": 126278.20166663387,
+    "margin": 4597621.112172634
+  },
+  "packages_m3": {
+    "solar": 17917.783660340567,
+    "warm_radiator": 1111.4358086341888,
+    "battery": 1949.244281920501,
+    "warm_store": 1184.081117877989,
+    "machines": 22028.369111122032,
+    "liquid_tanks": 24.414067114516524,
+    "gas_reserve_system": 10.0
+  },
+  "peak_thrust_MW": 1126.6109563995108,
+  "peak_warm_K": 447.3098031390655,
+  "source_propellant_kg": 3482.773923573806,
+  "seconds": 146.2154434969416
+}

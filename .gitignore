@@ -53,3 +53,6 @@ results/transient/compressor_cutoff/**/cycle.json.gz
 results/transient/exterior_wall/**/cycle.json.gz
 results/transient/cooling_options/**/cycle.json.gz
 results/transient/compressor_resized/**/cycle.json.gz
+
+# Retain compact propulsion capability evidence, not full exploratory trajectories.
+results/transient/propulsion_coupled/**/cycle.json.gz

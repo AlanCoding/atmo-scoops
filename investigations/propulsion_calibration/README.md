@@ -9,6 +9,12 @@ This investigation preserves the published reference and does not promote a new
 cycle. It supplies a reproducible accounting sensitivity and identifies the
 hardware evidence needed for issue #10.
 
+The later [coupled efficiency sensitivity](COUPLED.md) uses the corrected,
+resized compressor baseline. An explicitly resized and closure-corrected 40%
+case passes nominal/tighter replay at **460.73 days**, versus **355.88 days** at
+60%. Those values are distinct from the older paper-only rows below. They still
+do not establish a measured air-propulsion efficiency or qualified hardware.
+
 ## Comparable evidence, with boundaries kept intact
 
 | Evidence | What it actually establishes | What must not be transferred |
