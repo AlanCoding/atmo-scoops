@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "error": "RuntimeError('Explicit full-cycle evaluation budget reached')",
+  "cycles": 4,
+  "seconds": 644.2316597499885
+}

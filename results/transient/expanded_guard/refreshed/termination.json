@@ -1,0 +1,160 @@
+{
+  "success": true,
+  "solver_success": true,
+  "status": 0,
+  "message": "Optimization terminated successfully",
+  "nit": 2,
+  "nfev": 2,
+  "days": 278.86456917940865,
+  "x": [
+    1.015583982801922,
+    1.035,
+    -0.03500971676567378,
+    -0.009213291783840987
+  ],
+  "bounds": [
+    [
+      1.0115069658623608,
+      1.0195069658623608
+    ],
+    [
+      1.030952553586354,
+      1.035
+    ],
+    [
+      -0.05,
+      -0.009929207863757866
+    ],
+    [
+      -0.018119542164362908,
+      0.0018804578356370928
+    ]
+  ],
+  "cycles": 2,
+  "seconds": 161.92448969103862,
+  "bound_hits": [
+    "total_rack_ratio"
+  ],
+  "scope": "Local SLSQP with full transient values and fixed measured Jacobian; not global optimality",
+  "model_sha256": "84af3929e562c7e773cd9d391e208a890e0db83e5e3bf017d83fb84ceeb6c7cf",
+  "objective_days": 292.6568114882101,
+  "edge_guard": {
+    "physical_payoff_days": 278.86456917940865,
+    "temperature_penalty_days": 13.792242308801452,
+    "objective_days": 292.6568114882101,
+    "temperature_margin_K": 21.2143482102,
+    "thermal_feasible": true,
+    "penalty_derivative_days_K": 1.6503955683791505,
+    "numerical_continuation": false,
+    "policy": {
+      "onset_K": 900.0,
+      "limit_K": 1000.0,
+      "weight_days": 1.0,
+      "continuation_fraction": 0.0001
+    },
+    "boundary": {
+      "deposition_fraction": 0.1,
+      "description": "Conditional imposed 0.1 edge deposition; not measured or flight-qualified",
+      "conductivity_W_m_K": 40.0,
+      "nodes": 512,
+      "step_s": 0.5
+    },
+    "cycle_feasible": true,
+    "conditional_candidate_feasible": true,
+    "flight_qualified": false,
+    "design_version_promoted": false,
+    "heat_budget_clipped_steps": 389,
+    "redistributed_J": 1036135331.3969502,
+    "maximum_energy_residual_J": 0.00018310546875,
+    "bulk_peak_K": 856.1521376528189,
+    "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+  },
+  "prediction_error": [
+    -0.005427102562407526,
+    -2.232022568382508e-06,
+    -6.472476421836649e-07,
+    -1.3821812417380563e-06,
+    -3.073608034753761e-11,
+    -4.042119068348171e-07,
+    -5.820394917588345e-06,
+    3.7655214724097164e-08,
+    -7.421771175408765e-08,
+    2.3053247375295904e-10,
+    1.2564239842971503e-08,
+    0.0,
+    3.5633891393160866e-07,
+    -2.5861411900862663e-09,
+    1.6535679492335476e-07,
+    2.311845292979342e-08,
+    8.928090273752076e-06,
+    3.0054029820369976e-09,
+    -2.6552442466964976e-09,
+    0.0,
+    4.303277151285201e-09,
+    -7.626733444787703e-08,
+    7.626733433685473e-08,
+    -7.54885043363629e-12,
+    7.548961455938752e-12,
+    -1.2301271112846734e-13,
+    1.2279066652354231e-13,
+    -1.3696790812645077e-08,
+    1.3696790923667379e-08,
+    -7.637921406455916e-09,
+    7.637921406455916e-09,
+    -3.631896845490701e-07,
+    3.631896847711147e-07,
+    1.2651227909721285e-07,
+    -1.2651227931925746e-07,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.658184866139891e-13,
+    -3.659295089164516e-13,
+    8.576028776019484e-12,
+    -8.576028776019484e-12,
+    0.0004886719798067318,
+    -0.0004886719798067318,
+    0.00015016144651402996,
+    -0.00015016144651402996,
+    8.414215862950769e-06,
+    -8.414215862950769e-06,
+    1.3821812417380563e-05,
+    -1.3821812417352808e-05,
+    2.1041889763928623e-07,
+    -2.309965341229514e-08,
+    -4.2071799166709667e-07,
+    0.0,
+    3.505723901731095e-07,
+    -8.92809027350401e-06
+  ],
+  "constraint_form": "guarded_bands",
+  "signed_receiver_bands": true,
+  "new_integrations": 1,
+  "coordinate_scaling": {
+    "enabled": true,
+    "center": [
+      1.0155069658623608,
+      1.032976276793177,
+      -0.029964603931878935,
+      -0.008119542164362907
+    ],
+    "halfwidth": [
+      0.0040000000000000036,
+      0.0020237232068229805,
+      0.02003539606812107,
+      0.01
+    ],
+    "objective_scale": 1.0,
+    "objective_tolerance_days": 0.1,
+    "physical_acceptance_unchanged": true
+  },
+  "optimizer_policy": {
+    "max_evaluations": 5,
+    "ftol_days": 0.1,
+    "guarded_closure": true,
+    "scaled_coordinates": true,
+    "physical_acceptance_unchanged": true,
+    "coordinator_sha256": "b96efc3c65e79066bd78458d82116e131af30f193918af5dea2ce2b969bd4b37"
+  }
+}

@@ -57,3 +57,9 @@ The [scheduled apogee study](../investigations/apogee_sizing/RESULTS.md) couples
 The [component-map comparison](../investigations/map_validation/README.md) supplies explicit subsystem boundaries, held-out errors and matched constrained searches (#3). Fresh local sensitivities converge and replay; transporting the old matrix hits its budget. Maps propose candidates and never certify closure.
 
 The [channel benchmarks](../investigations/channel_hydraulics/README.md) expose a front-bank suction-capacity penalty and show that restarting four smooth laminar rows does not establish the current thermal-equivalent-gap credit. The [propulsion audit](../investigations/propulsion_calibration/README.md) separates measured air-thruster performance from the 60% development assumption. The [thermal recovery audit](../investigations/thermal_recovery/README.md) identifies the warm-buffer/ammonia phase mismatch while checking the available rack cooldown time. These findings are component research, not replacement closed-cycle results.
+
+The [expanded thermal-guard search](../investigations/front_rack_tip/EXPANDED_SEARCH.md)
+now couples the edge policy to the grouped constrained optimizer (#27). Its
+278.86-day physical result passes independent cycle and spatial replays under a
+declared imposed-flux scenario. The reacting boundary and reusable material
+limit remain unqualified; no v1.0.2 release is implied.

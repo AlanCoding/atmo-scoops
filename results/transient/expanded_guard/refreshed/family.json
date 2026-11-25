@@ -1,0 +1,58 @@
+{
+  "source": "results/transient/reserve_sizing/selected_replay.json.gz",
+  "pressure_ratio": 1.025,
+  "reserve_depth_m": 106.63028263925789,
+  "initial_kg": 3065.046282531601,
+  "initial_K": 353.8816860845488,
+  "nominal_feed_ratio": 1.0499999885920952,
+  "topology": [
+    [
+      1858,
+      35
+    ],
+    [
+      422,
+      45
+    ],
+    [
+      117,
+      34
+    ],
+    [
+      47,
+      30
+    ]
+  ],
+  "coords": [
+    "batch_ratio",
+    "total_rack_ratio",
+    "reserve_delta_1000kg",
+    "reserve_temperature_delta_100K"
+  ],
+  "bounds": [
+    [
+      1.0115069658623608,
+      1.0195069658623608
+    ],
+    [
+      1.030952553586354,
+      1.035
+    ],
+    [
+      -0.05,
+      -0.009929207863757866
+    ],
+    [
+      -0.018119542164362908,
+      0.0018804578356370928
+    ]
+  ],
+  "edge_guard": {
+    "boundary": {
+      "deposition_fraction": 0.1,
+      "description": "Conditional imposed 0.1 edge deposition; not measured or flight-qualified",
+      "nodes": 512,
+      "step_s": 0.5
+    }
+  }
+}

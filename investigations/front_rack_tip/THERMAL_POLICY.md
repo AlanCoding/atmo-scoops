@@ -2,8 +2,9 @@
 
 Issue #26 supplies an offline score/constraint interface and its sensitivity
 analysis. It is ready for a caller with a justified peak edge temperature.
-Applying it to the primary optimizer awaits the reacting-inlet boundary in #9;
-no guessed heat-deposition factor is silently selected for the flight model.
+The [expanded conditional search](EXPANDED_SEARCH.md) applies it with an explicit
+imposed heat-deposition scenario. Flight interpretation still requires the
+reacting-inlet boundary in #9; no guessed factor is silently selected as truth.
 
 ## Material and limit disposition
 

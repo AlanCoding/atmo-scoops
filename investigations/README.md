@@ -95,3 +95,5 @@ General component calculations and annotated references live in
 - [Reacting-inlet equilibrium and mixing bounds](reacting_inlet/README.md): element/enthalpy conservation, chemical-energy allocation and limits of upstream-quench claims.
 
 - [Historical model evidence](model_evidence/README.md): immutable source/artifact archives, isolated replay and separate live-equation gates.
+
+- [Expanded searches with the conditional edge guard](front_rack_tip/EXPANDED_SEARCH.md): constrained thermal preference, physical payoff kept separate, tighter cycle replay and spatial refinement; no reusable-flight qualification.

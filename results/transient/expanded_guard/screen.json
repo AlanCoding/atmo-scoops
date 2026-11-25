@@ -1,0 +1,372 @@
+{
+  "pressure": {
+    "source": "results/transient/coupled_sizing/pressure1025/replay.json.gz",
+    "source_sha256": "8ad4ca3ff106a52295b7afd16191d580814e7d176b60f7942b6648a5a0890978",
+    "perigee_km": 84.99923787012554,
+    "length_diameter": 10.0,
+    "apogee_km": 2000.0,
+    "cases": [
+      {
+        "physical_payoff_days": 278.5580784499917,
+        "temperature_penalty_days": 0.0,
+        "objective_days": 278.5580784499917,
+        "temperature_margin_K": 102.42215029413194,
+        "thermal_feasible": true,
+        "penalty_derivative_days_K": 0.0,
+        "numerical_continuation": false,
+        "policy": {
+          "onset_K": 900.0,
+          "limit_K": 1000.0,
+          "weight_days": 1.0,
+          "continuation_fraction": 0.0001
+        },
+        "boundary": {
+          "deposition_fraction": 0.03,
+          "description": "Prescribed fraction of free-stream kinetic flux concentrated at the first edge; unresolved inlet boundary",
+          "conductivity_W_m_K": 40.0,
+          "nodes": 256,
+          "step_s": 1.0
+        },
+        "cycle_feasible": true,
+        "conditional_candidate_feasible": true,
+        "flight_qualified": false,
+        "design_version_promoted": false,
+        "heat_budget_clipped_steps": 193,
+        "redistributed_J": 311352221.86485416,
+        "maximum_energy_residual_J": 0.000335693359375,
+        "bulk_peak_K": 866.1111049308846,
+        "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+      },
+      {
+        "physical_payoff_days": 278.5580784499917,
+        "temperature_penalty_days": 58.364659351657544,
+        "objective_days": 336.92273780164925,
+        "temperature_margin_K": 11.574507244250754,
+        "thermal_feasible": true,
+        "penalty_derivative_days_K": 11.405122414475198,
+        "numerical_continuation": false,
+        "policy": {
+          "onset_K": 900.0,
+          "limit_K": 1000.0,
+          "weight_days": 1.0,
+          "continuation_fraction": 0.0001
+        },
+        "boundary": {
+          "deposition_fraction": 0.1,
+          "description": "Prescribed fraction of free-stream kinetic flux concentrated at the first edge; unresolved inlet boundary",
+          "conductivity_W_m_K": 40.0,
+          "nodes": 256,
+          "step_s": 1.0
+        },
+        "cycle_feasible": true,
+        "conditional_candidate_feasible": true,
+        "flight_qualified": false,
+        "design_version_promoted": false,
+        "heat_budget_clipped_steps": 196,
+        "redistributed_J": 1037840739.5495127,
+        "maximum_energy_residual_J": 0.000274658203125,
+        "bulk_peak_K": 866.1111049308846,
+        "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+      },
+      {
+        "physical_payoff_days": 278.5580784499917,
+        "temperature_penalty_days": 2.6396717582595693e+17,
+        "objective_days": 2.6396717582595722e+17,
+        "temperature_margin_K": -296.62605208385503,
+        "thermal_feasible": false,
+        "penalty_derivative_days_K": 1779717656082296.0,
+        "numerical_continuation": true,
+        "policy": {
+          "onset_K": 900.0,
+          "limit_K": 1000.0,
+          "weight_days": 1.0,
+          "continuation_fraction": 0.0001
+        },
+        "boundary": {
+          "deposition_fraction": 0.3,
+          "description": "Prescribed fraction of free-stream kinetic flux concentrated at the first edge; unresolved inlet boundary",
+          "conductivity_W_m_K": 40.0,
+          "nodes": 256,
+          "step_s": 1.0
+        },
+        "cycle_feasible": true,
+        "conditional_candidate_feasible": false,
+        "flight_qualified": false,
+        "design_version_promoted": false,
+        "heat_budget_clipped_steps": 198,
+        "redistributed_J": 3113520869.435017,
+        "maximum_energy_residual_J": 0.00018310546875,
+        "bulk_peak_K": 866.1111049308846,
+        "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+      }
+    ]
+  },
+  "length": {
+    "source": "results/transient/length_sizing/10.4/replay.json.gz",
+    "source_sha256": "795f9bc6180b88b86c49f7b4cd2e809a7b95a22fab23cc63d16e021444830376",
+    "perigee_km": 84.79853830662327,
+    "length_diameter": 10.4,
+    "apogee_km": 2000.0,
+    "cases": [
+      {
+        "physical_payoff_days": 277.71221404618046,
+        "temperature_penalty_days": 0.0,
+        "objective_days": 277.71221404618046,
+        "temperature_margin_K": 100.45378481221383,
+        "thermal_feasible": true,
+        "penalty_derivative_days_K": 0.0,
+        "numerical_continuation": false,
+        "policy": {
+          "onset_K": 900.0,
+          "limit_K": 1000.0,
+          "weight_days": 1.0,
+          "continuation_fraction": 0.0001
+        },
+        "boundary": {
+          "deposition_fraction": 0.03,
+          "description": "Prescribed fraction of free-stream kinetic flux concentrated at the first edge; unresolved inlet boundary",
+          "conductivity_W_m_K": 40.0,
+          "nodes": 256,
+          "step_s": 1.0
+        },
+        "cycle_feasible": true,
+        "conditional_candidate_feasible": true,
+        "flight_qualified": false,
+        "design_version_promoted": false,
+        "heat_budget_clipped_steps": 192,
+        "redistributed_J": 322380667.9781565,
+        "maximum_energy_residual_J": 0.000213623046875,
+        "bulk_peak_K": 866.839037065668,
+        "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+      },
+      {
+        "physical_payoff_days": 277.71221404618046,
+        "temperature_penalty_days": 267.4183144533025,
+        "objective_days": 545.130528499483,
+        "temperature_margin_K": 5.7627156280915415,
+        "thermal_feasible": true,
+        "penalty_derivative_days_K": 98.48524987528442,
+        "numerical_continuation": false,
+        "policy": {
+          "onset_K": 900.0,
+          "limit_K": 1000.0,
+          "weight_days": 1.0,
+          "continuation_fraction": 0.0001
+        },
+        "boundary": {
+          "deposition_fraction": 0.1,
+          "description": "Prescribed fraction of free-stream kinetic flux concentrated at the first edge; unresolved inlet boundary",
+          "conductivity_W_m_K": 40.0,
+          "nodes": 256,
+          "step_s": 1.0
+        },
+        "cycle_feasible": true,
+        "conditional_candidate_feasible": true,
+        "flight_qualified": false,
+        "design_version_promoted": false,
+        "heat_budget_clipped_steps": 196,
+        "redistributed_J": 1074601561.4467185,
+        "maximum_energy_residual_J": 0.0003662109375,
+        "bulk_peak_K": 866.839037065668,
+        "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+      },
+      {
+        "physical_payoff_days": 277.71221404618046,
+        "temperature_penalty_days": 2.9712978178964954e+17,
+        "objective_days": 2.971297817896498e+17,
+        "temperature_margin_K": -314.70855019009696,
+        "thermal_feasible": false,
+        "penalty_derivative_days_K": 1888205411720505.0,
+        "numerical_continuation": true,
+        "policy": {
+          "onset_K": 900.0,
+          "limit_K": 1000.0,
+          "weight_days": 1.0,
+          "continuation_fraction": 0.0001
+        },
+        "boundary": {
+          "deposition_fraction": 0.3,
+          "description": "Prescribed fraction of free-stream kinetic flux concentrated at the first edge; unresolved inlet boundary",
+          "conductivity_W_m_K": 40.0,
+          "nodes": 256,
+          "step_s": 1.0
+        },
+        "cycle_feasible": true,
+        "conditional_candidate_feasible": false,
+        "flight_qualified": false,
+        "design_version_promoted": false,
+        "heat_budget_clipped_steps": 197,
+        "redistributed_J": 3223803391.937988,
+        "maximum_energy_residual_J": 0.0003662109375,
+        "bulk_peak_K": 866.839037065668,
+        "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+      }
+    ]
+  },
+  "apogee": {
+    "source": "results/transient/apogee_sizing/optimization/replay.json.gz",
+    "source_sha256": "49098d6f54512128d0d19526a43a777aa5662b2e2d046c0427db93865362ad97",
+    "perigee_km": 85.11641843383929,
+    "length_diameter": 10.0,
+    "apogee_km": 1900.0,
+    "cases": [
+      {
+        "physical_payoff_days": 276.876194733377,
+        "temperature_penalty_days": 0.0,
+        "objective_days": 276.876194733377,
+        "temperature_margin_K": 105.60480480815477,
+        "thermal_feasible": true,
+        "penalty_derivative_days_K": 0.0,
+        "numerical_continuation": false,
+        "policy": {
+          "onset_K": 900.0,
+          "limit_K": 1000.0,
+          "weight_days": 1.0,
+          "continuation_fraction": 0.0001
+        },
+        "boundary": {
+          "deposition_fraction": 0.03,
+          "description": "Prescribed fraction of free-stream kinetic flux concentrated at the first edge; unresolved inlet boundary",
+          "conductivity_W_m_K": 40.0,
+          "nodes": 256,
+          "step_s": 1.0
+        },
+        "cycle_feasible": true,
+        "conditional_candidate_feasible": true,
+        "flight_qualified": false,
+        "design_version_promoted": false,
+        "heat_budget_clipped_steps": 198,
+        "redistributed_J": 309736331.81019837,
+        "maximum_energy_residual_J": 0.0001220703125,
+        "bulk_peak_K": 863.4904881211135,
+        "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+      },
+      {
+        "physical_payoff_days": 276.876194733377,
+        "temperature_penalty_days": 25.712807020132583,
+        "objective_days": 302.5890017535096,
+        "temperature_margin_K": 16.472348615634473,
+        "thermal_feasible": true,
+        "penalty_derivative_days_K": 3.737607485550671,
+        "numerical_continuation": false,
+        "policy": {
+          "onset_K": 900.0,
+          "limit_K": 1000.0,
+          "weight_days": 1.0,
+          "continuation_fraction": 0.0001
+        },
+        "boundary": {
+          "deposition_fraction": 0.1,
+          "description": "Prescribed fraction of free-stream kinetic flux concentrated at the first edge; unresolved inlet boundary",
+          "conductivity_W_m_K": 40.0,
+          "nodes": 256,
+          "step_s": 1.0
+        },
+        "cycle_feasible": true,
+        "conditional_candidate_feasible": true,
+        "flight_qualified": false,
+        "design_version_promoted": false,
+        "heat_budget_clipped_steps": 202,
+        "redistributed_J": 1032453671.1638476,
+        "maximum_energy_residual_J": 0.000335693359375,
+        "bulk_peak_K": 863.4904881211135,
+        "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+      },
+      {
+        "physical_payoff_days": 276.876194733377,
+        "temperature_penalty_days": 2.456081954410052e+17,
+        "objective_days": 2.4560819544100547e+17,
+        "temperature_margin_K": -286.12449507370184,
+        "thermal_feasible": false,
+        "penalty_derivative_days_K": 1716712514644181.5,
+        "numerical_continuation": true,
+        "policy": {
+          "onset_K": 900.0,
+          "limit_K": 1000.0,
+          "weight_days": 1.0,
+          "continuation_fraction": 0.0001
+        },
+        "boundary": {
+          "deposition_fraction": 0.3,
+          "description": "Prescribed fraction of free-stream kinetic flux concentrated at the first edge; unresolved inlet boundary",
+          "conductivity_W_m_K": 40.0,
+          "nodes": 256,
+          "step_s": 1.0
+        },
+        "cycle_feasible": true,
+        "conditional_candidate_feasible": false,
+        "flight_qualified": false,
+        "design_version_promoted": false,
+        "heat_budget_clipped_steps": 203,
+        "redistributed_J": 3097359937.1958714,
+        "maximum_energy_residual_J": 0.00030517578125,
+        "bulk_peak_K": 863.4904881211135,
+        "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+      }
+    ]
+  },
+  "resolution": [
+    {
+      "physical_payoff_days": 278.5580784499917,
+      "temperature_penalty_days": 58.20789572497604,
+      "objective_days": 336.7659741749677,
+      "temperature_margin_K": 11.588277869390708,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 11.36274196854052,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      },
+      "boundary": {
+        "deposition_fraction": 0.1,
+        "description": "Same imposed 0.1 scenario; resolution check",
+        "conductivity_W_m_K": 40.0,
+        "nodes": 512,
+        "step_s": 0.5
+      },
+      "cycle_feasible": true,
+      "conditional_candidate_feasible": true,
+      "flight_qualified": false,
+      "design_version_promoted": false,
+      "heat_budget_clipped_steps": 389,
+      "redistributed_J": 1037840719.9608537,
+      "maximum_energy_residual_J": 0.000518798828125,
+      "bulk_peak_K": 866.1111049319238,
+      "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+    },
+    {
+      "physical_payoff_days": 278.5580784499917,
+      "temperature_penalty_days": 57.9534028948789,
+      "objective_days": 336.51148134487056,
+      "temperature_margin_K": 11.610743002565982,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 11.294043132593513,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      },
+      "boundary": {
+        "deposition_fraction": 0.1,
+        "description": "Same imposed 0.1 scenario; resolution check",
+        "conductivity_W_m_K": 40.0,
+        "nodes": 1024,
+        "step_s": 0.25
+      },
+      "cycle_feasible": true,
+      "conditional_candidate_feasible": true,
+      "flight_qualified": false,
+      "design_version_promoted": false,
+      "heat_budget_clipped_steps": 769,
+      "redistributed_J": 1037840616.0750612,
+      "maximum_energy_residual_J": 0.0003662109375,
+      "bulk_peak_K": 866.1111049424659,
+      "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+    }
+  ]
+}

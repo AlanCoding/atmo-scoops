@@ -12,6 +12,23 @@ def model_hash():
     from investigations.length_sizing.provenance import equation_hash
     return equation_hash()
 
+def apply_edge_guard(row,result,family):
+    """Conditional outer objective; never relabel penalty days as mass payoff."""
+    if 'edge_guard' not in family:return row
+    from investigations.front_rack_tip.guard import Boundary,evaluate_cycle
+    from investigations.front_rack_tip.penalty import Policy
+    spec=family['edge_guard'];guard=evaluate_cycle(result,Boundary(**spec['boundary']),Policy(**spec.get('policy',{})))
+    code=hashlib.sha256()
+    for module in ('guard.py','axial.py','penalty.py'):
+        code.update((ROOT/'investigations/front_rack_tip'/module).read_bytes())
+    signature=hashlib.sha256(json.dumps(dict(spec=spec,code=code.hexdigest()),sort_keys=True).encode()).hexdigest()
+    row=dict(row,edge_guard=guard,physical_feasible=row['feasible'],
+        objective_days=guard['objective_days'],objective_signature=signature,feasible=guard['conditional_candidate_feasible'],
+        inequality_names=[*row['inequality_names'],'edge_temperature_K'],
+        ineq=[*row['ineq'],guard['temperature_margin_K']/100.],failed=dict(row['failed']))
+    if not guard['thermal_feasible']:row['failed']['edge_temperature_K']=guard['temperature_margin_K']/100.
+    return row
+
 def summarize(r,cfg,sizing,x,key,seconds):
     names,cv=constraint_vector(r);cl=r['closure']
     # Three root conditions; inequalities retain every physical cycle check.
@@ -39,12 +56,16 @@ def evaluate(source,family,x,folder,tight=False):
             old=json.loads(path.read_text())
             if old.get('model_sha256')!=model_hash():raise ValueError('Cache physical-code provenance mismatch')
             if (folder/f'trajectory_{key}.json.gz').exists():
-                return dict(old,x=list(x),sizing=sizing,cache_hit=True,original_seconds=old['seconds'],seconds=time.monotonic()-start)
+                row=dict(old,x=list(x),sizing=sizing,cache_hit=True,original_seconds=old['seconds'],seconds=time.monotonic()-start)
+                return apply_edge_guard(row,read_result(folder/f'trajectory_{key}.json.gz'),family) if 'edge_guard' in family else row
         r=simulate(cfg,samples=501);row=summarize(r,cfg,sizing,x,key,time.monotonic()-start)
         write_trajectory(folder/f'trajectory_{key}.json',r)
     except Exception as exc:row=dict(x=list(x),key=key,inputs=cfg,error=repr(exc),seconds=time.monotonic()-start)
     finally:signal.alarm(0)
-    path.write_text(json.dumps(row,indent=2)+'\n');return row
+    # Cache physical results only: a different thermal boundary/policy must be
+    # recalculated even when exact physical inputs reuse the trajectory.
+    path.write_text(json.dumps(row,indent=2)+'\n')
+    return apply_edge_guard(row,r,family) if 'error' not in row else row
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--family',type=Path,required=True);p.add_argument('--x',required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--name',required=True);p.add_argument('--tight',action='store_true');a=p.parse_args()

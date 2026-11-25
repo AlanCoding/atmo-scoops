@@ -1,0 +1,112 @@
+{
+  "physical": {
+    "status": "passed",
+    "payoff_days": 278.8646219837888,
+    "replay_difference_days": 5.2804380175075494e-05,
+    "min_feed_ratio": 1.0429267511229283,
+    "capture_fraction": 0.9997978117875009,
+    "numerical_solver_success": true,
+    "engineering_optimum": false,
+    "bound_hits": [
+      "total_rack_ratio"
+    ]
+  },
+  "thermal_resolution": [
+    {
+      "physical_payoff_days": 278.8646219837888,
+      "temperature_penalty_days": 13.792245967358442,
+      "objective_days": 292.65686795114726,
+      "temperature_margin_K": 21.21434599342456,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 1.6503961321861917,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      },
+      "boundary": {
+        "deposition_fraction": 0.1,
+        "description": "Conditional imposed 0.1 edge deposition; not measured or flight-qualified",
+        "conductivity_W_m_K": 40.0,
+        "nodes": 512,
+        "step_s": 0.5
+      },
+      "cycle_feasible": true,
+      "conditional_candidate_feasible": true,
+      "flight_qualified": false,
+      "design_version_promoted": false,
+      "heat_budget_clipped_steps": 389,
+      "redistributed_J": 1036135331.3969502,
+      "maximum_energy_residual_J": 0.000213623046875,
+      "bulk_peak_K": 856.1521292804985,
+      "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+    },
+    {
+      "physical_payoff_days": 278.8646219837888,
+      "temperature_penalty_days": 13.756103385059584,
+      "objective_days": 292.6207253688484,
+      "temperature_margin_K": 21.236282356317247,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 1.6448289040929223,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      },
+      "boundary": {
+        "deposition_fraction": 0.1,
+        "description": "Conditional imposed 0.1 edge deposition; not measured or flight-qualified",
+        "conductivity_W_m_K": 40.0,
+        "nodes": 1024,
+        "step_s": 0.25
+      },
+      "cycle_feasible": true,
+      "conditional_candidate_feasible": true,
+      "flight_qualified": false,
+      "design_version_promoted": false,
+      "heat_budget_clipped_steps": 769,
+      "redistributed_J": 1036135198.8546437,
+      "maximum_energy_residual_J": 0.000640869140625,
+      "bulk_peak_K": 856.1521292812781,
+      "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+    },
+    {
+      "physical_payoff_days": 278.8646219837888,
+      "temperature_penalty_days": 13.731473061924158,
+      "objective_days": 292.59609504571296,
+      "temperature_margin_K": 21.251274039402233,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 1.6410379217016406,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      },
+      "boundary": {
+        "deposition_fraction": 0.1,
+        "description": "Conditional imposed 0.1 edge deposition; not measured or flight-qualified",
+        "conductivity_W_m_K": 40.0,
+        "nodes": 2048,
+        "step_s": 0.125
+      },
+      "cycle_feasible": true,
+      "conditional_candidate_feasible": true,
+      "flight_qualified": false,
+      "design_version_promoted": false,
+      "heat_budget_clipped_steps": 1503,
+      "redistributed_J": 1036135208.6811231,
+      "maximum_energy_residual_J": 0.000823974609375,
+      "bulk_peak_K": 856.1521292864846,
+      "meaning": "Conditional numerical gate; imposed edge deposition is not a reacting-inlet prediction"
+    }
+  ],
+  "fine_grid_edge_change_K": 0.014991683084986107,
+  "fine_grid_objective_change_days": -0.024630323135454546,
+  "qualification": "Conditional imposed-flux guard, not a measured inlet map or reusable-flight qualification; no version promotion"
+}

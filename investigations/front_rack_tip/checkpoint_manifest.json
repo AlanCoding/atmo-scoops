@@ -1,0 +1,44 @@
+{
+  "canonical_equation_sha256": "84af3929e562c7e773cd9d391e208a890e0db83e5e3bf017d83fb84ceeb6c7cf",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/model_evidence/primary_source.zip": "1ab36f5c51ec44311be79520827202712637bd089aaf6b3629ad1f9c06656b5e"
+  },
+  "checkpoints": {
+    "results/transient/expanded_guard/refreshed": {
+      "original_validation": {
+        "status": "passed",
+        "payoff_days": 278.8646219837888,
+        "replay_difference_days": 5.2804380175075494e-05,
+        "min_feed_ratio": 1.0429267511229283,
+        "capture_fraction": 0.9997978117875009,
+        "numerical_solver_success": true,
+        "engineering_optimum": false,
+        "bound_hits": [
+          "total_rack_ratio"
+        ]
+      },
+      "artifact_files": {
+        "results/transient/expanded_guard/refreshed/family.json": "50288401193c8a3ae45839785aff4a289cd75cfc9a9241a180d6188269d442e7",
+        "results/transient/expanded_guard/refreshed/termination.json": "1276e73b428046dabcd27c26a3271066d98ac0dc806dd0e99d2b4c9be487f808",
+        "results/transient/expanded_guard/refreshed/selected_config.json": "5d1cb53798eb2ba90f2645f2b08a91488e20a2f277d8b2f96a56d4093e75612c",
+        "results/transient/expanded_guard/refreshed/selected_summary.json": "aa27118dfd5eecc3e383dfaa91ac1e00c728c25af82b79f2d0eca675d081fbcd",
+        "results/transient/expanded_guard/refreshed/replay.json.gz": "de60568ff727e2dfbc93539884b806eda01ccae9dc5f13ff3884d397a2c91b57",
+        "results/transient/expanded_guard/refreshed/replay_summary.json": "02f04a0204eebffaa339ae5952c48f4dbe0044dc488d5197a8a603e419be0538",
+        "results/transient/expanded_guard/refreshed/validation.json": "50e32b73654218a20e5f2d49942ec441e96a3bf03bbea738832ce1c0340e12a3"
+      }
+    }
+  },
+  "meaning": "Historical checkpoint integrity; live model acceptance remains a separate replay"
+}
