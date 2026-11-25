@@ -1,0 +1,26 @@
+import numpy as np
+import pytest
+from atmo_scoops.transient.io import read_result
+from investigations.reserve_sizing.reduced import predict,SOURCE
+
+@pytest.fixture(scope='module')
+def source():return read_result(SOURCE)
+
+def test_equalization_reconstructs_reference_preload(source):
+    r=predict(source,125.)
+    assert r['initial_kg']==pytest.approx(source['inputs']['design']['gas_reserve_kg'],rel=3e-4)
+    assert abs(r['predicted_catch_s']-source['reserve_events'][0]['time_s'])<.1
+    assert source['inputs']['design']['reserve_depth_m']==125.
+
+def test_reserve_volume_trade_and_feed_failure_are_explicit(source):
+    small=predict(source,100.);large=predict(source,110.)
+    assert small['min_feed_ratio']<1<large['min_feed_ratio']
+    assert small['initial_kg']<large['initial_kg']
+    assert small['reserve_volume_m3']<large['reserve_volume_m3']
+    assert small['receiver_volume_m3']>large['receiver_volume_m3']
+    assert small['reserve_volume_m3']+small['receiver_volume_m3']==pytest.approx(large['reserve_volume_m3']+large['receiver_volume_m3'],rel=1e-10)
+
+def test_saved_derived_point_passes_independent_tighter_replay():
+    from investigations.reserve_sizing.checkpoint import check
+    report=check()
+    assert report['status']=='passed' and report['minimum_feed_ratio']>1

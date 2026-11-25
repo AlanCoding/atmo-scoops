@@ -1,0 +1,76 @@
+{
+  "seconds": 162.1512261639582,
+  "feasible": false,
+  "days": 254.08740429745785,
+  "dry_kg": 13515503.523995532,
+  "liquid_kg": 3916.628839723669,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      -4.119821824133396e-06,
+      -6.606569513678551e-09,
+      -2.9103830456733704e-11,
+      -1.635003718547523e-05,
+      -1.2078744475729764e-05
+    ],
+    "battery_MJ": -0.006314140744507313,
+    "warm_MJ": 0.6897053219145164,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 9.798179354514583e-13,
+    "thrust_relative": 1.9984014443252818e-15,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      -264.8116714013281,
+      -81.37259306636633,
+      -4.55967116320182
+    ],
+    "gas_reserve_MJ": 9.53304819391721,
+    "missed_capture_kg": 1.686268195937373,
+    "receiver_fill_Pa": 549.3624831769048
+  },
+  "margins": {
+    "reserve_kg": 50.9161749164071,
+    "material_K": 60.26617694389114,
+    "pressure_Pa": 1254.7467046310312,
+    "warm_K": 20.432463551699414,
+    "SOC": 0.07598927525116278,
+    "liquid_kg": -5.9032732203789135e-18,
+    "tank_m3": 15.501600105153585,
+    "Bi": 0.09945409063481345,
+    "gas_K": 1059.7562486774118,
+    "unmet_MJ": 1.0,
+    "product_kg": 3916.628839723669,
+    "periodic": -2647.116714013281,
+    "gas_buffer_Pa": 2645.807853492057,
+    "gas_buffer_K": 130.14205950954766,
+    "gas_buffer_inventory_kg": 22.291656172120568,
+    "full_capture": 0.0007588960415651292,
+    "receiver_fill_Pa": -499.3624831769048,
+    "plate_Re": 889.0048889259253
+  },
+  "audits": {
+    "species_kg": 2.9103830456733704e-11,
+    "energy_MJ": 1.234002411365509e-08,
+    "min_gas_kg": -2.921797266529558e-10,
+    "forward_integrations": 1,
+    "rhs_evaluations": 156519
+  },
+  "failed": {
+    "receiver_fill_Pa": -499.3624831769048,
+    "gas_reserve_species_kg:0:lower": -2647.116714013281,
+    "gas_reserve_species_kg:1:lower": -812.7259306636633,
+    "gas_reserve_species_kg:2:lower": -44.5967116320182,
+    "gas_reserve_MJ:0:upper": -8.53304819391721
+  },
+  "events": [
+    {
+      "time_s": -39.973379356581646,
+      "event": "reserve_pressure_catch",
+      "receiver_Pa": 1903.1512919852823
+    }
+  ]
+}

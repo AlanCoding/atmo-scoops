@@ -1,0 +1,23 @@
+{
+  "method": "One external measured-Jacobian correction; no internal cycle shooting",
+  "derivative_source": "depth100 and its two finite-difference probes; approximate reuse at changed depth",
+  "source": "results/transient/reserve_sizing/reduced_cycle",
+  "scaled_residual": [
+    -0.1912095312483158,
+    0.6587077916471401
+  ],
+  "scaled_jacobian": [
+    [
+      -5.041829002252118,
+      -0.8987687690234925
+    ],
+    [
+      0.03703795547505773,
+      -19.41979172582532
+    ]
+  ],
+  "condition": 3.8590946311465,
+  "mass_change_kg": -43.9562479533348,
+  "temperature_change_K": 3.383557101793113,
+  "predicted_working_pressure_Pa": 4994.4706803078825
+}

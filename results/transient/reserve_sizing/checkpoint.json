@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "sizing_kind": "internally derived feasible partition; not a global optimum",
+  "depth_m": 106.37640090134931,
+  "payoff_days": 279.0473718861876,
+  "replay_change_days": 3.989544939031475e-05,
+  "minimum_feed_ratio": 1.0218381035536612,
+  "failed_constraints": []
+}

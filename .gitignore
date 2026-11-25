@@ -22,3 +22,6 @@ AGENTS.md
 /results/transient/reduced_optimization/issue21_workflow/*.json.gz
 /results/transient/reduced_optimization/issue21_workflow/*.log
 /results/**/failed_*.json
+
+# Regenerable diagnostic reserve-sizing histories (retain configs and summaries).
+/results/transient/reserve_sizing/**/cycle.json.gz

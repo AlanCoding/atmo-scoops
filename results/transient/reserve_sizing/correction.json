@@ -1,0 +1,20 @@
+{
+  "base_scaled_residual": [
+    -3.5074393563089625,
+    0.9533048193917211
+  ],
+  "scaled_jacobian": [
+    [
+      -5.041829002252118,
+      -0.8987687690234925
+    ],
+    [
+      0.03703795547505773,
+      -19.41979172582532
+    ]
+  ],
+  "condition": 3.8590946311465,
+  "mass_delta": -704.1794256883927,
+  "temperature_delta": 4.774631295059457,
+  "method": "One measured-Jacobian correction, not repeated-cycle shooting"
+}

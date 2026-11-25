@@ -1,0 +1,309 @@
+{
+  "source": "results/transient/reduced_optimization/dynamic_skin_closed/replay.json.gz",
+  "selected_case": "replay",
+  "cases": {
+    "baseline": {
+      "depth_m": 125.0,
+      "perigee_km": 85.09807269360793,
+      "feasible": true,
+      "operating_payoff_days": 279.04370672957793,
+      "diagnostic_days": 279.04370672957793,
+      "dry_kg": 13514160.408736873,
+      "net_liquid_kg": 3565.990330428297,
+      "initial_reserve_kg": 4158.27421720192,
+      "minimum_reserve_kg": 2552.893712443395,
+      "actual_propellant_kg": 3424.295610639732,
+      "required_propellant_kg": 3424.2956106399374,
+      "minimum_burn_feed_ratio": 1.662244173267407,
+      "initial_reserve_K": 350.26739992278937,
+      "receiver_peak_Pa": 5740.867759736913,
+      "reserve_peak_Pa": 5732.962119706451,
+      "valve_net_transfer_kg": 3424.2836445131447,
+      "opening": [
+        {
+          "time_s": -38.62296092620455,
+          "event": "reserve_pressure_catch",
+          "receiver_Pa": 2420.259860425734
+        }
+      ],
+      "capture_fraction": 0.9997559336634102,
+      "reserve_mass_closure_kg": -0.011966126586997916,
+      "reserve_energy_closure_MJ": 0.02241678369426836,
+      "thrust_relative": -6.861178292183467e-14,
+      "audits": {
+        "species_kg": 9.231371222995222e-11,
+        "energy_MJ": 8.614733815193176e-09,
+        "min_gas_kg": -1.8892677498820547e-11,
+        "forward_integrations": 1,
+        "rhs_evaluations": 231384
+      }
+    },
+    "depth100": {
+      "depth_m": 100.0,
+      "perigee_km": 85.09807269360793,
+      "feasible": false,
+      "operating_payoff_days": null,
+      "diagnostic_days": 254.08740429745785,
+      "dry_kg": 13515503.523995532,
+      "net_liquid_kg": 3916.628839723669,
+      "initial_reserve_kg": 3316.5523805957264,
+      "minimum_reserve_kg": 1714.7427824708118,
+      "actual_propellant_kg": 3424.295610639955,
+      "required_propellant_kg": 3424.2956106399374,
+      "minimum_burn_feed_ratio": 1.352729465682814,
+      "initial_reserve_K": 350.26739992278937,
+      "receiver_peak_Pa": 5160.749907180832,
+      "reserve_peak_Pa": 5152.209893344485,
+      "valve_net_transfer_kg": 3073.5516750090587,
+      "opening": [
+        {
+          "time_s": -39.973379356581646,
+          "event": "reserve_pressure_catch",
+          "receiver_Pa": 1903.1512919852823
+        }
+      ],
+      "capture_fraction": 0.9997588960415651,
+      "reserve_mass_closure_kg": -350.74393563089626,
+      "reserve_energy_closure_MJ": 9.53304819391721,
+      "thrust_relative": 1.9984014443252818e-15,
+      "audits": {
+        "species_kg": 2.9103830456733704e-11,
+        "energy_MJ": 1.234002411365509e-08,
+        "min_gas_kg": -2.921797266529558e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 156519
+      }
+    },
+    "depth100_mass": {
+      "depth_m": 100.0,
+      "perigee_km": 85.09807269360793,
+      "feasible": false,
+      "operating_payoff_days": null,
+      "diagnostic_days": 257.3970743077475,
+      "dry_kg": 13515503.523995532,
+      "net_liquid_kg": 3866.267937032247,
+      "initial_reserve_kg": 3216.5523805957264,
+      "minimum_reserve_kg": 1623.9840458728909,
+      "actual_propellant_kg": 3424.295610639962,
+      "required_propellant_kg": 3424.2956106399374,
+      "minimum_burn_feed_ratio": 1.2750786403486867,
+      "initial_reserve_K": 350.26739992278937,
+      "receiver_peak_Pa": 5106.448336845828,
+      "reserve_peak_Pa": 5097.710189043225,
+      "valve_net_transfer_kg": 3123.969965031587,
+      "opening": [
+        {
+          "time_s": -43.32447232297208,
+          "event": "reserve_pressure_catch",
+          "receiver_Pa": 1785.4542949571662
+        }
+      ],
+      "capture_fraction": 0.9997591844021753,
+      "reserve_mass_closure_kg": -300.32564560837505,
+      "reserve_energy_closure_MJ": 9.496010238442153,
+      "thrust_relative": -1.6653345369377348e-15,
+      "audits": {
+        "species_kg": 4.5702108764089644e-11,
+        "energy_MJ": 6.05359673500061e-09,
+        "min_gas_kg": -2.485178777436576e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 152937
+      }
+    },
+    "depth100_temperature": {
+      "depth_m": 100.0,
+      "perigee_km": 85.09807269360793,
+      "feasible": false,
+      "operating_payoff_days": null,
+      "diagnostic_days": 253.50637188305495,
+      "dry_kg": 13515503.523995532,
+      "net_liquid_kg": 3925.6056882902776,
+      "initial_reserve_kg": 3316.5523805957264,
+      "minimum_reserve_kg": 1711.0147776081453,
+      "actual_propellant_kg": 3424.2956106399215,
+      "required_propellant_kg": 3424.2956106399374,
+      "minimum_burn_feed_ratio": 1.3683945106092807,
+      "initial_reserve_K": 360.26739992278937,
+      "receiver_peak_Pa": 5177.308539795487,
+      "reserve_peak_Pa": 5168.671013116541,
+      "valve_net_transfer_kg": 3064.56398731879,
+      "opening": [
+        {
+          "time_s": -38.62185735030183,
+          "event": "reserve_pressure_catch",
+          "receiver_Pa": 1951.8736603695927
+        }
+      ],
+      "capture_fraction": 0.9997588238872434,
+      "reserve_mass_closure_kg": -359.73162332113117,
+      "reserve_energy_closure_MJ": -9.88674353190811,
+      "thrust_relative": 5.10702591327572e-15,
+      "audits": {
+        "species_kg": 2.773958840407431e-11,
+        "energy_MJ": 1.4551915228366852e-08,
+        "min_gas_kg": -5.134099631701459e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 155576
+      }
+    },
+    "depth100_corrected": {
+      "depth_m": 100.0,
+      "perigee_km": 85.09807269360793,
+      "feasible": false,
+      "operating_payoff_days": null,
+      "diagnostic_days": 278.3378900266489,
+      "dry_kg": 13515503.523995532,
+      "net_liquid_kg": 3575.388371977207,
+      "initial_reserve_kg": 2612.3729549073337,
+      "minimum_reserve_kg": 1096.312567175126,
+      "actual_propellant_kg": 3399.5336694565667,
+      "required_propellant_kg": 3424.2956106399374,
+      "minimum_burn_feed_ratio": 0.8352688153957322,
+      "initial_reserve_K": 355.04203121784883,
+      "receiver_peak_Pa": 4799.929730886812,
+      "reserve_peak_Pa": 4789.806462138744,
+      "valve_net_transfer_kg": 3415.1295070548135,
+      "opening": [
+        {
+          "time_s": -65.0320619365263,
+          "event": "reserve_pressure_catch",
+          "receiver_Pa": 1135.01211446402
+        }
+      ],
+      "capture_fraction": 0.9997606978976515,
+      "reserve_mass_closure_kg": 15.595837598247272,
+      "reserve_energy_closure_MJ": -0.09287183201661264,
+      "thrust_relative": -0.007231251036399544,
+      "audits": {
+        "species_kg": 5.161382432561368e-11,
+        "energy_MJ": 8.381903171539307e-09,
+        "min_gas_kg": -2.036372668525188e-11,
+        "forward_integrations": 1,
+        "rhs_evaluations": 158598
+      }
+    },
+    "reduced_cycle": {
+      "depth_m": 106.37640090134931,
+      "perigee_km": 85.09807269360793,
+      "feasible": false,
+      "operating_payoff_days": null,
+      "diagnostic_days": 277.5615198793813,
+      "dry_kg": 13515194.786052264,
+      "net_liquid_kg": 3585.307225199991,
+      "initial_reserve_kg": 2995.380353853412,
+      "minimum_reserve_kg": 1437.6237317991086,
+      "actual_propellant_kg": 3424.295610639911,
+      "required_propellant_kg": 3424.2956106399374,
+      "minimum_burn_feed_ratio": 1.0495156267637042,
+      "initial_reserve_K": 350.2746836109086,
+      "receiver_peak_Pa": 5012.7369053089615,
+      "reserve_peak_Pa": 5003.32769166459,
+      "valve_net_transfer_kg": 3405.17465751508,
+      "opening": [
+        {
+          "time_s": -55.950896356206606,
+          "event": "reserve_pressure_catch",
+          "receiver_Pa": 1455.0349743262827
+        }
+      ],
+      "capture_fraction": 0.9997596618599736,
+      "reserve_mass_closure_kg": -19.12095312483158,
+      "reserve_energy_closure_MJ": 6.587077916471401,
+      "thrust_relative": -1.5765166949677223e-14,
+      "audits": {
+        "species_kg": 3.069544618483633e-11,
+        "energy_MJ": 7.566995918750763e-09,
+        "min_gas_kg": -7.951861190131782e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 153627
+      }
+    },
+    "restored1": {
+      "depth_m": 106.37640090134931,
+      "perigee_km": 85.09807269360793,
+      "feasible": true,
+      "operating_payoff_days": 279.0473319907382,
+      "diagnostic_days": 279.0473319907382,
+      "dry_kg": 13515194.786052264,
+      "net_liquid_kg": 3566.216940909746,
+      "initial_reserve_kg": 2951.424105900077,
+      "minimum_reserve_kg": 1396.8589438978238,
+      "actual_propellant_kg": 3424.2956106400184,
+      "required_propellant_kg": 3424.2956106399374,
+      "minimum_burn_feed_ratio": 1.0218390193170226,
+      "initial_reserve_K": 353.6582407127017,
+      "receiver_peak_Pa": 4993.123712908211,
+      "reserve_peak_Pa": 4983.5889648036,
+      "valve_net_transfer_kg": 3424.2795922699133,
+      "opening": [
+        {
+          "time_s": -57.112417841986854,
+          "event": "reserve_pressure_catch",
+          "receiver_Pa": 1419.6207507940612
+        }
+      ],
+      "capture_fraction": 0.9997597505718512,
+      "reserve_mass_closure_kg": -0.016018370105335578,
+      "reserve_energy_closure_MJ": 0.47664975760673656,
+      "thrust_relative": 2.9976021664879227e-14,
+      "audits": {
+        "species_kg": 3.8198777474462986e-11,
+        "energy_MJ": 7.2177499532699585e-09,
+        "min_gas_kg": -1.7568305334314074e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 157708
+      }
+    },
+    "replay": {
+      "depth_m": 106.37640090134931,
+      "perigee_km": 85.09807269360793,
+      "feasible": true,
+      "operating_payoff_days": 279.0473718861876,
+      "diagnostic_days": 279.0473718861876,
+      "dry_kg": 13515194.786052264,
+      "net_liquid_kg": 3566.216431047114,
+      "initial_reserve_kg": 2951.424105900077,
+      "minimum_reserve_kg": 1396.8587302387714,
+      "actual_propellant_kg": 3424.2956106401975,
+      "required_propellant_kg": 3424.2956106399374,
+      "minimum_burn_feed_ratio": 1.0218381035536612,
+      "initial_reserve_K": 353.6582407127017,
+      "receiver_peak_Pa": 4993.123709677923,
+      "reserve_peak_Pa": 4983.588912247865,
+      "valve_net_transfer_kg": 3424.280054066297,
+      "opening": [
+        {
+          "time_s": -57.112416401704685,
+          "event": "reserve_pressure_catch",
+          "receiver_Pa": 1419.620741326944
+        }
+      ],
+      "capture_fraction": 0.9997597436316036,
+      "reserve_mass_closure_kg": -0.015556573901051252,
+      "reserve_energy_closure_MJ": 0.4763928595061486,
+      "thrust_relative": 7.172040739078511e-14,
+      "audits": {
+        "species_kg": 8.958522812463343e-11,
+        "energy_MJ": 1.30385160446167e-08,
+        "min_gas_kg": -2.3396524237195893e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 229624
+      }
+    }
+  },
+  "interpretation": "Derived reserve sizing with finite feed and valve; only feasible rows have operating payoff",
+  "interrupted_attempts": [
+    {
+      "case": "depth100_mass",
+      "exit_code": 143,
+      "result": "No completed trajectory; not a physical rejection",
+      "cause": "External termination; cause not established. These two concurrent probes were subsequently retried serially."
+    },
+    {
+      "case": "depth100_temperature",
+      "exit_code": 143,
+      "result": "No completed trajectory; not a physical rejection",
+      "cause": "External termination; cause not established. These two concurrent probes were subsequently retried serially."
+    }
+  ]
+}

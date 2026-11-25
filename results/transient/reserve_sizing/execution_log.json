@@ -1,0 +1,16 @@
+{
+  "interrupted_attempts": [
+    {
+      "case": "depth100_mass",
+      "exit_code": 143,
+      "result": "No completed trajectory; not a physical rejection",
+      "cause": "External termination; cause not established. These two concurrent probes were subsequently retried serially."
+    },
+    {
+      "case": "depth100_temperature",
+      "exit_code": 143,
+      "result": "No completed trajectory; not a physical rejection",
+      "cause": "External termination; cause not established. These two concurrent probes were subsequently retried serially."
+    }
+  ]
+}

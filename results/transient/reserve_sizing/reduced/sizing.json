@@ -1,0 +1,95 @@
+{
+  "source": "results/transient/reduced_optimization/dynamic_skin_closed/replay.json.gz",
+  "feed_margin_fraction": 0.05,
+  "selected": {
+    "depth_m": 106.37640090134931,
+    "initial_kg": 2995.380353853412,
+    "initial_K": 350.2746836109086,
+    "min_feed_ratio": 1.0499999931697015,
+    "predicted_catch_s": -55.94666577297711,
+    "pressure_at_catch_Pa": 1455.0255312686231,
+    "reserve_volume_m3": 74136.2936782241,
+    "receiver_volume_m3": 86753.75295362948,
+    "propellant_demand_kg_s": 2.7723966203646833
+  },
+  "evaluations": [
+    {
+      "depth_m": 80.0,
+      "initial_kg": 1845.466527502069,
+      "initial_K": 350.2746836109086,
+      "min_feed_ratio": 0.3440476540887073,
+      "predicted_catch_s": -100.30650186173072,
+      "pressure_at_catch_Pa": 408.69897662016734,
+      "reserve_volume_m3": 55491.91453576501,
+      "receiver_volume_m3": 105398.13209608858,
+      "propellant_demand_kg_s": 2.7723966203646833
+    },
+    {
+      "depth_m": 140.0,
+      "initial_kg": 5448.272723886177,
+      "initial_K": 350.2746836109086,
+      "min_feed_ratio": 2.2726705823746522,
+      "predicted_catch_s": -27.87396597026774,
+      "pressure_at_catch_Pa": 3396.836671622191,
+      "reserve_volume_m3": 97903.4153592272,
+      "receiver_volume_m3": 62986.63127262638,
+      "propellant_demand_kg_s": 2.7723966203646833
+    },
+    {
+      "depth_m": 101.96237539928154,
+      "initial_kg": 2769.7049662985737,
+      "initial_K": 350.2746836109086,
+      "min_feed_ratio": 0.9202893813594218,
+      "predicted_catch_s": -61.185952583600915,
+      "pressure_at_catch_Pa": 1254.8524045416257,
+      "reserve_volume_m3": 71016.20290796192,
+      "receiver_volume_m3": 89873.84372389165,
+      "propellant_demand_kg_s": 2.7723966203646833
+    },
+    {
+      "depth_m": 106.4318911870545,
+      "initial_kg": 2998.3207630027982,
+      "initial_K": 350.2746836109086,
+      "min_feed_ratio": 1.051661463958832,
+      "predicted_catch_s": -55.884209020139785,
+      "pressure_at_catch_Pa": 1457.6029217863518,
+      "reserve_volume_m3": 74175.51744985543,
+      "receiver_volume_m3": 86714.52918199816,
+      "propellant_demand_kg_s": 2.7723966203646833
+    },
+    {
+      "depth_m": 106.37536517903301,
+      "initial_kg": 2995.325496598364,
+      "initial_K": 350.2746836109086,
+      "min_feed_ratio": 1.0499689888909738,
+      "predicted_catch_s": -55.9478323051356,
+      "pressure_at_catch_Pa": 1454.977437392018,
+      "reserve_volume_m3": 74135.56156925959,
+      "receiver_volume_m3": 86754.485062594,
+      "propellant_demand_kg_s": 2.7723966203646833
+    },
+    {
+      "depth_m": 106.37640090134931,
+      "initial_kg": 2995.380353853412,
+      "initial_K": 350.2746836109086,
+      "min_feed_ratio": 1.0499999931697015,
+      "predicted_catch_s": -55.94666577297711,
+      "pressure_at_catch_Pa": 1455.0255312686231,
+      "reserve_volume_m3": 74136.2936782241,
+      "receiver_volume_m3": 86753.75295362948,
+      "propellant_demand_kg_s": 2.7723966203646833
+    },
+    {
+      "depth_m": 106.37690090134936,
+      "initial_kg": 2995.4068367922337,
+      "initial_K": 350.2746836109086,
+      "min_feed_ratio": 1.0500149607131195,
+      "predicted_catch_s": -55.946102628569115,
+      "pressure_at_catch_Pa": 1455.0487489689256,
+      "reserve_volume_m3": 74136.64710739766,
+      "receiver_volume_m3": 86753.39952445589,
+      "propellant_demand_kg_s": 2.7723966203646833
+    }
+  ],
+  "qualification": "Fixed receiver boundary/thermal contract; requires full coupled validation"
+}

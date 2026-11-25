@@ -1,0 +1,13 @@
+{
+  "kind": "internally derived feasible reserve, independent tighter replay; not global optimization",
+  "model_sha256": "84af3929e562c7e773cd9d391e208a890e0db83e5e3bf017d83fb84ceeb6c7cf",
+  "source": "results/transient/reduced_optimization/dynamic_skin_closed/replay.json.gz",
+  "selected": "restored1/config.json",
+  "replay": "selected_replay.json.gz",
+  "completed_forward_cycles": 7,
+  "interrupted_attempts": 2,
+  "wall_seconds_per_cycle_limit": 300,
+  "maximum_rhs_per_cycle": 250000,
+  "nominal_reduced_feed_margin": 0.05,
+  "replay_payoff_difference_tolerance_days": 0.001
+}
