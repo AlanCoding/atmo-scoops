@@ -1,0 +1,6 @@
+{
+  "exit_code": 143,
+  "kind": "external termination, not a returned integrator error",
+  "completed_candidate_evaluations": 0,
+  "retry_policy": "one isolated retry with unchanged physical inputs and limits"
+}

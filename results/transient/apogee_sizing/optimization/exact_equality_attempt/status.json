@@ -1,0 +1,5 @@
+{
+  "status": "stopped after repeated backtracking among physically feasible candidates",
+  "reason": "exact-zero closure equalities are unnecessarily stronger than original guarded physical bands; no physical tolerance changes",
+  "next": "use the same guarded inequality constraints as the previously verified constrained optimizer"
+}

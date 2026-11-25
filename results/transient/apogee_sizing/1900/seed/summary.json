@@ -1,0 +1,74 @@
+{
+  "seconds": 159.63918030099012,
+  "feasible": false,
+  "days": 277.87124208229613,
+  "dry_kg": 13816252.81800905,
+  "liquid_kg": 3624.154410072631,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      -5.126858013682067e-06,
+      -1.949956640601158e-09,
+      -2.9103830456733704e-11,
+      -2.303921792190522e-05,
+      -4.084780812263489e-05
+    ],
+    "battery_MJ": -0.015273305820301175,
+    "warm_MJ": 0.6816485426970758,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 1.3052031779313513e-12,
+    "thrust_relative": 7.30526750203353e-14,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      9.649019966403102,
+      2.9649968638531163,
+      0.16614206564670297
+    ],
+    "gas_reserve_MJ": -0.639504120904661,
+    "missed_capture_kg": 1.5375619847482085,
+    "receiver_fill_Pa": 7.788048732679272
+  },
+  "margins": {
+    "reserve_kg": 47.114007330944,
+    "material_K": 61.13519531812847,
+    "pressure_Pa": 1315.8319782698727,
+    "warm_K": 19.093076023048752,
+    "SOC": 0.06849899355321964,
+    "liquid_kg": -3.4217673741769175e-19,
+    "tank_m3": 16.18257424251644,
+    "Bi": 0.09945676949250021,
+    "gas_K": 1064.6601162237935,
+    "unmet_MJ": 1.0,
+    "product_kg": 3624.154410072631,
+    "periodic": -95.49019966403102,
+    "gas_buffer_Pa": 2876.7300539792395,
+    "gas_buffer_K": 118.7823857104209,
+    "gas_buffer_inventory_kg": 18.97251902643285,
+    "full_capture": 0.0007838867313112872,
+    "receiver_fill_Pa": 42.21195126732073,
+    "plate_Re": 889.546921307458
+  },
+  "audits": {
+    "species_kg": 4.229150363244116e-11,
+    "energy_MJ": 9.080395102500916e-09,
+    "min_gas_kg": -1.1103074948712623e-09,
+    "forward_integrations": 1,
+    "rhs_evaluations": 153879
+  },
+  "failed": {
+    "gas_reserve_species_kg:0:upper": -95.49019966403102,
+    "gas_reserve_species_kg:1:upper": -28.649968638531163,
+    "gas_reserve_species_kg:2:upper": -0.6614206564670297
+  },
+  "events": [
+    {
+      "time_s": -57.620157888630665,
+      "event": "reserve_pressure_catch",
+      "receiver_Pa": 1490.018852983775
+    }
+  ]
+}

@@ -38,7 +38,7 @@ def evaluate(source,family,x,folder,tight=False):
         if path.exists():
             old=json.loads(path.read_text())
             if old.get('model_sha256')!=model_hash():raise ValueError('Cache physical-code provenance mismatch')
-            return old
+            return dict(old,x=list(x),sizing=sizing,cache_hit=True,original_seconds=old['seconds'],seconds=time.monotonic()-start)
         r=simulate(cfg,samples=501);row=summarize(r,cfg,sizing,x,key,time.monotonic()-start)
         write_trajectory(folder/f'trajectory_{key}.json',r)
     except Exception as exc:row=dict(x=list(x),key=key,inputs=cfg,error=repr(exc),seconds=time.monotonic()-start)

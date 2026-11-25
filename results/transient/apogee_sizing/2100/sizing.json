@@ -1,0 +1,121 @@
+{
+  "apogee_km": 2100,
+  "period_s": 6426.026518398122,
+  "coast_duration_ratio": 1.0152446013142675,
+  "energy_factor": 1.00228481910907,
+  "propulsion_energy_factor": 1.0023976899878286,
+  "column": {
+    "target_incident_kg": 7114.611677947073,
+    "perigee_km": 84.887185631017,
+    "residual_kg": -8.62220986164175e-07,
+    "column_evaluations": 19,
+    "forward_integrations": 0,
+    "bracket_km": [
+      75.0,
+      110.0
+    ],
+    "evaluations": [
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38026.768858630225
+      },
+      {
+        "perigee_km": 80.83333333333333,
+        "incident_kg": 14347.329294910476
+      },
+      {
+        "perigee_km": 86.66666666666667,
+        "incident_kg": 5233.588955394653
+      },
+      {
+        "perigee_km": 92.5,
+        "incident_kg": 1979.0151640388242
+      },
+      {
+        "perigee_km": 98.33333333333333,
+        "incident_kg": 774.7802247640676
+      },
+      {
+        "perigee_km": 104.16666666666666,
+        "incident_kg": 281.5318602752631
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 100.7037563895238
+      },
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38026.768858630225
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 100.7037563895238
+      },
+      {
+        "perigee_km": 103.52722786841362,
+        "incident_kg": 315.8037264961527
+      },
+      {
+        "perigee_km": 89.2636139342068,
+        "incident_kg": 3367.71091258545
+      },
+      {
+        "perigee_km": 82.1318069671034,
+        "incident_kg": 11469.40170300779
+      },
+      {
+        "perigee_km": 85.96526872766775,
+        "incident_kg": 5905.065395651687
+      },
+      {
+        "perigee_km": 84.73474128980062,
+        "incident_kg": 7304.953234235054
+      },
+      {
+        "perigee_km": 84.90205505674906,
+        "incident_kg": 7096.316591499026
+      },
+      {
+        "perigee_km": 84.88738352163362,
+        "incident_kg": 7114.367889031177
+      },
+      {
+        "perigee_km": 84.887185631017,
+        "incident_kg": 7114.611677084852
+      },
+      {
+        "perigee_km": 84.88718562601697,
+        "incident_kg": 7114.611683245554
+      },
+      {
+        "perigee_km": 84.887185631017,
+        "incident_kg": 7114.611677084852
+      }
+    ],
+    "qualification": "Incident supply only; collection, heat, packing, propulsion and closure require separate checks"
+  },
+  "plant_interval_s": [
+    650.0,
+    4254.11833466565
+  ],
+  "array_deployment_s": 138.65230945440865,
+  "radiator_deployment_s": 18.827348572466875,
+  "available_solar_seconds": 3066.268369243165,
+  "available_radiator_seconds": 5547.925895775863,
+  "dry_kg": 13641862.36636778,
+  "topology": [
+    [
+      34,
+      59
+    ],
+    [
+      9,
+      59
+    ],
+    [
+      3,
+      59
+    ]
+  ],
+  "qualification": "Retained-margin scheduled worksheet, not minimized independent ratings; all cycle constraints remain required"
+}

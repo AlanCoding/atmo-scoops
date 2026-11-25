@@ -1,0 +1,66 @@
+{
+  "kind": "apogee",
+  "source": "results/transient/coupled_sizing/pressure1025/replay.json.gz",
+  "coords": [
+    "apogee_delta_100km",
+    "batch_and_rack_ratio",
+    "reserve_delta_1000kg",
+    "reserve_temperature_delta_100K"
+  ],
+  "bounds": [
+    [
+      -1.0,
+      0.0
+    ],
+    [
+      0.99,
+      1.01
+    ],
+    [
+      -0.05,
+      0.05
+    ],
+    [
+      -0.02,
+      0.02
+    ]
+  ],
+  "closure_columns": [
+    1,
+    2,
+    3
+  ],
+  "topology": [
+    [
+      1858,
+      35
+    ],
+    [
+      422,
+      45
+    ],
+    [
+      117,
+      34
+    ],
+    [
+      47,
+      30
+    ]
+  ],
+  "coast_topology": [
+    [
+      35,
+      59
+    ],
+    [
+      9,
+      59
+    ],
+    [
+      3,
+      59
+    ]
+  ],
+  "coast_suction_floor_m3_s": 501.1123383170408
+}

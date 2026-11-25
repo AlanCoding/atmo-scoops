@@ -1,0 +1,13 @@
+{
+  "signal": 15,
+  "phase": {
+    "name": "forward_cycle",
+    "x": [
+      -1.0,
+      0.9967844505761193,
+      0.013315571093609608,
+      -0.0033770796358748383
+    ]
+  },
+  "kind": "external termination; no physical infeasibility inference"
+}

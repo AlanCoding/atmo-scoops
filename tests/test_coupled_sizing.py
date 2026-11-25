@@ -48,3 +48,15 @@ def test_response_map_rejects_correlated_probe_and_recovers_independent_jacobian
     m=response(base,probes);assert np.array(m['jacobian'])==pytest.approx(J)
     probes[0]=row([.001,.001,0,0])
     with pytest.raises(ValueError):response(base,probes)
+
+
+def test_signed_receiver_bands_cross_zero_without_reversing_derivative():
+    from investigations.coupled_sizing.local import signed_fill,signed_fill_map
+    row=dict(inequality_names=['receiver_fill_Pa'],ineq=[1.],closure={'receiver_fill_Pa':-12.5})
+    assert signed_fill(row)==pytest.approx([1.5,.5])
+    row['closure']['receiver_fill_Pa']=12.5
+    assert signed_fill(row)==pytest.approx([.5,1.5])
+    J=np.arange(20,dtype=float).reshape(5,4)
+    corrected=signed_fill_map(row,J)
+    assert corrected[4]==pytest.approx(-4*J[1])
+    assert corrected[5]==pytest.approx(4*J[1])

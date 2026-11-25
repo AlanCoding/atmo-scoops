@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "payoff_days": 276.876194733377,
+  "replay_difference_days": 4.737767693541173e-05,
+  "min_feed_ratio": 1.0725556723761258,
+  "capture_fraction": 0.9997839000388624,
+  "numerical_solver_success": true,
+  "engineering_optimum": false,
+  "bound_hits": [
+    "apogee_delta_100km"
+  ]
+}
