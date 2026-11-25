@@ -118,7 +118,13 @@ The [v1.1 fixed-store calculation](../investigations/fixed_stores/README.md)
 resolves the distinction between millisecond sheet-thickness diffusion and
 thousand-second lateral conduction to coolant channels. It charges pipes, finite
 water, headers, pumping, radiators and an expansion-vessel lower bound. Coupled
-gas/valve response, actual packaging and periodic control still gate #15.
+gas/valve response, actual packaging and physical control still gate #15.
+Eight externally propagated prescribed-load cycles now carry every solid cell
+and both coolant inventories; they approach recurrence without thermal resets.
+The final 8.6140 GJ gas load plus 0.23168 GJ pump work matches 8.84568 GJ
+radiation, with 80 J net stored-energy drift. A doubled spatial grid and tighter
+tolerance change peak solid temperature by 0.0148 K. This resolves component
+thermal recurrence, not coupled gas response or a v1.1 spacecraft payoff.
 
 The [apogee pickup/departure screen](../investigations/apogee_departure/README.md)
 exposes a separate delivery constraint (#11): current power-specific masses

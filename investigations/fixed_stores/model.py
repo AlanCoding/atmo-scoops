@@ -91,7 +91,7 @@ def geometry(mass,thickness,area,rad_area,channel,water):
         pressure_Pa=c.pressure_Pa)
 
 def simulate(times,gas_W,*,mass,thickness,area,initial_K,rad_area,channel=Channel(),nodes=30,
-             coast_start_s=650.,water=None,rtol=2e-7):
+             coast_start_s=650.,water=None,rtol=2e-7,initial_state_MJ=None):
     c=channel;w=water or Water(c.pressure_Pa);g=geometry(mass,thickness,area,rad_area,c,w);al=material('aluminum')
     dx=c.pitch_m/(2*nodes);node_m=mass/nodes
     # Exact total lateral cross section follows from mass/rho = A_lateral*(pitch/2).
@@ -102,6 +102,14 @@ def simulate(times,gas_W,*,mass,thickness,area,initial_K,rad_area,channel=Channe
     temps=w.T;hl=fluid_m*w.data['H']+local_cp*temps;hr=remote_m*w.data['H']+remote_cp*temps
     y0=np.zeros(nodes+6);y0[:nodes]=al.energy(initial_K)*node_m/1e6
     y0[nodes]=np.interp(c.coolant_start_K,temps,hl)/1e6;y0[nodes+1]=np.interp(c.coolant_start_K,temps,hr)/1e6
+    if initial_state_MJ is not None:
+        state=np.asarray(initial_state_MJ,dtype=float)
+        if state.shape!=(nodes+2,) or not np.all(np.isfinite(state)):
+            raise ValueError('Expected all solid, local-fluid and remote-fluid enthalpies')
+        if (np.any(state[:nodes]*1e6/node_m<al.h[0]) or np.any(state[:nodes]*1e6/node_m>al.h[-1])
+            or not hl[0]<=state[nodes]*1e6<=hl[-1] or not hr[0]<=state[nodes+1]*1e6<=hr[-1]):
+            raise ValueError('Carried state outside material/property domain')
+        y0[:nodes+2]=state
     di=c.outer_m-2*c.wall_m;end=times[-1];motion=g['radiator_motion_s']
     def decode(y):
         return np.interp(y[:nodes]*1e6/node_m,al.h,al.T),float(np.interp(y[nodes]*1e6,hl,temps)),float(np.interp(y[nodes+1]*1e6,hr,temps))
@@ -160,7 +168,8 @@ def simulate(times,gas_W,*,mass,thickness,area,initial_K,rad_area,channel=Channe
         peak_head_Pa=max(h['head_Pa'] for h in history),
         solid_retained_kg=mass,added_dry_kg=g['tube_kg']+g['header_kg']+g['rad_kg']+support+mechanisms+pump_hardware,
         added_working_kg=g['coolant_kg'],support_kg=support,mechanism_kg=mechanisms,pump_hardware_kg=pump_hardware,
-        time_s=tt,history=history)
+        initial_state_MJ=y0[:nodes+2].tolist(),final_state_MJ=current[:nodes+2].tolist(),
+        forward_integrations=1,time_s=tt,history=history)
 
 def ideal_isothermal_channel_limit(hot,cold,pitch,time,alpha):
     """Analytical plane slab: one cold face and symmetry at half channel pitch.

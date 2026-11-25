@@ -54,3 +54,18 @@ def test_accumulator_contains_expansion_with_declared_pressure_band(water):
     assert r['spherical_lower_bound_vessel_kg']>0 and r['compression_work_J']>0
     z=screen(row,dict(local_K=[290,290],radiator_K=[290,290]))
     assert z['spherical_lower_bound_vessel_kg']==0 and z['extra_water_volume_m3']==0
+
+def test_carried_cells_and_both_fluid_inventories_are_not_reset(water):
+    args=dict(times=np.array([0.,20.,20.0001,90.]),gas_W=np.array([1000.,1000.,0.,0.]),
+        mass=100,thickness=.001,area=20,initial_K=300,rad_area=10,nodes=8,
+        coast_start_s=25,water=water)
+    first=simulate(**args)
+    second=simulate(**args,initial_state_MJ=first['final_state_MJ'])
+    assert second['initial_state_MJ']==first['final_state_MJ']
+    assert second['forward_integrations']==1
+    assert second['energy_residual_MJ']<1e-7
+    assert second['gas_heat_MJ']==pytest.approx(first['gas_heat_MJ'],rel=1e-5)
+    assert second['history'][0]['local_K']==pytest.approx(first['final_local_K'])
+    assert second['history'][0]['radiator_K']==pytest.approx(first['final_radiator_K'])
+    with pytest.raises(ValueError):simulate(**args,initial_state_MJ=[0.]*9)
+    with pytest.raises(ValueError):simulate(**args,initial_state_MJ=[0.]*10)

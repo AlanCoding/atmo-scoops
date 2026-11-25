@@ -118,7 +118,57 @@ stores could remove only the explicitly charged downstream extraction hardware.
 Radiator stowage, pipe supports, pressure penetrations, cyclic life, gas-side loss,
 additional power equipment and coupled state closure still gate v1.1 release.
 Issue #15 therefore remains open for integration; this is its spatial/thermal
-component milestone.
+component milestone. The subsequent recurrence test below resolves the earlier
+uncertainty about whether these particular finite coolant inventories accumulate
+heat indefinitely under the prescribed load.
+
+## Repeated pulses without thermal resets
+
+Eight externally propagated cycles now carry every spatial solid enthalpy cell,
+the local coolant/tube inventory and the remote coolant/header/panel inventory.
+Only the cumulative diagnostic ledgers restart. Each call integrates one cycle;
+the sequence is explicit, with no hidden convergence loop in a design evaluation.
+The gas-side forcing remains the same saved positive heat history every cycle.
+
+| Rack | Recurrent mean solid start/end, K | Peak solid, K | Local coolant start/end, K | Remote coolant start/end, K |
+|---|---:|---:|---:|---:|
+| 2 | 295.1603 | 475.1645 | 290.5818 | 290.1685 |
+| 3 | 290.1999 | 430.1025 | 290.0356 | 290.0055 |
+| 4 | 290.1911 | 390.7523 | 290.0325 | 290.0035 |
+| 5 | 290.0927 | 332.2646 | 290.0352 | 290.0069 |
+
+The circuit approaches a repeatable thermal state rather than exactly the
+arbitrary original 290 K fluid initialization. In cycle 8, **8.6140 GJ** enters
+from the prescribed gas load, **0.23168 GJ** from pumps, and **8.84568 GJ** leaves
+through the radiators. The total stored-energy drift is −80 J; the largest single
+cell/inventory drift is 12.4 J. All water phase/property screens pass. These are
+numerical recurrence residuals, not a claim of hardware accuracy to joules.
+
+Doubling the solid resolution from 30 to 60 cells and tightening relative
+tolerance from 2e-7 to 2e-9 changes peak temperature by at most **0.0148 K** and
+the final mean by 0.0018 K. The balance audit is below 5.3e-11 MJ. This confirms
+the implemented conduction/recovery calculation. Below 298 K the retained
+aluminum heat-capacity model holds its 298 K value; this small extrapolation and
+the assumed coating, contact and flow coefficients remain physical uncertainties.
+
+The hardware and coolant masses are unchanged from the 0.5 m-spacing comparison.
+Sizing expansion containment across both startup and recurrent histories gives
+the same approximately 2.34 t spherical-vessel lower bound. The startup loop
+temperature mismatch and unqualified deployment/louver mechanisms remain.
+Most importantly, colder stores would change gas heat transfer, receiver density
+and compressor flow in a coupled run. **No spacecraft payoff follows from this
+prescribed-load recurrence**, and no extraction mass is removed here.
+
+![Repeated finite-inventory recovery](repeated_recovery.png)
+
+```
+.venv/bin/python -m investigations.fixed_stores.repeated --output results/transient/fixed_stores/repeated/n30
+.venv/bin/python -m investigations.fixed_stores.repeated --nodes 60 --rtol 2e-9 --output results/transient/fixed_stores/repeated/n60_tight
+MPLCONFIGDIR=/tmp/atmo-mpl .venv/bin/python -m investigations.fixed_stores.repeated_report
+```
+
+Use fresh output directories for replay. [The recurrence register](repeated_results.json)
+records both summary hashes, source identity, phase checks and all four balances.
 
 ## Evidence and reproduction
 
