@@ -28,7 +28,9 @@ center of pressure or a generic stabilizing-fin allowance.
 
 The fluid solver supplies forces/moments; the rigid/flexible-body dynamics
 solver determines the resulting motion. Fluid images alone cannot establish
-stability. No implemented solver or validated stability result is claimed here.
+stability. The separate [inlet-flux perturbation screen](../../investigations/attitude_flux/README.md)
+now supplies a conserved component term and an inertia-based requirement. It
+is not the complete flight solver or a validated stability result.
 
 ## Feedback to design analysis
 

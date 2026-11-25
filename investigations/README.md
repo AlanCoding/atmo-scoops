@@ -1,5 +1,7 @@
 # Design investigations
 
+- [Inlet angular momentum and attitude error](attitude_flux/README.md): exact capture conservation, saved-admission moment coefficient and corrective-torque scale; no assumed aerodynamic or controlled-flight stability.
+
 - [Discrete packaging and deployment geometry](packaged_geometry/README.md): collision-tested annular envelopes, intact coast modules, receiver-rack extraction, mass/inertia and a Blender-ready package mesh; rejects direct radial solar deployment because of mutual shadowing.
 
 - [Retained cooling options](cooling_options/README.md): current-cycle LN2 mass/energy accounting, stage-temperature matching, and separate PCM/once-through/v1.1 model boundaries.

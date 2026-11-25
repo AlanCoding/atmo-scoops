@@ -1,6 +1,12 @@
 # Stability, attitude and flexible-body dynamics
 
-**Status: research stub; not implemented or validated.**
+**Status: component momentum screen implemented; complete flight stability remains unvalidated.**
+
+The [inlet angular-momentum study](../../investigations/attitude_flux/README.md)
+uses the explicit package inertia and saved admission history. It isolates a
+destabilizing capture-flux term, checks it against exact inelastic capture and
+quantifies corrective torque. It does not replace aerodynamic derivatives,
+actuator allocation or six-degree-of-freedom flight dynamics.
 
 ## Scope and interfaces
 
