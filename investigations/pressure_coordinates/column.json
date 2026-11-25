@@ -1,0 +1,275 @@
+[
+  {
+    "target_incident_kg": 6993.946540255095,
+    "perigee_km": 85.09807269556866,
+    "residual_kg": -2.372164999542292e-06,
+    "column_evaluations": 19,
+    "forward_integrations": 0,
+    "bracket_km": [
+      75.0,
+      110.0
+    ],
+    "evaluations": [
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38766.70037171123
+      },
+      {
+        "perigee_km": 80.83333333333333,
+        "incident_kg": 14627.606242111622
+      },
+      {
+        "perigee_km": 86.66666666666667,
+        "incident_kg": 5336.236461349478
+      },
+      {
+        "perigee_km": 92.5,
+        "incident_kg": 2017.983101341797
+      },
+      {
+        "perigee_km": 98.33333333333333,
+        "incident_kg": 790.0985361997697
+      },
+      {
+        "perigee_km": 104.16666666666666,
+        "incident_kg": 287.1203448305399
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 102.71168077711532
+      },
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38766.70037171123
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 102.71168077711532
+      },
+      {
+        "perigee_km": 103.76181226386805,
+        "incident_kg": 308.7987083682104
+      },
+      {
+        "perigee_km": 89.38090613193403,
+        "incident_kg": 3367.1241013783374
+      },
+      {
+        "perigee_km": 82.190453065967,
+        "incident_kg": 11575.630299428045
+      },
+      {
+        "perigee_km": 86.20389731983914,
+        "incident_kg": 5778.256654492312
+      },
+      {
+        "perigee_km": 84.93795489572095,
+        "incident_kg": 7190.494399441117
+      },
+      {
+        "perigee_km": 85.11414213770846,
+        "incident_kg": 6974.524427852568
+      },
+      {
+        "perigee_km": 85.09829767381099,
+        "incident_kg": 6993.674251946423
+      },
+      {
+        "perigee_km": 85.09807269556866,
+        "incident_kg": 6993.94653788293
+      },
+      {
+        "perigee_km": 85.09807269056863,
+        "incident_kg": 6993.946543933586
+      },
+      {
+        "perigee_km": 85.09807269556866,
+        "incident_kg": 6993.94653788293
+      }
+    ],
+    "qualification": "Incident supply only; collection, heat, packing, propulsion and closure require separate checks",
+    "batch_ratio": 1.0
+  },
+  {
+    "target_incident_kg": 7693.341194280605,
+    "perigee_km": 84.54770512836,
+    "residual_kg": -1.0907788237091154e-06,
+    "column_evaluations": 19,
+    "forward_integrations": 0,
+    "bracket_km": [
+      75.0,
+      110.0
+    ],
+    "evaluations": [
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38766.70037171123
+      },
+      {
+        "perigee_km": 80.83333333333333,
+        "incident_kg": 14627.606242111622
+      },
+      {
+        "perigee_km": 86.66666666666667,
+        "incident_kg": 5336.236461349478
+      },
+      {
+        "perigee_km": 92.5,
+        "incident_kg": 2017.983101341797
+      },
+      {
+        "perigee_km": 98.33333333333333,
+        "incident_kg": 790.0985361997697
+      },
+      {
+        "perigee_km": 104.16666666666666,
+        "incident_kg": 287.1203448305399
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 102.71168077711532
+      },
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38766.70037171123
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 102.71168077711532
+      },
+      {
+        "perigee_km": 103.128695668305,
+        "incident_kg": 345.85902995114276
+      },
+      {
+        "perigee_km": 89.0643478341525,
+        "incident_kg": 3550.53309118245
+      },
+      {
+        "perigee_km": 82.03217391707625,
+        "incident_kg": 11896.88173110697
+      },
+      {
+        "perigee_km": 85.57384577835502,
+        "incident_kg": 6441.629225628076
+      },
+      {
+        "perigee_km": 84.40937082310569,
+        "incident_kg": 7880.016571327406
+      },
+      {
+        "perigee_km": 84.56049757069748,
+        "incident_kg": 7676.306196486628
+      },
+      {
+        "perigee_km": 84.54785980586175,
+        "incident_kg": 7693.134993921994
+      },
+      {
+        "perigee_km": 84.54770512836,
+        "incident_kg": 7693.341193189826
+      },
+      {
+        "perigee_km": 84.54770512335996,
+        "incident_kg": 7693.3411998547
+      },
+      {
+        "perigee_km": 84.54770512836,
+        "incident_kg": 7693.341193189826
+      }
+    ],
+    "qualification": "Incident supply only; collection, heat, packing, propulsion and closure require separate checks",
+    "batch_ratio": 1.1
+  },
+  {
+    "target_incident_kg": 13987.89308051019,
+    "perigee_km": 81.09346700770783,
+    "residual_kg": -1.1259544407948852e-09,
+    "column_evaluations": 19,
+    "forward_integrations": 0,
+    "bracket_km": [
+      75.0,
+      110.0
+    ],
+    "evaluations": [
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38766.70037171123
+      },
+      {
+        "perigee_km": 80.83333333333333,
+        "incident_kg": 14627.606242111622
+      },
+      {
+        "perigee_km": 86.66666666666667,
+        "incident_kg": 5336.236461349478
+      },
+      {
+        "perigee_km": 92.5,
+        "incident_kg": 2017.983101341797
+      },
+      {
+        "perigee_km": 98.33333333333333,
+        "incident_kg": 790.0985361997697
+      },
+      {
+        "perigee_km": 104.16666666666666,
+        "incident_kg": 287.1203448305399
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 102.71168077711532
+      },
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38766.70037171123
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 102.71168077711532
+      },
+      {
+        "perigee_km": 97.43064630823747,
+        "incident_kg": 916.1801875538231
+      },
+      {
+        "perigee_km": 86.21532315411874,
+        "incident_kg": 5766.899101168019
+      },
+      {
+        "perigee_km": 80.60766157705936,
+        "incident_kg": 15205.201594251675
+      },
+      {
+        "perigee_km": 81.3309117785588,
+        "incident_kg": 13427.60967036962
+      },
+      {
+        "perigee_km": 81.10294883395001,
+        "incident_kg": 13965.088641049739
+      },
+      {
+        "perigee_km": 81.09345456350161,
+        "incident_kg": 13987.923033452358
+      },
+      {
+        "perigee_km": 81.0934670175809,
+        "incident_kg": 13987.893056745896
+      },
+      {
+        "perigee_km": 81.09346700770783,
+        "incident_kg": 13987.893080509064
+      },
+      {
+        "perigee_km": 81.0934670027078,
+        "incident_kg": 13987.893092543714
+      },
+      {
+        "perigee_km": 81.09346700770783,
+        "incident_kg": 13987.893080509064
+      }
+    ],
+    "qualification": "Incident supply only; collection, heat, packing, propulsion and closure require separate checks",
+    "batch_ratio": 2.0
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "source": "results/transient/reduced_optimization/dynamic_skin_closed/selected_config.json",
+  "method": "unchanged-orbit static compilation; no new transient or optimized payoff",
+  "invariant": [
+    "forcing",
+    "gas volumes",
+    "compressor banks",
+    "coast banks",
+    "package volumes",
+    "required thrust power"
+  ],
+  "rows": [
+    {
+      "factor": 1.0,
+      "target_Pa": 5718.745608668063,
+      "structural_rating_Pa": 7798.017746836542,
+      "dry_kg": 13514160.408736873,
+      "receiver_gas_m3": 73589.50647849192,
+      "compressor_mass_kg": 922210.4085204278,
+      "vessel_mass_kg": 254531.86172419568
+    },
+    {
+      "factor": 1.1,
+      "target_Pa": 6290.62016953487,
+      "structural_rating_Pa": 8577.819521520196,
+      "dry_kg": 13530002.34918619,
+      "receiver_gas_m3": 73589.50647849192,
+      "compressor_mass_kg": 922210.4085204278,
+      "vessel_mass_kg": 267205.4140836491
+    },
+    {
+      "factor": 2.0,
+      "target_Pa": 11437.491217336126,
+      "structural_rating_Pa": 15596.035493673084,
+      "dry_kg": 13672579.81323004,
+      "receiver_gas_m3": 73589.50647849192,
+      "compressor_mass_kg": 922210.4085204278,
+      "vessel_mass_kg": 381267.3853187296
+    }
+  ]
+}
