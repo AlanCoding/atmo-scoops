@@ -267,6 +267,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
   breaks=sorted(set(breaks+np.arange(start,end,d.integration_segment_s).tolist()))
  breaks=[t for t in breaks if start<=t<=end];times=np.unique(np.r_[np.linspace(start,end,samples),breaks]);ys=[];ts=[];diag=[];current=y0.copy();events=[];reserve_events=[]
  def total_energy(y):return float(sum(y[15:27])+sum(y[30:35])+y[38]+y[39]+y[27:30]@th.liquid_h/1e6)
+ jacobian_reports=[]
  for segment_left,right in zip(breaks[:-1],breaks[1:]):
   left=segment_left
   while left<right:
@@ -302,7 +303,12 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
    pressure_catch.terminal=True;pressure_catch.direction=1
    catching=valve_mode and not valve_open and right<=max(d.pump_stop_s,d.burn_s/2)
    solver_events=([hard_path] if d.early_reject else [])+([pressure_catch] if catching else [])
-   sol=solve_ivp(rhs,(left,right),coordinates.pack(current),events=solver_events or None,method='BDF' if d.integrator=='BDF_auto' else d.integrator,jac=jac if d.integrator=='BDF' else None,rtol=d.rtol,atol=d.atol,max_step=d.max_step_s,dense_output=True)
+   selected_jac=jac if d.integrator=='BDF' else None
+   if d.integrator=='BDF_adaptive':
+    from .jacobian import BoundedJacobian
+    selected_jac=BoundedJacobian(rhs,coordinates.physical_size,d.atol)
+   sol=solve_ivp(rhs,(left,right),coordinates.pack(current),events=solver_events or None,method='BDF' if d.integrator in ('BDF_auto','BDF_adaptive') else d.integrator,jac=selected_jac,rtol=d.rtol,atol=d.atol,max_step=d.max_step_s,dense_output=True)
+   if d.integrator=='BDF_adaptive':jacobian_reports.append(dict(start_s=left,end_s=float(sol.t[-1]),**selected_jac.report()))
    caught=bool(catching and len(sol.t_events[-1]))
    if sol.status==1 and not caught:raise ConstraintViolation(f'Hard path rejection at {sol.t[-1]:.3f} s: material/warm temperature, pressure or battery exceeded broad rejection threshold')
    if not sol.success:raise RuntimeError(f'{sol.message}; t={sol.t[-1]}, state={coordinates.expand(sol.y[:,-1])[:40].tolist()}')
@@ -361,6 +367,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  result['environment']=environment_report
  result['controls']=control_report
  result['coordinates']=coordinates.report()
+ result['jacobian_reports']=jacobian_reports
  valid=result['thermodynamic_audit']['low_density_chamber_EOS_screen_passed'] and result['thermodynamic_audit']['max_compressor_work_relative_error']<1e-5
  result['feasible']=bool(result['feasible'] and valid)
  if not result['feasible']:result['operating_payoff_days']=None

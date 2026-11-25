@@ -182,7 +182,7 @@ def read_config(config):
     if any(p<limit*r*(1-1e-12) or r<=0 for p,r in zip(pitches,radii)):raise ValueError('Invalid stage radius/pitch')
     if not 0<d.inlet_taper_km<d.inlet_ceiling_km-d.perigee_km:raise ValueError('Invalid inlet taper')
     if d.compression_model not in ('HEOS','HEOS_table'):raise ValueError('Unknown compression model')
-    if d.integrator not in ('BDF','BDF_auto','LSODA'):raise ValueError('Unknown integrator')
+    if d.integrator not in ('BDF','BDF_auto','BDF_adaptive','LSODA'):raise ValueError('Unknown integrator')
     if d.rack_loss_mode not in ('pressure','power_only'):raise ValueError('Unknown rack loss mode')
     if d.rack_pressure_model not in ('layout','inline_laminar'):raise ValueError('Unknown rack pressure model')
     if c.rack_loss_multiplier and d.rack_flow_layout not in ('outlet_planes','inline_bank','parallel_plates') and d.rack_pressure_model!='inline_laminar':raise ValueError('Rack loss requires the outlet-plane geometry or explicit inline pressure model')

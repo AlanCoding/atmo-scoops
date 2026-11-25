@@ -1,0 +1,7 @@
+{
+  "key": "aa1de475105fc8f34fcbb76497797922cedf2f107f1562d93d099236cbe8657b",
+  "model_sha256": "dde095c4f46fe857f1f7181f5e020d0bb44b5c370fc0f7d75e51c5699d77bf4f",
+  "mode": "pressure",
+  "error": "TimeoutError('300-second fixed-hardware comparison budget; unresolved numerical trial')",
+  "seconds": 300.0716808430152
+}

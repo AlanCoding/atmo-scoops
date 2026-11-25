@@ -5,6 +5,10 @@ study with a 306.4-day operating-orbit payoff. Its limitations are part of that
 result, not extra capabilities credited to the design.
 
 Development tasks are tracked in the [GitHub issue queue](https://github.com/AlanCoding/atmo-scoops/issues).
+The [bounded adaptive-Jacobian investigation](../investigations/slit_tail/README.md)
+separates an inactive-column overflow from the pressure-coupled rack's physical
+capture deficit. The nominal pressure run now completes, but its tighter replay
+still exceeds the resource cap; it is not an accepted pressure-mode checkpoint.
 The working-optimizer acceptance (#1) and bounded initialization/search/replay workflow (#21) are complete. [Pressure-sizing integration](../investigations/coupled_sizing/RESULTS.md) now has a constrained full-cycle checkpoint (#22); the [coordinate investigation](../investigations/pressure_coordinates/README.md) distinguishes a pressure acceptance target from actual hardware sizing. An optional [flat-plate shear screen](../modeling/aerodynamics/FLAT_PLATE_SHEAR.md) now provides a physical alternative to the constant coefficient, with explicit applicability limits; it does not replace the published result.
 The former improvement register is preserved there as supporting context; some
 of its statements predate the implemented coupled model.

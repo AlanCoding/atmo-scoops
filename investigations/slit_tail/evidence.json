@@ -1,0 +1,50 @@
+{
+  "canonical_equation_sha256": "dde095c4f46fe857f1f7181f5e020d0bb44b5c370fc0f7d75e51c5699d77bf4f",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/slit_tail/primary_source.zip": "e08148271e9da624d19fd714f7bc7f353718844261a65cd1fce2ac9182a754a9"
+  },
+  "checkpoints": {
+    "results/transient/slit_tail": {
+      "original_validation": {
+        "status": "bounded-adaptation-tested",
+        "qualified": false,
+        "power_only_nominal_and_tighter_feasible": true,
+        "pressure_nominal_completed": true,
+        "pressure_nominal_feasible": false,
+        "tight_pressure_completed": false
+      },
+      "artifact_files": {
+        "results/transient/slit_tail/snapshot.json": "117c7c6416d01349114ed8d6abd07d57b08f0310e53531e1832f04faf165441d",
+        "results/transient/slit_tail/report.json": "c75dc7600fcee9e94317c0e8acff323224510975cbe999e37e133d6834a721e8",
+        "results/transient/slit_tail/bounded/fixed_air_pressure_1e-08/input.json": "43b179a30d15ae4290ae50d892c6cb51ee47fb75453aca31d1a4e8d3bb481d65",
+        "results/transient/slit_tail/bounded/fixed_air_pressure_1e-08/curves.npz": "d42a79a672fac81237380e99c819e1683be445a58882b8b5def4f46d68f64ea9",
+        "results/transient/slit_tail/bounded/fixed_air_pressure_1e-08/summary.json": "3b5b5a7e1e57bc24b90edb1c0b9580622745fd382f61073314d01d2623b2138e",
+        "results/transient/slit_tail/bounded/fixed_air_power_only_1e-08/input.json": "ff98b7900d965a048ee46abf27726688e438279df72f65c7e12db3ea559fee1d",
+        "results/transient/slit_tail/bounded/fixed_air_power_only_1e-08/curves.npz": "0634de0828d6aafa2e4cff03fa018ed1e6f98cec2a26f42efb24b2067d1e8e4f",
+        "results/transient/slit_tail/bounded/fixed_air_power_only_1e-08/summary.json": "a0e61d6624ea67753dfd65c1ea81d2878c818e3a5fe5a2e09521324416f0afef",
+        "results/transient/slit_tail/bounded/fixed_air_power_only_2e-09/input.json": "902a156054016949e2bd0029f2e05c34c3eae99f898c8be804ae69ba2f76685b",
+        "results/transient/slit_tail/bounded/fixed_air_power_only_2e-09/curves.npz": "423752fe99fbc1901ec040097306116140b01ab0df6ca27d9a10f5bba3a6eef2",
+        "results/transient/slit_tail/bounded/fixed_air_power_only_2e-09/summary.json": "e89a4bde9563e9d3a1839e7470f8540676f7261e2e2ed0cd46762d977e96b291",
+        "results/transient/slit_tail/bounded/fixed_air_pressure_2e-09/input.json": "e7cbd16fad5b30df5cbd43279b89d1cf900dbf92ab2f0d636b61e2b416eb2b00",
+        "results/transient/slit_tail/bounded/fixed_air_pressure_2e-09/summary.json": "f4b85eb4253b0c1d05ad6b880598bb51eadc883ba811357a6a19597c4f3575c2",
+        "results/transient/slit_tail/bounded/fixed_air_pressure_5e-09/input.json": "b59cf7f329288e8be9d5352dd783ad75095b4f349715647e52c5804f490a8c3d",
+        "results/transient/slit_tail/bounded/fixed_air_pressure_5e-09/summary.json": "3021af61c1a5ed450f4302a380c6bca45918fbb0a3c12f6081430aa0d06d6a80",
+        "results/transient/slit_tail/replay/fixed_air_pressure_1e-08/input.json": "6feb872253d68c5b84b3238fc79002155084a615dd93f9f44e94f22f6a081d8f",
+        "results/transient/slit_tail/replay/fixed_air_pressure_1e-08/summary.json": "8514a6be3ff1397b893a0ee44418d104bfddebfebfefe74770315a4d769f5fd6",
+        "investigations/slit_tail/results.json": "746cc9cd8562cdc0c8f566df98906ca04f7ab35f4b67364d353f004d214a6791"
+      }
+    }
+  }
+}

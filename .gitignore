@@ -47,3 +47,6 @@ results/transient/fixed_stores/initial_transition_screen/
 results/transient/slit_cycle/**/cycle.json.gz
 # Exact-composition coordinate trial histories are regenerable.
 results/transient/fixed_composition/**/cycle.json.gz
+# Hydraulic-tail numerical replay histories are regenerable.
+results/transient/slit_tail/**/cycle.json.gz
+results/transient/compressor_cutoff/**/cycle.json.gz

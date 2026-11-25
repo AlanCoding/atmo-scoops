@@ -1,0 +1,7 @@
+{
+  "key": "f91a1346320b6208adde7e4c32c60de660bcd52be9765e371f0b88561b97045a",
+  "model_sha256": "245ca1b01e53833ace67fc1338e25538c4ca107cb173a9b5b60af0ead4e0a1d5",
+  "mode": "pressure",
+  "error": "ValueError('The function value at x=nan is NaN; solver cannot continue.')",
+  "seconds": 14.526090819970705
+}

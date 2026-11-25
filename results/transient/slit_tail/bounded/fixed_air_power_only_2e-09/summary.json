@@ -1,0 +1,289 @@
+{
+  "key": "a38bbbaf34aa9431cc401127b451edd95badceaf0f304ecec775807f1cf25091",
+  "model_sha256": "dde095c4f46fe857f1f7181f5e020d0bb44b5c370fc0f7d75e51c5699d77bf4f",
+  "mode": "power_only",
+  "feasible": true,
+  "operating_payoff_days": 364.9709299426669,
+  "diagnostic_payoff_days": 364.9709299426669,
+  "net_liquid_kg": 3628.1055517000814,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      1.4551915228366852e-11,
+      -1.8917489796876907e-10,
+      -1.4551915228366852e-11,
+      -1.4080796972848475e-05,
+      -4.99130692332983e-09
+    ],
+    "battery_MJ": -0.03384747146628797,
+    "warm_MJ": 0.6991092773387209,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 1.7978817290477498e-11,
+    "thrust_relative": 1.5054624213917123e-13,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      0.0010664644760254305,
+      0.00032770828931916185,
+      1.836296448942676e-05
+    ],
+    "gas_reserve_MJ": 0.0001575226069121527,
+    "missed_capture_kg": 1.8555068612113246,
+    "receiver_fill_Pa": 31.119157252820514
+  },
+  "margins": {
+    "reserve_kg": 47.16537217210106,
+    "material_K": 59.972215996770444,
+    "pressure_Pa": 1297.2062166154292,
+    "warm_K": 19.061951542110933,
+    "SOC": 0.06305268443738604,
+    "liquid_kg": 0.0,
+    "tank_m3": 16.178036203348377,
+    "Bi": 0.09945255715796325,
+    "gas_K": 1059.0009161840746,
+    "unmet_MJ": 1.0,
+    "product_kg": 3628.1055517000814,
+    "periodic": 0.9893353552397457,
+    "gas_buffer_Pa": 2853.4253303607284,
+    "gas_buffer_K": 118.58725355614303,
+    "gas_buffer_inventory_kg": 19.13126655819881,
+    "full_capture": 0.0007391977320473052,
+    "receiver_fill_Pa": 18.880842747179486,
+    "plate_Re": 887.1148167533702
+  },
+  "audits": {
+    "species_kg": 3.342393029015511e-11,
+    "energy_MJ": 1.1408701539039612e-08,
+    "min_gas_kg": -4.761907769502322e-12,
+    "forward_integrations": 1,
+    "rhs_evaluations": 178829
+  },
+  "dry_kg": 17983706.321304455,
+  "loss_power_audit": {
+    "loss_electric_MWh": 0.3477247596502239,
+    "base_compression_MWh": 2.214949014742457,
+    "energy_ratio": 0.1569899610942763,
+    "stage_loss_MWh": [
+      0.3440420233653243,
+      0.003531155340137767,
+      0.00010951474408345653,
+      1.062689649127619e-05,
+      3.143930418716963e-05
+    ],
+    "stage_energy_ratios": [
+      0.6358386851608893,
+      0.007417233564878957,
+      0.0003601218865286952,
+      0.00019923483420587426,
+      3.741216772918413e-05
+    ],
+    "peak_loss_MW": 2.7018046436927223,
+    "peak_stage_ratio_above_1kW": [
+      238.51370405236318,
+      12.452431992801982,
+      0.5317972731737434,
+      0.044403518508696685,
+      0.009727411760779785
+    ],
+    "peak_total_ratio_above_1kW": 70.52031417318086,
+    "loss_energy_at_base_below_1kW_MWh": [
+      0.0002810615006411831,
+      2.1166137095585253e-06,
+      3.7885839581124675e-07,
+      8.306003382245625e-06,
+      2.3728649985260548e-19
+    ]
+  },
+  "coordinates": {
+    "mode": "fixed_air",
+    "integrated_physical_coordinates": 26,
+    "exported_physical_coordinates": 40,
+    "initial_roundoff": 0.0,
+    "maximum_invariant_rate_residual_kg_s": 7.105427357601002e-15
+  },
+  "jacobian_reports": [
+    {
+      "start_s": -1200.0,
+      "end_s": -1150.0,
+      "calls": 1,
+      "physical_coordinates": 26,
+      "ledger_evaluations_skipped": 26,
+      "physical_factor_caps": 0,
+      "factor_cap_between_calls": 0.0001,
+      "maximum_internal_retry_factor": 0.001,
+      "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+    },
+    {
+      "start_s": -1150.0,
+      "end_s": -617.5695759918909,
+      "calls": 4,
+      "physical_coordinates": 26,
+      "ledger_evaluations_skipped": 104,
+      "physical_factor_caps": 0,
+      "factor_cap_between_calls": 0.0001,
+      "maximum_internal_retry_factor": 0.001,
+      "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+    },
+    {
+      "start_s": -617.5695759918909,
+      "end_s": -55.90030469047977,
+      "calls": 1474,
+      "physical_coordinates": 26,
+      "ledger_evaluations_skipped": 76596,
+      "physical_factor_caps": 5077,
+      "factor_cap_between_calls": 0.0001,
+      "maximum_internal_retry_factor": 0.001,
+      "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+    },
+    {
+      "start_s": -55.90030469047977,
+      "end_s": 600.0,
+      "calls": 1649,
+      "physical_coordinates": 26,
+      "ledger_evaluations_skipped": 85644,
+      "physical_factor_caps": 4926,
+      "factor_cap_between_calls": 0.0001,
+      "maximum_internal_retry_factor": 0.001,
+      "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+    },
+    {
+      "start_s": 600.0,
+      "end_s": 617.5695759918909,
+      "calls": 4,
+      "physical_coordinates": 26,
+      "ledger_evaluations_skipped": 104,
+      "physical_factor_caps": 0,
+      "factor_cap_between_calls": 0.0001,
+      "maximum_internal_retry_factor": 0.001,
+      "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+    },
+    {
+      "start_s": 617.5695759918909,
+      "end_s": 650.0,
+      "calls": 4,
+      "physical_coordinates": 26,
+      "ledger_evaluations_skipped": 104,
+      "physical_factor_caps": 0,
+      "factor_cap_between_calls": 0.0001,
+      "maximum_internal_retry_factor": 0.001,
+      "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+    },
+    {
+      "start_s": 650.0,
+      "end_s": 720.0,
+      "calls": 8,
+      "physical_coordinates": 26,
+      "ledger_evaluations_skipped": 208,
+      "physical_factor_caps": 0,
+      "factor_cap_between_calls": 0.0001,
+      "maximum_internal_retry_factor": 0.001,
+      "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+    },
+    {
+      "start_s": 720.0,
+      "end_s": 4200.0,
+      "calls": 53,
+      "physical_coordinates": 26,
+      "ledger_evaluations_skipped": 1378,
+      "physical_factor_caps": 2,
+      "factor_cap_between_calls": 0.0001,
+      "maximum_internal_retry_factor": 0.001,
+      "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+    },
+    {
+      "start_s": 4200.0,
+      "end_s": 4320.0,
+      "calls": 3,
+      "physical_coordinates": 26,
+      "ledger_evaluations_skipped": 78,
+      "physical_factor_caps": 0,
+      "factor_cap_between_calls": 0.0001,
+      "maximum_internal_retry_factor": 0.001,
+      "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+    },
+    {
+      "start_s": 4320.0,
+      "end_s": 5161.693306838341,
+      "calls": 6,
+      "physical_coordinates": 26,
+      "ledger_evaluations_skipped": 156,
+      "physical_factor_caps": 0,
+      "factor_cap_between_calls": 0.0001,
+      "maximum_internal_retry_factor": 0.001,
+      "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+    }
+  ],
+  "stage_screens": [
+    {
+      "stage": 1,
+      "peak_flow_kg_s": 41.24744083662232,
+      "peak_time_s": 0.8366982409669392,
+      "pressure_Pa": 412.84661900032444,
+      "peak_drop_fraction": 0.1824415211191769,
+      "peak_Re": 92.64492731081572,
+      "peak_Kn": 0.002010792720805308,
+      "peak_Mach": 0.06281089724311585,
+      "mass_processed_kg": 7112.752348898558,
+      "outside_continuum_screen_mass_fraction": 0.07174822545152984
+    },
+    {
+      "stage": 2,
+      "peak_flow_kg_s": 41.24560944478535,
+      "peak_time_s": 0.9915371319630543,
+      "pressure_Pa": 840.2663567176874,
+      "peak_drop_fraction": 0.003778652597728846,
+      "peak_Re": 77.77826347649219,
+      "peak_Kn": 0.0008320149119313471,
+      "peak_Mach": 0.021819028052761223,
+      "mass_processed_kg": 7112.751250308696,
+      "outside_continuum_screen_mass_fraction": 0.024517471084494636
+    },
+    {
+      "stage": 3,
+      "peak_flow_kg_s": 41.240382592919964,
+      "peak_time_s": 1.4094252183341747,
+      "pressure_Pa": 2815.0218485747796,
+      "peak_drop_fraction": 0.00015738478373667354,
+      "peak_Re": 90.75138214914337,
+      "peak_Kn": 0.00020585807122224135,
+      "peak_Mach": 0.0062989359953895116,
+      "mass_processed_kg": 7112.700680447309,
+      "outside_continuum_screen_mass_fraction": 0.005074304378526705
+    },
+    {
+      "stage": 4,
+      "peak_flow_kg_s": 41.227226319110194,
+      "peak_time_s": 2.8651656254425086,
+      "pressure_Pa": 6602.926299288598,
+      "peak_drop_fraction": 1.9990278832072137e-05,
+      "peak_Re": 112.45917370206175,
+      "peak_Kn": 6.983865771706028e-05,
+      "peak_Mach": 0.00264811486936293,
+      "mass_processed_kg": 7111.133378508876,
+      "outside_continuum_screen_mass_fraction": 0.0009452425066218396
+    },
+    {
+      "stage": 5,
+      "peak_flow_kg_s": 1.8710898390452257,
+      "peak_time_s": 2612.4020758489514,
+      "pressure_Pa": 369.1413784705638,
+      "peak_drop_fraction": 0.0003786347713376466,
+      "peak_Re": 7.277635500247973,
+      "peak_Kn": 0.0010773893684332748,
+      "peak_Mach": 0.002643680902844243,
+      "mass_processed_kg": 3628.1169739421166,
+      "outside_continuum_screen_mass_fraction": 0.009865030269547269
+    }
+  ],
+  "hardware_equal_to_source": true,
+  "capture_fraction": 0.9997391977320473,
+  "failed": {},
+  "shaft_MJ": 7575.125630419202,
+  "plant_MJ": 37040.342124732306,
+  "nominal_payoff_delta_days": 5.1554422839217295e-05,
+  "scope": "Continuum isothermal hydraulic hypothesis. Same provisional equivalent-gap heat transfer and compressor map; no new hardware qualification or optimized payoff.",
+  "seconds": 154.5335823870264
+}
