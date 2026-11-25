@@ -24,6 +24,7 @@ def apply(hw,c,scenario=None):
     e=Environment(**(scenario or {}));e.validate()
     f={k:np.array(v,copy=True) for k,v in hw['forcing'].items()}
     f['supply']*=e.density_scale;f['pressure']*=e.density_scale
+    f['density']*=e.density_scale
     # Both existing exterior laws have exact density scaling at fixed T,U.
     exponent=.5 if c.skin_model=='flat_plate_laminar' else 1.
     drag=hw['geometric_impulse_Ns']*e.density_scale+hw['skin_friction']['impulse_Ns']*e.density_scale**exponent

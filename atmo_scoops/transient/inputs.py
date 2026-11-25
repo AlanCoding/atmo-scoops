@@ -71,6 +71,7 @@ class Design:
     warm_store_kg: float=600000.
     warm_initial_K: float=340.
     warm_max_K: float=450.
+    wall_initial_K: float=300.
     battery_initial_soc: float=.8
     isp_s: float=1765.95
     burn_s: float=1200.
@@ -104,6 +105,12 @@ class Capabilities:
     skin_area_multiplier: float=1.
     skin_model: str='constant'
     skin_wall_K: float=600.
+    wall_thermal_model: str='none'
+    wall_cp_J_kg_K: float=900.
+    wall_active_mass_fraction: float=1.
+    wall_emissivity: float=.8
+    wall_buffer_U_W_m2_K: float=0.
+    wall_max_K: float=550.
     eta_compressor: float=.75
     eta_motor: float=.95
     eta_thruster: float=.6
@@ -149,13 +156,16 @@ def read_config(config):
         if set(data)-{f.name for f in fields(cls)}:raise ValueError(f'Unknown {name} inputs')
         obj=cls(**data)
         for k,v in asdict(obj).items():
-            if k in ('materials','propellant_storage','rack_flow_layout','rack_pressure_model','rack_loss_mode','integrator','compression_model','plate_thermal_model','skin_model','state_coordinates'):continue
+            if k in ('materials','propellant_storage','rack_flow_layout','rack_pressure_model','rack_loss_mode','integrator','compression_model','plate_thermal_model','skin_model','state_coordinates','wall_thermal_model'):continue
             values=v if isinstance(v,(tuple,list)) else (v,)
             if any(not isinstance(z,(int,float)) or isinstance(z,bool) or not math.isfinite(z) or z<0 for z in values):raise ValueError(f'Invalid {name}.{k}')
         return obj
     d,c=make(Design,'design'),make(Capabilities,'capabilities')
     if d.state_coordinates not in ('full','fixed_air'):raise ValueError('Invalid state coordinate choice')
     if c.skin_model not in ('constant','flat_plate_laminar') or c.skin_wall_K<=0:raise ValueError('Invalid external skin model/wall temperature')
+    if c.wall_thermal_model not in ('none','lumped'):raise ValueError('Unknown wall thermal model')
+    if not 0<c.wall_active_mass_fraction<=1 or c.wall_cp_J_kg_K<=0 or not 0<=c.wall_emissivity<=1:raise ValueError('Invalid wall thermal properties')
+    if c.wall_thermal_model=='lumped' and (c.skin_model!='flat_plate_laminar' or c.skin_area_multiplier!=1 or not 200<=d.wall_initial_K<c.wall_max_K):raise ValueError('Lumped wall requires the unit-area laminar cylinder and a valid initial temperature')
     if any(len(getattr(d,k))!=n for k,n in [('rack_depth_m',5),('clear_depth_m',4),('rack_initial_K',5),('materials',5),('suction_m3_s',4),('head_J_kg',4),('motor_MW',4),('rated_pressure_Pa',4)]):raise ValueError('Invalid stage count')
     if (d.bore_m,d.clearance_m)!=(30.,.85) or not 8<=d.length_diameter<=15:raise ValueError('Study fixes 30 m bore / 31.7 m outside; L/D 8–15 is a search scope, not a structural qualification')
     if d.rod_pitch_m<=0 or not 0<d.rod_radius_m/d.rod_pitch_m<(.5 if d.rack_flow_layout=='inline_bank' else .25):raise ValueError('Invalid lattice')

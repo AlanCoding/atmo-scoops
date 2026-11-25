@@ -150,6 +150,6 @@ def compile_hardware(d,c):
  prop=J*penalty['impulse_multiplier']/(d.isp_s*9.80665)
  return dict(orbit=o,geometry=geom,stage_packing=packing,gas_system=gas_system,banks=banks,coast_banks=coast,masses_kg=masses,dry_kg=sum(masses.values()),packages_m3=packages,bay_m=bay,length_m=length,outside_m=outside,
   thrust_W=power,required_impulse_Ns=J*penalty['impulse_multiplier'],geometric_impulse_Ns=inlet_impulse,total_drag_impulse_Ns=J,skin_friction=skin,skin_impulse_fraction=skin['impulse_Ns']/inlet_impulse,unresolved_exospheric_incident_kg=float(np.trapezoid(supply*(1-inlet_window),times)),propellant_reference_kg=prop,arc=penalty,
-  start_s=start,end_s=end,forcing=dict(time=times,phase=phase,supply=supply*inlet_window,pressure=state['ram_Pa']*inlet_window,temperature=state['temperature_K'],speed=state['speed_m_s']),
+  start_s=start,end_s=end,forcing=dict(time=times,phase=phase,supply=supply*inlet_window,pressure=state['ram_Pa']*inlet_window,temperature=state['temperature_K'],speed=state['speed_m_s'],density=state['density_kg_m3']),
   array_motion_s=math.sqrt(d.solar_area_m2)/c.deployment_m_s,radiator_motion_s=math.sqrt(d.warm_radiator_m2)/c.deployment_m_s,
   rack_motion_s=np.sqrt(footprint)/c.deployment_m_s,safe_s=o.time_at_altitude(200.))

@@ -50,3 +50,4 @@ results/transient/fixed_composition/**/cycle.json.gz
 # Hydraulic-tail numerical replay histories are regenerable.
 results/transient/slit_tail/**/cycle.json.gz
 results/transient/compressor_cutoff/**/cycle.json.gz
+results/transient/exterior_wall/**/cycle.json.gz

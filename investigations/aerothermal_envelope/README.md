@@ -98,4 +98,10 @@ that physical-domain closure and its coupled replay.
 `.venv/bin/python -m investigations.aerothermal_envelope.run` writes
 [exact scenarios and accounting](results.json). Tests verify the independent
 laminar limit, spatial integration, heat/work distinction, and zero/accommodation
-scaling. This investigation changes no production equation or published asset.
+scaling. This original comparison changes no production equation or published asset.
+
+The subsequent [finite-wall cycle comparison](WALL_CYCLE.md) implements an optional
+wall energy state, passive emission, explicit thermal connection and realized
+side-shear impulse in the primary cycle. It preserves the disabled reference and
+the frozen publication. Its periodic, tighter-replayed isolated-wall case is
+conditional; reacting/rarefied shape aerodynamics remain open.

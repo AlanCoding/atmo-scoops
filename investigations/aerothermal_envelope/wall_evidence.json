@@ -1,0 +1,49 @@
+{
+  "canonical_equation_sha256": "8f771b91f5adc381bf1c6b41801b3893b69af85c773504d704af745e2656c6ce",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/aerothermal_envelope/wall_primary_source.zip": "aa154c91eaf0fd613d7de36fce0462349d4193dc2d7e47b198b8637b9668f24a"
+  },
+  "checkpoints": {
+    "results/transient/exterior_wall": {
+      "original_validation": {
+        "status": "periodic-isolated-wall-comparison",
+        "qualified": false,
+        "nominal_and_tighter_feasible": true,
+        "delta_days": 4.6570240442633803e-05,
+        "exported_physical_coordinates": 41,
+        "primary_integrations_per_input": 1
+      },
+      "artifact_files": {
+        "results/transient/exterior_wall/baseline_1e-08/input.json": "25dec089dadd8bc579536bb408b50dabfc4518e444989ff8469d5e3b62339bc2",
+        "results/transient/exterior_wall/baseline_1e-08/curves.npz": "081d0898a1436dbd512ce080b44bedb886b75ffe5882d4ceb86c5f8341762380",
+        "results/transient/exterior_wall/baseline_1e-08/summary.json": "1c494ba849de513db50db45506e72b81292f4c5ca8b3a4896cf392105afe667a",
+        "results/transient/exterior_wall/wall_1e-08/input.json": "0cea598a48e3156438c53d92d9a01d194e37e4faccd4fc02b8298e33d3c1eea1",
+        "results/transient/exterior_wall/wall_1e-08/curves.npz": "0d28139548da6613512649f924345df7f57227ea658978be660cc3007fac9c2e",
+        "results/transient/exterior_wall/wall_1e-08/wall_curves.npz": "155a89eb735e7d398d9dffd125d2a1b1236df8de65747e90538c61329a7393dd",
+        "results/transient/exterior_wall/wall_1e-08/summary.json": "7809147ebbf4a84682983628f10e1e16d18b8f2e1da79d28c836b83439a482ef",
+        "results/transient/exterior_wall/restored/wall_1e-08/input.json": "04cc8c6d5824097f74ed84331e2f1ee245d86c7885a6534015e6354387a64bdf",
+        "results/transient/exterior_wall/restored/wall_1e-08/curves.npz": "73bb799a873f5c45e44ec607cdd5904db79b268381f76939555c70f9a432d423",
+        "results/transient/exterior_wall/restored/wall_1e-08/wall_curves.npz": "d4c3c1e8945dd8cfa47eac80d9996fed6f6be2663ff3c4743f25afb83824c95a",
+        "results/transient/exterior_wall/restored/wall_1e-08/summary.json": "7e6953748d1d0391206bd3b74550ecdcea008587c0d4c323e06abb8fce3a10df",
+        "results/transient/exterior_wall/restored/wall_2e-09/input.json": "58af61eff25c93a9c358bd88244ca3df220bb7ae764f2402d7552ab20fdc82bb",
+        "results/transient/exterior_wall/restored/wall_2e-09/curves.npz": "09486a24fbfdd3d70ef57600f496626152f17e5d0c7bf878668dc78dd590ca36",
+        "results/transient/exterior_wall/restored/wall_2e-09/wall_curves.npz": "ac2ef39f939ed1aef8e96db469b60513406ede24326a86f12967e192b465a564",
+        "results/transient/exterior_wall/restored/wall_2e-09/summary.json": "4f4a5571dcb740e76f243ead0397699db5234660376af51b39ad0f0a0928b2ff",
+        "investigations/aerothermal_envelope/wall_results.json": "1076a93a4e33f9c1198160495367ffcf0e8208a0754e9e0191f9b051a841041a",
+        "investigations/aerothermal_envelope/wall_cycle.png": "9dba2b2de1f922d589c3d68cba0db3855d33f76f2fd42de01439f20b02fb4011"
+      }
+    }
+  }
+}

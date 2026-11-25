@@ -9,17 +9,18 @@ GROUPS=(0,3,6,9,12,27,35)
 SPECIES_INDICES=np.array([[i,i+1,i+2] for i in GROUPS])
 
 class Coordinates:
-    def __init__(self,mode,initial,inlet_fractions,mixing_ratio):
-        self.mode=mode;self.size=len(initial);self.max_rate_residual=0.
+    def __init__(self,mode,initial,inlet_fractions,mixing_ratio,physical_size=40):
+        self.mode=mode;self.size=len(initial);self.max_rate_residual=0.;self.exported_physical_size=physical_size
+        if physical_size not in (40,41):raise ValueError('Unsupported physical state layout')
         if mode=='full':
-            self.physical_size=40;self.initial_roundoff=0.;return
+            self.physical_size=physical_size;self.initial_roundoff=0.;return
         if mode!='fixed_air':raise ValueError('Unknown state coordinates')
         if mixing_ratio!=0 or not np.array_equal(np.asarray(inlet_fractions),Y):
             raise ValueError('fixed_air coordinates require zero mixing and the fixed nominal inlet composition')
         groups=[];i=0
         while i<self.size:
             n=3 if i in GROUPS else 1;groups.append((i,n));i+=n
-        self.groups=groups;self.physical_size=sum(i<40 for i,n in groups)
+        self.groups=groups;self.physical_size=sum(i<physical_size for i,n in groups)
         self.C=np.zeros((len(groups),self.size));self.E=np.zeros((self.size,len(groups)))
         for j,(i,n) in enumerate(groups):
             self.C[j,i:i+n]=1;self.E[i:i+n,j]=Y if n==3 else 1
@@ -47,5 +48,5 @@ class Coordinates:
 
     def report(self):
         return dict(mode=self.mode,integrated_physical_coordinates=self.physical_size,
-                    exported_physical_coordinates=40,initial_roundoff=self.initial_roundoff,
+                    exported_physical_coordinates=self.exported_physical_size,initial_roundoff=self.initial_roundoff,
                     maximum_invariant_rate_residual_kg_s=self.max_rate_residual)

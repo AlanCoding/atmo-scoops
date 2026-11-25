@@ -9,6 +9,11 @@ The [bounded adaptive-Jacobian investigation](../investigations/slit_tail/README
 separates an inactive-column overflow from the pressure-coupled rack's physical
 capture deficit. The nominal pressure run now completes, but its tighter replay
 still exceeds the resource cap; it is not an accepted pressure-mode checkpoint.
+The optional [finite side-wall comparison](../investigations/aerothermal_envelope/WALL_CYCLE.md)
+now carries wall heat storage, external radiation and realized shear explicitly.
+Its restored isolated-wall case passes tighter replay at 365.025 days on the
+corrected hardware. It does not qualify the reacting exterior or replace the
+published design.
 The working-optimizer acceptance (#1) and bounded initialization/search/replay workflow (#21) are complete. [Pressure-sizing integration](../investigations/coupled_sizing/RESULTS.md) now has a constrained full-cycle checkpoint (#22); the [coordinate investigation](../investigations/pressure_coordinates/README.md) distinguishes a pressure acceptance target from actual hardware sizing. An optional [flat-plate shear screen](../modeling/aerodynamics/FLAT_PLATE_SHEAR.md) now provides a physical alternative to the constant coefficient, with explicit applicability limits; it does not replace the published result.
 The former improvement register is preserved there as supporting context; some
 of its statements predate the implemented coupled model.

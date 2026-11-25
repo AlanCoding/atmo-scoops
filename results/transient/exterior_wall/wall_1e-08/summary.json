@@ -1,0 +1,111 @@
+{
+  "model_sha256": "8f771b91f5adc381bf1c6b41801b3893b69af85c773504d704af745e2656c6ce",
+  "component": {
+    "initial_K": 208.57869015389252,
+    "final_K": 208.5786903266145,
+    "peak_K": 242.83793426528945,
+    "skin_impulse_Ns": 1159166.6780300124,
+    "wall_heat_MJ": 4812.9759715021455,
+    "burn_s": 1235.33961225694,
+    "component_forward_calls": 11,
+    "scope": "Explicit outer scalar root for a passive independent wall; no repeated primary-cycle closure. Original installed thrust, adjusted finite duration."
+  },
+  "feasible": false,
+  "operating_payoff_days": null,
+  "diagnostic_payoff_days": 365.00323703387323,
+  "net_liquid_kg": 3627.7844215700648,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      -3.8853613659739494e-09,
+      -4.4674379751086235e-09,
+      -8.731149137020111e-11,
+      -0.00012771789624821395,
+      -3.7440622691065073e-07
+    ],
+    "battery_MJ": -0.0343484808690846,
+    "warm_MJ": 0.6992724642623216,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 1.7992790338592246e-11,
+    "thrust_relative": 1.7447824962602e-08,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      -0.18300328458781223,
+      -0.05623412188651855,
+      -0.0031510499333009534
+    ],
+    "gas_reserve_MJ": 0.0007809062336150419,
+    "wall_K": 1.9351879211941956e-07,
+    "missed_capture_kg": 1.8553657988459236,
+    "receiver_fill_Pa": 30.946183745770213
+  },
+  "margins": {
+    "reserve_kg": 47.16119748041084,
+    "material_K": 59.97220953619774,
+    "pressure_Pa": 1297.2062134067098,
+    "warm_K": 19.058215726084313,
+    "SOC": 0.06300779725659483,
+    "liquid_kg": 0.0,
+    "tank_m3": 16.178405033738546,
+    "Bi": 0.09945255715319473,
+    "gas_K": 1059.0009141062542,
+    "unmet_MJ": 1.0,
+    "product_kg": 3627.7844215700648,
+    "periodic": -0.8300328458781223,
+    "gas_buffer_Pa": 2853.5987609054127,
+    "gas_buffer_K": 118.58429564863405,
+    "gas_buffer_inventory_kg": 19.1280001575771,
+    "wall_K": 307.16203897095863,
+    "full_capture": 0.0007392175591821913,
+    "receiver_fill_Pa": 19.053816254229787,
+    "plate_Re": 887.1148168726819
+  },
+  "audits": {
+    "species_kg": 4.5929482439532876e-11,
+    "energy_MJ": 8.032657206058502e-09,
+    "min_gas_kg": -1.695289925589994e-10,
+    "forward_integrations": 1,
+    "rhs_evaluations": 129903
+  },
+  "environment": {
+    "scenario": {
+      "density_scale": 1.0,
+      "solar_scale": 1.0,
+      "inlet_mass_fractions": [
+        0.755,
+        0.232,
+        0.013
+      ],
+      "absorbed_flux_scale": 1.0
+    },
+    "required_impulse_Ns": 61897186.96278472,
+    "nominal_required_impulse_Ns": 61887143.90015823,
+    "hardware_resized": false,
+    "scope": "Fixed trajectory and installed hardware; actual commanded finite-burn arc. No 3D navigation or reacting-composition correction.",
+    "prescribed_wall_required_impulse_Ns": 61888515.41148581,
+    "realized_skin_impulse_Ns": 1159165.6808990645,
+    "wall_scope": "Finite sensible wall, conditional frozen-air laminar boundary. Installed propulsion unchanged; realized shear replaces the prescribed-wall contribution."
+  },
+  "coordinates": {
+    "mode": "fixed_air",
+    "integrated_physical_coordinates": 27,
+    "exported_physical_coordinates": 41,
+    "initial_roundoff": 0.0,
+    "maximum_invariant_rate_residual_kg_s": 5.329070518200751e-15
+  },
+  "hardware_equal": true,
+  "failed": {
+    "periodic": -0.8300328458781223
+  },
+  "wall_ledgers": {
+    "skin_Ns": 1159165.6808990645,
+    "wall_heat_MJ": 4812.9718159911,
+    "wall_emission_MJ": 20879.835600841438,
+    "wall_to_buffer_MJ": 0.0
+  },
+  "seconds": 115.14238197996747
+}

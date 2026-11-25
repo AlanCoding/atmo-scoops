@@ -26,12 +26,21 @@ LI={name:40+i for i,name in enumerate(LEDGERS)}
 
 def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=None):
  d,c=read_config(config);power_only=d.rack_loss_mode=='power_only';hydraulic_loss=c.rack_loss_multiplier if not power_only else 0.;hw=compile_hardware(d,c);th=properties();geom=hw['geometry'];mats=[material(n) for n in d.materials]
+ wall_enabled=c.wall_thermal_model=='lumped';physical_size=41 if wall_enabled else 40
+ ledgers=LEDGERS+(['skin_Ns','wall_heat_MJ','wall_emission_MJ','wall_to_buffer_MJ'] if wall_enabled else [])
+ LI={name:physical_size+i for i,name in enumerate(ledgers)}
  nominal_d=d
  from .carry import physical_state,apply_controls,STATE_LAYOUT
+ layout=dict(STATE_LAYOUT)
+ if wall_enabled:
+  from .wall import LaminarWall
+  wall=LaminarWall(hw['outside_m'],hw['length_m'],hw['masses_kg']['hull']*c.wall_active_mass_fraction,c.wall_cp_J_kg_K,c.wall_emissivity,c.wall_buffer_U_W_m2_K)
+  layout['exterior_wall_MJ']=[40,41]
  d,control_report=apply_controls(d,hw,controls)
  th.table_enabled=d.compression_model=='HEOS_table'
  V=np.array([g['gas_m3'] for g in geom]);M=np.array([g['mass_kg'] for g in geom]);start,end=hw['start_s'],hw['end_s'];o=hw['orbit']
- y0=np.zeros(40+len(LEDGERS));y0[20:25]=[m.energy(T)*mass/1e6 for m,T,mass in zip(mats,d.rack_initial_K,M)]
+ y0=np.zeros(physical_size+len(ledgers));y0[20:25]=[m.energy(T)*mass/1e6 for m,T,mass in zip(mats,d.rack_initial_K,M)]
+ if wall_enabled:y0[40]=wall.capacity*d.wall_initial_K/1e6
  # Physical starting residual; decode separately regularizes the vacuum limit.
  for i in range(5):
   trace=d.chamber_initial_pressure_Pa*V[i]/(float(Y@th.R)*300.)
@@ -43,7 +52,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
   y0[35:38]=d.gas_reserve_kg*np.array(d.gas_initial_fractions)
   h0,_,R0=th.at(d.gas_initial_K,np.array(d.gas_initial_fractions));y0[38]=d.gas_reserve_kg*(np.array(d.gas_initial_fractions)@h0-R0*d.gas_initial_K)/1e6
  if initial_state is not None:
-  y0[:40]=physical_state(initial_state)
+  y0[:physical_size]=physical_state(initial_state,physical_size)
   if y0[25]>capacity*(1+1e-9):raise ValueError('Carried battery exceeds installed capacity')
  Emax=np.array([b['spin_energy_J'] for b in hw['banks']]+[sum(b['spin_energy_J'] for b in hw['coast_banks']),hw['gas_system']['fill_bank']['spin_energy_J']])
  masses_limit=np.array(list(d.motor_MW)+[d.coast_motor_MW,d.gas_fill_motor_MW if boosted else 0.])*1e6
@@ -52,7 +61,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  from .environment import apply as apply_environment
  env,forcing,environment_report=apply_environment(hw,c,environment);inlet_y=np.asarray(env.inlet_mass_fractions)
  from .coordinates import Coordinates
- coordinates=Coordinates(d.state_coordinates,y0,inlet_y,d.mixing_ratio)
+ coordinates=Coordinates(d.state_coordinates,y0,inlet_y,d.mixing_ratio,physical_size)
  environment_report['required_impulse_Ns']*=control_report['arc']['impulse_multiplier']/hw['arc']['impulse_multiplier']
  environment_report['scope']='Fixed trajectory and installed hardware; actual commanded finite-burn arc. No 3D navigation or reacting-composition correction.'
  absorbed=c.environment_W_m2*env.absorbed_flux_scale
@@ -257,8 +266,19 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
     q=exposures[i]*g['wetted_m2']*c.rack_view*max(0,mats[i].emissivity*5.670374419e-8*Tm[i]**4-absorbed)*np.clip((Tm[i]-d.rack_initial_K[i])/.5,0,1)
     dy[20+i]-=q/1e6;rad+=q
   qr=rad_exposure*2*d.warm_radiator_m2*max(0,c.radiator_emissivity*c.radiator_view*5.670374419e-8*Tw**4-absorbed)*np.clip((Tw-d.warm_initial_K)/.5,0,1)
+  wall_diag={};wall_radiated=0.
+  if wall_enabled:
+   wallT=y[40]*1e6/wall.capacity
+   boundary=wall.boundary(float(np.interp(t,forcing['time'],forcing['density'])),v,Tamb,wallT)
+   wr=wall.rates(wallT,Tw,boundary['heat_W'],absorbed)
+   dy[40]=wr['wall_W']/1e6;warm+=wr['buffer_W'];wall_radiated=wr['emission_W']
+   dy[LI['boundary_MJ']]+=(boundary['heat_W']+wr['absorbed_W'])/1e6
+   dy[LI['skin_Ns']]=boundary['force_N'];dy[LI['wall_heat_MJ']]=boundary['heat_W']/1e6
+   dy[LI['wall_emission_MJ']]=wr['emission_W']/1e6;dy[LI['wall_to_buffer_MJ']]=wr['buffer_W']/1e6
+   wall_diag=dict(wall_K=wallT,wall_heat_MW=boundary['heat_W']/1e6,wall_to_buffer_MW=wr['buffer_W']/1e6,skin_force_N=boundary['force_N'])
   dy[26]=(warm-qr)/1e6;dy[LI['radiated_MJ']]=(rad+qr)/1e6
-  return dy,dict(reserve_valve_open=bool(valve_mode and valve_open and t<max(d.pump_stop_s,d.burn_s/2)),valve_transfer_kg_s=valve_transfer,feed_capacity_kg_s=feed_capacity,incident_kg_s=S,admitted_kg_s=admitted,rack_loss_MW=(loss_paid/1e6).tolist(),compression_base_MW=float(flows@work+coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor/1e6,stage_compression_base_MW=(np.r_[flows*work/c.eta_motor,(coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor]/1e6).tolist(),buffer_Pa=gs['p'] if gas_mode else 0.,buffer_K=gs['T'] if gas_mode else 0.,buffer_kg=gs['mass'] if gas_mode else 0.,gas_fill_kg_s=gas_fill,gas_fill_MW=gasP/1e6,liquefaction_kg_s=liquid_flow,compressor_suction_Pa=suction.tolist(),coast_suction_Pa=coast_suction,rack_drop_Pa=[a['drop_Pa'] for a in rack_info],rack_Re=[a['Re'] for a in rack_info],rack_Kn=[a['Kn'] for a in rack_info],rack_pore_Mach=[a['pore_Mach'] for a in rack_info],pressure_Pa=p.tolist(),gas_K=T.tolist(),rack_K=Tm.tolist(),warm_K=float(Tw),SOC=float(y[25]/capacity),solar_MW=solar/1e6,load_MW=load/1e6,thrust_MW=thrust/1e6,coast_kg_s=coast_flow,pump_kg_s=flows.tolist(),heat_MW=(heats/1e6).tolist(),rack_exposure=exposures.tolist(),Bi=biots.tolist(),unmet_MW=max(0,demand-load)/1e6)
+  if wall_enabled:dy[LI['radiated_MJ']]+=wall_radiated/1e6
+  return dy,dict(**wall_diag,reserve_valve_open=bool(valve_mode and valve_open and t<max(d.pump_stop_s,d.burn_s/2)),valve_transfer_kg_s=valve_transfer,feed_capacity_kg_s=feed_capacity,incident_kg_s=S,admitted_kg_s=admitted,rack_loss_MW=(loss_paid/1e6).tolist(),compression_base_MW=float(flows@work+coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor/1e6,stage_compression_base_MW=(np.r_[flows*work/c.eta_motor,(coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor]/1e6).tolist(),buffer_Pa=gs['p'] if gas_mode else 0.,buffer_K=gs['T'] if gas_mode else 0.,buffer_kg=gs['mass'] if gas_mode else 0.,gas_fill_kg_s=gas_fill,gas_fill_MW=gasP/1e6,liquefaction_kg_s=liquid_flow,compressor_suction_Pa=suction.tolist(),coast_suction_Pa=coast_suction,rack_drop_Pa=[a['drop_Pa'] for a in rack_info],rack_Re=[a['Re'] for a in rack_info],rack_Kn=[a['Kn'] for a in rack_info],rack_pore_Mach=[a['pore_Mach'] for a in rack_info],pressure_Pa=p.tolist(),gas_K=T.tolist(),rack_K=Tm.tolist(),warm_K=float(Tw),SOC=float(y[25]/capacity),solar_MW=solar/1e6,load_MW=load/1e6,thrust_MW=thrust/1e6,coast_kg_s=coast_flow,pump_kg_s=flows.tolist(),heat_MW=(heats/1e6).tolist(),rack_exposure=exposures.tolist(),Bi=biots.tolist(),unmet_MW=max(0,demand-load)/1e6)
  # Event boundaries guarantee each hardware/control transition is visited once.
  breaks=sorted(set([start,end,-d.pump_lead_s,d.pump_stop_s,*release,d.plant_start_s,d.plant_stop_s,-d.burn_s/2,d.burn_s/2]))
  # Optional numerical restarts carry the entire state/ledger forward unchanged.
@@ -266,7 +286,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  if d.integration_segment_s:
   breaks=sorted(set(breaks+np.arange(start,end,d.integration_segment_s).tolist()))
  breaks=[t for t in breaks if start<=t<=end];times=np.unique(np.r_[np.linspace(start,end,samples),breaks]);ys=[];ts=[];diag=[];current=y0.copy();events=[];reserve_events=[]
- def total_energy(y):return float(sum(y[15:27])+sum(y[30:35])+y[38]+y[39]+y[27:30]@th.liquid_h/1e6)
+ def total_energy(y):return float(sum(y[15:27])+sum(y[30:35])+y[38]+y[39]+y[27:30]@th.liquid_h/1e6+(y[40] if wall_enabled else 0.))
  jacobian_reports=[]
  for segment_left,right in zip(breaks[:-1],breaks[1:]):
   left=segment_left
@@ -311,7 +331,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
    if d.integrator=='BDF_adaptive':jacobian_reports.append(dict(start_s=left,end_s=float(sol.t[-1]),**selected_jac.report()))
    caught=bool(catching and len(sol.t_events[-1]))
    if sol.status==1 and not caught:raise ConstraintViolation(f'Hard path rejection at {sol.t[-1]:.3f} s: material/warm temperature, pressure or battery exceeded broad rejection threshold')
-   if not sol.success:raise RuntimeError(f'{sol.message}; t={sol.t[-1]}, state={coordinates.expand(sol.y[:,-1])[:40].tolist()}')
+   if not sol.success:raise RuntimeError(f'{sol.message}; t={sol.t[-1]}, state={coordinates.expand(sol.y[:,-1])[:physical_size].tolist()}')
    selected=np.unique(np.r_[times[(times>=left)&(times<sol.t[-1])],sol.t[:-1]]);states=coordinates.expand(sol.sol(selected)).T
    for t,y in zip(selected,states):ts.append(float(t));ys.append(y);diag.append(rates(float(t),y,True)[1])
    current=coordinates.expand(sol.y[:,-1])
@@ -333,14 +353,23 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  mr=species-initial_species-states[:,LI['in_N2']:LI['in_Ar']+1]+states[:,LI['lost_N2']:LI['lost_Ar']+1]+states[:,LI['prop_N2']:LI['prop_Ar']+1]
  energy=np.array([total_energy(y) for y in states]);er=energy-total_energy(y0)-states[:,LI['boundary_MJ']]-states[:,LI['solar_MJ']]+states[:,LI['radiated_MJ']]+states[:,LI['exhaust_MJ']]
  liquid_surplus=current[27:30]-y0[27:30];net=float(sum(liquid_surplus));history={k:[z[k] for z in diag] for k in diag[0]}
+ if wall_enabled:
+  environment_report['prescribed_wall_required_impulse_Ns']=environment_report['required_impulse_Ns']
+  environment_report['realized_skin_impulse_Ns']=float(current[LI['skin_Ns']])
+  environment_report['required_impulse_Ns']=(hw['geometric_impulse_Ns']*env.density_scale+current[LI['skin_Ns']])*control_report['arc']['impulse_multiplier']
+  environment_report['wall_scope']='Finite sensible wall, conditional frozen-air laminar boundary. Installed propulsion unchanged; realized shear replaces the prescribed-wall contribution.'
  initial_h=y0[20:25]*1e6/M;final_h=current[20:25]*1e6/M
  residuals=dict(rack_enthalpy_J_kg=(final_h-initial_h).tolist(),battery_MJ=float(current[25]-y0[25]),warm_MJ=float(current[26]-y0[26]),gas_kg=float((current[:15]-y0[:15]).sum()),gas_MJ=float(sum(current[15:20]-y0[15:20])),rotor_MJ=float(sum(current[30:35]-y0[30:35])),thrust_relative=float(current[LI['thrust_Ns']]/environment_report['required_impulse_Ns']-1),reserve_deficit_kg=np.minimum(liquid_surplus,0).tolist())
  residuals['gas_reserve_species_kg']=(current[35:38]-y0[35:38]).tolist();residuals['gas_reserve_MJ']=float(current[38]-y0[38]);residuals['rotor_MJ']+=float(current[39]-y0[39])
  P=np.array(history['pressure_Pa']);Tm=np.array(history['rack_K']);Tgas=np.array(history['gas_K']);mass=states[:,:15].reshape(-1,5,3).sum(axis=2)
  closure=max(max(abs(np.array(residuals['rack_enthalpy_J_kg'])))/500.,abs(residuals['battery_MJ'])/100.,abs(residuals['warm_MJ'])/100.,abs(residuals['gas_kg'])/.1,abs(residuals['gas_MJ'])/.01,abs(residuals['rotor_MJ'])/.01,abs(residuals['thrust_relative'])/1e-4)
  if gas_mode:closure=max(closure,max(abs(current[35:38]-y0[35:38]))/.1,abs(current[38]-y0[38])/1.)
+ if wall_enabled:
+  residuals['wall_K']=float((current[40]-y0[40])*1e6/wall.capacity)
+  closure=max(closure,abs(residuals['wall_K'])/.1)
  margins=dict(reserve_kg=float(min(liquid_surplus)),material_K=min(m.limit_K-float(Tm[:,i].max()) for i,m in enumerate(mats)),pressure_Pa=min(d.rated_pressure_Pa[i-1]-float(P[:,i].max()) for i in range(1,5)),warm_K=d.warm_max_K-max(history['warm_K']),SOC=min(history['SOC'])-(1-c.battery_usable),liquid_kg=float(states[:,27:30].min()),tank_m3=d.liquid_tank_m3-float((states[:,27:30]/th.liquid_density).sum(axis=1).max()),Bi=.1-float(np.max(history['Bi'])),gas_K=c.upper_gas_K-float(np.max(np.where(mass>.01,Tgas,0))),unmet_MJ=1.-float(current[LI['unmet_MJ']]),product_kg=net,periodic=1.-closure)
  if gas_mode:margins.update(gas_buffer_Pa=(d.rated_pressure_Pa[-1] if valve_mode else d.gas_rated_Pa)-max(history['buffer_Pa']),gas_buffer_K=500.-max(history['buffer_K']),gas_buffer_inventory_kg=float(states[:,35:38].min()))
+ if wall_enabled:margins['wall_K']=c.wall_max_K-max(history['wall_K'])
  if valve_mode:
   # Integral supply is exact for the piecewise-linear forcing used in the RHS.
   incident=float(np.trapezoid(forcing['supply'],forcing['time']))
@@ -376,6 +405,6 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  result['offload_species_kg']=np.maximum(liquid_surplus,0).tolist()
  result['offload_enthalpy_MJ']=float(np.maximum(liquid_surplus,0)@th.liquid_h/1e6)
  result['post_offload_liquid_species_kg']=(current[27:30]-np.maximum(liquid_surplus,0)).tolist()
- carried=current[:40].copy();carried[27:30]=result['post_offload_liquid_species_kg']
- result['physical_state']=dict(layout=STATE_LAYOUT,initial=y0[:40].tolist(),terminal_before_offload=current[:40].tolist(),terminal_after_offload=carried.tolist(),ledgers_reset_only=True)
+ carried=current[:physical_size].copy();carried[27:30]=result['post_offload_liquid_species_kg']
+ result['physical_state']=dict(layout=layout,initial=y0[:physical_size].tolist(),terminal_before_offload=current[:physical_size].tolist(),terminal_after_offload=carried.tolist(),ledgers_reset_only=True)
  return result
