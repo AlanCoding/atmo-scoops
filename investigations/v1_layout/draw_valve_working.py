@@ -3,9 +3,10 @@ import json,html,subprocess,sys
 from pathlib import Path
 from atmo_scoops.transient.io import read_result
 ROOT=Path(__file__).resolve().parents[2]
-a=json.loads(Path(__file__).with_name('VALVE_ALGEBRA.json').read_text());z=a['cases'][0]
-r=read_result(ROOT/'results/transient/staggered/thermal_equivalence/selected_validation/check_refined.json.gz');stages=r['hardware']['stage_packing']['stages']
 if len(sys.argv)==1: sys.argv.append(str(ROOT/'results/transient/valve_restore/selected_refined.json.gz'))
+# This generator overwrites publication v1.0.1 paths: reject another design.
+from investigations.publication_v1_0_1.provenance import require_canonical_source
+require_canonical_source(Path(sys.argv[1]))
 solved=True
 if solved:
  r=read_result(sys.argv[1]);h=r['hardware'];g=h['geometry'][-1];v=h['gas_system'];pack=h['stage_packing'];stages=pack['stages']

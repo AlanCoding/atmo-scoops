@@ -1,0 +1,350 @@
+{
+  "version": "1.0.1",
+  "publication_document": "docs/publication/V1_0_1.md",
+  "canonical_trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+  "payoff_days": 306.3987241129988,
+  "required_publication_terms": [
+    "306.4 days",
+    "275.73-day boosted-reserve design was rejected"
+  ],
+  "sources": [
+    {
+      "path": "results/transient/valve_restore/selected_refined.json.gz",
+      "sha256": "dd6c9825751a81c088856346b98ce5c16d58dfb85b9cf72de05c5a950b852b34"
+    },
+    {
+      "path": "configs/transient_v1_0_1_valve.json",
+      "sha256": "fe1f5815710c46d14017e5ed575902080111ef1f717570b9404ef3e847e0e947"
+    },
+    {
+      "path": "results/transient/valve_restore/selected_refined_config.json",
+      "sha256": "de062d66ca037f570df304c99f6627622ea640a35c5fb82251b843d872297c48"
+    },
+    {
+      "path": "results/transient/valve_restore/cobyla_scaled/manifest.json",
+      "sha256": "fdc7b8e884c5c6fff600cf0ab2afc9f38145c9cd3f90bf51836aa4846ab77e2a"
+    },
+    {
+      "path": "results/transient/valve_restore/cobyla_scaled/selected_config.json",
+      "sha256": "fe1f5815710c46d14017e5ed575902080111ef1f717570b9404ef3e847e0e947"
+    }
+  ],
+  "generators": [
+    {
+      "path": "investigations/publication_v1_0_1/axial_mass.py",
+      "sha256": "a7e400a1d47facc43ca560a91e851c2160fb555d06e19837c3112156afbfe192"
+    },
+    {
+      "path": "investigations/publication_v1_0_1/budgets.py",
+      "sha256": "57e0981735eae61cf47482e3a1423a7112cdb3dc0207388f1b6fddad861f6b00"
+    },
+    {
+      "path": "investigations/publication_v1_0_1/build.py",
+      "sha256": "9102ef2494b4d6b2b089659552c400791483de6015ced5cee999925f96985c44"
+    },
+    {
+      "path": "investigations/publication_v1_0_1/cycle_history.py",
+      "sha256": "ea083b9f7b2659979d32a644d6055df11bb803e1503761fa0b650ff35af61ae5"
+    },
+    {
+      "path": "investigations/publication_v1_0_1/draw_deployed.py",
+      "sha256": "f3ed4706f1304d2c8b9e65e54745a96eb21903e99f9d942391b5639c815e48cf"
+    },
+    {
+      "path": "investigations/publication_v1_0_1/reserve_balance.py",
+      "sha256": "bcd5358589c85176dd8bc4310ee6c7933facc8e5d169739abc90e3a5523c2378"
+    },
+    {
+      "path": "investigations/subsystem_payoff/calculate.py",
+      "sha256": "4dd45aaf3f7ff461645dd8d641d831a94f73d000f36a3b972ec0c44cf4ed1651"
+    },
+    {
+      "path": "investigations/v1_layout/draw_valve_working.py",
+      "sha256": "67d2b096611f269d74edcc082e240ed420f95b77325da3e2ee10c4de4ae55bcb"
+    },
+    {
+      "path": "investigations/valve_reserve/report.py",
+      "sha256": "0e97f21b621a941b9affe7802ec38ed79e1fe898d56a8601f7503c8178c24bdb"
+    },
+    {
+      "path": "investigations/valve_reserve/coordinates.py",
+      "sha256": "afad94018b72028e34df7560bd4cdac1974bf5236cc4351fde41c7ff088eb276"
+    }
+  ],
+  "assets": [
+    {
+      "path": "docs/images/v1_0_1_axial_mass.png",
+      "sha256": "927a18affcf6e62241ac82129918c6942e2f810d73e8ae249b7a71096c0842d9",
+      "generator": "investigations/publication_v1_0_1/axial_mass.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "PNG counterpart; rasterization details belong to generator"
+    },
+    {
+      "path": "docs/images/v1_0_1_axial_mass.svg",
+      "sha256": "d3d7c11242eace450687c80bde95f3e3b06eb86ecc77bb302fa881225f08ba55",
+      "generator": "investigations/publication_v1_0_1/axial_mass.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "SVG numerical/diagram source"
+    },
+    {
+      "path": "docs/images/v1_0_1_coolers.png",
+      "sha256": "0737b42248b58990988974c379073142f89b236717a189eab634be6f969a0c39",
+      "generator": "investigations/publication_v1_0_1/build.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "PNG counterpart; rasterization details belong to generator"
+    },
+    {
+      "path": "docs/images/v1_0_1_coolers.svg",
+      "sha256": "b8205b9c3071595763ab0e3bb154d5abe8b77cdaa4eed8beccf6ad8b10e6e4f3",
+      "generator": "investigations/publication_v1_0_1/build.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "SVG numerical/diagram source"
+    },
+    {
+      "path": "docs/images/v1_0_1_cycle_history.png",
+      "sha256": "43119c8c6cd08b8aeb644e9efc12be61d8b953fd3960472dc9d205c19d78c395",
+      "generator": "investigations/publication_v1_0_1/cycle_history.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "PNG counterpart; rasterization details belong to generator"
+    },
+    {
+      "path": "docs/images/v1_0_1_cycle_history.svg",
+      "sha256": "8ca4fc926cc4d40ef27548645f7615d81209ac77cc42e8f1a2fb51b5d84a8de5",
+      "generator": "investigations/publication_v1_0_1/cycle_history.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "SVG numerical/diagram source"
+    },
+    {
+      "path": "docs/images/v1_0_1_deployed_scale.png",
+      "sha256": "73fcd2cc67c07b003b9b5d420b4ebf5e9c30832077fc0d81eb3316f297545737",
+      "generator": "investigations/publication_v1_0_1/draw_deployed.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "PNG counterpart; rasterization details belong to generator"
+    },
+    {
+      "path": "docs/images/v1_0_1_deployed_scale.svg",
+      "sha256": "f0a6d5016ee0c3130056621556702e0d9da9b70f28cbe81f7a89cb80dce95296",
+      "generator": "investigations/publication_v1_0_1/draw_deployed.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "SVG numerical/diagram source"
+    },
+    {
+      "path": "docs/images/v1_0_1_energy.png",
+      "sha256": "3a0ea462d52a594b0f125530cfdad846e18ec7e230abecdea8b9f59295579343",
+      "generator": "investigations/publication_v1_0_1/budgets.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "PNG counterpart; rasterization details belong to generator"
+    },
+    {
+      "path": "docs/images/v1_0_1_energy.svg",
+      "sha256": "9166071f8c12015ebfb8e0253942f10f4885384d9e2468fcf3dbd8fcd56d05b4",
+      "generator": "investigations/publication_v1_0_1/budgets.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "SVG numerical/diagram source"
+    },
+    {
+      "path": "docs/images/v1_0_1_feed.png",
+      "sha256": "f31bda009c25f3f2d8c3a7adbabfc5b3187d39878bfb9b69c5df6d3744557d5b",
+      "generator": "investigations/publication_v1_0_1/build.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "PNG counterpart; rasterization details belong to generator"
+    },
+    {
+      "path": "docs/images/v1_0_1_feed.svg",
+      "sha256": "abdd82a5c858ee274282c8d3dd65561ed4852056b26f20d7aa1037e409ba66c6",
+      "generator": "investigations/publication_v1_0_1/build.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "SVG numerical/diagram source"
+    },
+    {
+      "path": "docs/images/v1_0_1_folded_volume.png",
+      "sha256": "3c12c6625860062f1e9d9993e64e024704e7629551e0d3a18c10338ad276ef87",
+      "generator": "investigations/publication_v1_0_1/budgets.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "PNG counterpart; rasterization details belong to generator"
+    },
+    {
+      "path": "docs/images/v1_0_1_folded_volume.svg",
+      "sha256": "54847b51a035dc57cc52b3e17936b01595c6adcb971bc2b4615427a81aceb406",
+      "generator": "investigations/publication_v1_0_1/budgets.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "SVG numerical/diagram source"
+    },
+    {
+      "path": "docs/images/v1_0_1_mass.png",
+      "sha256": "07544e7341836d212f16aeb05fc0fd99ed75caf53171136f55c4f98521f63a67",
+      "generator": "investigations/publication_v1_0_1/build.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "PNG counterpart; rasterization details belong to generator"
+    },
+    {
+      "path": "docs/images/v1_0_1_mass.svg",
+      "sha256": "3db4750ec52b198a15b50dcd843dc2b275934d8f7355d0d9ea2cc7f29b152305",
+      "generator": "investigations/publication_v1_0_1/build.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "SVG numerical/diagram source"
+    },
+    {
+      "path": "docs/images/v1_0_1_orbit.png",
+      "sha256": "4286eb8714014413e602bec386a05b0a4b9b09cfb9b15be45fd15463ce6f3df8",
+      "generator": "investigations/publication_v1_0_1/build.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "PNG counterpart; rasterization details belong to generator"
+    },
+    {
+      "path": "docs/images/v1_0_1_orbit.svg",
+      "sha256": "61f5a6e7f63f1507014736a8653e697d904964a580f06ba4118a09bd2edddc61",
+      "generator": "investigations/publication_v1_0_1/build.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "SVG numerical/diagram source"
+    },
+    {
+      "path": "docs/images/v1_0_1_schedule.png",
+      "sha256": "86f6fe252bc268b4de3e8f1674a0021ed0cad147542cf1cca58a8569c35f5db7",
+      "generator": "investigations/publication_v1_0_1/build.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "PNG counterpart; rasterization details belong to generator"
+    },
+    {
+      "path": "docs/images/v1_0_1_schedule.svg",
+      "sha256": "c6a3d19f90beca7d25115d69bcd8a87a9a40b1bf5b3a5784f0c34813519c1636",
+      "generator": "investigations/publication_v1_0_1/build.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "SVG numerical/diagram source"
+    },
+    {
+      "path": "docs/images/v1_perigee_scale.png",
+      "sha256": "f7a419475c659fdfd83f173a5e50f21a8d6abfc384c51d18348aa858ddfed552",
+      "generator": "investigations/v1_layout/draw_valve_working.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "PNG counterpart; rasterization details belong to generator"
+    },
+    {
+      "path": "docs/images/v1_perigee_scale.svg",
+      "sha256": "b7283afadb87701fc7350c218b0a1bc10dd6b2cd5fc385c5505b105755c2496f",
+      "generator": "investigations/v1_layout/draw_valve_working.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "SVG numerical/diagram source"
+    },
+    {
+      "path": "investigations/valve_reserve/selected/cycle.png",
+      "sha256": "154348dcedd25ae12951805ce7833a3a103b142bfb1e069eb515877151a20ea6",
+      "generator": "investigations/valve_reserve/report.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "PNG counterpart; rasterization details belong to generator"
+    },
+    {
+      "path": "investigations/valve_reserve/selected/cycle.svg",
+      "sha256": "d89559ab7a272a1a175eda725ee3024b139f404221081df9d19abb375e9caa24",
+      "generator": "investigations/valve_reserve/report.py",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "rendering": "SVG numerical/diagram source"
+    }
+  ],
+  "tables": [
+    {
+      "path": "investigations/publication_v1_0_1/metrics.json",
+      "sha256": "9950d3b716e4841914168fb7ba8e9601549c5199104e0683fb875d8fd0fce9a8",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": "investigations/publication_v1_0_1/build.py",
+      "authorship": "generated"
+    },
+    {
+      "path": "investigations/publication_v1_0_1/axial_mass.json",
+      "sha256": "b1e5869ced6e13c8e3dab16e64c21f048e002b2fde942a112795434288b9d539",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": "investigations/publication_v1_0_1/axial_mass.py",
+      "authorship": "generated"
+    },
+    {
+      "path": "investigations/publication_v1_0_1/AXIAL_MASS.md",
+      "sha256": "4b7a4b981f731d106aa88ca3cff171cb0ea4fe604e64e7e42fae2def5f58cc18",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": "investigations/publication_v1_0_1/axial_mass.py",
+      "authorship": "generated"
+    },
+    {
+      "path": "investigations/publication_v1_0_1/budgets.json",
+      "sha256": "a68a7e294aba1dcdbf3d2f4620c05a73acec8bb2cb6047745eeb264a111f4945",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": "investigations/publication_v1_0_1/budgets.py",
+      "authorship": "generated"
+    },
+    {
+      "path": "investigations/publication_v1_0_1/BUDGETS.md",
+      "sha256": "26fc82eed3cb2cbe3edca238ce6f8339512e0ea6a21399cece4ab3d27c544832",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": "investigations/publication_v1_0_1/budgets.py",
+      "authorship": "generated"
+    },
+    {
+      "path": "investigations/publication_v1_0_1/schedule.json",
+      "sha256": "28ae7f80c0350eb3dac9ce11b8fe95cc083694ed917e6c4ec38b930ba4b8d16a",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": "investigations/publication_v1_0_1/build.py",
+      "authorship": "generated"
+    },
+    {
+      "path": "investigations/publication_v1_0_1/reserve_balance.json",
+      "sha256": "3f8e9e9cf806035c6111ea236c10af99961294da254ec39d4e23dbab08f002f1",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": "investigations/publication_v1_0_1/reserve_balance.py",
+      "authorship": "generated"
+    },
+    {
+      "path": "investigations/publication_v1_0_1/README.md",
+      "sha256": "785858fedd2fe0b28e98ed459a505348edd7f2de47a9b3ac77b5a1660368b2cf",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": null,
+      "authorship": "manually reviewed narrative/table"
+    },
+    {
+      "path": "investigations/valve_reserve/selected/mass_breakdown.json",
+      "sha256": "be371ae737670abfd7cf4474d0bdc9b5e8148e5415b70b01efa3f7c09d080126",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": "investigations/valve_reserve/report.py",
+      "authorship": "generated"
+    },
+    {
+      "path": "investigations/valve_reserve/selected/rack_dimensions.json",
+      "sha256": "64e7f68b6c5c305817695298e51e44c1153cbb2afe7aa99232d88cfc91d33122",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": "investigations/valve_reserve/report.py",
+      "authorship": "generated"
+    },
+    {
+      "path": "investigations/subsystem_payoff/results.json",
+      "sha256": "80e30a4c9dd0e6535d0b2d7cc9030a1c14f86a34de7d1b7574a22e0aed3150d8",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": "investigations/subsystem_payoff/calculate.py",
+      "authorship": "generated"
+    },
+    {
+      "path": "modeling/optimization/VALVE_COORDINATES.md",
+      "sha256": "c6ac301d68ced21e82e15bdc4922a2484765c4e9c06917841a2ae9b016c1c2b0",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": "investigations/valve_reserve/coordinates.py",
+      "authorship": "generated",
+      "additional_sources": [
+        "results/transient/valve_restore/cobyla_scaled/manifest.json",
+        "results/transient/valve_restore/cobyla_scaled/selected_config.json"
+      ]
+    },
+    {
+      "path": "investigations/v1_layout/DRAWING_LENGTHS.md",
+      "sha256": "9a4e08c805098ab7b03b2eb49d7edfcd905f713af372156c5867440f6c0e0c9f",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": null,
+      "authorship": "manually reviewed narrative/table"
+    },
+    {
+      "path": "docs/publication/V1_0_1.md",
+      "sha256": "ad2178783fa6639fa4202f7fa15323e0f3ae5adc38ed225ddf93592f96d8b3c5",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": null,
+      "authorship": "manually reviewed publication narrative and tables"
+    }
+  ],
+  "historical_policy": "Rejected/historical assets remain in their labeled archives; never promote them as current source. The 279-day design is exploratory, not this publication version.",
+  "review_note": "Initial inventory reviewed 2026-11-25 against existing versioned generators and canonical metrics. The scale/deployment illustrations include explicitly illustrative mechanisms, not CAD validation. build.py also reads the rejected trajectory for its labeled comparison; it is not the accepted source."
+}
