@@ -29,3 +29,5 @@ equations; identify double-counting at interfaces. Keep detailed simulation offl
 and supply validated reduced relations to the primary model.
 
 [Research index](../README.md) · [Review workflow](../WORKFLOW.md)
+
+[Gas-specific capability and chemical-energy audit](../../investigations/propulsion_calibration/README.md) records matched experimental boundaries, efficiency sensitivity and tail footprint.
