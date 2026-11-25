@@ -28,3 +28,7 @@ equations; identify double-counting at interfaces. Keep detailed simulation offl
 and supply validated reduced relations to the primary model.
 
 [Research index](../README.md) · [Review workflow](../WORKFLOW.md)
+
+## Completed offline calculations
+
+The [orbit audit](../../investigations/orbit_audit/README.md) identifies the equatorial forcing versus intended sun-synchronous geometry, checks distributed scheduled forces with changing mass, and supplies seasonal illumination envelopes. The [tether family study](../../investigations/tether_orbits/README.md) closes impulsive position/velocity/epoch with finite mother recoil. Neither supplies a qualified delivered-payoff result or changes the published production cycle.

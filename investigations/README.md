@@ -82,3 +82,6 @@ General component calculations and annotated references live in
 - [Length continuation and derived reserve partition](length_sizing/RESULTS.md): fixed diameter/pressure, actual packing, side shear and tighter replay; no finite-length optimum established.
 
 - [Apogee and scheduled coast equipment](apogee_sizing/RESULTS.md): converged bounded search, signed closure bands, independent replay, production per pass and per day.
+
+- [Orbit, rotation and seasonal illumination audit](orbit_audit/README.md): independent changing-mass trajectory checks; separates sun-synchronous assumptions from the existing forcing.
+- [Finite-mother tether orbit families](tether_orbits/README.md): 3:2–10:9 release/capture roots, recoil, reaction torque and off-nominal misses; no free momentum reservoir.
