@@ -11,6 +11,9 @@ class Table:
         z=np.load(PATH);self.T=z['T'];self.lp=z['lp']
         self.h=RectBivariateSpline(self.T,self.lp,z['h'],s=0)
         self.s=RectBivariateSpline(self.T,self.lp,z['s'],s=0)
+        # FITPACK's ev(dx=1) rebuilds derivative coefficients per call. The
+        # derived spline has exactly those coefficients, constructed only once.
+        self.dsdT=self.s.partial_derivative(1,0)
     def work(self,T,p1,p2,seed,eta):
         l1=np.log(p1);l2=np.log(p2)
         if not (self.T[0]<=T<=self.T[-1] and self.T[0]<=seed<=self.T[-1] and self.lp[0]<=l1<=l2<=self.lp[-1]):return None
@@ -18,7 +21,7 @@ class Table:
         for _ in range(6):
             ds=float(self.s.ev(ts,l2))-s1
             if abs(ds)<1e-7:break
-            ts-=ds/float(self.s.ev(ts,l2,dx=1))
+            ts-=ds/float(self.dsdT(ts,l2,grid=False))
             if not self.T[0]<=ts<=self.T[-1]:return None
         return max(0.,(float(self.h.ev(ts,l2))-h1)/eta)
 

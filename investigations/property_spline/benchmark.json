@@ -1,0 +1,12 @@
+{
+  "seed": 73,
+  "points": 1000,
+  "repeats": 5,
+  "exact_equal": true,
+  "maximum_derivative_error": 0.0,
+  "old_median_s": 0.09919905103743076,
+  "new_median_s": 0.003024269943125546,
+  "speedup": 32.80099095086391,
+  "table_sha256": "baeb16de1eeb00bc43205331a5ff07390eba6a50133deb58575411245812e9bc",
+  "scope": "Same spline coefficients and scalar evaluations. Wall time is machine/load dependent; no change to gas properties or Newton stopping tolerances."
+}
