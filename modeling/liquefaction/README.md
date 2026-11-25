@@ -2,6 +2,12 @@
 
 **Status: process-design research stub. A reduced duty/capacity model is implemented in the transient cycle; a complete process and its hardware scaling remain unvalidated.**
 
+The [real-state reverse-Brayton investigation](../../investigations/cryogenic_process/README.md)
+now provides a finite-recuperation circuit, explicit pressure-loss and expander
+energy balances, a laboratory design/measurement comparison, and pure-product
+enthalpy/exergy bounds. It does not supply a separation column, qualified
+hardware mass, or replacement whole-cycle payoff.
+
 The [current optimized receiver/plant readout](../../investigations/staggered_stage_a/RECEIVER_COAST.md) records actual draw-down, processing limits, energy use, and the distinction between withdrawal and final venting. This is an audit of existing equations, not a new plant model.
 
 ## Scope and interfaces
@@ -16,7 +22,9 @@ Select a conventional process and justified operating pressure. Resolve real-flu
 
 Multiple air/nitrogen liquefaction plants and space cryocoolers with throughput, efficiency, temperatures and mass boundaries. Record multiple primary sources, exact page/table, operating range,
 measurement uncertainty and what each source establishes. No references or
-coefficients have yet been qualified for this subsystem in this dossier.
+coefficients have yet been qualified for flight hardware. The linked circuit
+study identifies Lee et al.'s neon refrigerator and ASHRAE phase-property
+context with explicit limits on transfer to this spacecraft.
 
 ## Deliverable and validation
 

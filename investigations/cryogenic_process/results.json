@@ -1,0 +1,1275 @@
+{
+  "source": "results/transient/coupled_sizing/pressure1025/replay.json.gz",
+  "source_sha256": "8ad4ca3ff106a52295b7afd16191d580814e7d176b60f7942b6648a5a0890978",
+  "properties": {
+    "CoolProp": "8.0.0",
+    "backend": "HEOS"
+  },
+  "duty": {
+    "species": [
+      {
+        "species": "Nitrogen",
+        "mass_fraction": 0.755,
+        "feed_K": 380.0,
+        "feed_Pa": 100000.0,
+        "liquid_K": 77.2434997306941,
+        "liquid_density_kg_m3": 806.5904694438415,
+        "triple_K": 63.151,
+        "cooling_J_kg_species": 516814.5457437594,
+        "latent_J_kg": 199319.68639194826,
+        "reversible_electric_J_kg_species": 1102270.4110197243
+      },
+      {
+        "species": "Oxygen",
+        "mass_fraction": 0.232,
+        "feed_K": 380.0,
+        "feed_Pa": 100000.0,
+        "liquid_K": 90.0621053826003,
+        "liquid_density_kg_m3": 1141.7960160412522,
+        "triple_K": 54.361000000000004,
+        "cooling_J_kg_species": 480480.21160537883,
+        "latent_J_kg": 213178.54759033895,
+        "reversible_electric_J_kg_species": 923967.2579554538
+      },
+      {
+        "species": "Argon",
+        "mass_fraction": 0.013,
+        "feed_K": 380.0,
+        "feed_Pa": 100000.0,
+        "liquid_K": 87.17768777230758,
+        "liquid_density_kg_m3": 1396.1625718120665,
+        "triple_K": 83.806,
+        "cooling_J_kg_species": 315258.658854604,
+        "latent_J_kg": 161232.19269071793,
+        "reversible_electric_J_kg_species": 683654.5652806591
+      }
+    ],
+    "ideal_mixture_separation_J_kg": 61640.243172906456,
+    "cooling_J_kg": 505764.75369409606,
+    "reversible_electric_J_kg": 1117102.3166871122,
+    "liquid_m3_per_kg": 0.0011485387252481627,
+    "scope": "Pure product branches plus ideal-mixture reversible separation bound; not a phase-equilibrium column or demonstrated recovery"
+  },
+  "refrigerator_sweep": [
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 288.5371804033833,
+          "h_J_kg": 356866.26287295955,
+          "s_J_kg_K": 4987.695639855333,
+          "rho_kg_m3": 4.153877178392165
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 423.5938940750822,
+          "h_J_kg": 496384.2494441881,
+          "s_J_kg_K": 5073.510548879629,
+          "rho_kg_m3": 5.992549398084084
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 300.0,
+          "h_J_kg": 368846.6237779619,
+          "s_J_kg_K": 4717.494937204611,
+          "rho_kg_m3": 8.453153935202433
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 84.46418648061751,
+          "h_J_kg": 144208.09388626285,
+          "s_J_kg_K": 3391.2990979237698,
+          "rho_kg_m3": 30.598335219396006
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 67.02014031206097,
+          "h_J_kg": 126900.64135934523,
+          "s_J_kg_K": 3466.718362889714,
+          "rho_kg_m3": 18.23558548629705
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 5327.0916219151695,
+      "electric_J_kg": 146861.03849602985,
+      "compressor_shaft_J_kg": 139517.98657122836,
+      "expander_shaft_J_kg": 17307.45253021478,
+      "warm_rejection_J_kg": 152188.1301212425,
+      "energy_residual_J_kg": 3.2974639907479286e-06,
+      "recuperator_J_kg": 224638.52989169903,
+      "min_pinch_K": 11.462819596627241,
+      "recuperator_UA_per_kg_s": 19099.16106486498,
+      "cooling_available": true,
+      "COP": 0.03627300798406909,
+      "carnot_COP": 0.3157894736842105,
+      "assumptions": {
+        "warm_K": 300.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.95,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 13943281.293799102
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 295.41471359370604,
+          "h_J_kg": 363960.1111853289,
+          "s_J_kg_K": 5011.992769131596,
+          "rho_kg_m3": 4.0572731169533185
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 433.69078345984775,
+          "h_J_kg": 506796.8056722022,
+          "s_J_kg_K": 5097.8036205274,
+          "rho_kg_m3": 5.8534456809237865
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 300.0,
+          "h_J_kg": 368846.6237779619,
+          "s_J_kg_K": 4717.494937204611,
+          "rho_kg_m3": 8.453153935202433
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 77.94429749251128,
+          "h_J_kg": 137114.24557389342,
+          "s_J_kg_K": 3303.8875349480127,
+          "rho_kg_m3": 33.36247987489516
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 61.77745373602361,
+          "h_J_kg": 121246.20038028498,
+          "s_J_kg_K": 3378.8605116348926,
+          "rho_kg_m3": 19.895617894327533
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 10981.53260097542,
+      "electric_J_kg": 150354.41524934015,
+      "compressor_shaft_J_kg": 142836.69448687314,
+      "expander_shaft_J_kg": 15868.045198185231,
+      "warm_rejection_J_kg": 161335.94785489255,
+      "energy_residual_J_kg": 4.576984792947769e-06,
+      "recuperator_J_kg": 231732.37820406846,
+      "min_pinch_K": 4.585286406304476,
+      "recuperator_UA_per_kg_s": 46979.89655309642,
+      "cooling_available": true,
+      "COP": 0.07303764630233307,
+      "carnot_COP": 0.3157894736842105,
+      "assumptions": {
+        "warm_K": 300.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.98,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 6924713.203387281
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 297.7073312375776,
+          "h_J_kg": 366324.72728945204,
+          "s_J_kg_K": 5019.9662644203845,
+          "rho_kg_m3": 4.0260627233022355
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 437.05655089440836,
+          "h_J_kg": 510267.653583041,
+          "s_J_kg_K": 5105.775772966833,
+          "rho_kg_m3": 5.808501973567451
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 300.0,
+          "h_J_kg": 368846.6237779619,
+          "s_J_kg_K": 4717.494937204611,
+          "rho_kg_m3": 8.453153935202433
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 75.78840221361517,
+          "h_J_kg": 134749.62946977027,
+          "s_J_kg_K": 3273.122498816735,
+          "rho_kg_m3": 34.39826970585251
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 60.04216477869749,
+          "h_J_kg": 119361.34064911115,
+          "s_J_kg_K": 3347.913031996521,
+          "rho_kg_m3": 20.518169522218226
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 12866.392332149248,
+      "electric_J_kg": 151518.86978272506,
+      "compressor_shaft_J_kg": 143942.9262935888,
+      "expander_shaft_J_kg": 15388.288825695838,
+      "warm_rejection_J_kg": 164385.26211991117,
+      "energy_residual_J_kg": 5.036883521825075e-06,
+      "recuperator_J_kg": 234096.9943081916,
+      "min_pinch_K": 2.2926687624329247,
+      "recuperator_UA_per_kg_s": 88672.77075387347,
+      "cooling_available": true,
+      "COP": 0.08491610550289472,
+      "carnot_COP": 0.3157894736842105,
+      "assumptions": {
+        "warm_K": 300.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.99,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 5956052.161116303
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 326.53327166884503,
+          "h_J_kg": 396051.82163284614,
+          "s_J_kg_K": 5115.276650883577,
+          "rho_kg_m3": 3.6710513822763473
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 479.37490958805733,
+          "h_J_kg": 553901.7424622205,
+          "s_J_kg_K": 5201.069787827119,
+          "rho_kg_m3": 5.297183607703572
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 340.0,
+          "h_J_kg": 410143.8673057667,
+          "s_J_kg_K": 4846.7181377891075,
+          "rho_kg_m3": 7.461110000918448
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 86.4179906801728,
+          "h_J_kg": 146319.77865418105,
+          "s_J_kg_K": 3416.01540059897,
+          "rho_kg_m3": 29.861867378176957
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 68.5898598241807,
+          "h_J_kg": 128583.83013379679,
+          "s_J_kg_K": 3491.5435478325967,
+          "rho_kg_m3": 17.793620808014555
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 3643.9028474636143,
+      "electric_J_kg": 166157.81139934133,
+      "compressor_shaft_J_kg": 157849.92082937426,
+      "expander_shaft_J_kg": 17735.948523351144,
+      "warm_rejection_J_kg": 169801.71424977202,
+      "energy_residual_J_kg": 2.9670773074030876e-06,
+      "recuperator_J_kg": 263824.0886515857,
+      "min_pinch_K": 13.46672833115781,
+      "recuperator_UA_per_kg_s": 19195.757101505023,
+      "cooling_available": true,
+      "COP": 0.02193037340089844,
+      "carnot_COP": 0.26865671641791045,
+      "assumptions": {
+        "warm_K": 340.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.95,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 23062295.58651181
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 334.61316179139703,
+          "h_J_kg": 404383.1086428962,
+          "s_J_kg_K": 5140.4804555126375,
+          "rho_kg_m3": 3.582518468503815
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 491.2365163138087,
+          "h_J_kg": 566130.5509064969,
+          "s_J_kg_K": 5226.2691997007305,
+          "rho_kg_m3": 5.169643922988536
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 340.0,
+          "h_J_kg": 410143.8673057667,
+          "s_J_kg_K": 4846.7181377891075,
+          "rho_kg_m3": 7.461110000918448
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 78.74376508504069,
+          "h_J_kg": 137988.4916441309,
+          "s_J_kg_K": 3315.0467106541955,
+          "rho_kg_m3": 32.9951426955096
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 62.42071718019315,
+          "h_J_kg": 121943.0627051343,
+          "s_J_kg_K": 3390.082406034025,
+          "rho_kg_m3": 19.674898496559216
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 10284.670276126097,
+      "electric_J_kg": 170260.46554063237,
+      "compressor_shaft_J_kg": 161747.44226360074,
+      "expander_shaft_J_kg": 16045.428943405004,
+      "warm_rejection_J_kg": 180545.13582116688,
+      "energy_residual_J_kg": 4.4084154069423676e-06,
+      "recuperator_J_kg": 272155.3756616358,
+      "min_pinch_K": 5.386838208605809,
+      "recuperator_UA_per_kg_s": 47604.04240914644,
+      "cooling_available": true,
+      "COP": 0.060405510131015576,
+      "carnot_COP": 0.26865671641791045,
+      "assumptions": {
+        "warm_K": 340.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.98,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 8372824.8068284765
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 337.3065572485027,
+          "h_J_kg": 407160.2043129128,
+          "s_J_kg_K": 5148.746653091641,
+          "rho_kg_m3": 3.553948943634926
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 495.1905136558589,
+          "h_J_kg": 570206.8174042195,
+          "s_J_kg_K": 5234.533953705814,
+          "rho_kg_m3": 5.128484644458266
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 340.0,
+          "h_J_kg": 410143.8673057667,
+          "s_J_kg_K": 4846.7181377891075,
+          "rho_kg_m3": 7.461110000918448
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 76.20863869993767,
+          "h_J_kg": 135211.39597411425,
+          "s_J_kg_K": 3279.1985102079802,
+          "rho_kg_m3": 34.19097836434945
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 60.38048829481481,
+          "h_J_kg": 119729.42240669958,
+          "s_J_kg_K": 3354.026215137681,
+          "rho_kg_m3": 20.393557369439723
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 12498.310574560819,
+      "electric_J_kg": 171628.01378032268,
+      "compressor_shaft_J_kg": 163046.61309130653,
+      "expander_shaft_J_kg": 15481.973572361572,
+      "warm_rejection_J_kg": 184126.32435983056,
+      "energy_residual_J_kg": 4.947069101035595e-06,
+      "recuperator_J_kg": 274932.4713316524,
+      "min_pinch_K": 2.693442751500129,
+      "recuperator_UA_per_kg_s": 90814.4734961584,
+      "cooling_available": true,
+      "COP": 0.07282208946703876,
+      "carnot_COP": 0.26865671641791045,
+      "assumptions": {
+        "warm_K": 340.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.99,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 6945210.682577555
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 345.5316294534275,
+          "h_J_kg": 415640.58296307345,
+          "s_J_kg_K": 5173.586475687545,
+          "rho_kg_m3": 3.469460024714425
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 507.26515535656495,
+          "h_J_kg": 582654.4478927604,
+          "s_J_kg_K": 5259.369433369611,
+          "rho_kg_m3": 5.006757393699647
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 360.0,
+          "h_J_kg": 430783.5825755246,
+          "s_J_kg_K": 4905.70487571926,
+          "rho_kg_m3": 7.047747068773199
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 87.39231078998142,
+          "h_J_kg": 147370.73259371155,
+          "s_J_kg_K": 3428.1086562550786,
+          "rho_kg_m3": 29.508401320712114
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 69.3724371759284,
+          "h_J_kg": 129421.52798900603,
+          "s_J_kg_K": 3503.687557264331,
+          "rho_kg_m3": 17.58154997837123
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 2806.2049922543665,
+      "electric_J_kg": 175804.06834703896,
+      "compressor_shaft_J_kg": 167013.864929687,
+      "expander_shaft_J_kg": 17949.204607517968,
+      "warm_rejection_J_kg": 178610.27334210573,
+      "energy_residual_J_kg": 2.812390448525548e-06,
+      "recuperator_J_kg": 283412.84998181305,
+      "min_pinch_K": 14.468370546573965,
+      "recuperator_UA_per_kg_s": 19233.78415876993,
+      "cooling_available": true,
+      "COP": 0.015962116341442623,
+      "carnot_COP": 0.25,
+      "assumptions": {
+        "warm_K": 360.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.95,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 31685319.344589245
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 354.21251044010455,
+          "h_J_kg": 424590.4624361832,
+          "s_J_kg_K": 5199.168225007139,
+          "rho_kg_m3": 3.384544105847864
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 520.0088647698748,
+          "h_J_kg": 595791.2073064417,
+          "s_J_kg_K": 5284.946707480374,
+          "rho_kg_m3": 4.88440509653343
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 360.0,
+          "h_J_kg": 430783.5825755246,
+          "s_J_kg_K": 4905.70487571926,
+          "rho_kg_m3": 7.047747068773199
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 79.13959773490261,
+          "h_J_kg": 138420.85312060162,
+          "s_J_kg_K": 3320.5236970762066,
+          "rho_kg_m3": 32.816447477582464
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 62.739165383223174,
+          "h_J_kg": 122287.69711120336,
+          "s_J_kg_K": 3395.5895260266916,
+          "rho_kg_m3": 19.567539465731187
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 9940.035870057036,
+      "electric_J_kg": 180211.31038974604,
+      "compressor_shaft_J_kg": 171200.74487025873,
+      "expander_shaft_J_kg": 16133.156013724103,
+      "warm_rejection_J_kg": 190151.34626412854,
+      "energy_residual_J_kg": 4.3254694901406765e-06,
+      "recuperator_J_kg": 292362.72945492296,
+      "min_pinch_K": 5.78748955989704,
+      "recuperator_UA_per_kg_s": 47855.96907954645,
+      "cooling_available": true,
+      "COP": 0.05515766934139457,
+      "carnot_COP": 0.25,
+      "assumptions": {
+        "warm_K": 360.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.98,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 9169436.630175581
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 357.1062324754118,
+          "h_J_kg": 427573.7555938868,
+          "s_J_kg_K": 5207.55633421173,
+          "rho_kg_m3": 3.3571550919798407
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 524.2568919436865,
+          "h_J_kg": 600170.1247743936,
+          "s_J_kg_K": 5293.333349745198,
+          "rho_kg_m3": 4.844939144931951
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 360.0,
+          "h_J_kg": 430783.5825755246,
+          "s_J_kg_K": 4905.70487571926,
+          "rho_kg_m3": 7.047747068773199
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 76.41460178593738,
+          "h_J_kg": 135437.55996289832,
+          "s_J_kg_K": 3282.162202341002,
+          "rho_kg_m3": 34.0903594802803
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 60.54629161670236,
+          "h_J_kg": 119909.70091437676,
+          "s_J_kg_K": 3357.007831566011,
+          "rho_kg_m3": 20.333074734542006
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 12318.032066883636,
+      "electric_J_kg": 181680.38861105978,
+      "compressor_shaft_J_kg": 172596.3691805068,
+      "expander_shaft_J_kg": 15527.859053424434,
+      "warm_rejection_J_kg": 193998.42068284648,
+      "energy_residual_J_kg": 4.903064109385014e-06,
+      "recuperator_J_kg": 295346.02261262626,
+      "min_pinch_K": 2.8937675245896344,
+      "recuperator_UA_per_kg_s": 91697.95555787889,
+      "cooling_available": true,
+      "COP": 0.06780055987910726,
+      "carnot_COP": 0.25,
+      "assumptions": {
+        "warm_K": 360.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.99,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 7459595.534253803
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 383.52882393180926,
+          "h_J_kg": 454812.19373119436,
+          "s_J_kg_K": 5281.14189670786,
+          "rho_kg_m3": 3.126175416678533
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 563.0453365162457,
+          "h_J_kg": 640151.0273166527,
+          "s_J_kg_K": 5366.906092239853,
+          "rho_kg_m3": 4.512070225044488
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 400.0,
+          "h_J_kg": 472049.9042079983,
+          "s_J_kg_K": 5014.401258467398,
+          "rho_kg_m3": 6.344935320471328
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 89.33788480063816,
+          "h_J_kg": 149465.44345806417,
+          "s_J_kg_K": 3451.8149021668255,
+          "rho_kg_m3": 28.828289920077292
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 70.9347373567571,
+          "h_J_kg": 131091.18892734457,
+          "s_J_kg_K": 3527.4887119747223,
+          "rho_kg_m3": 17.17358976640433
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 1136.5440539158299,
+      "electric_J_kg": 195093.50903732458,
+      "compressor_shaft_J_kg": 185338.83358545834,
+      "expander_shaft_J_kg": 18374.254533244057,
+      "warm_rejection_J_kg": 196230.05309376467,
+      "energy_residual_J_kg": 2.5242625270038843e-06,
+      "recuperator_J_kg": 322584.46074993414,
+      "min_pinch_K": 16.471176068191255,
+      "recuperator_UA_per_kg_s": 19295.169275032345,
+      "cooling_available": true,
+      "COP": 0.005825637457258459,
+      "carnot_COP": 0.21951219512195122,
+      "assumptions": {
+        "warm_K": 400.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.95,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 86817066.35622132
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 393.41139857033403,
+          "h_J_kg": 464999.0714390871,
+          "s_J_kg_K": 5307.366380258822,
+          "rho_kg_m3": 3.047753228407469
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 577.5528582198347,
+          "h_J_kg": 655103.4341029944,
+          "s_J_kg_K": 5393.126043199679,
+          "rho_kg_m3": 4.399038012407973
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 400.0,
+          "h_J_kg": 472049.9042079983,
+          "s_J_kg_K": 5014.401258467398,
+          "rho_kg_m3": 6.344935320471328
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 79.92570681311291,
+          "h_J_kg": 139278.5657501715,
+          "s_J_kg_K": 3331.308206406723,
+          "rho_kg_m3": 32.46762131520054
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 63.37150616083717,
+          "h_J_kg": 122971.3757619391,
+          "s_J_kg_K": 3406.4321469679735,
+          "rho_kg_m3": 19.35799008565142
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 9256.357219321304,
+      "electric_J_kg": 200109.85543569183,
+      "compressor_shaft_J_kg": 190104.36266390723,
+      "expander_shaft_J_kg": 16307.189992396236,
+      "warm_rejection_J_kg": 209366.2126591769,
+      "energy_residual_J_kg": 4.163768608123064e-06,
+      "recuperator_J_kg": 332771.3384578268,
+      "min_pinch_K": 6.588601429666596,
+      "recuperator_UA_per_kg_s": 48271.2672715925,
+      "cooling_available": true,
+      "COP": 0.04625637852352538,
+      "carnot_COP": 0.21951219512195122,
+      "assumptions": {
+        "warm_K": 400.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.98,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 10933946.189429224
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 396.70567822305185,
+          "h_J_kg": 468394.69734171795,
+          "s_J_kg_K": 5315.961677611923,
+          "rho_kg_m3": 3.0224796272379546
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 582.3888145378878,
+          "h_J_kg": 660087.5686747646,
+          "s_J_kg_K": 5401.719860642759,
+          "rho_kg_m3": 4.362608633708677
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 400.0,
+          "h_J_kg": 472049.9042079983,
+          "s_J_kg_K": 5014.401258467398,
+          "rho_kg_m3": 6.344935320471328
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 76.82046471747603,
+          "h_J_kg": 135882.93984754063,
+          "s_J_kg_K": 3287.9752463787822,
+          "rho_kg_m3": 33.89393341584541
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 60.87299212243505,
+          "h_J_kg": 120264.7184775497,
+          "s_J_kg_K": 3362.8556430509775,
+          "rho_kg_m3": 20.21500916734946
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 11963.0145037107,
+      "electric_J_kg": 201781.96982425972,
+      "compressor_shaft_J_kg": 191692.87133304673,
+      "expander_shaft_J_kg": 15618.221374807013,
+      "warm_rejection_J_kg": 213744.98433278626,
+      "energy_residual_J_kg": 4.815839929506183e-06,
+      "recuperator_J_kg": 336166.96436045767,
+      "min_pinch_K": 3.294321776948834,
+      "recuperator_UA_per_kg_s": 93180.60305526982,
+      "cooling_available": true,
+      "COP": 0.059286835757078715,
+      "carnot_COP": 0.21951219512195122,
+      "assumptions": {
+        "warm_K": 400.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.99,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 8530810.376968194
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 431.0260080573115,
+          "h_J_kg": 503768.4834777161,
+          "s_J_kg_K": 5401.48240281576,
+          "rho_kg_m3": 2.7821393426867105
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 632.7702278237306,
+          "h_J_kg": 712009.5612707192,
+          "s_J_kg_K": 5487.226054395714,
+          "rho_kg_m3": 4.016138444437787
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 450.0,
+          "h_J_kg": 523614.563657094,
+          "s_J_kg_K": 5135.8704942575505,
+          "rho_kg_m3": 5.641919703178804
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 91.76681083993387,
+          "h_J_kg": 152073.81316118804,
+          "s_J_kg_K": 3480.6219092472184,
+          "rho_kg_m3": 28.02403585621765
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 72.88448052953893,
+          "h_J_kg": 133170.28582796146,
+          "s_J_kg_K": 3556.4032814880748,
+          "rho_kg_m3": 16.6913158828802
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": -942.552846701059,
+      "electric_J_kg": 219201.1345189506,
+      "compressor_shaft_J_kg": 208241.07779300306,
+      "expander_shaft_J_kg": 18903.527335428433,
+      "warm_rejection_J_kg": 218258.58167500107,
+      "energy_residual_J_kg": 2.751534339040518e-06,
+      "recuperator_J_kg": 371540.750495906,
+      "min_pinch_K": 18.973991942155294,
+      "recuperator_UA_per_kg_s": 19352.119978152397,
+      "cooling_available": false,
+      "COP": null,
+      "carnot_COP": 0.19047619047619047,
+      "assumptions": {
+        "warm_K": 450.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.95,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": null
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 442.4102837767542,
+          "h_J_kg": 515501.34928276204,
+          "s_J_kg_K": 5428.34991728252,
+          "rho_kg_m3": 2.7106473240433315
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 649.4819471449377,
+          "h_J_kg": 729231.1773616797,
+          "s_J_kg_K": 5514.0890891645795,
+          "rho_kg_m3": 3.9130616404027894
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 450.0,
+          "h_J_kg": 523614.563657094,
+          "s_J_kg_K": 5135.8704942575505,
+          "rho_kg_m3": 5.641919703178804
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 80.90093805591306,
+          "h_J_kg": 140340.9473560542,
+          "s_J_kg_K": 3344.5199036259305,
+          "rho_kg_m3": 32.045704957078854
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 64.15582103528124,
+          "h_J_kg": 123818.19153451732,
+          "s_J_kg_K": 3419.712873122665,
+          "rho_kg_m3": 19.10457467675325
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 8409.541446743082,
+      "electric_J_kg": 224978.76639886075,
+      "compressor_shaft_J_kg": 213729.8280789177,
+      "expander_shaft_J_kg": 16522.755825503955,
+      "warm_rejection_J_kg": 233388.3078500327,
+      "energy_residual_J_kg": 4.428875399753451e-06,
+      "recuperator_J_kg": 383273.6163010399,
+      "min_pinch_K": 7.58971622279779,
+      "recuperator_UA_per_kg_s": 48667.67091028352,
+      "cooling_available": true,
+      "COP": 0.03737926730309277,
+      "carnot_COP": 0.19047619047619047,
+      "assumptions": {
+        "warm_K": 450.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.98,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 13530622.459586011
+    },
+    {
+      "nodes": {
+        "1": {
+          "P_Pa": 495000.0,
+          "T_K": 446.2051227026947,
+          "h_J_kg": 519412.3045511141,
+          "s_J_kg_K": 5437.15232841231,
+          "rho_kg_m3": 2.687626226682198
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 655.052626565108,
+          "h_J_kg": 734971.7165527979,
+          "s_J_kg_K": 5522.890042757682,
+          "rho_kg_m3": 3.879868465402022
+        },
+        "3": {
+          "P_Pa": 1050000.0,
+          "T_K": 450.0,
+          "h_J_kg": 523614.563657094,
+          "s_J_kg_K": 5135.8704942575505,
+          "rho_kg_m3": 5.641919703178804
+        },
+        "4": {
+          "P_Pa": 1050000.0,
+          "T_K": 77.3194505534216,
+          "h_J_kg": 136429.9920876762,
+          "s_J_kg_K": 3295.0734007354936,
+          "rho_kg_m3": 33.65574121295745
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 61.2746070190142,
+          "h_J_kg": 120700.77852346016,
+          "s_J_kg_K": 3369.995559650617,
+          "rho_kg_m3": 20.07185234436328
+        },
+        "6": {
+          "P_Pa": 495000.0,
+          "T_K": 72.0,
+          "h_J_kg": 132227.7329812604,
+          "s_J_kg_K": 3543.392011378974,
+          "rho_kg_m3": 16.906552948459268
+        }
+      },
+      "cold_J_kg": 11526.954457800239,
+      "electric_J_kg": 226904.6442122988,
+      "compressor_shaft_J_kg": 215559.41200168384,
+      "expander_shaft_J_kg": 15729.213568925596,
+      "warm_rejection_J_kg": 238431.59867524443,
+      "energy_residual_J_kg": 5.145382601767778e-06,
+      "recuperator_J_kg": 387184.57156941784,
+      "min_pinch_K": 3.7948772968825324,
+      "recuperator_UA_per_kg_s": 94629.22637344303,
+      "cooling_available": true,
+      "COP": 0.05080087495703823,
+      "carnot_COP": 0.19047619047619047,
+      "assumptions": {
+        "warm_K": 450.0,
+        "cold_out_K": 72.0,
+        "high_Pa": 1050000.0,
+        "low_Pa": 495000.0,
+        "effectiveness": 0.99,
+        "eta_compressor": 0.75,
+        "eta_expander": 0.78,
+        "eta_motor": 0.95,
+        "expander_recovery": 0.0,
+        "pressure_losses_Pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "qualification": "Declared circuit pressure losses and no heat leak; finite recuperation and real Neon states. No hardware mass/space qualification.",
+      "bulk_cooling_electric_J_kg_air": 9955827.613634923
+    }
+  ],
+  "published_boundary_comparison": {
+    "neon_flow_kg_s": 0.174,
+    "calculated_cold_W": 2113.230722691674,
+    "calculated_compressor_W": 24862.24002868526,
+    "calculated_expander_W": 2944.9831098769237,
+    "comparison": "Zero-pressure-loss calculation, not a fit. Published design 2100 W cold / 31.3 kW compressor / 2.7 kW expander; measured cold duty 1229 W. Design and measurement must not be combined.",
+    "with_published_design_pressure_losses": {
+      "cold_W": 1913.9657983547818,
+      "compressor_W": 30872.927562926878,
+      "expander_W": 2747.316191882017,
+      "states": {
+        "1": {
+          "P_Pa": 425000.0,
+          "T_K": 295.518914776265,
+          "h_J_kg": 364048.70462014235,
+          "s_J_kg_K": 5075.249944310814,
+          "rho_kg_m3": 3.4834293698278467
+        },
+        "2": {
+          "P_Pa": 1050000.0,
+          "T_K": 467.32614898586587,
+          "h_J_kg": 541479.3227978832,
+          "s_J_kg_K": 5174.824772428782,
+          "rho_kg_m3": 5.433351512230462
+        },
+        "3": {
+          "P_Pa": 1020000.0,
+          "T_K": 300.0,
+          "h_J_kg": 368838.074694531,
+          "s_J_kg_K": 4729.467793641745,
+          "rho_kg_m3": 8.212777801814717
+        },
+        "4": {
+          "P_Pa": 990000.0,
+          "T_K": 82.67950386863149,
+          "h_J_kg": 142412.27206349437,
+          "s_J_kg_K": 3393.707801920673,
+          "rho_kg_m3": 29.490943220795742
+        },
+        "5": {
+          "P_Pa": 495000.0,
+          "T_K": 66.76167226882406,
+          "h_J_kg": 126623.09855028515,
+          "s_J_kg_K": 3462.5691712197226,
+          "rho_kg_m3": 18.310578381764167
+        },
+        "6": {
+          "P_Pa": 465000.0,
+          "T_K": 77.0,
+          "h_J_kg": 137622.90198910574,
+          "s_J_kg_K": 3641.3146689288897,
+          "rho_kg_m3": 14.796096569514749
+        }
+      }
+    }
+  },
+  "source_cycle": {
+    "plant_rating_MW": 15.635514552447905,
+    "coast_motor_MW": 23.171923031659148,
+    "flow_rating_kg_s": 2.1326449319624134,
+    "plant_plus_coast_energy_MJ": 35316.082188527784,
+    "net_product_kg": 3627.9419088005266,
+    "liquid_volume_m3": 4.166831775208143
+  },
+  "selection": "No replacement process or new payoff selected. Actual separator, cold-face freezing, pressure losses, cold retention and equipment mass remain explicit interfaces."
+}
