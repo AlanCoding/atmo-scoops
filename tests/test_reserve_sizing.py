@@ -21,6 +21,6 @@ def test_reserve_volume_trade_and_feed_failure_are_explicit(source):
     assert small['reserve_volume_m3']+small['receiver_volume_m3']==pytest.approx(large['reserve_volume_m3']+large['receiver_volume_m3'],rel=1e-10)
 
 def test_saved_derived_point_passes_independent_tighter_replay():
-    from investigations.reserve_sizing.checkpoint import check
-    report=check()
+    from investigations.model_evidence.archive import historical_check
+    report=historical_check('results/transient/reserve_sizing')
     assert report['status']=='passed' and report['minimum_feed_ratio']>1

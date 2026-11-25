@@ -17,7 +17,8 @@ def test_only_exact_validator_extension_preserves_old_equation_hash():
     changed=new.replace(b'eta_compressor: float=.75',b'eta_compressor: float=.85')
     assert canonical_inputs(changed)==changed
     assert canonical_inputs(changed)!=old
-    assert equation_hash()=='84af3929e562c7e773cd9d391e208a890e0db83e5e3bf017d83fb84ceeb6c7cf'
+    from investigations.model_evidence.archive import historical_check
+    assert historical_check('results/transient/length_sizing/10.4')['source_equation_sha256']=='84af3929e562c7e773cd9d391e208a890e0db83e5e3bf017d83fb84ceeb6c7cf'
 
 def test_extra_length_pays_for_skin_and_structure_with_fixed_diameter():
     r=read_result(SOURCE);d,c=read_config(r['inputs']);h0=compile_hardware(d,c);h1=compile_hardware(replace(d,length_diameter=10.2),c)

@@ -82,8 +82,8 @@ def test_seed_restoration_uses_signed_bound_probes_and_preserves_design_axes():
 
 
 def test_saved_constrained_checkpoint_has_independent_feasible_replay():
-    from investigations.reduced_optimization.check_checkpoint import check
-    report=check('results/transient/reduced_optimization/dynamic_skin_closed')
+    from investigations.model_evidence.archive import historical_check
+    report=historical_check('results/transient/reduced_optimization/dynamic_skin_closed')
     assert report['status']=='passed'
     assert report['operating_payoff_days']==pytest.approx(279.0437067296)
     assert report['replay_change_days']<.005

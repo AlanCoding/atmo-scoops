@@ -26,8 +26,8 @@ def test_folded_array_geometry_is_not_full_time_sunlight():
 
 
 def test_apogee_checkpoint_retains_original_constraints_and_tighter_replay():
-    from investigations.coupled_sizing.checkpoint import check
-    r=check('results/transient/apogee_sizing/optimization')
+    from investigations.model_evidence.archive import historical_check
+    r=historical_check('results/transient/apogee_sizing/optimization')
     assert r['status']=='passed'
     assert r['payoff_days']==pytest.approx(276.876195,abs=.00001)
     assert r['bound_hits']==['apogee_delta_100km']

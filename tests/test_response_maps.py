@@ -42,8 +42,8 @@ def test_missing_trajectory_is_recomputed_instead_of_claiming_cache_hit(tmp_path
 def test_fresh_map_checkpoint_and_failed_reuse_are_not_conflated():
     import json
     from pathlib import Path
-    from investigations.coupled_sizing.checkpoint import check
-    r=check('results/transient/map_validation/pressure1025')
+    from investigations.model_evidence.archive import historical_check
+    r=historical_check('results/transient/map_validation/pressure1025')
     assert r['numerical_solver_success'] and r['capture_fraction']>.999
     failed=json.loads(Path('results/transient/map_validation/reused/termination.json').read_text())
     assert not failed['success']

@@ -93,3 +93,5 @@ General component calculations and annotated references live in
 - [Coast thermal recovery and warm-fluid phase audit](thermal_recovery/README.md): independent cooling integral, environmental limits and the ammonia critical-temperature mismatch.
 
 - [Reacting-inlet equilibrium and mixing bounds](reacting_inlet/README.md): element/enthalpy conservation, chemical-energy allocation and limits of upstream-quench claims.
+
+- [Historical model evidence](model_evidence/README.md): immutable source/artifact archives, isolated replay and separate live-equation gates.
