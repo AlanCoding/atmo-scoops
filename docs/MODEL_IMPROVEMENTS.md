@@ -106,3 +106,10 @@ unresolved within its original runtime budget. This is not a physical rejection.
 [Property evaluation improvements](../investigations/property_spline/README.md)
 reduce numerical overhead while preserving HEOS; spatial heat transfer and
 low-inventory integration still gate #5.
+
+The [one-through thermal-wave screen](../investigations/thermal_wave/README.md)
+separates gas enthalpy transport from local SiC heat storage. It finds a large
+front/bulk temperature separation under that flow hypothesis, but the hot
+entrance lies outside the qualified transport regime. It therefore identifies
+a spatial mixing/heat-placement requirement for #5/#9, rather than establishing
+a reusable perigee limit or changing the published payoff.

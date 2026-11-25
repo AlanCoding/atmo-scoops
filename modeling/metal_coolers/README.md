@@ -120,3 +120,9 @@ now solves plate suction with the compressor map. Its component equations are
 tested; the first full-cycle pressure comparison remains numerically unresolved.
 `power_only` stays the named default and is not confused with a validated flow
 capacity model.
+
+The [spatial front-rack investigation](../../investigations/thermal_wave/README.md)
+compares one-through gas enthalpy transport with the existing blended-volume
+assumption. Its finite-solid thermal wave demonstrates why local temperature,
+flow topology and hot-gas Knudsen conditions must be checked together; it does
+not supply a validated multiplier for the optimizer.

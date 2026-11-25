@@ -1,0 +1,193 @@
+{
+  "cases": {
+    "equivalent_1_128_0.05": {
+      "time_at_cap_s": -119.99999999996136,
+      "maximum_solid_K": 1000.5972551295363,
+      "arithmetic_mean_K": 325.1160361296434,
+      "enthalpy_equivalent_K": 334.8088852415862,
+      "absorbed_GJ": 9.450309040126097,
+      "pressure_Pa": 47.57951056948383,
+      "mass_flow_kg_s": 9.096151643825829,
+      "inlet_equilibrium_K": 5179.559536516519,
+      "outlet_K": 300.03113992773825,
+      "local_screen_at_cap": {
+        "max_Mach": 0.39566099936619514,
+        "max_Kn": 0.15415199461836138,
+        "gas_residence_s": 0.1387047563549073
+      },
+      "energy_residual_J": -3.814697265625e-06,
+      "nodes": 128,
+      "dt_s": 0.05,
+      "thermal": "equivalent",
+      "factor": 1.0,
+      "seconds": 14.627436272101477
+    },
+    "physical_0.25_128_0.05": {
+      "time_at_cap_s": -32.24999999996635,
+      "maximum_solid_K": 1000.0280576600348,
+      "arithmetic_mean_K": 492.2363243370881,
+      "enthalpy_equivalent_K": 515.6139437198632,
+      "absorbed_GJ": 70.0614172192795,
+      "pressure_Pa": 322.4543584292691,
+      "mass_flow_kg_s": 36.85120331947508,
+      "inlet_equilibrium_K": 5609.094224879921,
+      "outlet_K": 435.6406532780869,
+      "local_screen_at_cap": {
+        "max_Mach": 0.24492073300084935,
+        "max_Kn": 0.024550031704206967,
+        "gas_residence_s": 0.05663195101403044
+      },
+      "energy_residual_J": 6.103515625e-05,
+      "nodes": 128,
+      "dt_s": 0.05,
+      "thermal": "physical",
+      "factor": 0.25,
+      "seconds": 25.007214507088065
+    },
+    "physical_1_128_0.025": {
+      "time_at_cap_s": -110.62500000000696,
+      "maximum_solid_K": 1000.0073573327693,
+      "arithmetic_mean_K": 333.1698157107355,
+      "enthalpy_equivalent_K": 344.9588111512318,
+      "absorbed_GJ": 12.383607491946478,
+      "pressure_Pa": 62.00582694555854,
+      "mass_flow_kg_s": 11.266247595110414,
+      "inlet_equilibrium_K": 5234.794252057192,
+      "outlet_K": 300.0311399277886,
+      "local_screen_at_cap": {
+        "max_Mach": 0.37781346763503654,
+        "max_Kn": 0.11950354234013512,
+        "gas_residence_s": 0.1390967097630181
+      },
+      "energy_residual_J": 4.00543212890625e-05,
+      "nodes": 128,
+      "dt_s": 0.025,
+      "thermal": "physical",
+      "factor": 1.0,
+      "seconds": 31.4813558019232
+    },
+    "physical_1_128_0.05": {
+      "time_at_cap_s": -110.5999999999619,
+      "maximum_solid_K": 1000.3447064575873,
+      "arithmetic_mean_K": 333.19068665582955,
+      "enthalpy_equivalent_K": 344.98849843006974,
+      "absorbed_GJ": 12.392293102566246,
+      "pressure_Pa": 62.048393730329494,
+      "mass_flow_kg_s": 11.272380515404576,
+      "inlet_equilibrium_K": 5234.953763166293,
+      "outlet_K": 300.03113992778987,
+      "local_screen_at_cap": {
+        "max_Mach": 0.3777648918050947,
+        "max_Kn": 0.11942506282522125,
+        "gas_residence_s": 0.1391117351170958
+      },
+      "energy_residual_J": 3.814697265625e-06,
+      "nodes": 128,
+      "dt_s": 0.05,
+      "thermal": "physical",
+      "factor": 1.0,
+      "seconds": 15.653915383038111
+    },
+    "physical_1_256_0.025": {
+      "time_at_cap_s": -110.97500000000704,
+      "maximum_solid_K": 1000.1946360374671,
+      "arithmetic_mean_K": 332.8726546851837,
+      "enthalpy_equivalent_K": 344.54471585200645,
+      "absorbed_GJ": 12.262518910673938,
+      "pressure_Pa": 61.41080202573618,
+      "mass_flow_kg_s": 11.180386711146939,
+      "inlet_equilibrium_K": 5232.54506718252,
+      "outlet_K": 300.0311399278083,
+      "local_screen_at_cap": {
+        "max_Mach": 0.3784950685490511,
+        "max_Kn": 0.12061153929770833,
+        "gas_residence_s": 0.13900422682629204
+      },
+      "energy_residual_J": 1.9073486328125e-05,
+      "nodes": 256,
+      "dt_s": 0.025,
+      "thermal": "physical",
+      "factor": 1.0,
+      "seconds": 47.0066729929531
+    },
+    "physical_1_512_0.025": {
+      "time_at_cap_s": -111.10000000000707,
+      "maximum_solid_K": 1000.1962300874965,
+      "arithmetic_mean_K": 332.7691395615721,
+      "enthalpy_equivalent_K": 344.39751283789406,
+      "absorbed_GJ": 12.219502724535488,
+      "pressure_Pa": 61.19878472450238,
+      "mass_flow_kg_s": 11.149722109731412,
+      "inlet_equilibrium_K": 5231.734759441103,
+      "outlet_K": 300.03113992780476,
+      "local_screen_at_cap": {
+        "max_Mach": 0.3787387119109419,
+        "max_Kn": 0.12101134689262498,
+        "gas_residence_s": 0.13898684297281075
+      },
+      "energy_residual_J": 2.47955322265625e-05,
+      "nodes": 512,
+      "dt_s": 0.025,
+      "thermal": "physical",
+      "factor": 1.0,
+      "seconds": 79.08770972199272
+    },
+    "physical_1_64_0.1": {
+      "time_at_cap_s": -109.59999999999835,
+      "maximum_solid_K": 1000.3660723174042,
+      "arithmetic_mean_K": 334.0707216592742,
+      "enthalpy_equivalent_K": 346.1879148153885,
+      "absorbed_GJ": 12.743712975267341,
+      "pressure_Pa": 63.81013300004853,
+      "mass_flow_kg_s": 11.528600483857486,
+      "inlet_equilibrium_K": 5241.39274343737,
+      "outlet_K": 300.0311399278008,
+      "local_screen_at_cap": {
+        "max_Mach": 0.3758885882927064,
+        "max_Kn": 0.11626527493174857,
+        "gas_residence_s": 0.13942934395827755
+      },
+      "energy_residual_J": -5.7220458984375e-06,
+      "nodes": 64,
+      "dt_s": 0.1,
+      "thermal": "physical",
+      "factor": 1.0,
+      "seconds": 5.861790191032924
+    }
+  },
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "property_holdout": {
+    "seed": 501,
+    "points": 100,
+    "max_temperature_inversion_error_K": 5.454101599525529,
+    "max_enthalpy_error_J_kg": 79102.14932326972
+  },
+  "scope": "Conditional one-through equilibrium-gas screen. Hot entrance Kn/Mach and unknown accommodation/kinetics prevent a flight-temperature prediction. No new payoff or inlet constraint.",
+  "source_sha256": "649e1e7202085f25313f3c299a869c79357eef42158bac6d04ca15af1d99660c",
+  "files": {
+    "investigations/thermal_wave/__init__.py": "a872a42fdd59a1c7e5e6f82cf6569d0fc95e87eafc80a7f3aec5247f900f1e30",
+    "investigations/thermal_wave/model.py": "400ad01e93984574a651025540830ba26ef3312487e554ff17cdcf5bef81684e",
+    "investigations/thermal_wave/report.py": "e5dbe9115a66808c12be69ca0cd5799cea462c3f09e8f77b51c6c78c90dd8640",
+    "investigations/thermal_wave/run.py": "df70534c165b48a4411811589f1008e69b4851e7bd9f1d6d9f9777fa78a7f67a",
+    "investigations/thermal_wave/table.py": "98bab7cdebcf3aaaac7a41f9cf4914e33bac6fb341573723c82a3e55486f879f",
+    "results/transient/thermal_wave/equilibrium.npz": "8f383421e3901c6521d8c88be6770a555af423a3fa36b9df3fb89705f2f11626",
+    "results/transient/thermal_wave/equivalent_1_128_0.05.json": "2a01141a857fbb2a37a705046cba67299e1d68afdc2f6893ee679f1e00508d01",
+    "results/transient/thermal_wave/physical_0.25_128_0.05.json": "d7a2c978cb4e0c3c026909c00490729cce58520e0efb62cf19be4fb8830d86ca",
+    "results/transient/thermal_wave/physical_1_128_0.025.json": "f7d1de7b2a35848c0f0ce25090adc33c916a4c04552ee0f53f813cea1f6699f8",
+    "results/transient/thermal_wave/physical_1_128_0.05.json": "67650e26fa7ee350bf5459835e583552f5ed8acf6f47bbe42b9f662c79fd9427",
+    "results/transient/thermal_wave/physical_1_256_0.025.json": "01587d30d800b7564c15013ba75cb84650c4d44cf059b3c1e0a980ca5438eadc",
+    "results/transient/thermal_wave/physical_1_512_0.025.json": "cc452d3dd778d1b28a19765150d9ec64a9fab54c9d39f732398027552cfbba3d",
+    "results/transient/thermal_wave/physical_1_64_0.1.json": "31489aea8449ee9822a4708df9a518fe9ad08d07356fe42dffc2c25a18b795cb"
+  }
+}
