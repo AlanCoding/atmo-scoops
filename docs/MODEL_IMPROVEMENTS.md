@@ -85,3 +85,9 @@ Adjusted burns restore the reduced impulse balance under ±2% density, but do no
 recover complete collection. Two successive low-sunlight passes settle to a
 shifted battery handoff state and recover when nominal sunlight returns; the
 first deficit must not be extrapolated as indefinite energy loss.
+
+The [v1.1 fixed-store calculation](../investigations/fixed_stores/README.md)
+resolves the distinction between millisecond sheet-thickness diffusion and
+thousand-second lateral conduction to coolant channels. It charges pipes, finite
+water, headers, pumping, radiators and an expansion-vessel lower bound. Coupled
+gas/valve response, actual packaging and periodic control still gate #15.

@@ -1,0 +1,472 @@
+{
+  "cases": {
+    "pitch_0.25_area_1_n30_positive": {
+      "expansion_accumulators": [
+        {
+          "extra_water_volume_m3": 0.2267533526677461,
+          "initial_gas_m3": 3.4454162769726584,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 2337.08227936209,
+          "gas_inventory_kg": 194.13025586670733,
+          "compression_work_J": 1188911.7470343197,
+          "external_volume_m3": 3.737551561892919,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.07159748034417923,
+          "initial_gas_m3": 1.087891849297247,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 737.9348556073567,
+          "gas_inventory_kg": 61.29672181294333,
+          "compression_work_J": 375399.4568890959,
+          "external_volume_m3": 1.1801337062481663,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.0347853336909445,
+          "initial_gas_m3": 0.5285476641852243,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 358.52253558483864,
+          "gas_inventory_kg": 29.7807536267242,
+          "compression_work_J": 182386.2419810443,
+          "external_volume_m3": 0.5733629811333291,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.021286236888597543,
+          "initial_gas_m3": 0.3234348960605329,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 219.39118624428247,
+          "gas_inventory_kg": 18.2237773554674,
+          "compression_work_J": 111607.86285745038,
+          "external_volume_m3": 0.3508587943410683,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        }
+      ],
+      "accumulator_lower_bound_t": 3.6529308567985677,
+      "final_max_K": [
+        298.7399057081419,
+        290.0571917811308,
+        290.0339532805239,
+        290.08196830311795
+      ],
+      "peak_K": [
+        448.1365338494495,
+        413.7766075164165,
+        383.29316968062477,
+        334.62692585654275
+      ],
+      "added_dry_t": 106.95371459602717,
+      "working_liquid_t": 43.73187562530048,
+      "pump_MJ": 1179.0802894097942,
+      "positive_gas_GJ": 8.614009611467177,
+      "max_energy_residual_MJ": 1.693933882052079e-11,
+      "all_phase_and_property_screens": true,
+      "max_loop_delta_K": 133.09589490069317,
+      "gas_displacement_m3": 7.365299097146524,
+      "external_header_volume_m3": 39.46437735737565,
+      "radiator_physical_m2": 10000.0
+    },
+    "pitch_0.5_area_1_n30_positive": {
+      "expansion_accumulators": [
+        {
+          "extra_water_volume_m3": 0.1473757673332141,
+          "initial_gas_m3": 2.239309194890761,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 1518.9600955824733,
+          "gas_inventory_kg": 126.17275592335153,
+          "compression_work_J": 772719.6927817608,
+          "external_volume_m3": 2.4291792068385694,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.04589973415128146,
+          "initial_gas_m3": 0.697426032704643,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 473.07549833484535,
+          "gas_inventory_kg": 39.296120785734985,
+          "compression_work_J": 240661.19630068485,
+          "external_volume_m3": 0.7565604699964987,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.021228920476205282,
+          "initial_gas_m3": 0.322563998682961,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 218.80044229213084,
+          "gas_inventory_kg": 18.174707078568893,
+          "compression_work_J": 111307.3418058791,
+          "external_volume_m3": 0.34991405396947733,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.012921377584302007,
+          "initial_gas_m3": 0.19633458172103288,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 133.17696176015218,
+          "gas_inventory_kg": 11.062373751387932,
+          "compression_work_J": 67749.28536713881,
+          "external_volume_m3": 0.21298170194105193,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        }
+      ],
+      "accumulator_lower_bound_t": 2.344012997969602,
+      "final_max_K": [
+        297.3313334317804,
+        290.29222729671915,
+        290.27150017693714,
+        290.14414608304617
+      ],
+      "peak_K": [
+        478.5825336118096,
+        437.3629135966306,
+        398.50287927435784,
+        342.30917195815715
+      ],
+      "added_dry_t": 83.70954085097429,
+      "working_liquid_t": 22.829072552813656,
+      "pump_MJ": 231.31274154334923,
+      "positive_gas_GJ": 8.613978582558627,
+      "max_energy_residual_MJ": 1.602984411874786e-11,
+      "all_phase_and_property_screens": true,
+      "max_loop_delta_K": 155.96217825729093,
+      "gas_displacement_m3": 3.682649548573262,
+      "external_header_volume_m3": 19.732188678687823,
+      "radiator_physical_m2": 10000.0
+    },
+    "pitch_1_area_1_n30_positive": {
+      "expansion_accumulators": [
+        {
+          "extra_water_volume_m3": 0.07746528922062268,
+          "initial_gas_m3": 1.1770505937004057,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 798.4126919104584,
+          "gas_inventory_kg": 66.32032664682649,
+          "compression_work_J": 406165.51534194715,
+          "external_volume_m3": 1.276852180189213,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.024094086260102898,
+          "initial_gas_m3": 0.36609891762429464,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 248.33089069433586,
+          "gas_inventory_kg": 20.62766029925879,
+          "compression_work_J": 126329.96095395404,
+          "external_volume_m3": 0.39714027896108667,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.011063754691787997,
+          "initial_gas_m3": 0.16810882860626894,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 114.03097122570078,
+          "gas_inventory_kg": 9.472007817720778,
+          "compression_work_J": 58009.40874575148,
+          "external_volume_m3": 0.1823627000094816,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.0067965822080018334,
+          "initial_gas_m3": 0.10327104182465824,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 70.05043873297552,
+          "gas_inventory_kg": 5.818755169595268,
+          "compression_work_J": 35635.79692079776,
+          "external_volume_m3": 0.11202734666628023,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        }
+      ],
+      "accumulator_lower_bound_t": 1.2308249925634707,
+      "final_max_K": [
+        329.3030069184474,
+        312.56836872838016,
+        308.42097268243265,
+        298.62930652528036
+      ],
+      "peak_K": [
+        488.66455268791105,
+        445.6392250137629,
+        404.4528540413809,
+        345.6003256530385
+      ],
+      "added_dry_t": 72.86617774622553,
+      "working_liquid_t": 12.377671016570241,
+      "pump_MJ": 67.79438608089862,
+      "positive_gas_GJ": 8.613971831278475,
+      "max_energy_residual_MJ": 1.6825651982799172e-11,
+      "all_phase_and_property_screens": true,
+      "max_loop_delta_K": 160.51012761093733,
+      "gas_displacement_m3": 1.841324774286631,
+      "external_header_volume_m3": 9.866094339343913,
+      "radiator_physical_m2": 10000.0
+    },
+    "pitch_0.5_area_0.5_n30_positive": {
+      "expansion_accumulators": [
+        {
+          "extra_water_volume_m3": 0.20277156928853834,
+          "initial_gas_m3": 3.0810237516430523,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 2089.9088625034155,
+          "gas_inventory_kg": 173.59874138732837,
+          "compression_work_J": 1063170.6118364183,
+          "external_volume_m3": 3.34226235945598,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.04589973415128057,
+          "initial_gas_m3": 0.6974260327046296,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 473.07549833483506,
+          "gas_inventory_kg": 39.29612078573423,
+          "compression_work_J": 240661.19630068023,
+          "external_volume_m3": 0.756560469996484,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.021228920476205282,
+          "initial_gas_m3": 0.322563998682961,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 218.80044229213084,
+          "gas_inventory_kg": 18.174707078568893,
+          "compression_work_J": 111307.3418058791,
+          "external_volume_m3": 0.34991405396947733,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.014421545909043765,
+          "initial_gas_m3": 0.21912897176402193,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 148.63876978444875,
+          "gas_inventory_kg": 12.34671225090275,
+          "compression_work_J": 75614.958455676,
+          "external_volume_m3": 0.23770881798707807,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        }
+      ],
+      "accumulator_lower_bound_t": 2.9304235729148305,
+      "final_max_K": [
+        322.8176608532232,
+        292.1839026423033,
+        290.7451812121376,
+        290.4298771027435
+      ],
+      "peak_K": [
+        478.5825336118096,
+        437.3629135966306,
+        398.50287927435784,
+        342.30917195815715
+      ],
+      "added_dry_t": 57.166377012592136,
+      "working_liquid_t": 21.86593781265024,
+      "pump_MJ": 568.2877643883068,
+      "positive_gas_GJ": 8.613978582558627,
+      "max_energy_residual_MJ": 1.7053025658242404e-11,
+      "all_phase_and_property_screens": true,
+      "max_loop_delta_K": 155.96217825729093,
+      "gas_displacement_m3": 3.682649548573262,
+      "external_header_volume_m3": 19.732188678687823,
+      "radiator_physical_m2": 5000.0
+    },
+    "pitch_0.5_area_2_n30_positive": {
+      "expansion_accumulators": [
+        {
+          "extra_water_volume_m3": 0.1473757673332141,
+          "initial_gas_m3": 2.239309194890761,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 1518.9600955824733,
+          "gas_inventory_kg": 126.17275592335153,
+          "compression_work_J": 772719.6927817608,
+          "external_volume_m3": 2.4291792068385694,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.04589973415128057,
+          "initial_gas_m3": 0.6974260327046296,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 473.07549833483506,
+          "gas_inventory_kg": 39.29612078573423,
+          "compression_work_J": 240661.19630068023,
+          "external_volume_m3": 0.756560469996484,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.021228920476205282,
+          "initial_gas_m3": 0.322563998682961,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 218.80044229213084,
+          "gas_inventory_kg": 18.174707078568893,
+          "compression_work_J": 111307.3418058791,
+          "external_volume_m3": 0.34991405396947733,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.012921377584302007,
+          "initial_gas_m3": 0.19633458172103288,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 133.17696176015218,
+          "gas_inventory_kg": 11.062373751387932,
+          "compression_work_J": 67749.28536713881,
+          "external_volume_m3": 0.21298170194105193,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        }
+      ],
+      "accumulator_lower_bound_t": 2.344012997969591,
+      "final_max_K": [
+        290.5059010613494,
+        290.15660020509335,
+        290.2166015736626,
+        290.10592351533535
+      ],
+      "peak_K": [
+        478.5825336118096,
+        437.3629135966306,
+        398.50287927435784,
+        342.30917195815715
+      ],
+      "added_dry_t": 138.41334663213695,
+      "working_liquid_t": 24.755342033140483,
+      "pump_MJ": 123.94362449912205,
+      "positive_gas_GJ": 8.613978582558627,
+      "max_energy_residual_MJ": 2.2396307031158358e-11,
+      "all_phase_and_property_screens": true,
+      "max_loop_delta_K": 155.96217825729093,
+      "gas_displacement_m3": 3.682649548573262,
+      "external_header_volume_m3": 19.732188678687823,
+      "radiator_physical_m2": 20000.0
+    },
+    "pitch_0.5_area_1_n60_positive": {
+      "expansion_accumulators": [
+        {
+          "extra_water_volume_m3": 0.14737572513356412,
+          "initial_gas_m3": 2.23930855368586,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 1518.9596606426896,
+          "gas_inventory_kg": 126.1727197949823,
+          "compression_work_J": 772719.4715208223,
+          "external_volume_m3": 2.4291785112661968,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.04590008253371369,
+          "initial_gas_m3": 0.6974313262206528,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 473.07908901343586,
+          "gas_inventory_kg": 39.29641904624542,
+          "compression_work_J": 240663.02293725393,
+          "external_volume_m3": 0.7565662123473321,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.021228919685331693,
+          "initial_gas_m3": 0.3225639866659888,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 218.8004341408217,
+          "gas_inventory_kg": 18.17470640147861,
+          "compression_work_J": 111307.33765917573,
+          "external_volume_m3": 0.3499140409335915,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        },
+        {
+          "extra_water_volume_m3": 0.01292134122574673,
+          "initial_gas_m3": 0.19633402926896684,
+          "initial_pressure_Pa": 5000000.0,
+          "max_pressure_Pa": 5500000.0,
+          "polytropic_exponent": 1.4,
+          "spherical_lower_bound_vessel_kg": 133.17658702286965,
+          "gas_inventory_kg": 11.062342623752746,
+          "compression_work_J": 67749.09473219136,
+          "external_volume_m3": 0.2129811026468256,
+          "scope": "Separate finite-expansion containment screen; 10% pressure band, constant-5MPa thermal properties. Shape/diaphragm/joints/support need engineering; gas compression not an extra heat source in the fluid-enthalpy ledger."
+        }
+      ],
+      "accumulator_lower_bound_t": 2.3440157708198166,
+      "final_max_K": [
+        297.3307318951332,
+        290.2920433143296,
+        290.2713279746018,
+        290.14406751474957
+      ],
+      "peak_K": [
+        478.59757855592915,
+        437.3747274650639,
+        398.50961166023933,
+        342.3116542231107
+      ],
+      "added_dry_t": 83.70954084918971,
+      "working_liquid_t": 22.829072552813656,
+      "pump_MJ": 231.31251227145773,
+      "positive_gas_GJ": 8.613968690327008,
+      "max_energy_residual_MJ": 1.6370904631912708e-11,
+      "all_phase_and_property_screens": true,
+      "max_loop_delta_K": 155.96215242319693,
+      "gas_displacement_m3": 3.682649548573262,
+      "external_header_volume_m3": 19.732188678687823,
+      "radiator_physical_m2": 10000.0
+    }
+  },
+  "grid_final_max_difference_K": [
+    -0.000601536647195644,
+    -0.00018398238955796842,
+    -0.00017220233536363594,
+    -7.856829660113362e-05
+  ],
+  "code_sha256": {
+    "investigations/fixed_stores/__init__.py": "8753c78a1c9f1de1c42582bdeeb89d331a73c66c38751939bfdb9fecf0406a70",
+    "investigations/fixed_stores/accumulator.py": "c1033bb38cf272fb4abcd96edff879e06e9599c71ebe80bf66d2bb5e74a5baad",
+    "investigations/fixed_stores/model.py": "2eea278733720b3b968e784cd930540374a25288091772238d01586ee7eed6c3",
+    "investigations/fixed_stores/report.py": "7c36bc071e89f63b877e4dfd47b330bfebcdb1a6b0da51d05e14478bcdf74f98",
+    "investigations/fixed_stores/run.py": "6b32f8870c2a81daa3556b1a4ae6bcc52c95505c2c1afc349de2d874cf28b712"
+  },
+  "ideal_1m_pitch_4500s": {
+    "center_K": 311.17331223860043,
+    "mean_K": 303.4793492312915
+  },
+  "comparison": "Identical positive gas heat forcing; negative saved gas cooling omitted. No gas-flow/valve response, no periodic restoration or new payoff."
+}

@@ -109,3 +109,5 @@ General component calculations and annotated references live in
 - [Fixed-hardware robustness](robustness/README.md): ten conserved atmosphere, sunlight, composition, radiative, numerical and held-out-design tests; physical drift separated from solver failure and nominal closure, with explicit recovery-policy calculations.
 
 - [Five-pass actual-state propagation and fixed-hardware controls](multi_pass/README.md): conserved handoff, density-driven burn commands and sunlight recovery without inventory resets.
+
+- [Fixed downstream solid stores and coast coolant channels](fixed_stores/README.md): spatial conduction, finite water inventories, radiator and hydraulic burdens; a component milestone for v1.1, not a coupled payoff claim.

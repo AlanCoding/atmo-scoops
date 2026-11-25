@@ -104,7 +104,7 @@ cooldown clamp or a single blended temperature to hide a hot core.
 Internal design quantities include gas-surface geometry and solid mass, channel
 radius/wall/spacing, module size, manifolds, coolant flow/control, coolant inventory,
 radiator area and temperature band. Distinguish these from externally selected
-craft diameter and current L/D. Reserve partition is an unresolved internal sizing quantity; see [draft 04](../local-issue-drafts/04-size-the-valve-only-reserve-from-the-burn-and-refill-schedule.md).
+craft diameter and current L/D. Reserve partition is an unresolved internal sizing quantity; see [reserve sizing study](../investigations/reserve_sizing/README.md).
 
 ## System-level trades to retain
 
@@ -139,7 +139,7 @@ The meaningful comparison is between deployable solid storage, fixed downstream
 stores with a deployable SiC front, and fixed stores throughout. All require the
 same mission and gas-path accounting. Reduced deployment complexity alone does
 not establish a payoff benefit. The proposed comparison protocol is in
-[draft 15](../local-issue-drafts/15-develop-v1-1-fixed-solid-heat-stores-with-coast-coolant-recovery.md).
+[issue #15](https://github.com/AlanCoding/atmo-scoops/issues/15).
 
 ## Background, not validation of this design
 
@@ -150,3 +150,12 @@ and transport; it does not establish atmospheric-scoop performance or the propos
 solid geometry. DOE's [thermal-storage overview](https://netl.doe.gov/sites/default/files/2021-02/Thermal_Energy_Storage_1Pager.pdf)
 distinguishes sensible storage from latent storage. This proposal initially uses
 the former; embedded channels do not make it a PCM design.
+
+## Spatial recovery calculation
+
+The [fixed-store component investigation](../investigations/fixed_stores/README.md)
+now resolves lateral solid conduction, finite pump-off coolant, coast enthalpy
+transport, hydraulic power and a finite deployed radiator. Half-metre channel
+spacing has a recovery opportunity under the reference positive heat duty;
+one-metre spacing leaves warmer interiors. Water phase and expansion containment
+are explicit. This is not a coupled gas/valve replay or a numerical v1.1 release.

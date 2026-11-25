@@ -145,3 +145,10 @@ An editable single case is `configs/liquid_cooling_reference.json`:
 .venv/bin/python -m atmo_scoops.liquid_cooling \
   --config configs/liquid_cooling_reference.json --output /tmp/liquid-cooling.json
 ```
+
+The separate [v1.1 fixed-solid investigation](../../investigations/fixed_stores/README.md)
+retains solid storage during the pass and uses coolant for coast regeneration.
+It resolves lateral conduction, local and remote fluid inventories, finite panel
+rejection, pipe/head losses and expansion containment. It is distinct from the
+once-through ammonia architecture described here and does not replace its
+recorded results or the active coupled gas model.
