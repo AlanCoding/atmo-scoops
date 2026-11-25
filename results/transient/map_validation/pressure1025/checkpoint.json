@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "payoff_days": 278.5259853307858,
+  "replay_difference_days": 4.347543244875851e-05,
+  "min_feed_ratio": 1.0488435891145356,
+  "capture_fraction": 0.9997966904052894,
+  "numerical_solver_success": true,
+  "engineering_optimum": false,
+  "bound_hits": [
+    "total_rack_ratio"
+  ]
+}

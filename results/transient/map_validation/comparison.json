@@ -1,0 +1,192 @@
+{
+  "cases": {
+    "fresh": {
+      "termination": {
+        "success": true,
+        "solver_success": true,
+        "status": 0,
+        "message": "Optimization terminated successfully",
+        "nit": 3,
+        "nfev": 4,
+        "days": 278.5259418553533,
+        "x": [
+          1.0224004641721347,
+          1.035,
+          -0.00665858373985793,
+          -0.010276704009897844
+        ],
+        "bounds": [
+          [
+            1.01,
+            1.0399999999999998
+          ],
+          [
+            1.015,
+            1.035
+          ],
+          [
+            -0.05,
+            0.05
+          ],
+          [
+            -0.02,
+            0.02
+          ]
+        ],
+        "cycles": 4,
+        "seconds": 637.7956385390135,
+        "bound_hits": [
+          "total_rack_ratio"
+        ],
+        "scope": "Local SLSQP with full transient values and fixed measured Jacobian; not global optimality",
+        "model_sha256": "84af3929e562c7e773cd9d391e208a890e0db83e5e3bf017d83fb84ceeb6c7cf",
+        "prediction_error": [
+          0.0764859417149637,
+          -0.010210231436064032,
+          -0.006278094616005972,
+          0.0020217657427618677,
+          -4.1717672039087716e-07,
+          1.118354661233667e-05,
+          -0.22880200987472898,
+          -0.0003034173797502593,
+          4.6222624578096116e-05,
+          1.0217999669897074e-06,
+          -4.097374212697069e-07,
+          -1.6940658945086007e-21,
+          -0.00014552306273352134,
+          2.803612755730711e-06,
+          -6.815808687643532e-05,
+          -0.0009910020269923159,
+          0.04084092574425613,
+          -0.0001288302635050198,
+          0.00011382042048602159,
+          0.0,
+          1.724999496161006e-06,
+          4.6614254467503e-07,
+          -4.661425443419631e-07,
+          -1.639450797341624e-10,
+          1.6394285928811314e-10,
+          -2.0667911826421914e-12,
+          2.0690116286914417e-12,
+          -5.991747831224359e-08,
+          5.991747498157451e-08,
+          1.8045014633649714e-06,
+          -1.8045014585910124e-06,
+          2.215391459392535e-05,
+          -2.2153914595257618e-05,
+          -7.6848861703116e-06,
+          7.684886173864314e-06,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -2.2010393507798653e-11,
+          2.201239190924298e-11,
+          2.3427281226062746e-09,
+          -2.342728011583972e-09,
+          4.73996143480327,
+          -4.73996143480327,
+          1.4565179510894861,
+          -1.4565179510894861,
+          0.0816152301132046,
+          -0.0816152301132046,
+          -0.020217657427618663,
+          0.020217657427618718,
+          -1.0481610919210738e-06,
+          -4.5443089269792125e-05,
+          -7.774742715072058e-06,
+          0.0,
+          -0.04084092574425613
+        ],
+        "constraint_form": "guarded_bands",
+        "signed_receiver_bands": true,
+        "new_integrations": 4
+      },
+      "forward_values": 4,
+      "new_integrations": 4,
+      "numerical_failures": 0,
+      "physical_feasible_values": 2,
+      "best_returned_feasible_days": 278.52383568694705,
+      "new_calibration_integrations": 4,
+      "closure_condition_number": 8.251635806268116,
+      "common_seed": [
+        1.0169222817397052,
+        1.015,
+        -0.029375846994680127,
+        0.00015364709738253002
+      ],
+      "bounds": [
+        [
+          1.01,
+          1.0399999999999998
+        ],
+        [
+          1.015,
+          1.035
+        ],
+        [
+          -0.05,
+          0.05
+        ],
+        [
+          -0.02,
+          0.02
+        ]
+      ],
+      "checkpoint": {
+        "status": "passed",
+        "payoff_days": 278.5259853307858,
+        "replay_difference_days": 4.347543244875851e-05,
+        "min_feed_ratio": 1.0488435891145356,
+        "capture_fraction": 0.9997966904052894,
+        "numerical_solver_success": true,
+        "engineering_optimum": false,
+        "bound_hits": [
+          "total_rack_ratio"
+        ]
+      }
+    },
+    "reused": {
+      "termination": {
+        "success": false,
+        "error": "RuntimeError('Explicit full-cycle evaluation budget reached')",
+        "cycles": 6,
+        "seconds": 840.4385379439918
+      },
+      "forward_values": 6,
+      "new_integrations": 5,
+      "numerical_failures": 0,
+      "physical_feasible_values": 2,
+      "best_returned_feasible_days": 278.48052163229374,
+      "new_calibration_integrations": 0,
+      "closure_condition_number": 8.44517244130122,
+      "common_seed": [
+        1.0169222817397052,
+        1.015,
+        -0.029375846994680127,
+        0.00015364709738253002
+      ],
+      "bounds": [
+        [
+          1.01,
+          1.0399999999999998
+        ],
+        [
+          1.015,
+          1.035
+        ],
+        [
+          -0.05,
+          0.05
+        ],
+        [
+          -0.02,
+          0.02
+        ]
+      ]
+    }
+  },
+  "interpretation": "Fresh local calibration succeeded; transported-Jacobian search exhausted its predeclared budget. No demonstrated reduction in new cycles for reuse. Both use full transient nonlinear values and identical physical constraints.",
+  "common_constraints": "signed guarded bands; original physical acceptance unchanged",
+  "held_out_data_used_in_map_fit": false
+}

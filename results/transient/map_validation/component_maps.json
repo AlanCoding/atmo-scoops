@@ -1,0 +1,503 @@
+{
+  "model_sha256": "84af3929e562c7e773cd9d391e208a890e0db83e5e3bf017d83fb84ceeb6c7cf",
+  "boundaries": {
+    "compressor_cooler": {
+      "inputs": [
+        "admitted species/enthalpy flow versus time",
+        "receiver pressure history",
+        "electrical bus availability",
+        "rack initial enthalpies/geometry"
+      ],
+      "outputs": [
+        "four interbank mass/enthalpy flows",
+        "gas/rack P,T and energy histories",
+        "base compression and hydraulic electricity",
+        "mass and occupied volume"
+      ]
+    },
+    "receiver_process": {
+      "inputs": [
+        "last dive-bank flow/enthalpy",
+        "reserve pressure and valve control",
+        "plant pressure-dependent capacity",
+        "warm-sink temperature",
+        "receiver rack exposure schedule"
+      ],
+      "outputs": [
+        "product species",
+        "coast withdrawal and electricity",
+        "main/reserve inventories and pressure",
+        "heat rejection and displaced volumes"
+      ]
+    },
+    "propulsion_power": {
+      "inputs": [
+        "capture and exterior-shear impulse",
+        "orbit/restoration arc",
+        "reserve feed capability",
+        "compressor/plant and thermal loads",
+        "deployment and illumination histories"
+      ],
+      "outputs": [
+        "propellant demand",
+        "thrust and electrical ratings",
+        "SOC and warm-buffer history",
+        "solar/battery/radiator mass and folded volume"
+      ]
+    }
+  },
+  "coordinates": [
+    "batch_ratio",
+    "total_rack_ratio",
+    "reserve_delta_1000kg",
+    "reserve_temperature_delta_100K"
+  ],
+  "source_family": "results/transient/coupled_sizing/pressure1025",
+  "x0": [
+    1.025,
+    1.025,
+    0.0,
+    0.0
+  ],
+  "outputs": [
+    "compressor_cooler_mass_kg",
+    "receiver_process_mass_kg",
+    "propulsion_power_mass_kg",
+    "shared_structure_mass_kg",
+    "bank_1_base_electric_MWh",
+    "bank_2_base_electric_MWh",
+    "bank_3_base_electric_MWh",
+    "bank_4_base_electric_MWh",
+    "rack_1_peak_K",
+    "gas_1_peak_K",
+    "rack_2_peak_K",
+    "gas_2_peak_K",
+    "rack_3_peak_K",
+    "gas_3_peak_K",
+    "rack_4_peak_K",
+    "gas_4_peak_K",
+    "rack_5_peak_K",
+    "gas_5_peak_K",
+    "receiver_peak_Pa",
+    "receiver_gas_m3",
+    "product_kg",
+    "plant_electric_MWh",
+    "reserve_periodic_mass_kg",
+    "reserve_periodic_MJ",
+    "receiver_fill_error_Pa",
+    "required_impulse_Ns",
+    "thruster_MW",
+    "minimum_SOC",
+    "warm_peak_K",
+    "solar_area_m2",
+    "battery_MWh",
+    "physical_payoff_days"
+  ],
+  "y0": [
+    1490863.1637780147,
+    1395800.9993970355,
+    8041936.455870118,
+    2889997.9068445847,
+    0.5470545579568841,
+    0.480708708925456,
+    0.305957832224681,
+    0.0532410386668443,
+    865.1038273584014,
+    939.6744924689243,
+    489.5804577992446,
+    492.2385308079743,
+    446.8132850522698,
+    448.0553727657131,
+    405.26499474986576,
+    408.75678278354627,
+    346.4299849549793,
+    348.6714259594833,
+    5167.7129268918015,
+    85832.65442323941,
+    3655.1379628032487,
+    9.881264786166723,
+    1.2973761055889739,
+    -0.22580179960223745,
+    49.761124471931,
+    62353733.93011518,
+    747.5504156579473,
+    0.275338253526926,
+    429.6059493486495,
+    1979891.6622164526,
+    358.15267989287906,
+    278.36670415610286
+  ],
+  "jacobian": [
+    [
+      65051.95279195465,
+      553196.542866025,
+      0.0,
+      0.0
+    ],
+    [
+      1055138.3452105555,
+      -2009.6071659585966,
+      0.0,
+      0.0
+    ],
+    [
+      7818101.883229085,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      2234573.0453078058,
+      137796.73392492346,
+      0.0,
+      0.0
+    ],
+    [
+      0.6618192875128768,
+      -0.14960701182688096,
+      1.427308660151283e-05,
+      2.8140260122100358e-06
+    ],
+    [
+      0.5816313183610029,
+      -0.1308976644544791,
+      0.00011314306563869891,
+      2.6696653165902973e-05
+    ],
+    [
+      0.34967030447228126,
+      -0.061548456060030184,
+      0.0007411419757352711,
+      0.00018961501818681725
+    ],
+    [
+      0.05011145569433712,
+      0.0009297153455544643,
+      0.006882836626781463,
+      0.0019748661464272232
+    ],
+    [
+      451.29684819141085,
+      -462.8607181431249,
+      -0.004431558750184195,
+      -0.0023459933800040744
+    ],
+    [
+      458.9289056720335,
+      -480.2270111075944,
+      -0.004305389552428096,
+      -0.0018451181631462532
+    ],
+    [
+      253.0307694323994,
+      -265.5377853645453,
+      7.159263759604073e-05,
+      -0.0003578534801818023
+    ],
+    [
+      253.15004812826484,
+      -268.11731853959384,
+      0.0008226516001741402,
+      0.0013877264564143843
+    ],
+    [
+      188.64111904141373,
+      -196.1808427876444,
+      0.0287653803638932,
+      0.006668815274224471
+    ],
+    [
+      188.61123890659292,
+      -196.98309652818386,
+      0.016496725720571703,
+      0.004423841517109395
+    ],
+    [
+      129.88673671938193,
+      -134.25730151594965,
+      0.21117251839086748,
+      0.05194249609985491
+    ],
+    [
+      131.3019437896994,
+      -135.93753859305698,
+      0.08050105617485315,
+      0.0182868420779414
+    ],
+    [
+      50.99539044883497,
+      -58.43129295899022,
+      2.3604968944255234,
+      0.5212585379013035
+    ],
+    [
+      52.813152826998774,
+      -60.4814119571488,
+      2.4145754409232723,
+      0.5458409923448926
+    ],
+    [
+      4972.888428930338,
+      -652.0845561764432,
+      549.1848361934899,
+      132.71552302285272
+    ],
+    [
+      -26830.111831692564,
+      -2835.285276174354,
+      0.0,
+      0.0
+    ],
+    [
+      1465.5501862466656,
+      14.626109192430626,
+      483.0025772926092,
+      67.88642165383862
+    ],
+    [
+      4.242827461564927,
+      0.03772403417627602,
+      1.1688437695660525,
+      0.16486374388868796
+    ],
+    [
+      1923.1738539054543,
+      -4.715745658287711,
+      -483.4164115220929,
+      -67.97098368153343
+    ],
+    [
+      88.85149259565961,
+      -95.84731490650064,
+      -0.46001026223052577,
+      -185.27662959033364
+    ],
+    [
+      4972.888428930338,
+      -652.0845561764432,
+      549.1848361934899,
+      132.71552302285272
+    ],
+    [
+      60225788.766985044,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      722.0387711913157,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      -0.026098119793791966,
+      0.00012621150913271465,
+      -3.121330138800005e-05,
+      4.9747761077245656e-05
+    ],
+    [
+      0.6481617151620884,
+      0.877205913320663,
+      0.005638512789118977,
+      0.001369366145809181
+    ],
+    [
+      1931601.621674616,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      349.4172486759672,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      113.1851385627593,
+      12.7651113793027,
+      -36.77947927673131,
+      -5.169974067712246
+    ]
+  ],
+  "sampled_bounding_box": [
+    [
+      1.0169222817397052,
+      1.0275
+    ],
+    [
+      1.015,
+      1.0275
+    ],
+    [
+      -0.029797001474648338,
+      0.001
+    ],
+    [
+      0.0,
+      0.001
+    ]
+  ],
+  "validation": [
+    {
+      "x": [
+        1.0169222817397052,
+        1.015,
+        -0.029375846994680127,
+        0.00015364709738253002
+      ],
+      "errors": {
+        "compressor_cooler_mass_kg": -1.3969838619232178e-09,
+        "receiver_process_mass_kg": 0.0591172503773123,
+        "propulsion_power_mass_kg": -0.33234051428735256,
+        "shared_structure_mass_kg": -0.06830581836402416,
+        "bank_1_base_electric_MWh": -0.00019189173471456655,
+        "bank_2_base_electric_MWh": -0.00016950638435009324,
+        "bank_3_base_electric_MWh": -0.00010199792943188513,
+        "bank_4_base_electric_MWh": 7.123423482410796e-05,
+        "rack_1_peak_K": -0.12471449004215174,
+        "gas_1_peak_K": 0.02007472632271856,
+        "rack_2_peak_K": -0.06047342080387352,
+        "gas_2_peak_K": -0.0601066944412878,
+        "rack_3_peak_K": -0.04468118573123547,
+        "gas_3_peak_K": -0.0444004457726237,
+        "rack_4_peak_K": -0.03137969014778719,
+        "gas_4_peak_K": -0.03748061184256812,
+        "rack_5_peak_K": -0.0018489373877059734,
+        "gas_5_peak_K": -0.002174729892999494,
+        "receiver_peak_Pa": -1.4275737704620042,
+        "receiver_gas_m3": 0.0006330300093395635,
+        "product_kg": -1.3078376931803177,
+        "plant_electric_MWh": -0.0031767749489937103,
+        "reserve_periodic_mass_kg": -0.8314184573612662,
+        "reserve_periodic_MJ": -0.0082670218548907,
+        "receiver_fill_error_Pa": -1.4275737704621605,
+        "required_impulse_Ns": -9.240256272256374,
+        "thruster_MW": -0.00011078017223553616,
+        "minimum_SOC": 1.3716520186335401e-06,
+        "warm_peak_K": 1.0516071938582172e-05,
+        "solar_area_m2": 4.656612873077393e-10,
+        "battery_MWh": -1.7053025658242404e-13,
+        "physical_payoff_days": 0.09984881765905129
+      },
+      "actual": {
+        "compressor_cooler_mass_kg": 1484805.7270024177,
+        "receiver_process_mass_kg": 1387298.044307701,
+        "propulsion_power_mass_kg": 7978783.6991866,
+        "shared_structure_mass_kg": 2870569.619707472,
+        "bank_1_base_electric_MWh": 0.5430123277450392,
+        "bank_2_base_electric_MWh": 0.4771466056930453,
+        "bank_3_base_electric_MWh": 0.30362503811284747,
+        "bank_4_base_electric_MWh": 0.05269630380431417,
+        "rack_1_peak_K": 865.962401078678,
+        "gas_1_peak_K": 940.7898650957667,
+        "rack_2_peak_K": 490.13144880734814,
+        "gas_2_peak_K": 492.8146985797014,
+        "rack_3_peak_K": 447.2057784997236,
+        "gas_3_peak_K": 448.4567709110295,
+        "rack_4_peak_K": 405.52080421913325,
+        "gas_4_peak_K": 409.01569547168316,
+        "rack_5_peak_K": 346.53126104482135,
+        "gas_5_peak_K": 348.77660924836186,
+        "receiver_peak_Pa": 5116.524228649397,
+        "receiver_gas_m3": 86077.73399329977,
+        "product_kg": 3627.667383260376,
+        "plant_electric_MWh": 9.809127961114658,
+        "reserve_periodic_mass_kg": -0.8314184573613872,
+        "reserve_periodic_MJ": -0.008267021856624979,
+        "receiver_fill_error_Pa": -1.4275737704738276,
+        "required_impulse_Ns": 61867237.73619518,
+        "thruster_MW": 741.7178791110822,
+        "minimum_SOC": 0.27555010088343584,
+        "warm_peak_K": 429.5917867121762,
+        "solar_area_m2": 1964288.7285254372,
+        "battery_MWh": 355.3301858027871,
+        "physical_payoff_days": 278.50425820367474
+      },
+      "cycle_feasible": false,
+      "used_in_fit": false
+    },
+    {
+      "x": [
+        1.0172527964381886,
+        1.015,
+        -0.029797001474648338,
+        0.00026857491030213526
+      ],
+      "errors": {
+        "compressor_cooler_mass_kg": -1.6298145055770874e-09,
+        "receiver_process_mass_kg": 0.05461861426010728,
+        "propulsion_power_mass_kg": -0.3087626937776804,
+        "shared_structure_mass_kg": -0.06353602185845375,
+        "bank_1_base_electric_MWh": -0.00019441815067122725,
+        "bank_2_base_electric_MWh": -0.00017174410858411537,
+        "bank_3_base_electric_MWh": -0.00010335297251345965,
+        "bank_4_base_electric_MWh": 7.200115193306544e-05,
+        "rack_1_peak_K": -0.1251687644875119,
+        "gas_1_peak_K": 0.021504217189090014,
+        "rack_2_peak_K": -0.06061075989487108,
+        "gas_2_peak_K": -0.06024402625882885,
+        "rack_3_peak_K": -0.0447747555638216,
+        "gas_3_peak_K": -0.044490730794734645,
+        "rack_4_peak_K": -0.031461132450147034,
+        "gas_4_peak_K": -0.03833896868076181,
+        "rack_5_peak_K": -0.0017862127539842731,
+        "gas_5_peak_K": -0.0021110180326786576,
+        "receiver_peak_Pa": -1.4544781976246668,
+        "receiver_gas_m3": 0.0005881198740098625,
+        "product_kg": -1.3215511160824462,
+        "plant_electric_MWh": -0.0032094621552687386,
+        "reserve_periodic_mass_kg": -0.8459374713719867,
+        "reserve_periodic_MJ": -0.008207513553933787,
+        "receiver_fill_error_Pa": -1.454478197624553,
+        "required_impulse_Ns": -8.584708467125893,
+        "thruster_MW": -0.00010292089882568689,
+        "minimum_SOC": 1.359837462633351e-06,
+        "warm_peak_K": 4.825156850074563e-06,
+        "solar_area_m2": 2.3283064365386963e-10,
+        "battery_MWh": -1.1368683772161603e-13,
+        "physical_payoff_days": 0.10132332982527714
+      },
+      "actual": {
+        "compressor_cooler_mass_kg": 1484827.2276289803,
+        "receiver_process_mass_kg": 1387646.7785410904,
+        "propulsion_power_mass_kg": 7981367.720351067,
+        "shared_structure_mass_kg": 2871308.183713577,
+        "bank_1_base_electric_MWh": 0.5432285366435807,
+        "bank_2_base_electric_MWh": 0.4773365610861068,
+        "bank_3_base_electric_MWh": 0.3037389639017931,
+        "bank_4_base_electric_MWh": 0.05271096152365926,
+        "rack_1_peak_K": 866.11110864269,
+        "gas_1_peak_K": 940.9429789366952,
+        "rack_2_peak_K": 490.21494178544424,
+        "gas_2_peak_K": 492.898230872737,
+        "rack_3_peak_K": 447.2680222442361,
+        "gas_3_peak_K": 448.51901297351765,
+        "rack_4_peak_K": 405.56356928584,
+        "gas_4_peak_K": 409.0582025354932,
+        "rack_5_peak_K": 346.547244268815,
+        "gas_5_peak_K": 348.79317430655203,
+        "receiver_peak_Pa": 5117.9248979926215,
+        "receiver_gas_m3": 86068.86620206731,
+        "product_kg": 3627.942439054098,
+        "plant_electric_MWh": 9.810024274387137,
+        "reserve_periodic_mass_kg": -0.014519014011348474,
+        "reserve_periodic_MJ": 5.9508288217102745e-05,
+        "receiver_fill_error_Pa": -0.02690442724906461,
+        "required_impulse_Ns": 61887143.90015823,
+        "thruster_MW": 741.9565313971092,
+        "minimum_SOC": 0.2755414821197083,
+        "warm_peak_K": 429.59199303092834,
+        "solar_area_m2": 1964927.1512530148,
+        "battery_MWh": 355.4456733393782,
+        "physical_payoff_days": 278.55803773644163
+      },
+      "cycle_feasible": true,
+      "used_in_fit": false
+    }
+  ],
+  "errors_are": "observed local discrepancies, not statistical or rigorous bounds",
+  "scope": "Small pressure-family response tables with coupled boundary histories; no independent greedy stage sizing",
+  "acceptance": "Use only to propose/rank candidates. Full transient constraints and tighter replay remain mandatory, including inside the sampled box."
+}

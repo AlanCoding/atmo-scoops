@@ -53,3 +53,5 @@ The [valve-only reserve sizing calculation](../investigations/reserve_sizing/REA
 The [length continuation](../investigations/length_sizing/RESULTS.md) releases exploratory L/D while deriving the reserve and charging structure, shear and packing (#23). It supplies a 10–10.4 sensitivity, not a qualified length optimum.
 
 The [scheduled apogee study](../investigations/apogee_sizing/RESULTS.md) couples orbit period to coast ratings and finite deployment (#24). Its local 1,900 km checkpoint passes the tighter replay; no global apogee optimum or circular delivery is claimed.
+
+The [component-map comparison](../investigations/map_validation/README.md) supplies explicit subsystem boundaries, held-out errors and matched constrained searches (#3). Fresh local sensitivities converge and replay; transporting the old matrix hits its budget. Maps propose candidates and never certify closure.

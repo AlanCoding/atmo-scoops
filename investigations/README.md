@@ -85,3 +85,5 @@ General component calculations and annotated references live in
 
 - [Orbit, rotation and seasonal illumination audit](orbit_audit/README.md): independent changing-mass trajectory checks; separates sun-synchronous assumptions from the existing forcing.
 - [Finite-mother tether orbit families](tether_orbits/README.md): 3:2–10:9 release/capture roots, recoil, reaction torque and off-nominal misses; no free momentum reservoir.
+
+- [Component response maps and matched searches](map_validation/README.md): fresh derivatives succeed; reused derivatives exhaust a bounded search; all forward cycles complete.
