@@ -1,0 +1,73 @@
+{
+  "seconds": 158.58718504104763,
+  "feasible": false,
+  "days": 277.99647069956075,
+  "dry_kg": 14150308.583264956,
+  "liquid_kg": 3747.8065746746506,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      -4.868954420089722e-06,
+      -4.8603396862745285e-09,
+      -4.3655745685100555e-11,
+      -2.3746310034766793e-05,
+      -6.481976015493274e-06
+    ],
+    "battery_MJ": -0.0066157442051917315,
+    "warm_MJ": 0.6898141107521951,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 9.81961217318385e-13,
+    "thrust_relative": -6.772360450213455e-15,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      2.474936436304688,
+      0.7605102691618413,
+      0.04261479956530678
+    ],
+    "gas_reserve_MJ": -0.9659300528602728,
+    "missed_capture_kg": 1.714525854106796,
+    "receiver_fill_Pa": -13.662790365896399
+  },
+  "margins": {
+    "reserve_kg": 48.721485470770574,
+    "material_K": 59.98299690094137,
+    "pressure_Pa": 1262.5682798764456,
+    "warm_K": 20.318264389180683,
+    "SOC": 0.07435341573969789,
+    "liquid_kg": 0.0,
+    "tank_m3": 16.729739030599177,
+    "Bi": 0.09944981228802284,
+    "gas_K": 1059.8090358532902,
+    "unmet_MJ": 1.0,
+    "product_kg": 3747.8065746746506,
+    "periodic": -23.74936436304688,
+    "gas_buffer_Pa": 2899.00855871994,
+    "gas_buffer_K": 119.3784749996488,
+    "gas_buffer_inventory_kg": 20.85187730405231,
+    "full_capture": 0.0007669093245423216,
+    "receiver_fill_Pa": 36.3372096341036,
+    "plate_Re": 883.2109273065362
+  },
+  "audits": {
+    "species_kg": 3.4788172342814505e-11,
+    "energy_MJ": 1.0593794286251068e-08,
+    "min_gas_kg": -2.2157912035794833e-10,
+    "forward_integrations": 1,
+    "rhs_evaluations": 155392
+  },
+  "failed": {
+    "gas_reserve_species_kg:0:upper": -23.74936436304688,
+    "gas_reserve_species_kg:1:upper": -6.605102691618413
+  },
+  "events": [
+    {
+      "time_s": -54.23710409099293,
+      "event": "reserve_pressure_catch",
+      "receiver_Pa": 1547.3166865481971
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "length_diameter": 10,
+  "batch_ratio": 0.998752811610065,
+  "reserve_depth_m": 106.8353774349675,
+  "residual": [
+    -1.1102230246251565e-16,
+    1.7763568394002505e-14
+  ],
+  "root_evaluations": [
+    {
+      "batch_ratio": 1.0,
+      "reserve_depth_m": 106.6302826392579,
+      "residual": [
+        -1.187383524836605e-11,
+        -0.005142050118499997
+      ]
+    },
+    {
+      "batch_ratio": 1.0,
+      "reserve_depth_m": 106.6302826392579,
+      "residual": [
+        -1.187383524836605e-11,
+        -0.005142050118499997
+      ]
+    },
+    {
+      "batch_ratio": 1.0,
+      "reserve_depth_m": 106.6302826392579,
+      "residual": [
+        -1.187383524836605e-11,
+        -0.005142050118499997
+      ]
+    },
+    {
+      "batch_ratio": 1.0000000149011612,
+      "reserve_depth_m": 106.6302826392579,
+      "residual": [
+        -2.013655531207803e-08,
+        -0.005142038005589766
+      ]
+    },
+    {
+      "batch_ratio": 1.0,
+      "reserve_depth_m": 106.63028422817293,
+      "residual": [
+        -1.3061166592720497e-08,
+        -0.005142002418222713
+      ]
+    },
+    {
+      "batch_ratio": 0.9987531055400105,
+      "reserve_depth_m": 106.83532910755753,
+      "residual": [
+        -6.665656915316731e-11,
+        -1.2109375515656495e-06
+      ]
+    },
+    {
+      "batch_ratio": 0.9987528117717971,
+      "reserve_depth_m": 106.83537740836766,
+      "residual": [
+        3.019806626980426e-14,
+        -6.665510365877481e-10
+      ]
+    },
+    {
+      "batch_ratio": 0.998752811610065,
+      "reserve_depth_m": 106.8353774349675,
+      "residual": [
+        -1.1102230246251565e-16,
+        1.7763568394002505e-14
+      ]
+    }
+  ],
+  "column": {
+    "target_incident_kg": 7105.738416863442,
+    "perigee_km": 85.00644746552472,
+    "residual_kg": -8.549250196665525e-11,
+    "column_evaluations": 19,
+    "forward_integrations": 0,
+    "bracket_km": [
+      75.0,
+      110.0
+    ],
+    "evaluations": [
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38766.70037171123
+      },
+      {
+        "perigee_km": 80.83333333333333,
+        "incident_kg": 14627.606242111622
+      },
+      {
+        "perigee_km": 86.66666666666667,
+        "incident_kg": 5336.236461349478
+      },
+      {
+        "perigee_km": 92.5,
+        "incident_kg": 2017.983101341797
+      },
+      {
+        "perigee_km": 98.33333333333333,
+        "incident_kg": 790.0985361997697
+      },
+      {
+        "perigee_km": 104.16666666666666,
+        "incident_kg": 287.1203448305399
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 102.71168077711532
+      },
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38766.70037171123
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 102.71168077711532
+      },
+      {
+        "perigee_km": 103.66061433231037,
+        "incident_kg": 314.4567940284911
+      },
+      {
+        "perigee_km": 89.3303071661552,
+        "incident_kg": 3395.7507769151584
+      },
+      {
+        "perigee_km": 82.1651535830776,
+        "incident_kg": 11626.39930238371
+      },
+      {
+        "perigee_km": 86.1005943252663,
+        "incident_kg": 5882.004775088499
+      },
+      {
+        "perigee_km": 84.84957797647255,
+        "incident_kg": 7301.370547383198
+      },
+      {
+        "perigee_km": 85.02200639373238,
+        "incident_kg": 7086.62716036602
+      },
+      {
+        "perigee_km": 85.00666099122444,
+        "incident_kg": 7105.475785465175
+      },
+      {
+        "perigee_km": 85.00644745939785,
+        "incident_kg": 7105.738424399345
+      },
+      {
+        "perigee_km": 85.00644746552472,
+        "incident_kg": 7105.738416863356
+      },
+      {
+        "perigee_km": 85.00644746552472,
+        "incident_kg": 7105.738416863356
+      }
+    ],
+    "qualification": "Incident supply only; collection, heat, packing, propulsion and closure require separate checks"
+  },
+  "feed_prediction": {
+    "depth_m": 106.8353774349675,
+    "initial_kg": 3041.1445088388978,
+    "initial_K": 353.90815731611553,
+    "min_feed_ratio": 1.0500000000000178,
+    "predicted_catch_s": -56.12578392451881,
+    "pressure_at_catch_Pa": 1485.6870426430153,
+    "reserve_volume_m3": 74460.72507211572,
+    "receiver_volume_m3": 85961.52211140521,
+    "propellant_demand_kg_s": 2.816260638827403
+  },
+  "shell": {
+    "rows": [
+      {
+        "component": "chamber_2",
+        "barrel_m3": 0.022538161416964016,
+        "heads_m3": 1.4278538610565612,
+        "head_allowance_m3": 1056.7532288512668,
+        "head_margin_m3": 1055.3253749902103,
+        "radial_margin_m": 0.849
+      },
+      {
+        "component": "chamber_3",
+        "barrel_m3": 0.019757015611826696,
+        "heads_m3": 5.820356231781544,
+        "head_allowance_m3": 1056.7532288512666,
+        "head_margin_m3": 1050.9328726194851,
+        "radial_margin_m": 0.848385625
+      },
+      {
+        "component": "chamber_4",
+        "barrel_m3": 0.05063758409839688,
+        "heads_m3": 17.46106869534463,
+        "head_allowance_m3": 1056.7532288512666,
+        "head_margin_m3": 1039.292160155922,
+        "radial_margin_m": 0.845156875
+      },
+      {
+        "component": "chamber_5",
+        "barrel_m3": 13.614022457735683,
+        "heads_m3": 2.495807559180399,
+        "head_allowance_m3": 799.5890871789306,
+        "head_margin_m3": 797.0932796197502,
+        "radial_margin_m": 0.8489565331584912
+      },
+      {
+        "component": "reserve",
+        "barrel_m3": 11.733182260745707,
+        "heads_m3": 4.322594398889823,
+        "head_allowance_m3": 1056.753228851274,
+        "head_margin_m3": 1052.430634452384,
+        "radial_margin_m": 0.8488010547714239
+      }
+    ],
+    "radial_clearance_m3": 26114.591034726393,
+    "barrel_occupied_m3": 25.440137479608577,
+    "head_occupied_m3": 31.527680746252955,
+    "remaining_radial_m3": 26089.150897246785,
+    "interpretation": "First-order shell occupancy in already reserved non-gas space; supports/attachments still unqualified"
+  },
+  "qualification": "Constant receiver-temperature / saved-time-history partition; compressor capacities and full cycle require verification"
+}

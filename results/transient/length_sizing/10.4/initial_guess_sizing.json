@@ -1,0 +1,234 @@
+{
+  "length_diameter": 10.4,
+  "batch_ratio": 1.0338747698704798,
+  "reserve_depth_m": 113.96961590613805,
+  "residual": [
+    4.440892098500626e-16,
+    1.0591527654923993e-13
+  ],
+  "root_evaluations": [
+    {
+      "batch_ratio": 1.04,
+      "reserve_depth_m": 110.89549394482819,
+      "residual": [
+        0.01731586371814564,
+        -0.08014429964872705
+      ]
+    },
+    {
+      "batch_ratio": 1.04,
+      "reserve_depth_m": 110.89549394482819,
+      "residual": [
+        0.01731586371814564,
+        -0.08014429964872705
+      ]
+    },
+    {
+      "batch_ratio": 1.04,
+      "reserve_depth_m": 110.89549394482819,
+      "residual": [
+        0.01731586371814564,
+        -0.08014429964872705
+      ]
+    },
+    {
+      "batch_ratio": 1.0400000154972078,
+      "reserve_depth_m": 110.89549394482819,
+      "residual": [
+        0.017315843652234042,
+        -0.08014429015484581
+      ]
+    },
+    {
+      "batch_ratio": 1.04,
+      "reserve_depth_m": 110.89549559729981,
+      "residual": [
+        0.017315850146880862,
+        -0.08014425495584743
+      ]
+    },
+    {
+      "batch_ratio": 1.03366833557543,
+      "reserve_depth_m": 114.00216216035099,
+      "residual": [
+        -2.4113377961043625e-11,
+        0.000765220516670162
+      ]
+    },
+    {
+      "batch_ratio": 1.0338756482117124,
+      "reserve_depth_m": 113.96947742715643,
+      "residual": [
+        3.838485085339016e-12,
+        -3.255752482056451e-06
+      ]
+    },
+    {
+      "batch_ratio": 1.0338747699073507,
+      "reserve_depth_m": 113.969615900325,
+      "residual": [
+        2.220446049250313e-16,
+        -1.366695645543814e-10
+      ]
+    },
+    {
+      "batch_ratio": 1.0338747698704798,
+      "reserve_depth_m": 113.96961590613805,
+      "residual": [
+        4.440892098500626e-16,
+        1.0591527654923993e-13
+      ]
+    }
+  ],
+  "column": {
+    "target_incident_kg": 7355.617511255358,
+    "perigee_km": 84.80683250775331,
+    "residual_kg": -1.8553691916167736e-10,
+    "column_evaluations": 19,
+    "forward_integrations": 0,
+    "bracket_km": [
+      75.0,
+      110.0
+    ],
+    "evaluations": [
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38766.70037171123
+      },
+      {
+        "perigee_km": 80.83333333333333,
+        "incident_kg": 14627.606242111622
+      },
+      {
+        "perigee_km": 86.66666666666667,
+        "incident_kg": 5336.236461349478
+      },
+      {
+        "perigee_km": 92.5,
+        "incident_kg": 2017.983101341797
+      },
+      {
+        "perigee_km": 98.33333333333333,
+        "incident_kg": 790.0985361997697
+      },
+      {
+        "perigee_km": 104.16666666666666,
+        "incident_kg": 287.1203448305399
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 102.71168077711532
+      },
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38766.70037171123
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 102.71168077711532
+      },
+      {
+        "perigee_km": 103.43441500317164,
+        "incident_kg": 327.4699397371087
+      },
+      {
+        "perigee_km": 89.21720750158582,
+        "incident_kg": 3460.677502929533
+      },
+      {
+        "perigee_km": 82.10860375079291,
+        "incident_kg": 11740.671453088922
+      },
+      {
+        "perigee_km": 85.87329380805403,
+        "incident_kg": 6117.08873446566
+      },
+      {
+        "perigee_km": 84.65759019859166,
+        "incident_kg": 7548.243041936178
+      },
+      {
+        "perigee_km": 84.82121724544531,
+        "incident_kg": 7337.317100703041
+      },
+      {
+        "perigee_km": 84.80702059368508,
+        "incident_kg": 7355.377926040899
+      },
+      {
+        "perigee_km": 84.80683250246862,
+        "incident_kg": 7355.617517987035
+      },
+      {
+        "perigee_km": 84.80683250775331,
+        "incident_kg": 7355.617511255173
+      },
+      {
+        "perigee_km": 84.80683250775331,
+        "incident_kg": 7355.617511255173
+      }
+    ],
+    "qualification": "Incident supply only; collection, heat, packing, propulsion and closure require separate checks"
+  },
+  "feed_prediction": {
+    "depth_m": 113.96961590613805,
+    "initial_kg": 3247.1077935702597,
+    "initial_K": 353.90815731611553,
+    "min_feed_ratio": 1.050000000000106,
+    "predicted_catch_s": -54.14009246888715,
+    "pressure_at_catch_Pa": 1546.9444495921066,
+    "reserve_volume_m3": 79503.62108536281,
+    "receiver_volume_m3": 88984.42923767549,
+    "propellant_demand_kg_s": 2.9154392994407226
+  },
+  "shell": {
+    "rows": [
+      {
+        "component": "chamber_2",
+        "barrel_m3": 0.023281019767104012,
+        "heads_m3": 1.4278538610565612,
+        "head_allowance_m3": 1056.7532288512666,
+        "head_margin_m3": 1055.32537499021,
+        "radial_margin_m": 0.849
+      },
+      {
+        "component": "chamber_3",
+        "barrel_m3": 0.020371529351271414,
+        "heads_m3": 5.820356231781544,
+        "head_allowance_m3": 1056.7532288512666,
+        "head_margin_m3": 1050.9328726194851,
+        "radial_margin_m": 0.848385625
+      },
+      {
+        "component": "chamber_4",
+        "barrel_m3": 0.0521775225489891,
+        "heads_m3": 17.46106869534463,
+        "head_allowance_m3": 1056.7532288512666,
+        "head_margin_m3": 1039.292160155922,
+        "radial_margin_m": 0.845156875
+      },
+      {
+        "component": "chamber_5",
+        "barrel_m3": 14.097118436036853,
+        "heads_m3": 2.5029859201387854,
+        "head_allowance_m3": 800.7584535226342,
+        "head_margin_m3": 798.2554676024954,
+        "radial_margin_m": 0.848955773778798
+      },
+      {
+        "component": "reserve",
+        "barrel_m3": 12.539336409184125,
+        "heads_m3": 4.322594398889825,
+        "head_allowance_m3": 1056.753228851274,
+        "head_margin_m3": 1052.430634452384,
+        "radial_margin_m": 0.8488010547714239
+      }
+    ],
+    "radial_clearance_m3": 27159.174676115446,
+    "barrel_occupied_m3": 26.732284916888343,
+    "head_occupied_m3": 31.534859107211346,
+    "remaining_radial_m3": 27132.442391198558,
+    "interpretation": "First-order shell occupancy in already reserved non-gas space; supports/attachments still unqualified"
+  },
+  "qualification": "Constant receiver-temperature / saved-time-history partition; compressor capacities and full cycle require verification"
+}

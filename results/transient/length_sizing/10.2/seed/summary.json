@@ -1,0 +1,73 @@
+{
+  "seconds": 160.68627379101235,
+  "feasible": false,
+  "days": 278.2927645357649,
+  "dry_kg": 13931734.481238846,
+  "liquid_kg": 3686.0237148439246,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      -2.3847969714552164e-06,
+      -5.791662260890007e-09,
+      0.0,
+      -1.6819947632029653e-05,
+      -1.8750972230918705e-05
+    ],
+    "battery_MJ": -0.0060565348248928785,
+    "warm_MJ": 0.6896164290374145,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 9.856588092750322e-13,
+    "thrust_relative": 2.1760371282653068e-14,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      1.264274573792136,
+      0.3884923193661507,
+      0.02176896617116597
+    ],
+    "gas_reserve_MJ": -0.5174766100207648,
+    "missed_capture_kg": 1.8976991984209235,
+    "receiver_fill_Pa": -7.705084831325621
+  },
+  "margins": {
+    "reserve_kg": 47.9183082929711,
+    "material_K": 59.88217740404173,
+    "pressure_Pa": 1277.5854912704558,
+    "warm_K": 20.36363179254056,
+    "SOC": 0.07495774104931224,
+    "liquid_kg": 0.0,
+    "tank_m3": 16.446005306203972,
+    "Bi": 0.09945107659623219,
+    "gas_K": 1059.4286747729282,
+    "unmet_MJ": 1.0,
+    "product_kg": 3686.0237148439246,
+    "periodic": -11.64274573792136,
+    "gas_buffer_Pa": 2892.6727610758953,
+    "gas_buffer_K": 118.91811808740471,
+    "gas_buffer_inventory_kg": 19.899501926629075,
+    "full_capture": 0.0007375817376747923,
+    "receiver_fill_Pa": 42.29491516867438,
+    "plate_Re": 885.2120300791214
+  },
+  "audits": {
+    "species_kg": 3.751665644813329e-11,
+    "energy_MJ": 9.66247171163559e-09,
+    "min_gas_kg": -1.4522832627949634e-09,
+    "forward_integrations": 1,
+    "rhs_evaluations": 155666
+  },
+  "failed": {
+    "gas_reserve_species_kg:0:upper": -11.64274573792136,
+    "gas_reserve_species_kg:1:upper": -2.884923193661507
+  },
+  "events": [
+    {
+      "time_s": -55.16994349023854,
+      "event": "reserve_pressure_catch",
+      "receiver_Pa": 1516.6663020133087
+    }
+  ]
+}

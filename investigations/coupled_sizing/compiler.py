@@ -47,26 +47,30 @@ def shell_ledger(config,hw):
                 remaining_radial_m3=radial-barrel_used,
                 interpretation='First-order shell occupancy in already reserved non-gas space; supports/attachments still unqualified')
 
-def grouped(source,batch_ratio,rack_ratio,pressure_ratio):
+def grouped_inputs(inputs,batch_ratio,rack_ratio,pressure_ratio,pressure_target_Pa):
     """Density and throughput scale together: Q and head stay reference-sized.
 
     Their installed ratios/row counts are retained, NOT optimized or free.
     Motors, thermal and energy capacities pay the extensive load scaling.
     Actual gas states/work and capacity sufficiency are tested by the cycle.
     """
-    cfg=with_total_rack_mass(source['inputs'],rack_allocation(source['inputs'])['total_kg']*rack_ratio)
-    d=cfg['design'];b=source['inputs']['design']
+    cfg=with_total_rack_mass(inputs,rack_allocation(inputs)['total_kg']*rack_ratio)
+    d=cfg['design'];b=inputs['design']
     for name in EXTENSIVE:d[name]=b[name]*batch_ratio
     d['motor_MW']=[v*batch_ratio for v in b['motor_MW']]
     # Nominal pressure allocation follows density scaling. No extra stages are
     # silently introduced during continuous finite differences.
     d['rated_pressure_Pa']=[v*pressure_ratio for v in b['rated_pressure_Pa']]
-    d['receiver_fill_Pa']=float(np.max(np.asarray(source['history']['pressure_Pa'])[:,4]))*pressure_ratio
+    d['receiver_fill_Pa']=pressure_target_Pa
     d['gas_reserve_kg']=b['gas_reserve_kg']*batch_ratio
-    cfg,column=perigee_for_batch(cfg,incident_batch(source['inputs'])*batch_ratio)
+    cfg,column=perigee_for_batch(cfg,incident_batch(inputs)*batch_ratio)
     h=compile_hardware(*read_config(cfg));peak=h['thrust_W']/1e6+sum(d['motor_MW'])+d['coast_motor_MW']+d['plant_electric_MW']+1
     cfg['design']['bus_MW']=peak;cfg['design']['battery_MW']=peak
     return cfg,column
+
+def grouped(source,batch_ratio,rack_ratio,pressure_ratio):
+    return grouped_inputs(source['inputs'],batch_ratio,rack_ratio,pressure_ratio,
+        float(np.max(np.asarray(source['history']['pressure_Pa'])[:,4]))*pressure_ratio)
 
 def family(source,pressure_ratio):
     if not .9<=pressure_ratio<=1.2:raise ValueError('Initial pressure family scope is 0.9–1.2')
@@ -86,8 +90,14 @@ def family(source,pressure_ratio):
                 coords=['batch_ratio','total_rack_ratio','reserve_delta_1000kg','reserve_temperature_delta_100K'])
 
 def candidate(source,family,x):
+    if family.get('kind')=='apogee':
+        from investigations.apogee_sizing.family import candidate as coast_candidate
+        return coast_candidate(source,family,x)
     b,k,dm,dT=map(float,x)
-    cfg,column=grouped(source,b,k,family['pressure_ratio']);d=cfg['design']
+    if 'base_config' in family:
+        cfg,column=grouped_inputs(family['base_config'],b,k,1.,family['receiver_fill_Pa'])
+    else:cfg,column=grouped(source,b,k,family['pressure_ratio'])
+    d=cfg['design']
     # A topology comparison is a separate family, never a finite-difference
     # coordinate. Its exact capacities and integer allocation are recorded.
     for key,value in family.get('bank_override',{}).items():

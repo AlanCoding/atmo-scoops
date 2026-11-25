@@ -1,0 +1,16 @@
+{
+  "source": "restored",
+  "delta": [
+    1.3459431228532874e-05,
+    0.0006268125568217781,
+    0.00024588514274669684
+  ],
+  "x": [
+    1.0014373773308483,
+    1.0,
+    0.013714205659832406,
+    -0.004317200655758725
+  ],
+  "jacobian_source": "results/transient/coupled_sizing/pressure1025/response.json",
+  "qualification": "Transported Jacobian, full-cycle validation mandatory"
+}

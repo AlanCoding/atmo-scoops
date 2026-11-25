@@ -22,7 +22,7 @@ def constraints(row):
 
 def vector(row):return np.r_[row['days'],row['eq'],constraints(row)]
 
-def response(base,probes):
+def response(base,probes,closure_columns=(0,2,3)):
     x0=np.array(base['x']);f=vector(base);columns=[];steps=[]
     for i,row in enumerate(probes):
         dx=np.array(row['x'])-x0
@@ -30,18 +30,23 @@ def response(base,probes):
         columns.append((vector(row)-f)/dx[i]);steps.append(dx[i])
     J=np.array(columns).T.copy(order='C')
     return dict(x0=x0.tolist(),f0=f.tolist(),jacobian=J.tolist(),steps=steps,
-        closure_condition_number=float(np.linalg.cond(J[1:4,[0,2,3]])),
+        closure_condition_number=float(np.linalg.cond(J[1:4,list(closure_columns)])),
         model_sha256=base['model_sha256'])
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--folder',type=Path,required=True);p.add_argument('--max-evaluations',type=int,default=8);p.add_argument('--map-only',action='store_true');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--folder',type=Path,required=True);p.add_argument('--max-evaluations',type=int,default=8);p.add_argument('--map-only',action='store_true');p.add_argument('--use-map',action='store_true');a=p.parse_args()
     folder=a.folder;load=lambda n:json.loads((folder/(n+'.json')).read_text())
-    base=load('base');probes=[load('derivative_'+n) for n in ('batch','rack','mass','temperature')]
-    mapping=response(base,probes);(folder/'response.json').write_text(json.dumps(mapping,indent=2)+'\n')
+    family=load('family');base=load('base');probes=[]
+    if a.use_map:
+        mapping=load('response')
+        if mapping['model_sha256']!=model_hash() or mapping['x0']!=base['x'] or not np.allclose(mapping['f0'],vector(base),rtol=0,atol=1e-12):raise ValueError('Response provenance/origin mismatch')
+    else:
+        probes=[load('derivative_'+n) for n in ('batch','rack','mass','temperature')]
+        mapping=response(base,probes,family.get('closure_columns',(0,2,3)));(folder/'response.json').write_text(json.dumps(mapping,indent=2)+'\n')
     if a.map_only:return
-    source=read_result(SOURCE);family=load('family');x0=np.array(mapping['x0']);f0=np.array(mapping['f0']);J=np.array(mapping['jacobian']);rows=[]
+    source=read_result(family.get('source',SOURCE));x0=np.array(mapping['x0']);f0=np.array(mapping['f0']);J=np.array(mapping['jacobian']);rows=[]
     # Declared local continuation box, not an engineering optimum search range.
-    halfwidth=np.array([.015,.01,.05,.02]);bounds=np.array([x0-halfwidth,x0+halfwidth]).T
+    halfwidth=np.array([.015,.01,.05,.02]);bounds=np.array(family.get('bounds',np.array([x0-halfwidth,x0+halfwidth]).T.tolist()))
     cache={tuple(r['x']):r for r in [base,*probes]}
     def get(x):
         key=tuple(float(v) for v in x)

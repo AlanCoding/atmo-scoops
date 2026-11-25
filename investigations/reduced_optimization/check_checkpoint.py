@@ -14,8 +14,8 @@ def check(folder):
     load=lambda name:json.loads((folder/name).read_text())
     termination=load('termination.json');manifest=load('manifest.json')
     selected=load('selected_config.json');replay=read_result(folder/'replay.json.gz')
-    digest=hashlib.sha256(b''.join(p.relative_to(ROOT).as_posix().encode()+p.read_bytes()
-        for p in sorted((ROOT/'atmo_scoops').rglob('*.py')))).hexdigest()
+    from investigations.length_sizing.provenance import equation_hash
+    digest=equation_hash()
     assert termination['success'] and termination['status']==0, 'No successful constrained termination'
     assert manifest['model_sha256']==digest, 'Saved solve belongs to different model code'
     names,values=constraint_vector(replay)

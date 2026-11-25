@@ -78,3 +78,5 @@ General component calculations and annotated references live in
 - [Internally sized valve-only reserve](reserve_sizing/README.md): finite feed/refill sizing, physical rejection of a smaller trial and a fully closed tighter replay.
 
 - [Pressure-sized hardware and closed constrained continuation](coupled_sizing/RESULTS.md): prescribed pressure, batch-derived perigee, fixed rack fractions, structural occupancy and a tighter replay.
+
+- [Length continuation and derived reserve partition](length_sizing/RESULTS.md): fixed diameter/pressure, actual packing, side shear and tighter replay; no finite-length optimum established.

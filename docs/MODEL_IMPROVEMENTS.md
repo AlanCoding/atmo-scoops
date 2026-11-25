@@ -49,3 +49,5 @@ The [thermal score interface](../investigations/front_rack_tip/THERMAL_POLICY.md
 The [pressure/throughput duty screen](../investigations/pressure_coordinates/DUTY_SIZING.md) separates installed suction, head and motor requirements and exposes inward wall displacement. The [full-cycle integration](../investigations/coupled_sizing/RESULTS.md) now supplies prescribed-pressure continuation, installed capacities, structural occupancy and a constrained tighter replay (#22).
 
 The [valve-only reserve sizing calculation](../investigations/reserve_sizing/README.md) derives a 106.38 m exploratory partition and verifies a full cycle with tighter replay (#4). Its remaining 2.18% feed margin is conditional, not an atmosphere/engineering robustness qualification.
+
+The [length continuation](../investigations/length_sizing/RESULTS.md) releases exploratory L/D while deriving the reserve and charging structure, shear and packing (#23). It supplies a 10–10.4 sensitivity, not a qualified length optimum.

@@ -1,0 +1,5 @@
+{
+  "status": "Seed construction preceded the bus/package-in-partition correction. Only the selected full-cycle inputs are accepted designs.",
+  "seed_config": "seed/config.json",
+  "current_worksheet": "worksheet_config.json"
+}

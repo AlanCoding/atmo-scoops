@@ -9,8 +9,8 @@ from investigations.coupled_sizing.compiler import SOURCE,candidate
 
 ROOT=Path(__file__).resolve().parents[2]
 def model_hash():
-    return hashlib.sha256(b''.join(p.relative_to(ROOT).as_posix().encode()+p.read_bytes()
-        for p in sorted((ROOT/'atmo_scoops').rglob('*.py')))).hexdigest()
+    from investigations.length_sizing.provenance import equation_hash
+    return equation_hash()
 
 def summarize(r,cfg,sizing,x,key,seconds):
     names,cv=constraint_vector(r);cl=r['closure']
@@ -47,7 +47,8 @@ def evaluate(source,family,x,folder,tight=False):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--family',type=Path,required=True);p.add_argument('--x',required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--name',required=True);p.add_argument('--tight',action='store_true');a=p.parse_args()
-    r=evaluate(read_result(SOURCE),json.loads(a.family.read_text()),json.loads(a.x),a.output,a.tight)
+    family=json.loads(a.family.read_text())
+    r=evaluate(read_result(family.get('source',SOURCE)),family,json.loads(a.x),a.output,a.tight)
     (a.output/(a.name+'.json')).write_text(json.dumps(r,indent=2)+'\n')
     print(json.dumps({k:r[k] for k in ('x','seconds','days','feasible','eq','failed','error') if k in r}),flush=True)
     if 'error' in r:raise SystemExit(1)
