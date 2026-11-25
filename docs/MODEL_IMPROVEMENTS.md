@@ -45,3 +45,7 @@ The [one-pass design worksheet](../investigations/design_worksheet/README.md) no
 The [first-rack axial conduction investigation](../investigations/front_rack_tip/AXIAL_MODEL.md) supplies conservative heat-localization sensitivities (#25). It does not identify the reacting-inlet heat flux or qualify reusable edge life.
 
 The [thermal score interface](../investigations/front_rack_tip/THERMAL_POLICY.md) separates synthetic preference days from physical payoff and supplies a hard edge-temperature gate (#26). Its material cap is provisional; it is not a reusable-flight qualification.
+
+The [pressure/throughput duty screen](../investigations/pressure_coordinates/DUTY_SIZING.md) separates installed suction, head and motor requirements and exposes inward wall displacement. Its full-cycle pressure-sizing integration (#22) remains open.
+
+The [valve-only reserve sizing calculation](../investigations/reserve_sizing/README.md) derives a 106.38 m exploratory partition and verifies a full cycle with tighter replay (#4). Its remaining 2.18% feed margin is conditional, not an atmosphere/engineering robustness qualification.

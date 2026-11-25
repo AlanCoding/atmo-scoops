@@ -71,3 +71,5 @@ precision is not atmosphere-model accuracy. Incident mass is not net useful liqu
 and these lower altitudes are not established as survivable. The monotonicity check
 uses the actual masses rather than differences against a possibly enormous target,
 to avoid cancellation giving a false non-monotonicity report.
+
+The [frozen-history duty-sizing calculation](DUTY_SIZING.md) now separates suction, head and motor responses and records the missing inward wall volume. It is a partial subsystem compiler; #22 remains open for coupled validation and constrained search.

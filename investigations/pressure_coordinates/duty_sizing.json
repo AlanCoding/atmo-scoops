@@ -1,0 +1,592 @@
+{
+  "source": "results/transient/reduced_optimization/dynamic_skin_closed/replay.json.gz",
+  "scope": "Frozen-history subsystem sizing only; no replacement full-cycle config or payoff",
+  "cases": [
+    {
+      "batch_factor": 1.0,
+      "pressure_factor": 1.0,
+      "nominal_pressure_factors": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "perigee_km": 85.09807269556866,
+      "incident_kg": 6993.946540255095,
+      "stages": [
+        {
+          "block": 1,
+          "suction_factor": 1.0,
+          "head_factor": 1.0,
+          "motor_factor": 1.0,
+          "required_suction_m3_s": 25362.476855384888,
+          "required_head_J_kg": 413067.32592248236,
+          "peak_compression_MW": 11.309693944599992,
+          "compression_MJ": 1921.6332776237482,
+          "baseline_compression_MJ": 1921.6332776237482,
+          "installed_suction_m3_s": 27352.425511335026,
+          "installed_head_J_kg": 940518.0499914465,
+          "installed_MW": 32.39836703554259,
+          "bank_mass_kg": 656069.3247919905,
+          "bank_length_m": 5.117919016749171,
+          "modules": 1858,
+          "rows": 35
+        },
+        {
+          "block": 2,
+          "suction_factor": 1.0,
+          "head_factor": 1.0,
+          "motor_factor": 1.0,
+          "required_suction_m3_s": 5953.820534504159,
+          "required_head_J_kg": 1217105.485737203,
+          "peak_compression_MW": 10.062173150562238,
+          "compression_MJ": 1688.9469122584803,
+          "baseline_compression_MJ": 1688.9469122584803,
+          "installed_suction_m3_s": 6207.257834725079,
+          "installed_head_J_kg": 1217369.7198131913,
+          "installed_MW": 10.633641016188347,
+          "bank_mass_kg": 192595.9633304498,
+          "bank_length_m": 6.577433697987614,
+          "modules": 422,
+          "rows": 45
+        },
+        {
+          "block": 3,
+          "suction_factor": 1.0,
+          "head_factor": 1.0,
+          "motor_factor": 1.0,
+          "required_suction_m3_s": 1664.6690789006543,
+          "required_head_J_kg": 931953.2696800582,
+          "peak_compression_MW": 6.290522520593167,
+          "compression_MJ": 1078.0197363984034,
+          "baseline_compression_MJ": 1078.0197363984034,
+          "installed_suction_m3_s": 1719.9541458517108,
+          "installed_head_J_kg": 932193.1059486169,
+          "installed_MW": 8.358067554688292,
+          "bank_mass_kg": 46451.411106016036,
+          "bank_length_m": 4.968150215587194,
+          "modules": 117,
+          "rows": 34
+        },
+        {
+          "block": 4,
+          "suction_factor": 1.0,
+          "head_factor": 1.0,
+          "motor_factor": 1.0,
+          "required_suction_m3_s": 684.2539694218315,
+          "required_head_J_kg": 822051.961813191,
+          "peak_compression_MW": 2.1860524770003007,
+          "compression_MJ": 221.03689579780033,
+          "baseline_compression_MJ": 221.03689579780033,
+          "installed_suction_m3_s": 687.5317171233379,
+          "installed_head_J_kg": 822446.9308199976,
+          "installed_MW": 13.661877185574463,
+          "bank_mass_kg": 27093.709291971467,
+          "bank_length_m": 4.372894429053026,
+          "modules": 47,
+          "rows": 30
+        }
+      ],
+      "walls": [
+        {
+          "component": "gas_volume_2",
+          "barrel_thickness_m": 0.001,
+          "head_thickness_m": 0.001,
+          "head_thickness_depth_ratio": 0.0006666666666666666,
+          "inward_volume_m3": 1.4501058277848742,
+          "gas_before_wall_m3": 1220.9592966229375,
+          "gas_after_wall_m3": 1219.5091907951526
+        },
+        {
+          "component": "gas_volume_3",
+          "barrel_thickness_m": 0.001575,
+          "head_thickness_m": 0.003976875,
+          "head_thickness_depth_ratio": 0.0026512500000000004,
+          "inward_volume_m3": 5.697440486766973,
+          "gas_before_wall_m3": 1149.7791806315581,
+          "gas_after_wall_m3": 1144.0817401447912
+        },
+        {
+          "component": "gas_volume_4",
+          "barrel_thickness_m": 0.004725,
+          "head_thickness_m": 0.011930625,
+          "head_thickness_depth_ratio": 0.00795375,
+          "inward_volume_m3": 17.084012683429584,
+          "gas_before_wall_m3": 1137.0028591504783,
+          "gas_after_wall_m3": 1119.9188464670488
+        },
+        {
+          "component": "gas_volume_5",
+          "barrel_thickness_m": 0.0010000005946447586,
+          "head_thickness_m": 0.0021665404067518555,
+          "head_thickness_depth_ratio": 0.0014443602711679037,
+          "inward_volume_m3": 13.626047406936522,
+          "gas_before_wall_m3": 73589.50647849192,
+          "gas_after_wall_m3": 73575.88043108498
+        },
+        {
+          "component": "reserve",
+          "barrel_thickness_m": 0.0011697026620254812,
+          "head_thickness_m": 0.00295349922161434,
+          "head_thickness_depth_ratio": 0.001968999481076227,
+          "inward_volume_m3": 17.66667446825704,
+          "gas_before_wall_m3": 87300.54015336165,
+          "gas_after_wall_m3": 87282.8734788934
+        }
+      ],
+      "dive_compressor_kg": 922210.4085204278,
+      "compression_MJ": 4909.6368220784325,
+      "known_missing_couplings": [
+        "new gas temperatures/flows",
+        "rack-loss motor duty",
+        "coast processing and scheduled power sizing",
+        "package-volume reconciliation",
+        "reserve and fill closure"
+      ],
+      "forward_integrations": 0,
+      "qualified_payoff_days": null
+    },
+    {
+      "batch_factor": 1.0,
+      "pressure_factor": 1.1,
+      "nominal_pressure_factors": [
+        1.0,
+        1.0241136890844451,
+        1.0488088481701516,
+        1.0740994986439416,
+        1.1
+      ],
+      "perigee_km": 85.09807269556866,
+      "incident_kg": 6993.946540255095,
+      "stages": [
+        {
+          "block": 1,
+          "suction_factor": 1.0,
+          "head_factor": 1.025719538963914,
+          "motor_factor": 1.0365321599389292,
+          "required_suction_m3_s": 25362.476855384888,
+          "required_head_J_kg": 423691.22710626543,
+          "peak_compression_MW": 11.722861492644459,
+          "compression_MJ": 1987.7765840048064,
+          "baseline_compression_MJ": 1921.6332776237482,
+          "installed_suction_m3_s": 27352.425511335026,
+          "installed_head_J_kg": 964707.740624466,
+          "installed_MW": 33.58194936184517,
+          "bank_mass_kg": 675072.0773399058,
+          "bank_length_m": 5.264145274370575,
+          "modules": 1858,
+          "rows": 36
+        },
+        {
+          "block": 2,
+          "suction_factor": 0.9764540896763105,
+          "head_factor": 1.0098290659419584,
+          "motor_factor": 1.0233089033310578,
+          "required_suction_m3_s": 5813.632410115383,
+          "required_head_J_kg": 1229068.4958148333,
+          "peak_compression_MW": 10.296711371829058,
+          "compression_MJ": 1728.045675955435,
+          "baseline_compression_MJ": 1688.9469122584803,
+          "installed_suction_m3_s": 6061.102298392623,
+          "installed_head_J_kg": 1229335.3270649787,
+          "installed_MW": 10.881499526691854,
+          "bank_mass_kg": 188561.05167796314,
+          "bank_length_m": 6.577941560378996,
+          "modules": 412,
+          "rows": 45
+        },
+        {
+          "block": 3,
+          "suction_factor": 0.9534625892455922,
+          "head_factor": 1.0106827322908234,
+          "motor_factor": 1.0317136522715453,
+          "required_suction_m3_s": 1587.1996902056928,
+          "required_head_J_kg": 941909.0769676078,
+          "peak_compression_MW": 6.490017964417583,
+          "compression_MJ": 1111.6122634140622,
+          "baseline_compression_MJ": 1078.0197363984034,
+          "installed_suction_m3_s": 1639.9119332874632,
+          "installed_head_J_kg": 942151.4753428171,
+          "installed_MW": 8.623132402779762,
+          "bank_mass_kg": 46002.763250713055,
+          "bank_length_m": 5.1041049313408315,
+          "modules": 112,
+          "rows": 35
+        },
+        {
+          "block": 4,
+          "suction_factor": 0.9310124446222229,
+          "head_factor": 1.0109046542156437,
+          "motor_factor": 1.026248355304066,
+          "required_suction_m3_s": 637.048960813879,
+          "required_head_J_kg": 831016.1542040553,
+          "peak_compression_MW": 2.2434327591299383,
+          "compression_MJ": 228.5007291688399,
+          "baseline_compression_MJ": 221.03689579780033,
+          "installed_suction_m3_s": 640.1005847143134,
+          "installed_head_J_kg": 831415.430211307,
+          "installed_MW": 14.020478992061934,
+          "bank_mass_kg": 26938.119767279895,
+          "bank_length_m": 4.506192761265033,
+          "modules": 44,
+          "rows": 31
+        }
+      ],
+      "walls": [
+        {
+          "component": "gas_volume_2",
+          "barrel_thickness_m": 0.001,
+          "head_thickness_m": 0.001,
+          "head_thickness_depth_ratio": 0.0006666666666666666,
+          "inward_volume_m3": 1.4501058277848742,
+          "gas_before_wall_m3": 1220.9592966229375,
+          "gas_after_wall_m3": 1219.5091907951526
+        },
+        {
+          "component": "gas_volume_3",
+          "barrel_thickness_m": 0.0016518739358679887,
+          "head_thickness_m": 0.004170981688066671,
+          "head_thickness_depth_ratio": 0.0027806544587111143,
+          "inward_volume_m3": 5.975525994444055,
+          "gas_before_wall_m3": 1149.7791806315581,
+          "gas_after_wall_m3": 1143.803654637114
+        },
+        {
+          "component": "gas_volume_4",
+          "barrel_thickness_m": 0.0050751201310926235,
+          "head_thickness_m": 0.012814678331008873,
+          "head_thickness_depth_ratio": 0.008543118887339248,
+          "inward_volume_m3": 18.34992945809845,
+          "gas_before_wall_m3": 1137.0028591504783,
+          "gas_after_wall_m3": 1118.65292969238
+        },
+        {
+          "component": "gas_volume_5",
+          "barrel_thickness_m": 0.0011000006541092345,
+          "head_thickness_m": 0.002383194447427041,
+          "head_thickness_depth_ratio": 0.001588796298284694,
+          "inward_volume_m3": 14.988652147630175,
+          "gas_before_wall_m3": 73589.50647849192,
+          "gas_after_wall_m3": 73574.5178263443
+        },
+        {
+          "component": "reserve",
+          "barrel_thickness_m": 0.0012866729282280294,
+          "head_thickness_m": 0.003248849143775774,
+          "head_thickness_depth_ratio": 0.0021658994291838493,
+          "inward_volume_m3": 19.433341915082742,
+          "gas_before_wall_m3": 87300.54015336165,
+          "gas_after_wall_m3": 87281.10681144657
+        }
+      ],
+      "dive_compressor_kg": 936574.0120358618,
+      "compression_MJ": 5055.935252543143,
+      "known_missing_couplings": [
+        "new gas temperatures/flows",
+        "rack-loss motor duty",
+        "coast processing and scheduled power sizing",
+        "package-volume reconciliation",
+        "reserve and fill closure"
+      ],
+      "forward_integrations": 0,
+      "qualified_payoff_days": null
+    },
+    {
+      "batch_factor": 1.1,
+      "pressure_factor": 1.1,
+      "nominal_pressure_factors": [
+        1.1,
+        1.1,
+        1.1,
+        1.1,
+        1.1
+      ],
+      "perigee_km": 84.54770512836,
+      "incident_kg": 7693.341194280605,
+      "stages": [
+        {
+          "block": 1,
+          "suction_factor": 1.0,
+          "head_factor": 1.0000000001163898,
+          "motor_factor": 1.1000002208698578,
+          "required_suction_m3_s": 25362.476855384888,
+          "required_head_J_kg": 413067.3259705592,
+          "peak_compression_MW": 12.440665837030483,
+          "compression_MJ": 2113.79690163841,
+          "baseline_compression_MJ": 1921.6332776237482,
+          "installed_suction_m3_s": 27352.425511335026,
+          "installed_head_J_kg": 940518.0501009133,
+          "installed_MW": 35.638210894919574,
+          "bank_mass_kg": 659309.1686513674,
+          "bank_length_m": 5.117919016749171,
+          "modules": 1858,
+          "rows": 35
+        },
+        {
+          "block": 2,
+          "suction_factor": 1.0,
+          "head_factor": 1.0000000006775025,
+          "motor_factor": 1.1000007303466481,
+          "required_suction_m3_s": 5953.820534504159,
+          "required_head_J_kg": 1217105.486561795,
+          "peak_compression_MW": 11.068397814492895,
+          "compression_MJ": 1857.8424283817596,
+          "baseline_compression_MJ": 1688.9469122584803,
+          "installed_suction_m3_s": 6207.257834725079,
+          "installed_head_J_kg": 1217369.7206379625,
+          "installed_MW": 11.697012884051256,
+          "bank_mass_kg": 193659.3351983127,
+          "bank_length_m": 6.577433697987614,
+          "modules": 422,
+          "rows": 45
+        },
+        {
+          "block": 3,
+          "suction_factor": 1.0,
+          "head_factor": 1.0000000233411301,
+          "motor_factor": 1.1000017047255297,
+          "required_suction_m3_s": 1664.6690789006543,
+          "required_head_J_kg": 931953.2914329007,
+          "peak_compression_MW": 6.91958549626682,
+          "compression_MJ": 1185.8229081020072,
+          "baseline_compression_MJ": 1078.0197363984034,
+          "installed_suction_m3_s": 1719.9541458517108,
+          "installed_head_J_kg": 932193.1277070575,
+          "installed_MW": 9.19388855836826,
+          "bank_mass_kg": 47287.23210969601,
+          "bank_length_m": 4.968150215587194,
+          "modules": 117,
+          "rows": 34
+        },
+        {
+          "block": 4,
+          "suction_factor": 1.0,
+          "head_factor": 1.0000006622832947,
+          "motor_factor": 1.1000014360963826,
+          "required_suction_m3_s": 684.2539694218315,
+          "required_head_J_kg": 822052.5062444726,
+          "peak_compression_MW": 2.4046608640823854,
+          "compression_MJ": 243.14087573543526,
+          "baseline_compression_MJ": 221.03689579780033,
+          "installed_suction_m3_s": 687.5317171233379,
+          "installed_head_J_kg": 822447.4755128606,
+          "installed_MW": 15.028084523904313,
+          "bank_mass_kg": 28459.91663030132,
+          "bank_length_m": 4.372894429053026,
+          "modules": 47,
+          "rows": 30
+        }
+      ],
+      "walls": [
+        {
+          "component": "gas_volume_2",
+          "barrel_thickness_m": 0.001,
+          "head_thickness_m": 0.001,
+          "head_thickness_depth_ratio": 0.0006666666666666666,
+          "inward_volume_m3": 1.4501058277848742,
+          "gas_before_wall_m3": 1220.9592966229375,
+          "gas_after_wall_m3": 1219.5091907951526
+        },
+        {
+          "component": "gas_volume_3",
+          "barrel_thickness_m": 0.0017325000000000003,
+          "head_thickness_m": 0.004374562500000001,
+          "head_thickness_depth_ratio": 0.0029163750000000006,
+          "inward_volume_m3": 6.26718453544367,
+          "gas_before_wall_m3": 1149.7791806315581,
+          "gas_after_wall_m3": 1143.5119960961144
+        },
+        {
+          "component": "gas_volume_4",
+          "barrel_thickness_m": 0.0051975,
+          "head_thickness_m": 0.0131236875,
+          "head_thickness_depth_ratio": 0.008749125,
+          "inward_volume_m3": 18.79241395177254,
+          "gas_before_wall_m3": 1137.0028591504783,
+          "gas_after_wall_m3": 1118.2104451987059
+        },
+        {
+          "component": "gas_volume_5",
+          "barrel_thickness_m": 0.0011000006541092345,
+          "head_thickness_m": 0.002383194447427041,
+          "head_thickness_depth_ratio": 0.001588796298284694,
+          "inward_volume_m3": 14.988652147630175,
+          "gas_before_wall_m3": 73589.50647849192,
+          "gas_after_wall_m3": 73574.5178263443
+        },
+        {
+          "component": "reserve",
+          "barrel_thickness_m": 0.0012866729282280294,
+          "head_thickness_m": 0.003248849143775774,
+          "head_thickness_depth_ratio": 0.0021658994291838493,
+          "inward_volume_m3": 19.433341915082742,
+          "gas_before_wall_m3": 87300.54015336165,
+          "gas_after_wall_m3": 87281.10681144657
+        }
+      ],
+      "dive_compressor_kg": 928715.6525896775,
+      "compression_MJ": 5400.603113857612,
+      "known_missing_couplings": [
+        "new gas temperatures/flows",
+        "rack-loss motor duty",
+        "coast processing and scheduled power sizing",
+        "package-volume reconciliation",
+        "reserve and fill closure"
+      ],
+      "forward_integrations": 0,
+      "qualified_payoff_days": null
+    },
+    {
+      "batch_factor": 1.5,
+      "pressure_factor": 1.5,
+      "nominal_pressure_factors": [
+        1.5,
+        1.5,
+        1.5,
+        1.5,
+        1.5
+      ],
+      "perigee_km": 82.75877968335439,
+      "incident_kg": 10490.919810382642,
+      "stages": [
+        {
+          "block": 1,
+          "suction_factor": 1.0,
+          "head_factor": 1.0000000005820122,
+          "motor_factor": 1.5000015059312295,
+          "required_suction_m3_s": 25362.476855384888,
+          "required_head_J_kg": 413067.32616289257,
+          "peak_compression_MW": 16.964557948521293,
+          "compression_MJ": 2882.451936338123,
+          "baseline_compression_MJ": 1921.6332776237482,
+          "installed_suction_m3_s": 27352.425511335026,
+          "installed_head_J_kg": 940518.0505388395,
+          "installed_MW": 48.597599343026594,
+          "bank_mass_kg": 672268.5570994745,
+          "bank_length_m": 5.117919016749171,
+          "modules": 1858,
+          "rows": 35
+        },
+        {
+          "block": 2,
+          "suction_factor": 1.0,
+          "head_factor": 1.0000000033875187,
+          "motor_factor": 1.5000049796665884,
+          "required_suction_m3_s": 5953.82053450416,
+          "required_head_J_kg": 1217105.4898601705,
+          "peak_compression_MW": 15.093309832110801,
+          "compression_MJ": 2533.425992719877,
+          "baseline_compression_MJ": 1688.9469122584803,
+          "installed_suction_m3_s": 6207.257834725079,
+          "installed_head_J_kg": 1217369.723937054,
+          "installed_MW": 15.950514476269403,
+          "bank_mass_kg": 197912.83679053086,
+          "bank_length_m": 6.577433697987614,
+          "modules": 422,
+          "rows": 45
+        },
+        {
+          "block": 3,
+          "suction_factor": 1.0,
+          "head_factor": 1.000000116705677,
+          "motor_factor": 1.5000116234711836,
+          "required_suction_m3_s": 1664.6690789006543,
+          "required_head_J_kg": 931953.3784442955,
+          "peak_compression_MW": 9.435856898596999,
+          "compression_MJ": 1617.0377734298272,
+          "baseline_compression_MJ": 1078.0197363984034,
+          "installed_suction_m3_s": 1719.9541458517108,
+          "installed_head_J_kg": 932193.2147408443,
+          "installed_MW": 12.537198481789808,
+          "bank_mass_kg": 50630.542033117556,
+          "bank_length_m": 4.968150215587194,
+          "modules": 117,
+          "rows": 34
+        },
+        {
+          "block": 4,
+          "suction_factor": 1.0,
+          "head_factor": 1.0000033114215654,
+          "motor_factor": 1.5000097917392676,
+          "required_suction_m3_s": 684.2539694218316,
+          "required_head_J_kg": 822054.6839737851,
+          "peak_compression_MW": 3.2791001207563313,
+          "compression_MJ": 331.5573234480005,
+          "baseline_compression_MJ": 221.03689579780033,
+          "installed_suction_m3_s": 687.5317171233379,
+          "installed_head_J_kg": 822449.6542885007,
+          "installed_MW": 20.492949551901003,
+          "bank_mass_kg": 33924.781658298,
+          "bank_length_m": 4.372894429053026,
+          "modules": 47,
+          "rows": 30
+        }
+      ],
+      "walls": [
+        {
+          "component": "gas_volume_2",
+          "barrel_thickness_m": 0.001,
+          "head_thickness_m": 0.0011930625,
+          "head_thickness_depth_ratio": 0.000795375,
+          "inward_volume_m3": 1.7257708638351061,
+          "gas_before_wall_m3": 1220.9592966229375,
+          "gas_after_wall_m3": 1219.2335257591023
+        },
+        {
+          "component": "gas_volume_3",
+          "barrel_thickness_m": 0.0023625,
+          "head_thickness_m": 0.0059653125,
+          "head_thickness_depth_ratio": 0.003976875,
+          "inward_volume_m3": 8.546160730150458,
+          "gas_before_wall_m3": 1149.7791806315581,
+          "gas_after_wall_m3": 1141.2330199014077
+        },
+        {
+          "component": "gas_volume_4",
+          "barrel_thickness_m": 0.0070875,
+          "head_thickness_m": 0.0178959375,
+          "head_thickness_depth_ratio": 0.011930625,
+          "inward_volume_m3": 25.626019025144373,
+          "gas_before_wall_m3": 1137.0028591504783,
+          "gas_after_wall_m3": 1111.376840125334
+        },
+        {
+          "component": "gas_volume_5",
+          "barrel_thickness_m": 0.001500000891967138,
+          "head_thickness_m": 0.0032498106101277835,
+          "head_thickness_depth_ratio": 0.0021665404067518555,
+          "inward_volume_m3": 20.439071110404786,
+          "gas_before_wall_m3": 73589.50647849192,
+          "gas_after_wall_m3": 73569.06740738152
+        },
+        {
+          "component": "reserve",
+          "barrel_thickness_m": 0.001754553993038222,
+          "head_thickness_m": 0.0044302488324215105,
+          "head_thickness_depth_ratio": 0.00295349922161434,
+          "inward_volume_m3": 26.500011702385564,
+          "gas_before_wall_m3": 87300.54015336165,
+          "gas_after_wall_m3": 87274.04014165926
+        }
+      ],
+      "dive_compressor_kg": 954736.7175814209,
+      "compression_MJ": 7364.4730259358275,
+      "known_missing_couplings": [
+        "new gas temperatures/flows",
+        "rack-loss motor duty",
+        "coast processing and scheduled power sizing",
+        "package-volume reconciliation",
+        "reserve and fill closure"
+      ],
+      "forward_integrations": 0,
+      "qualified_payoff_days": null
+    }
+  ],
+  "resolution": {
+    "base_samples": 401,
+    "fine_samples": 801,
+    "compression_energy_relative": 2.137052355077884e-06,
+    "mass_relative": 1.1117462506149423e-10
+  }
+}
