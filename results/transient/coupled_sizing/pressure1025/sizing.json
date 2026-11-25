@@ -1,0 +1,164 @@
+{
+  "column": {
+    "target_incident_kg": 7168.795203761471,
+    "perigee_km": 84.95541268906067,
+    "residual_kg": -1.7950560504687019e-06,
+    "column_evaluations": 19,
+    "forward_integrations": 0,
+    "bracket_km": [
+      75.0,
+      110.0
+    ],
+    "evaluations": [
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38766.70037171123
+      },
+      {
+        "perigee_km": 80.83333333333333,
+        "incident_kg": 14627.606242111622
+      },
+      {
+        "perigee_km": 86.66666666666667,
+        "incident_kg": 5336.236461349478
+      },
+      {
+        "perigee_km": 92.5,
+        "incident_kg": 2017.983101341797
+      },
+      {
+        "perigee_km": 98.33333333333333,
+        "incident_kg": 790.0985361997697
+      },
+      {
+        "perigee_km": 104.16666666666666,
+        "incident_kg": 287.1203448305399
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 102.71168077711532
+      },
+      {
+        "perigee_km": 75.0,
+        "incident_kg": 38766.70037171123
+      },
+      {
+        "perigee_km": 110.0,
+        "incident_kg": 102.71168077711532
+      },
+      {
+        "perigee_km": 103.6035331149773,
+        "incident_kg": 317.6926981687105
+      },
+      {
+        "perigee_km": 89.30176655748865,
+        "incident_kg": 3412.015894183967
+      },
+      {
+        "perigee_km": 82.15088327874432,
+        "incident_kg": 11655.131816039408
+      },
+      {
+        "perigee_km": 86.0427695226946,
+        "incident_kg": 5940.909068724597
+      },
+      {
+        "perigee_km": 84.80041293667637,
+        "incident_kg": 7363.799379415545
+      },
+      {
+        "perigee_km": 84.97067533856682,
+        "incident_kg": 7149.878222592409
+      },
+      {
+        "perigee_km": 84.9556190874779,
+        "incident_kg": 7168.539049825433
+      },
+      {
+        "perigee_km": 84.95541268406063,
+        "incident_kg": 7168.7952081714075
+      },
+      {
+        "perigee_km": 84.95541268906067,
+        "incident_kg": 7168.795201966415
+      },
+      {
+        "perigee_km": 84.95541268906067,
+        "incident_kg": 7168.795201966415
+      }
+    ],
+    "qualification": "Incident supply only; collection, heat, packing, propulsion and closure require separate checks"
+  },
+  "shell": {
+    "rows": [
+      {
+        "component": "chamber_2",
+        "barrel_m3": 0.022772922979167845,
+        "heads_m3": 1.4278538610565612,
+        "head_allowance_m3": 1056.7532288512666,
+        "head_margin_m3": 1055.32537499021,
+        "radial_margin_m": 0.849
+      },
+      {
+        "component": "chamber_3",
+        "barrel_m3": 0.01995121711126542,
+        "heads_m3": 5.820356231781544,
+        "head_allowance_m3": 1056.7532288512666,
+        "head_margin_m3": 1050.9328726194851,
+        "radial_margin_m": 0.848385625
+      },
+      {
+        "component": "chamber_4",
+        "barrel_m3": 0.0511242426333527,
+        "heads_m3": 17.46106869534463,
+        "head_allowance_m3": 1056.7532288512668,
+        "head_margin_m3": 1039.2921601559221,
+        "radial_margin_m": 0.845156875
+      },
+      {
+        "component": "chamber_5",
+        "barrel_m3": 13.593755690287841,
+        "heads_m3": 2.483528749580506,
+        "head_allowance_m3": 797.5849444479973,
+        "head_margin_m3": 795.1014156984168,
+        "radial_margin_m": 0.8489578359239316
+      },
+      {
+        "component": "reserve",
+        "barrel_m3": 11.71000697426593,
+        "heads_m3": 4.322594398889823,
+        "head_allowance_m3": 1056.7532288512593,
+        "head_margin_m3": 1052.4306344523695,
+        "radial_margin_m": 0.8488010547714239
+      }
+    ],
+    "radial_clearance_m3": 26114.591034726393,
+    "barrel_occupied_m3": 25.397611047277557,
+    "head_occupied_m3": 31.51540193665306,
+    "remaining_radial_m3": 26089.193423679117,
+    "interpretation": "First-order shell occupancy in already reserved non-gas space; supports/attachments still unqualified"
+  },
+  "topology": [
+    [
+      1858,
+      35
+    ],
+    [
+      422,
+      45
+    ],
+    [
+      117,
+      34
+    ],
+    [
+      47,
+      30
+    ]
+  ],
+  "rack_total_kg": 459276.36632239167,
+  "dry_kg": 13818598.525889752,
+  "receiver_volume_m3": 85832.65442323941,
+  "reserve_volume_m3": 74315.7521038303,
+  "fixed_group": "Suction/head/row allocation fixed in this density-scaled bank family; motors and extensive capacities scale with batch"
+}

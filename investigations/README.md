@@ -76,3 +76,5 @@ General component calculations and annotated references live in
 - [First-rack edge versus bulk temperature](front_rack_tip/AXIAL_MODEL.md): conservative axial heat redistribution, boundary uncertainty and numerical verification.
 
 - [Internally sized valve-only reserve](reserve_sizing/README.md): finite feed/refill sizing, physical rejection of a smaller trial and a fully closed tighter replay.
+
+- [Pressure-sized hardware and closed constrained continuation](coupled_sizing/RESULTS.md): prescribed pressure, batch-derived perigee, fixed rack fractions, structural occupancy and a tighter replay.

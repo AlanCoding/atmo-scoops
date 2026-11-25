@@ -5,7 +5,7 @@ study with a 306.4-day operating-orbit payoff. Its limitations are part of that
 result, not extra capabilities credited to the design.
 
 Development tasks are tracked in the [GitHub issue queue](https://github.com/AlanCoding/atmo-scoops/issues).
-The working-optimizer acceptance (#1) and bounded initialization/search/replay workflow (#21) are complete. [Pressure-sizing work](https://github.com/AlanCoding/atmo-scoops/issues/22) remains open; the [coordinate investigation](../investigations/pressure_coordinates/README.md) distinguishes a pressure acceptance target from actual hardware sizing. An optional [flat-plate shear screen](../modeling/aerodynamics/FLAT_PLATE_SHEAR.md) now provides a physical alternative to the constant coefficient, with explicit applicability limits; it does not replace the published result.
+The working-optimizer acceptance (#1) and bounded initialization/search/replay workflow (#21) are complete. [Pressure-sizing integration](../investigations/coupled_sizing/RESULTS.md) now has a constrained full-cycle checkpoint (#22); the [coordinate investigation](../investigations/pressure_coordinates/README.md) distinguishes a pressure acceptance target from actual hardware sizing. An optional [flat-plate shear screen](../modeling/aerodynamics/FLAT_PLATE_SHEAR.md) now provides a physical alternative to the constant coefficient, with explicit applicability limits; it does not replace the published result.
 The former improvement register is preserved there as supporting context; some
 of its statements predate the implemented coupled model.
 
@@ -46,6 +46,6 @@ The [first-rack axial conduction investigation](../investigations/front_rack_tip
 
 The [thermal score interface](../investigations/front_rack_tip/THERMAL_POLICY.md) separates synthetic preference days from physical payoff and supplies a hard edge-temperature gate (#26). Its material cap is provisional; it is not a reusable-flight qualification.
 
-The [pressure/throughput duty screen](../investigations/pressure_coordinates/DUTY_SIZING.md) separates installed suction, head and motor requirements and exposes inward wall displacement. Its full-cycle pressure-sizing integration (#22) remains open.
+The [pressure/throughput duty screen](../investigations/pressure_coordinates/DUTY_SIZING.md) separates installed suction, head and motor requirements and exposes inward wall displacement. The [full-cycle integration](../investigations/coupled_sizing/RESULTS.md) now supplies prescribed-pressure continuation, installed capacities, structural occupancy and a constrained tighter replay (#22).
 
 The [valve-only reserve sizing calculation](../investigations/reserve_sizing/README.md) derives a 106.38 m exploratory partition and verifies a full cycle with tighter replay (#4). Its remaining 2.18% feed margin is conditional, not an atmosphere/engineering robustness qualification.

@@ -25,3 +25,4 @@ AGENTS.md
 
 # Regenerable diagnostic reserve-sizing histories (retain configs and summaries).
 /results/transient/reserve_sizing/**/cycle.json.gz
+/results/transient/coupled_sizing/**/cycle.json.gz

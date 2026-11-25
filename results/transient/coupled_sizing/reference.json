@@ -1,0 +1,104 @@
+{
+  "source": "results/transient/reserve_sizing/selected_replay.json.gz",
+  "payoff_days": 279.0473718861876,
+  "dry_kg": 13515194.786052264,
+  "net_liquid_kg": 3566.216431047114,
+  "pressure_Pa": 4993.123709677923,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      0.0,
+      1.4551915228366852e-11,
+      1.4551915228366852e-11,
+      -2.9103830456733704e-11,
+      -4.79136360809207e-07
+    ],
+    "battery_MJ": -0.004114538663998246,
+    "warm_MJ": 0.6889310547849163,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 9.45325216609451e-13,
+    "thrust_relative": 7.172040739078511e-14,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      -0.011745213292670087,
+      -0.0036091251472498698,
+      -0.00020223546113129487
+    ],
+    "gas_reserve_MJ": 0.4763928595061486,
+    "missed_capture_kg": 1.680340196520774,
+    "receiver_fill_Pa": -1.3469706299592872
+  },
+  "margins": {
+    "reserve_kg": 46.36081360361214,
+    "material_K": 60.26671382769365,
+    "pressure_Pa": 1254.746696281632,
+    "warm_K": 20.43259037490435,
+    "SOC": 0.07599545433474497,
+    "liquid_kg": 0.0,
+    "tank_m3": 15.904062326326095,
+    "Bi": 0.09945409062037641,
+    "gas_K": 1059.756240219227,
+    "unmet_MJ": 1.0,
+    "product_kg": 3566.216431047114,
+    "periodic": 0.5236071404938514,
+    "gas_buffer_Pa": 2814.428834588677,
+    "gas_buffer_K": 118.0750782072642,
+    "gas_buffer_inventory_kg": 18.159163493104113,
+    "full_capture": 0.0007597436316035259,
+    "receiver_fill_Pa": 48.65302937004071,
+    "plate_Re": 889.0048885424284
+  },
+  "shell": {
+    "rows": [
+      {
+        "component": "chamber_2",
+        "barrel_m3": 0.022251966728312932,
+        "heads_m3": 1.4278538610565612,
+        "head_allowance_m3": 1056.7532288512668,
+        "head_margin_m3": 1055.3253749902103,
+        "radial_margin_m": 0.849
+      },
+      {
+        "component": "chamber_3",
+        "barrel_m3": 0.019044163077660402,
+        "heads_m3": 5.678396323689312,
+        "head_allowance_m3": 1056.7532288512666,
+        "head_margin_m3": 1051.0748325275772,
+        "radial_margin_m": 0.848425
+      },
+      {
+        "component": "chamber_4",
+        "barrel_m3": 0.0488237123616489,
+        "heads_m3": 17.035188971067935,
+        "head_allowance_m3": 1056.7532288512668,
+        "head_margin_m3": 1039.7180398801988,
+        "radial_margin_m": 0.845275
+      },
+      {
+        "component": "chamber_5",
+        "barrel_m3": 13.404762282563059,
+        "heads_m3": 2.4638500596462265,
+        "head_allowance_m3": 804.4064959224634,
+        "head_margin_m3": 801.9426458628171,
+        "radial_margin_m": 0.8489789349287343
+      },
+      {
+        "component": "reserve",
+        "barrel_m3": 11.396408648310393,
+        "heads_m3": 4.217165267209584,
+        "head_allowance_m3": 1056.753228851274,
+        "head_margin_m3": 1052.5360635840643,
+        "radial_margin_m": 0.8488302973379745
+      }
+    ],
+    "radial_clearance_m3": 26114.591034726393,
+    "barrel_occupied_m3": 24.891290773041074,
+    "head_occupied_m3": 30.822454482669617,
+    "remaining_radial_m3": 26089.69974395335,
+    "interpretation": "First-order shell occupancy in already reserved non-gas space; supports/attachments still unqualified"
+  }
+}
