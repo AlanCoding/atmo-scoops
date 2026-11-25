@@ -6,6 +6,11 @@ the dilute end of the pass. That makes cutoff policy part of its capital cost.
 This calculation identifies that coupling; it does not calibrate a real stall
 map or establish a lighter repeatable craft.
 
+The subsequent [coupled replay](RESIZED_CYCLE.md) now restores the conservative
+head/displacement candidate at 355.8784 days with a tighter check. Its aggressive
++240 s resizing instead hits receiver-fill and reserve-feed constraints. The
+prescribed-history tables below retain their original screening meaning.
+
 ## A useful algebraic subproblem
 
 The current provisional map at full rotor speed is

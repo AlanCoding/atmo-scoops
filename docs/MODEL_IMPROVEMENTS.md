@@ -4,6 +4,12 @@ The accepted [v1.0.1 reference](publication/V1_0_1.md) is a repeat-cycle numeric
 study with a 306.4-day operating-orbit payoff. Its limitations are part of that
 result, not extra capabilities credited to the design.
 
+The [resized compressor candidate](../investigations/compressor_map/RESIZED_CYCLE.md)
+has a conditional 355.8784-day operating-orbit payoff after full-cycle inventory
+restoration and tighter replay. This is a subsystem-generated feasible candidate,
+not a global optimum or a calibrated low-Re machine. The more aggressive trial
+remains rejected for physical receiver/feed constraints.
+
 The [discrete package register](../investigations/packaged_geometry/README.md)
 provides collision-tested stowed envelopes, an intact coast-module layout and
 mass/inertia for the corrected development craft. A radial solar fan has only

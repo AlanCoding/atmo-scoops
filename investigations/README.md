@@ -1,5 +1,7 @@
 # Design investigations
 
+- [Resized compressor cycle](compressor_map/RESIZED_CYCLE.md): a head/displacement proposal closes at 355.88 days with tighter replay; aggressive early-cutoff resizing fails receiver/feed constraints, not numerical integration.
+
 - [Inlet angular momentum and attitude error](attitude_flux/README.md): exact capture conservation, saved-admission moment coefficient and corrective-torque scale; no assumed aerodynamic or controlled-flight stability.
 
 - [Discrete packaging and deployment geometry](packaged_geometry/README.md): collision-tested annular envelopes, intact coast modules, receiver-rack extraction, mass/inertia and a Blender-ready package mesh; rejects direct radial solar deployment because of mutual shadowing.

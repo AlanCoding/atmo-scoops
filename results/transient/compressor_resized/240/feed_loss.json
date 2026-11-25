@@ -1,0 +1,15 @@
+{
+  "history_sha256": "217b143d20ddfcddd00336eb3aab7e88c504354c3b877de9ac34963563752ef1",
+  "interval_s": [
+    -69.36147280607943,
+    -49.2335067627257
+  ],
+  "peak_unmet_MW": 19.599332022118567,
+  "minimum_feed_kg_s": 2.7452565664873747,
+  "required_feed_kg_s": 2.819742146445657,
+  "minimum_capacity_ratio": 0.9735842583861176,
+  "unmet_energy_MJ": 223.0723919911651,
+  "thrust_relative": -0.0002434173183128996,
+  "SOC_at_shortfall_min": 0.6381795709110687,
+  "interpretation": "Gas-feed pressure/area limitation in the altered equalization volume; not a battery energy shortage. No restored payoff is claimed."
+}

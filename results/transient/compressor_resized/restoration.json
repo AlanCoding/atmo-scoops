@@ -1,0 +1,37 @@
+{
+  "method": "One external Newton correction from three measured full cycles",
+  "source_sha256": {
+    "results/transient/compressor_resized/full/summary.json": "f3aefac66e53155ed2e692ba89515e24e602337c5e913bacdd2a39bc0df9e4ce",
+    "results/transient/compressor_resized/full_mass_probe/summary.json": "07298b6243f671380f8e9203cd1874d5f81ec89938c163397af46ba64f636d9e",
+    "results/transient/compressor_resized/full_temperature_probe/summary.json": "26e5684232a6cf4f8da249f290d4d834b37842f54c9f967c7d42608997d45326"
+  },
+  "residual_mass_kg_energy_MJ": [
+    -0.5792907056202239,
+    0.4796371518417004
+  ],
+  "jacobian": [
+    [
+      -0.48505021803355675,
+      -0.6608362377563424
+    ],
+    [
+      -0.00041227122429177143,
+      -1.8314691432895245
+    ]
+  ],
+  "scaled_condition": 2.2121675187499164,
+  "reserve_delta_kg": -1.5515623159912215,
+  "temperature_delta_K": 0.26223582204319745,
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "investigations.compressor_map.resized",
+    "full",
+    "--reserve-delta-kg",
+    "-1.5515623159912215",
+    "--temperature-delta-K",
+    "0.26223582204319745",
+    "--output",
+    "results/transient/compressor_resized/full_restored"
+  ]
+}

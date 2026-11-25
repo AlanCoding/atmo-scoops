@@ -1,0 +1,128 @@
+{
+  "canonical_equation_sha256": "8f771b91f5adc381bf1c6b41801b3893b69af85c773504d704af745e2656c6ce",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/aerothermal_envelope/wall_primary_source.zip": "aa154c91eaf0fd613d7de36fce0462349d4193dc2d7e47b198b8637b9668f24a"
+  },
+  "checkpoints": {
+    "results/transient/compressor_resized/full": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "forward_integrations": 1,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/compressor_map/resized.py": "31691cafd37787564430172c9b33d8822d55ec684fb25b22be825f606cf11df1",
+        "investigations/compressor_map/restore_resized.py": "32d3722d3ed5d99a59cc0df9023a4eac1aaa113c416b1a5905b15c604aaf13a2",
+        "investigations/compressor_map/head_trade.json": "a816503878be2396b0bc95e82e1ee54a875809446dcb0bf9e947eb15d8ca5be4",
+        "results/transient/compressor_resized/restoration.json": "b3f077f2e1263b2e02125106db2fd6242686733d8373f7d94c3a1fbed8852380",
+        "results/transient/compressor_resized/240/feed_loss.json": "aa50c4c2d7cf8345b9343a2d454db0f9f2202561c4b45c5d7eec5fe060bd7238",
+        "results/transient/compressor_resized/full/input.json": "b1eb2d01b0943e980e22f37b6c8250510fd8584692234203394da2c9068a5f0f",
+        "results/transient/compressor_resized/full/summary.json": "f3aefac66e53155ed2e692ba89515e24e602337c5e913bacdd2a39bc0df9e4ce",
+        "results/transient/compressor_resized/full/curves.npz": "cd0ccccaf90d85c53f5e99fc740bf1707a1dbf0ef12201750b167f002174098e"
+      }
+    },
+    "results/transient/compressor_resized/240": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "forward_integrations": 1,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/compressor_map/resized.py": "31691cafd37787564430172c9b33d8822d55ec684fb25b22be825f606cf11df1",
+        "investigations/compressor_map/restore_resized.py": "32d3722d3ed5d99a59cc0df9023a4eac1aaa113c416b1a5905b15c604aaf13a2",
+        "investigations/compressor_map/head_trade.json": "a816503878be2396b0bc95e82e1ee54a875809446dcb0bf9e947eb15d8ca5be4",
+        "results/transient/compressor_resized/restoration.json": "b3f077f2e1263b2e02125106db2fd6242686733d8373f7d94c3a1fbed8852380",
+        "results/transient/compressor_resized/240/feed_loss.json": "aa50c4c2d7cf8345b9343a2d454db0f9f2202561c4b45c5d7eec5fe060bd7238",
+        "results/transient/compressor_resized/240/input.json": "cbcdafee1278e5d4511011f36e9f5950594cd627c6891b1b2354added9be317c",
+        "results/transient/compressor_resized/240/summary.json": "ba946590166272590af6f1834e2922c5661a8077aa292062c3a360e6b53d548f",
+        "results/transient/compressor_resized/240/curves.npz": "52ea6378200c25dc850e34a828a57552f4c191e467cef0bc5b11e3ca19ab785e"
+      }
+    },
+    "results/transient/compressor_resized/full_mass_probe": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "forward_integrations": 1,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/compressor_map/resized.py": "31691cafd37787564430172c9b33d8822d55ec684fb25b22be825f606cf11df1",
+        "investigations/compressor_map/restore_resized.py": "32d3722d3ed5d99a59cc0df9023a4eac1aaa113c416b1a5905b15c604aaf13a2",
+        "investigations/compressor_map/head_trade.json": "a816503878be2396b0bc95e82e1ee54a875809446dcb0bf9e947eb15d8ca5be4",
+        "results/transient/compressor_resized/restoration.json": "b3f077f2e1263b2e02125106db2fd6242686733d8373f7d94c3a1fbed8852380",
+        "results/transient/compressor_resized/240/feed_loss.json": "aa50c4c2d7cf8345b9343a2d454db0f9f2202561c4b45c5d7eec5fe060bd7238",
+        "results/transient/compressor_resized/full_mass_probe/input.json": "a8ea01b8d739918b1b85ccfd3f2968aa0943e2a9b742ab73c45ad417bc5c2da8",
+        "results/transient/compressor_resized/full_mass_probe/summary.json": "07298b6243f671380f8e9203cd1874d5f81ec89938c163397af46ba64f636d9e",
+        "results/transient/compressor_resized/full_mass_probe/curves.npz": "2cfb4aa454396bf2040e1834dc7b0f8076165cfe0a8b46d1025da90423c1ed05"
+      }
+    },
+    "results/transient/compressor_resized/full_temperature_probe": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "forward_integrations": 1,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/compressor_map/resized.py": "31691cafd37787564430172c9b33d8822d55ec684fb25b22be825f606cf11df1",
+        "investigations/compressor_map/restore_resized.py": "32d3722d3ed5d99a59cc0df9023a4eac1aaa113c416b1a5905b15c604aaf13a2",
+        "investigations/compressor_map/head_trade.json": "a816503878be2396b0bc95e82e1ee54a875809446dcb0bf9e947eb15d8ca5be4",
+        "results/transient/compressor_resized/restoration.json": "b3f077f2e1263b2e02125106db2fd6242686733d8373f7d94c3a1fbed8852380",
+        "results/transient/compressor_resized/240/feed_loss.json": "aa50c4c2d7cf8345b9343a2d454db0f9f2202561c4b45c5d7eec5fe060bd7238",
+        "results/transient/compressor_resized/full_temperature_probe/input.json": "a2be4557a26ddb2a9fbd09ec741a12bd58f827c5ba2f8d3c7f723b131cac856f",
+        "results/transient/compressor_resized/full_temperature_probe/summary.json": "26e5684232a6cf4f8da249f290d4d834b37842f54c9f967c7d42608997d45326",
+        "results/transient/compressor_resized/full_temperature_probe/curves.npz": "44f2b8a22b8e759c8b78fb90e0b5aafb288a86f93a65aa2449e59f6a0c3a8614"
+      }
+    },
+    "results/transient/compressor_resized/full_restored": {
+      "original_validation": {
+        "feasible": true,
+        "qualified": false,
+        "forward_integrations": 1,
+        "operating_payoff_days": 355.87832029155885
+      },
+      "artifact_files": {
+        "investigations/compressor_map/resized.py": "31691cafd37787564430172c9b33d8822d55ec684fb25b22be825f606cf11df1",
+        "investigations/compressor_map/restore_resized.py": "32d3722d3ed5d99a59cc0df9023a4eac1aaa113c416b1a5905b15c604aaf13a2",
+        "investigations/compressor_map/head_trade.json": "a816503878be2396b0bc95e82e1ee54a875809446dcb0bf9e947eb15d8ca5be4",
+        "results/transient/compressor_resized/restoration.json": "b3f077f2e1263b2e02125106db2fd6242686733d8373f7d94c3a1fbed8852380",
+        "results/transient/compressor_resized/240/feed_loss.json": "aa50c4c2d7cf8345b9343a2d454db0f9f2202561c4b45c5d7eec5fe060bd7238",
+        "results/transient/compressor_resized/full_restored/input.json": "abfddf40eb76c9f27517a7e70a0c5cb052c2328436199728efd10d108bb9c5f9",
+        "results/transient/compressor_resized/full_restored/summary.json": "79d5ee532555f782a2400e83311a4d9feec7e6bf2d39909ae43b9e62e06affe7",
+        "results/transient/compressor_resized/full_restored/curves.npz": "6540134c63cecea7311ba222e9dd30c6b95282fdd312132f6d49450063cfd187"
+      }
+    },
+    "results/transient/compressor_resized/full_restored_tight": {
+      "original_validation": {
+        "feasible": true,
+        "qualified": false,
+        "forward_integrations": 1,
+        "operating_payoff_days": 355.87836310768495
+      },
+      "artifact_files": {
+        "investigations/compressor_map/resized.py": "31691cafd37787564430172c9b33d8822d55ec684fb25b22be825f606cf11df1",
+        "investigations/compressor_map/restore_resized.py": "32d3722d3ed5d99a59cc0df9023a4eac1aaa113c416b1a5905b15c604aaf13a2",
+        "investigations/compressor_map/head_trade.json": "a816503878be2396b0bc95e82e1ee54a875809446dcb0bf9e947eb15d8ca5be4",
+        "results/transient/compressor_resized/restoration.json": "b3f077f2e1263b2e02125106db2fd6242686733d8373f7d94c3a1fbed8852380",
+        "results/transient/compressor_resized/240/feed_loss.json": "aa50c4c2d7cf8345b9343a2d454db0f9f2202561c4b45c5d7eec5fe060bd7238",
+        "results/transient/compressor_resized/full_restored_tight/input.json": "4f7a141ce938c50692bba39c9bc22205bb41ed0cac43bebab2148e35219ac7c1",
+        "results/transient/compressor_resized/full_restored_tight/summary.json": "c5f2c21fd9ecd639d53084637414e4d80cf8876fefa2c852797279ee0efed13e",
+        "results/transient/compressor_resized/full_restored_tight/curves.npz": "cdc0c86d4ca8b00bbf3d2170cadf56738626c412bf7975189d8027a56ff86c8f"
+      }
+    }
+  }
+}
