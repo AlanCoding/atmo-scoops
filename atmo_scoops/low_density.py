@@ -1,6 +1,7 @@
-"""Stable HEOS gas update without a pressure-flash root in the dilute limit.
+"""Stable HEOS gas update without a nested pressure flash in a checked gas domain.
 
-Below 100 Pa, initialize density from p=R rho T, then Newton-correct against
+Below 100 Pa, and for N2/O2/Ar at 200–2000 K up to 2 MPa, initialize
+density from p=R rho T, then Newton-correct against
 HEOS's pressure and its analytic density derivative. Returned caloric properties
 remain full HEOS properties, not an ideal-gas replacement. No failure fallback.
 """
@@ -30,7 +31,9 @@ def gas_update(fluid,p,T):
 
 def _gas_update(fluid,p,T):
     p=float(p);T=float(T)
-    if p>=100.:
+    air_domain=(200.<=T<=2000. and p<=2e6 and
+                all(n in ('Nitrogen','Oxygen','Argon') for n in fluid.fluid_names()))
+    if p>=100. and not air_domain:
         fluid.update(CP.PT_INPUTS,p,T)
         return
     if not p>0 or not T>0:raise ValueError('Positive dilute gas state required')

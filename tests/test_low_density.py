@@ -14,12 +14,32 @@ def test_previously_failed_state_matches_prescribed_pressure():
 
 
 @pytest.mark.parametrize('T',[200.,300.,872.,1500.,2000.])
-@pytest.mark.parametrize('p',[.01,.1,1.,10.,99.,100.])
+@pytest.mark.parametrize('p',[.01,.1,1.,10.,99.,100.,1000.,1e5,2e6])
 def test_density_update_preserves_heos_properties(p,T):
     f=fluid();ref=fluid();ref.update(CP.PT_INPUTS,p,T);gas_update(f,p,T)
     assert f.p()==pytest.approx(p,rel=1e-11)
     assert f.hmass()==pytest.approx(ref.hmass(),rel=1e-10)
     assert f.smass()==pytest.approx(ref.smass(),rel=1e-10)
+    assert f.rhomass()==pytest.approx(ref.rhomass(),rel=2e-10)
+    assert f.cpmass()==pytest.approx(ref.cpmass(),rel=1e-10)
+
+
+def test_density_domain_random_compositions_and_zero_constituents():
+    import numpy as np
+    rng=np.random.default_rng(77)
+    for i in range(100):
+        y=rng.dirichlet([1,1,1])
+        if i%3==0:y[i%3]=0.;y/=sum(y)
+        f=fluid();f.set_mass_fractions(y);ref=fluid();ref.set_mass_fractions(y)
+        p=10**rng.uniform(2,np.log10(2e6));T=rng.uniform(200,2000)
+        actual=gas_update(f,p,T)
+        # Independent PT flash on the exact reduced species backend.
+        ids=np.flatnonzero(y);names=['Nitrogen','Oxygen','Argon']
+        ref=CP.AbstractState('HEOS','&'.join(names[j] for j in ids));ref.specify_phase(CP.iphase_gas)
+        ref.set_mass_fractions(y[ids]);ref.update(CP.PT_INPUTS,p,T)
+        assert actual.p()==pytest.approx(p,rel=1e-11)
+        for prop in ('hmass','smass','cpmass','rhomass'):
+            assert getattr(actual,prop)()==pytest.approx(getattr(ref,prop)(),rel=2e-10,abs=1e-7)
 
 
 @pytest.mark.parametrize('fractions',[[1.,0.,0.],[0.,1.,0.],[0.,0.,1.],[.8,.2,0.]])

@@ -1,0 +1,31 @@
+{
+  "seed": 7,
+  "points": 1000,
+  "repeats": 5,
+  "old_median_s": 0.05214114906266332,
+  "new_median_s": 0.0143338079797104,
+  "speedup": 3.637634126009603,
+  "columns": [
+    "pressure_Pa",
+    "enthalpy_J_kg",
+    "entropy_J_kg_K",
+    "cp_J_kg_K",
+    "density_kg_m3"
+  ],
+  "max_absolute_error": [
+    9.363517165184021e-06,
+    4.281173460185528e-08,
+    2.7830537874251604e-09,
+    4.019966581836343e-10,
+    1.6337864394699864e-10
+  ],
+  "max_relative_error": [
+    9.694807261486827e-12,
+    2.0950797129526902e-13,
+    3.769900720941984e-13,
+    3.8016441270233703e-13,
+    8.36680637523045e-12
+  ],
+  "property_backend": "CoolProp HEOS 8.0.0",
+  "caloric_approximation": false
+}
