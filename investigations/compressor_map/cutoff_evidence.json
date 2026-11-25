@@ -1,0 +1,34 @@
+{
+  "canonical_equation_sha256": "dde095c4f46fe857f1f7181f5e020d0bb44b5c370fc0f7d75e51c5699d77bf4f",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/slit_tail/primary_source.zip": "e08148271e9da624d19fd714f7bc7f353718844261a65cd1fce2ac9182a754a9"
+  },
+  "checkpoints": {
+    "results/transient/compressor_cutoff/240s": {
+      "original_validation": {
+        "status": "unchanged-hardware-control-test-unclosed",
+        "qualified": false,
+        "feasible": false,
+        "forward_integrations": 1
+      },
+      "artifact_files": {
+        "results/transient/compressor_cutoff/240s/input.json": "b4de254d5e592dfe2a2484e7b9b75c63666a2a6a4c5e26b46f20c6908187513a",
+        "results/transient/compressor_cutoff/240s/curves.npz": "e30de724e4a6f021e6039bd002450e48157c9f9433b7ff97fc6c40d513fe45df",
+        "results/transient/compressor_cutoff/240s/summary.json": "60575e8c6a2ebc513bcf740f43b62778b51b3d0d803743f6a6fcbda19670e41c",
+        "investigations/compressor_map/head_trade.json": "a816503878be2396b0bc95e82e1ee54a875809446dcb0bf9e947eb15d8ca5be4"
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "model_sha256": "dde095c4f46fe857f1f7181f5e020d0bb44b5c370fc0f7d75e51c5699d77bf4f",
+  "feasible": false,
+  "operating_payoff_days": null,
+  "diagnostic_payoff_days": 365.1378104487923,
+  "net_liquid_kg": 3626.44738299386,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      -2.473825588822365e-09,
+      -6.606569513678551e-09,
+      -2.9103830456733704e-11,
+      -0.0002565605245763436,
+      -3.148888936266303e-07
+    ],
+    "battery_MJ": -0.03200393565930426,
+    "warm_MJ": 0.6984870505984873,
+    "gas_kg": -1.6971833396566763e-11,
+    "gas_MJ": 0.00630702689681011,
+    "rotor_MJ": 1.7984232172931473e-11,
+    "thrust_relative": 5.329070518200751e-15,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      -1.4362726172721523,
+      -0.44134469828759393,
+      -0.024730521886802137
+    ],
+    "gas_reserve_MJ": -0.11360437892426489,
+    "missed_capture_kg": 4.640786205803124,
+    "receiver_fill_Pa": 31.119327896819414
+  },
+  "margins": {
+    "reserve_kg": 47.14381597892018,
+    "material_K": 60.058736150795085,
+    "pressure_Pa": 1297.206206523159,
+    "warm_K": 5.9365638231902835,
+    "SOC": 0.0634032435439682,
+    "liquid_kg": -2.348869692645825e-22,
+    "tank_m3": 16.179940674320466,
+    "Bi": 0.09945255715364279,
+    "gas_K": 1059.0009116700862,
+    "unmet_MJ": 1.0,
+    "product_kg": 3626.44738299386,
+    "periodic": -13.362726172721523,
+    "gas_buffer_Pa": 2853.425100942246,
+    "gas_buffer_K": 118.58724360392779,
+    "gas_buffer_inventory_kg": 19.13126399767152,
+    "full_capture": 0.00034771054052211794,
+    "receiver_fill_Pa": 18.880672103180586,
+    "plate_Re": 887.1148164750904
+  },
+  "audits": {
+    "species_kg": 4.8203219193965197e-11,
+    "energy_MJ": 9.313225746154785e-09,
+    "min_gas_kg": -1.3814473802696991e-11,
+    "forward_integrations": 1,
+    "rhs_evaluations": 128787
+  },
+  "hardware_equal": true,
+  "capture_fraction": 0.9993477105405221,
+  "source_net_liquid_kg": 3628.1060641927174,
+  "propellant_consumed_kg": 3482.7739235738964,
+  "shaft_MJ": 7559.796904703521,
+  "plant_MJ": 36945.659937267745,
+  "seconds": 101.43269931897521
+}

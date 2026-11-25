@@ -91,3 +91,9 @@ changes viscous losses without changing already-installed metal.
 Issue #6 remains open for a supported off-design map and its coupled replay.
 The actionable result is a quantified mass/aerodynamics trade and a first-stage
 validity gap; this screen does not silently convert that gap into a new payoff.
+
+The [head/displacement and cutoff study](HEAD_AND_CUTOFF.md) now also separates
+the installed head limit from actual work per kilogram. A prescribed-history
+capacity screen and an independent unchanged-hardware +240 s cutoff replay
+identify the cost of dilute residual pumping. Neither is promoted to a resized,
+periodic design.
