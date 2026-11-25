@@ -98,3 +98,11 @@ limit how quickly a matched carrier can raise its perigee before the next pass.
 More installed power does not remove a mass-proportional acceleration ceiling.
 High-thrust departure, mechanical exchange or repeated atmospheric capability
 must be accounted for before claiming a circular-delivery payoff.
+
+The [pressure-coupled plate trial](../investigations/slit_cycle/README.md) now
+supports an implicit suction/flow/head/motor intersection. The unchanged
+power-only checkpoint reproduces, but the full pressure-coupled trial remains
+unresolved within its original runtime budget. This is not a physical rejection.
+[Property evaluation improvements](../investigations/property_spline/README.md)
+reduce numerical overhead while preserving HEOS; spatial heat transfer and
+low-inventory integration still gate #5.

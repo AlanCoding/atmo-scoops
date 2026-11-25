@@ -1,0 +1,81 @@
+{
+  "attempts": {
+    "cached_spline/power_only": {
+      "mode": "power_only",
+      "seconds": 161.05929735396057,
+      "feasible": true,
+      "diagnostic_payoff_days": 364.97087838824405,
+      "capture_fraction": 0.9997392062604379,
+      "audits": {
+        "species_kg": 3.092281986027956e-11,
+        "energy_MJ": 9.022187441587448e-09,
+        "min_gas_kg": -1.5937256241337137e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 158327
+      },
+      "failed": {},
+      "model_sha256": "6500b330bbba9eb46118b220a9e937ad49b9f27401d8b0ae2b32c522bd1ce1c4"
+    },
+    "cached_spline/pressure": {
+      "mode": "pressure",
+      "seconds": 300.04835467704106,
+      "error": "TimeoutError('300-second fixed-hardware comparison budget; unresolved numerical trial')",
+      "model_sha256": "6500b330bbba9eb46118b220a9e937ad49b9f27401d8b0ae2b32c522bd1ce1c4"
+    },
+    "density_inversion/power_only": {
+      "mode": "power_only",
+      "seconds": 124.38383808906656,
+      "feasible": true,
+      "diagnostic_payoff_days": 364.9708724581076,
+      "capture_fraction": 0.9997392135879934,
+      "audits": {
+        "species_kg": 3.728928277269006e-11,
+        "energy_MJ": 1.30385160446167e-08,
+        "min_gas_kg": -2.9690210404690487e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 157584
+      },
+      "failed": {},
+      "model_sha256": "442594b193fdbe6c21151b5acdda49321bc1c16264325fe3ef7896d052776e76"
+    },
+    "density_inversion/pressure": {
+      "mode": "pressure",
+      "seconds": 300.0526334360475,
+      "error": "TimeoutError('300-second fixed-hardware comparison budget; unresolved numerical trial')",
+      "model_sha256": "442594b193fdbe6c21151b5acdda49321bc1c16264325fe3ef7896d052776e76"
+    },
+    "power_only": {
+      "mode": "power_only",
+      "seconds": 160.52964615798555,
+      "feasible": true,
+      "diagnostic_payoff_days": 364.97087838824405,
+      "capture_fraction": 0.9997392062604379,
+      "audits": {
+        "species_kg": 3.092281986027956e-11,
+        "energy_MJ": 9.022187441587448e-09,
+        "min_gas_kg": -1.5937256241337137e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 158327
+      },
+      "failed": {},
+      "model_sha256": "fe8029b61df000e6a53c86148ac64d944e9394c6092b4796600cab3dbcc16619"
+    },
+    "pressure": {
+      "mode": "pressure",
+      "seconds": 300.04970526101533,
+      "error": "TimeoutError('300-second fixed-hardware comparison budget; unresolved numerical trial')",
+      "model_sha256": "fe8029b61df000e6a53c86148ac64d944e9394c6092b4796600cab3dbcc16619"
+    },
+    "pressure_coordinate/pressure": {
+      "mode": "pressure",
+      "seconds": 300.0470617489191,
+      "error": "TimeoutError('300-second fixed-hardware comparison budget; unresolved numerical trial')",
+      "model_sha256": "c8471c5303c50d3624224fd3ff9fb8cc92a541710e71632e2b1134e0cc6ad120"
+    }
+  },
+  "pressure_cycle_status": "unresolved within fixed budgets",
+  "pressure_payoff_days": null,
+  "source_payoff_days": 364.9708783882441,
+  "power_only_payoff_days": 364.9708724581076,
+  "scope": "Optional continuum hydraulic hypothesis; nominal power-only reproduction verified. No converged pressure-coupled comparison or new design/payoff."
+}

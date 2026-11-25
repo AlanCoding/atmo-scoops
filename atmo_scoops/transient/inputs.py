@@ -194,7 +194,7 @@ def read_config(config):
         if min(d.reserve_depth_m,d.reserve_valve_area_m2,d.feed_area_m2,d.feed_downstream_Pa,d.gas_reserve_kg,d.gas_initial_K)<=0:raise ValueError('Positive valve reserve geometry/state required')
         if d.gas_thermal_UA_W_K!=0:raise ValueError('Valve reserve baseline is adiabatic, no free thermal conditioning')
     if d.rack_flow_layout=='parallel_plates':
-        if d.rack_loss_mode!='power_only' or d.rack_pressure_model!='layout':raise ValueError('Plates currently require power_only mode and layout pressure model')
+        if d.rack_pressure_model!='layout':raise ValueError('Plates require layout pressure model: power_only comparison or compressible slit pressure mode')
         if len(d.plate_thickness_m)!=5 or len(d.plate_gap_m)!=5 or min(*d.plate_thickness_m,*d.plate_gap_m)<=0:raise ValueError('Five positive plate thicknesses and gaps required')
     if d.plate_thermal_model not in ('developing','offset_equivalent'):raise ValueError('Unknown plate thermal model')
     if len(d.plate_rows)!=5 or any(not isinstance(n,int) or isinstance(n,bool) or n<1 for n in d.plate_rows):raise ValueError('Five positive integer plate row counts required')

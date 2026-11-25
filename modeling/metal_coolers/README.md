@@ -114,3 +114,9 @@ First implementation experiment: [provisional interrupted-channel reduced model]
 [Fixed sensible heat stores with embedded coolant channels](../../docs/V1_1_FIXED_THERMAL_STORES.md) separate rapid gas-to-solid absorption from coast recovery. This supersedes the assumption that a coolant loop must carry peak dive heat directly. It is not implemented; finite solid conduction, gas distribution and coolant hydraulics need separate treatment.
 
 [Independent channel benchmark](../../investigations/channel_hydraulics/README.md) checks pressure/flow and Graetz limits. [Coast recovery audit](../../investigations/thermal_recovery/README.md) distinguishes available exposure from coating/mechanism qualification.
+
+An optional [coupled hydraulic implementation](../../investigations/slit_cycle/README.md)
+now solves plate suction with the compressor map. Its component equations are
+tested; the first full-cycle pressure comparison remains numerically unresolved.
+`power_only` stays the named default and is not confused with a validated flow
+capacity model.

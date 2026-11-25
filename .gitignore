@@ -43,3 +43,5 @@ AGENTS.md
 results/transient/multi_pass/**/cycle.json.gz
 # Superseded unpublished coolant-correlation experiment, retained locally.
 results/transient/fixed_stores/initial_transition_screen/
+# Regenerable pressure-coupled plate comparison histories.
+results/transient/slit_cycle/**/cycle.json.gz

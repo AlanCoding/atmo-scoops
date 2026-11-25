@@ -1,0 +1,50 @@
+{
+  "canonical_equation_sha256": "442594b193fdbe6c21151b5acdda49321bc1c16264325fe3ef7896d052776e76",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/slit_cycle/primary_source.zip": "07ade6f20655a75b3f822f982490dd5cd458ac87dadcac7ccb847a9579776d3a"
+  },
+  "checkpoints": {
+    "results/transient/slit_cycle": {
+      "original_validation": {
+        "status": "nominal-reproduced-pressure-unresolved",
+        "qualified": false,
+        "pressure_cycle_complete": false,
+        "nominal_payoff_delta_days": -5.9301364672137424e-06
+      },
+      "artifact_files": {
+        "results/transient/slit_cycle/pressure/input.json": "f672030257ae0ca51f18d975cabb8b833d5b6458fad3e05d6a7563dc25b8cef9",
+        "results/transient/slit_cycle/pressure/summary.json": "d0571a51f39e21995f7a4c11c5ab0b7a76379e2bd0525a4172639c7d5c8c79da",
+        "results/transient/slit_cycle/power_only/input.json": "07ecdeb63719f5a02aaf6efdf2907af1b2adfa780c102a2674f79503ce1e3ca9",
+        "results/transient/slit_cycle/power_only/curves.npz": "8afaaa4c1fc6a710afe164bf582fdd3e9740570ffaa78ff006c9c70cd5e67d84",
+        "results/transient/slit_cycle/power_only/summary.json": "c6dfc9a4373abb38bc8510ec142b966aa09d8ae439ed815bd1ca1b5d46d4ec5b",
+        "results/transient/slit_cycle/pressure_coordinate/primary_source.zip": "cc0a55ecfabda02f15bcdf656171ca52ca5ae7546fe8f9cd152aa5d33e565528",
+        "results/transient/slit_cycle/cached_spline/primary_source.zip": "2790562c61ba12133931ff29db5812da8c023278640b5845cb9c8947301e1739",
+        "results/transient/slit_cycle/density_inversion/power_only/input.json": "9a6c33bfebec54812ef18dba620c48003b03ec309d2b28c80db62a993766c0fe",
+        "results/transient/slit_cycle/density_inversion/power_only/curves.npz": "8a48294cf84ae850f9da85c222427f659e42d39a2780b3e8ec519ba1d6399bd9",
+        "results/transient/slit_cycle/density_inversion/power_only/summary.json": "4faa4792cd618cbb1d84f30bbad5d9f5125296cba04e984c7f9797ea406c931d",
+        "results/transient/slit_cycle/density_inversion/pressure/input.json": "f558fc9da16a4084c3804c5596fe26c7a2d4733e7ceea8b35d31e8246d77674d",
+        "results/transient/slit_cycle/density_inversion/pressure/summary.json": "9da2ea3d7a1eac91f3c62684471cedc9a15546012c24d7d95d102bd7f4e62cdc",
+        "results/transient/slit_cycle/cached_spline/power_only/input.json": "78f9987694df8eb614185b5e0de9d3201aa1e9a97a9586cfe437af992d171695",
+        "results/transient/slit_cycle/cached_spline/power_only/curves.npz": "8afaaa4c1fc6a710afe164bf582fdd3e9740570ffaa78ff006c9c70cd5e67d84",
+        "results/transient/slit_cycle/cached_spline/power_only/summary.json": "3e24e1bc1023e70a3521c2b53b8b41c9a2ba769e8e18ea8ac10beb3817adbc36",
+        "results/transient/slit_cycle/cached_spline/pressure/input.json": "dbb3540a0aebe642af667541f23823ea73288aef6868f482331bec476f742fcf",
+        "results/transient/slit_cycle/cached_spline/pressure/summary.json": "39ea2cd7b2606b82441570ca0b810cda58a099a58c642a835ac8974c442bd147",
+        "results/transient/slit_cycle/pressure_coordinate/pressure/input.json": "814bec575da488aae00ed180b805eede871e289733d0715f3731e2d41a882d2b",
+        "results/transient/slit_cycle/pressure_coordinate/pressure/summary.json": "92cc687bd290c007f7e43f21d6ff72d434b05c2e6cec915985460d208b28ab37",
+        "investigations/slit_cycle/results.json": "16cbac36c0e9499b648f6681a791f0bee0a3cab8b9dc4b4c87d7c6adbfc596c4"
+      }
+    }
+  }
+}
