@@ -32,3 +32,11 @@ and supply validated reduced relations to the primary model.
 ## Completed offline calculations
 
 The [orbit audit](../../investigations/orbit_audit/README.md) identifies the equatorial forcing versus intended sun-synchronous geometry, checks distributed scheduled forces with changing mass, and supplies seasonal illumination envelopes. The [tether family study](../../investigations/tether_orbits/README.md) closes impulsive position/velocity/epoch with finite mother recoil. Neither supplies a qualified delivered-payoff result or changes the published production cycle.
+
+The [apogee departure screen](../../investigations/apogee_departure/README.md)
+checks whether a matching pickup carrier clears the next atmospheric encounter.
+It combines actual finite-thrust trajectory integration with optimistic
+power-specific-mass ceilings. The current solar and battery assumptions do not
+reach a stated 250 km clearance in the tested policy; a higher-perigee pickup
+also has a nonzero relative velocity. Export therefore needs an explicit
+departure architecture before a delivered-payoff surcharge can be trusted.

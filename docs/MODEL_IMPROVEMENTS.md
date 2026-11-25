@@ -91,3 +91,10 @@ resolves the distinction between millisecond sheet-thickness diffusion and
 thousand-second lateral conduction to coolant channels. It charges pipes, finite
 water, headers, pumping, radiators and an expansion-vessel lower bound. Coupled
 gas/valve response, actual packaging and periodic control still gate #15.
+
+The [apogee pickup/departure screen](../investigations/apogee_departure/README.md)
+exposes a separate delivery constraint (#11): current power-specific masses
+limit how quickly a matched carrier can raise its perigee before the next pass.
+More installed power does not remove a mass-proportional acceleration ceiling.
+High-thrust departure, mechanical exchange or repeated atmospheric capability
+must be accounted for before claiming a circular-delivery payoff.
