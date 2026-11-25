@@ -4,6 +4,12 @@ The accepted [v1.0.1 reference](publication/V1_0_1.md) is a repeat-cycle numeric
 study with a 306.4-day operating-orbit payoff. Its limitations are part of that
 result, not extra capabilities credited to the design.
 
+The [discrete package register](../investigations/packaged_geometry/README.md)
+provides collision-tested stowed envelopes, an intact coast-module layout and
+mass/inertia for the corrected development craft. A radial solar fan has only
+about 4.2% unobstructed projected area, so it is rejected; support, sun-facing
+deployment, hatch engineering and cycle life remain open in #12.
+
 The [cooling-options comparison](../investigations/cooling_options/README.md)
 retains mixing, PCM and once-through liquid alternatives with explicit model
 boundaries. Same-hardware LN2 injection conserves mass/energy but fails collection

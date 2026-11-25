@@ -1,5 +1,11 @@
 # Rack deployment, hatches and mechanisms
 
+The [discrete packaging study](../../investigations/packaged_geometry/README.md)
+now assigns charged development-hardware envelopes to explicit cells, preserves
+long coast-compressor modules, checks collisions and exports machine-readable
+mass/inertia and mesh geometry. A simple radial solar fan fails its shadowing
+test; a stowed fit alone is not a qualified deployed layout.
+
 **Current implementation:** [Folded package allocation and area-dependent deployment timing are now implemented](IMPLEMENTED_VOLUME.md). See that specification for scope and unresolved physics.
 
 
