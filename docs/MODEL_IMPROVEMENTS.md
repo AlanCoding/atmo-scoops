@@ -152,6 +152,14 @@ More installed power does not remove a mass-proportional acceleration ceiling.
 High-thrust departure, mechanical exchange or repeated atmospheric capability
 must be accounted for before claiming a circular-delivery payoff.
 
+The [finite cryogenic product-train reconstruction](../investigations/cryogenic_process/PRODUCT_TRAIN.md)
+separates condensation, warmer precooling and refrigerant recuperation (#7).
+Its five-level example requires 57.19 GJ refrigeration versus 33.11 GJ in the
+saved approximation, with 27.84 MW peak versus 15.64 MW installed. Increasing
+recuperator effectiveness can lower that work substantially, but increases
+required conductance. No imposed-history result is a new closed-cycle payoff;
+separator performance, exchanger geometry and cold inventory still need closure.
+
 The [pressure-coupled plate trial](../investigations/slit_cycle/README.md) now
 supports an implicit suction/flow/head/motor intersection. The unchanged
 power-only checkpoint reproduces, but the full pressure-coupled trial remains

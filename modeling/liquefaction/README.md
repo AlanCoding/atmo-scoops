@@ -8,6 +8,13 @@ energy balances, a laboratory design/measurement comparison, and pure-product
 enthalpy/exergy bounds. It does not supply a separation column, qualified
 hardware mass, or replacement whole-cycle payoff.
 
+The [finite product-train reconstruction](../../investigations/cryogenic_process/PRODUCT_TRAIN.md)
+compares that circuit family with the saved coast load. With 200/130 K precooling
+and separate condensation levels, its example needs 57.19 GJ refrigeration and
+27.84 MW peak against the saved 33.11 GJ and 15.64 MW rating. Higher recuperator
+effectiveness trades work for much larger conductance. These prescribed-flow
+comparisons do not provide a new receiver history, separator or accepted payoff.
+
 The [current optimized receiver/plant readout](../../investigations/staggered_stage_a/RECEIVER_COAST.md) records actual draw-down, processing limits, energy use, and the distinction between withdrawal and final venting. This is an audit of existing equations, not a new plant model.
 
 ## Scope and interfaces

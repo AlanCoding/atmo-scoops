@@ -1,0 +1,383 @@
+{
+  "cases": [
+    {
+      "effectiveness": 0.98,
+      "loss_fraction": 0.0,
+      "warm_K": 400.0,
+      "feed_K": 400.0,
+      "electric_J_kg_air": 11126585.14026066,
+      "cold_heat_J_kg_air": 526025.3749157018,
+      "recuperator_UA_W_K_per_air_kg_s": 8527862.317637598,
+      "neon_kg_s_per_air_kg_s": 171.3569077141387,
+      "circuits": [
+        {
+          "level": "Nitrogen",
+          "COP": 0.030696297807924718,
+          "neon_kg_s_per_air_kg_s": 59.76455457328427,
+          "pressure_ratio": 1.5273267442913399
+        },
+        {
+          "level": "Oxygen",
+          "COP": 0.03745391531253983,
+          "neon_kg_s_per_air_kg_s": 18.19623174242369,
+          "pressure_ratio": 1.4160356025410799
+        },
+        {
+          "level": "Argon",
+          "COP": 0.0065252624460610895,
+          "neon_kg_s_per_air_kg_s": 6.031850612733098,
+          "pressure_ratio": 1.2884265239756858
+        },
+        {
+          "level": "200K",
+          "COP": 0.11494821783882796,
+          "neon_kg_s_per_air_kg_s": 64.82400126272512,
+          "pressure_ratio": 1.121864868421495
+        },
+        {
+          "level": "130K",
+          "COP": 0.061038819940246285,
+          "neon_kg_s_per_air_kg_s": 22.540269522972515,
+          "pressure_ratio": 1.2398146061890294
+        }
+      ]
+    },
+    {
+      "effectiveness": 0.995,
+      "loss_fraction": 0.0,
+      "warm_K": 400.0,
+      "feed_K": 400.0,
+      "electric_J_kg_air": 5579893.729082072,
+      "cold_heat_J_kg_air": 526025.3749157018,
+      "recuperator_UA_W_K_per_air_kg_s": 33723715.314205065,
+      "neon_kg_s_per_air_kg_s": 170.51409599396126,
+      "circuits": [
+        {
+          "level": "Nitrogen",
+          "COP": 0.06241388824929297,
+          "neon_kg_s_per_air_kg_s": 59.132553114913115,
+          "pressure_ratio": 1.242110192098979
+        },
+        {
+          "level": "Oxygen",
+          "COP": 0.07532508633509505,
+          "neon_kg_s_per_air_kg_s": 18.085434559045787,
+          "pressure_ratio": 1.194780105982212
+        },
+        {
+          "level": "Argon",
+          "COP": 0.022358407541310802,
+          "neon_kg_s_per_air_kg_s": 5.98760049924527,
+          "pressure_ratio": 1.0792588830806196
+        },
+        {
+          "level": "200K",
+          "COP": 0.20090738797438565,
+          "neon_kg_s_per_air_kg_s": 64.80442896586398,
+          "pressure_ratio": 1.0681760908543916
+        },
+        {
+          "level": "130K",
+          "COP": 0.11753090367018587,
+          "neon_kg_s_per_air_kg_s": 22.5040788548931,
+          "pressure_ratio": 1.119578845098713
+        }
+      ]
+    },
+    {
+      "effectiveness": 0.999,
+      "loss_fraction": 0.0,
+      "warm_K": 400.0,
+      "feed_K": 400.0,
+      "electric_J_kg_air": 4112082.072883336,
+      "cold_heat_J_kg_air": 526025.3749157018,
+      "recuperator_UA_W_K_per_air_kg_s": 154747376.33527404,
+      "neon_kg_s_per_air_kg_s": 170.25223210966192,
+      "circuits": [
+        {
+          "level": "Nitrogen",
+          "COP": 0.08575290060694184,
+          "neon_kg_s_per_air_kg_s": 58.93384166373301,
+          "pressure_ratio": 1.17308252225022
+        },
+        {
+          "level": "Oxygen",
+          "COP": 0.10288220116034144,
+          "neon_kg_s_per_air_kg_s": 18.051703476230152,
+          "pressure_ratio": 1.1403627674323717
+        },
+        {
+          "level": "Argon",
+          "COP": 0.06257335878141837,
+          "neon_kg_s_per_air_kg_s": 5.97402445932829,
+          "pressure_ratio": 1.027875490885763
+        },
+        {
+          "level": "200K",
+          "COP": 0.25121049527407535,
+          "neon_kg_s_per_air_kg_s": 64.7990125700228,
+          "pressure_ratio": 1.0541994140555413
+        },
+        {
+          "level": "130K",
+          "COP": 0.15609576818790108,
+          "neon_kg_s_per_air_kg_s": 22.493649940347677,
+          "pressure_ratio": 1.0890674805039997
+        }
+      ]
+    },
+    {
+      "effectiveness": 0.98,
+      "loss_fraction": 0.01,
+      "warm_K": 400.0,
+      "feed_K": 400.0,
+      "electric_J_kg_air": 13165707.15979019,
+      "cold_heat_J_kg_air": 526025.3749157018,
+      "recuperator_UA_W_K_per_air_kg_s": 8463364.851275487,
+      "neon_kg_s_per_air_kg_s": 170.37083658255906,
+      "circuits": [
+        {
+          "level": "Nitrogen",
+          "COP": 0.02719058614173337,
+          "neon_kg_s_per_air_kg_s": 59.293019629090175,
+          "pressure_ratio": 1.610784079026127
+        },
+        {
+          "level": "Oxygen",
+          "COP": 0.03256483877696782,
+          "neon_kg_s_per_air_kg_s": 18.08739920412808,
+          "pressure_ratio": 1.4894211672652973
+        },
+        {
+          "level": "Argon",
+          "COP": 0.005740784140996855,
+          "neon_kg_s_per_air_kg_s": 5.708407985743619,
+          "pressure_ratio": 1.3518058116082399
+        },
+        {
+          "level": "200K",
+          "COP": 0.08265117996597807,
+          "neon_kg_s_per_air_kg_s": 64.80238861753747,
+          "pressure_ratio": 1.1718638842689877
+        },
+        {
+          "level": "130K",
+          "COP": 0.049882673164029126,
+          "neon_kg_s_per_air_kg_s": 22.47962114605972,
+          "pressure_ratio": 1.298620719949819
+        }
+      ]
+    },
+    {
+      "effectiveness": 0.995,
+      "loss_fraction": 0.01,
+      "warm_K": 400.0,
+      "feed_K": 400.0,
+      "electric_J_kg_air": 7419581.376517382,
+      "cold_heat_J_kg_air": 526025.3749157018,
+      "recuperator_UA_W_K_per_air_kg_s": 33290438.054553483,
+      "neon_kg_s_per_air_kg_s": 169.56255769923897,
+      "circuits": [
+        {
+          "level": "Nitrogen",
+          "COP": 0.05111678747188885,
+          "neon_kg_s_per_air_kg_s": 58.68444393344631,
+          "pressure_ratio": 1.302415013695468
+        },
+        {
+          "level": "Oxygen",
+          "COP": 0.0596475009948992,
+          "neon_kg_s_per_air_kg_s": 17.98045374031975,
+          "pressure_ratio": 1.251039491346791
+        },
+        {
+          "level": "Argon",
+          "COP": 0.014866158563794696,
+          "neon_kg_s_per_air_kg_s": 5.669719815022326,
+          "pressure_ratio": 1.1276052719379654
+        },
+        {
+          "level": "200K",
+          "COP": 0.12119780677040898,
+          "neon_kg_s_per_air_kg_s": 64.78337684294014,
+          "pressure_ratio": 1.114543254984327
+        },
+        {
+          "level": "130K",
+          "COP": 0.08413962470066957,
+          "neon_kg_s_per_air_kg_s": 22.44456336751043,
+          "pressure_ratio": 1.1697841654831171
+        }
+      ]
+    },
+    {
+      "effectiveness": 0.999,
+      "loss_fraction": 0.01,
+      "warm_K": 400.0,
+      "feed_K": 400.0,
+      "electric_J_kg_air": 5904625.081821037,
+      "cold_heat_J_kg_air": 526025.3749157018,
+      "recuperator_UA_W_K_per_air_kg_s": 149161311.64800084,
+      "neon_kg_s_per_air_kg_s": 169.3114768774625,
+      "circuits": [
+        {
+          "level": "Nitrogen",
+          "COP": 0.06644608231820327,
+          "neon_kg_s_per_air_kg_s": 58.49314998223226,
+          "pressure_ratio": 1.2283453467144243
+        },
+        {
+          "level": "Oxygen",
+          "COP": 0.0764201449138131,
+          "neon_kg_s_per_air_kg_s": 17.947899002948034,
+          "pressure_ratio": 1.1927513722652865
+        },
+        {
+          "level": "Argon",
+          "COP": 0.025620588560136725,
+          "neon_kg_s_per_air_kg_s": 5.657851139592356,
+          "pressure_ratio": 1.0728328665500881
+        },
+        {
+          "level": "200K",
+          "COP": 0.13847424840363037,
+          "neon_kg_s_per_air_kg_s": 64.77811547057199,
+          "pressure_ratio": 1.0996421897857611
+        },
+        {
+          "level": "130K",
+          "COP": 0.10297736000324167,
+          "neon_kg_s_per_air_kg_s": 22.434461282117866,
+          "pressure_ratio": 1.1371935569131069
+        }
+      ]
+    },
+    {
+      "effectiveness": 0.98,
+      "loss_fraction": 0.03,
+      "warm_K": 400.0,
+      "feed_K": 400.0,
+      "electric_J_kg_air": 17647675.5607253,
+      "cold_heat_J_kg_air": 526025.3749157018,
+      "recuperator_UA_W_K_per_air_kg_s": 8341073.813428114,
+      "neon_kg_s_per_air_kg_s": 168.51881432260194,
+      "circuits": [
+        {
+          "level": "Nitrogen",
+          "COP": 0.021710312144535112,
+          "neon_kg_s_per_air_kg_s": 58.372231683955185,
+          "pressure_ratio": 1.8080658553707512
+        },
+        {
+          "level": "Oxygen",
+          "COP": 0.025290261512115587,
+          "neon_kg_s_per_air_kg_s": 17.873431548110425,
+          "pressure_ratio": 1.661414626338595
+        },
+        {
+          "level": "Argon",
+          "COP": 0.004634887277352188,
+          "neon_kg_s_per_air_kg_s": 5.155449728904632,
+          "pressure_ratio": 1.499060870893914
+        },
+        {
+          "level": "200K",
+          "COP": 0.05110207240079404,
+          "neon_kg_s_per_air_kg_s": 64.758712008118,
+          "pressure_ratio": 1.2864988828552442
+        },
+        {
+          "level": "130K",
+          "COP": 0.035587944763706955,
+          "neon_kg_s_per_air_kg_s": 22.358989353513717,
+          "pressure_ratio": 1.4346224394812168
+        }
+      ]
+    },
+    {
+      "effectiveness": 0.995,
+      "loss_fraction": 0.03,
+      "warm_K": 400.0,
+      "feed_K": 400.0,
+      "electric_J_kg_air": 11419039.703999946,
+      "cold_heat_J_kg_air": 526025.3749157018,
+      "recuperator_UA_W_K_per_air_kg_s": 32468994.23759797,
+      "neon_kg_s_per_air_kg_s": 167.77464361783052,
+      "circuits": [
+        {
+          "level": "Nitrogen",
+          "COP": 0.036683331021997063,
+          "neon_kg_s_per_air_kg_s": 57.80840166318529,
+          "pressure_ratio": 1.4421579489364684
+        },
+        {
+          "level": "Oxygen",
+          "COP": 0.04105222823355531,
+          "neon_kg_s_per_air_kg_s": 17.773896061224967,
+          "pressure_ratio": 1.3808856537286938
+        },
+        {
+          "level": "Argon",
+          "COP": 0.009067625396156152,
+          "neon_kg_s_per_air_kg_s": 5.125406672636259,
+          "pressure_ratio": 1.2383317902620539
+        },
+        {
+          "level": "200K",
+          "COP": 0.06482832198805476,
+          "neon_kg_s_per_air_kg_s": 64.7408010220449,
+          "pressure_ratio": 1.2204609974093523
+        },
+        {
+          "level": "130K",
+          "COP": 0.05192225195100113,
+          "neon_kg_s_per_air_kg_s": 22.32613819873911,
+          "pressure_ratio": 1.2849375603472701
+        }
+      ]
+    },
+    {
+      "effectiveness": 0.999,
+      "loss_fraction": 0.03,
+      "warm_K": 400.0,
+      "feed_K": 400.0,
+      "electric_J_kg_air": 9791403.134949738,
+      "cold_heat_J_kg_air": 526025.3749157018,
+      "recuperator_UA_W_K_per_air_kg_s": 139292327.7247788,
+      "neon_kg_s_per_air_kg_s": 167.54357977104615,
+      "circuits": [
+        {
+          "level": "Nitrogen",
+          "COP": 0.044671086174891496,
+          "neon_kg_s_per_air_kg_s": 57.63126831703689,
+          "pressure_ratio": 1.3557982530510049
+        },
+        {
+          "level": "Oxygen",
+          "COP": 0.04904819865919466,
+          "neon_kg_s_per_air_kg_s": 17.743603829807814,
+          "pressure_ratio": 1.3132132553319569
+        },
+        {
+          "level": "Argon",
+          "COP": 0.012100809607120875,
+          "neon_kg_s_per_air_kg_s": 5.116192264014969,
+          "pressure_ratio": 1.1754391495201615
+        },
+        {
+          "level": "200K",
+          "COP": 0.06983505479341347,
+          "neon_kg_s_per_air_kg_s": 64.73584410649906,
+          "pressure_ratio": 1.2033492062409399
+        },
+        {
+          "level": "130K",
+          "COP": 0.059113336513782595,
+          "neon_kg_s_per_air_kg_s": 22.316671253687424,
+          "pressure_ratio": 1.2473475947983175
+        }
+      ]
+    }
+  ],
+  "scope": "Fixed process/temperature sensitivity; no hardware fit or new cycle."
+}
