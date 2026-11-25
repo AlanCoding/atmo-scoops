@@ -1,0 +1,228 @@
+{
+  "source": "results/transient/coupled_sizing/pressure1025/replay.json.gz",
+  "unmixed_source_inlet_pressure_Pa": 413.455467228755,
+  "kinetic_energy_J_kg": 30993653.470463995,
+  "cases": [
+    {
+      "speed_m_s": 7873.201822697548,
+      "pressure_Pa": 413.455467228755,
+      "ambient_K": 193.13340350111568,
+      "mixing_kg_per_new_kg": 0,
+      "equilibrium_hot_K": 5669.2802045547905,
+      "hot_mass_fractions": {
+        "N2": 0.17570679765704172,
+        "O2": 2.0668373590909726e-06,
+        "NO": 0.00038328816135151485,
+        "N": 0.5787982700871988,
+        "O": 0.2315236495107293,
+        "N2+": 6.295723641124493e-06,
+        "O2+": 2.9865059724950736e-08,
+        "NO+": 0.000366128778880725,
+        "N+": 0.00013879504520337716,
+        "O+": 7.466351966359002e-05,
+        "e-": 1.481387110716752e-08,
+        "Ar": 0.012999999999999819
+      },
+      "oxygen_in_atomic_forms_fraction": 0.998268590648252,
+      "enthalpy_error_J_kg": -2.5194138288497925e-05,
+      "element_error": 1.6653345369377348e-15,
+      "gas_volume_m3_per_new_kg": 7120.629951600493,
+      "cooling_to_1000K_J_per_new_kg": 30140400.28830421,
+      "frozen_vs_recombined_at_1000K_J_per_new_kg": 23387892.36450914,
+      "qualification": "Equilibrium complete-stagnation and ideal homogeneous injection bound; no reaction time, wall catalysis, survival or upstream prevention is established."
+    },
+    {
+      "speed_m_s": 7873.201822697548,
+      "pressure_Pa": 413.455467228755,
+      "ambient_K": 193.13340350111568,
+      "mixing_kg_per_new_kg": 2,
+      "equilibrium_hot_K": 4618.736666758692,
+      "hot_mass_fractions": {
+        "N2": 0.8221987156300977,
+        "O2": 4.163835533604035e-06,
+        "NO": 0.0007709055588001457,
+        "N": 0.09574825100897978,
+        "O": 0.07688789733764011,
+        "N2+": 1.0533160867169498e-07,
+        "O2+": 1.2727029401382132e-09,
+        "NO+": 5.623073362286949e-05,
+        "N+": 1.4816249268639618e-07,
+        "O+": 2.467507913953886e-07,
+        "e-": 1.044396657165432e-09,
+        "Ar": 0.004333333333333231
+      },
+      "oxygen_in_atomic_forms_fraction": 0.9942432425228317,
+      "enthalpy_error_J_kg": 1.4005228877067566e-05,
+      "element_error": 8.881784197001252e-16,
+      "gas_volume_m3_per_new_kg": 11460.410351976994,
+      "cooling_to_1000K_J_per_new_kg": 27745032.602221414,
+      "frozen_vs_recombined_at_1000K_J_per_new_kg": 13428055.26839142,
+      "qualification": "Equilibrium complete-stagnation and ideal homogeneous injection bound; no reaction time, wall catalysis, survival or upstream prevention is established."
+    },
+    {
+      "speed_m_s": 7873.201822697548,
+      "pressure_Pa": 413.455467228755,
+      "ambient_K": 193.13340350111568,
+      "mixing_kg_per_new_kg": 10,
+      "equilibrium_hot_K": 2262.8979751212796,
+      "hot_mass_fractions": {
+        "N2": 0.9757248992673427,
+        "O2": 0.014752735746227685,
+        "NO": 0.004289085212052943,
+        "N": 1.998734322098693e-07,
+        "O": 0.004051261428467885,
+        "NO+": 2.9065000136526033e-10,
+        "Ar": 0.001181818181818574
+      },
+      "oxygen_in_atomic_forms_fraction": 0.19208567117735456,
+      "enthalpy_error_J_kg": 1.6647391021251678e-06,
+      "element_error": 6.661338147750939e-16,
+      "gas_volume_m3_per_new_kg": 17878.643998801406,
+      "cooling_to_1000K_J_per_new_kg": 18163736.47116936,
+      "frozen_vs_recombined_at_1000K_J_per_new_kg": 847266.5188458547,
+      "qualification": "Equilibrium complete-stagnation and ideal homogeneous injection bound; no reaction time, wall catalysis, survival or upstream prevention is established."
+    },
+    {
+      "speed_m_s": 7873.201822697548,
+      "pressure_Pa": 413.455467228755,
+      "ambient_K": 193.13340350111568,
+      "mixing_kg_per_new_kg": 15,
+      "equilibrium_hot_K": 1624.1540003376697,
+      "hot_mass_fractions": {
+        "N2": 0.9843965122674606,
+        "O2": 0.014148472680686018,
+        "NO": 0.0006233581523691866,
+        "O": 1.915689062515957e-05,
+        "Ar": 0.0008124999999999664
+      },
+      "oxygen_in_atomic_forms_fraction": 0.001321164870711208,
+      "enthalpy_error_J_kg": 2.187560312449932e-05,
+      "element_error": 1.1579626146840383e-13,
+      "gas_volume_m3_per_new_kg": 18616.344688546753,
+      "cooling_to_1000K_J_per_new_kg": 12175462.863823023,
+      "frozen_vs_recombined_at_1000K_J_per_new_kg": 34779.0554489363,
+      "qualification": "Equilibrium complete-stagnation and ideal homogeneous injection bound; no reaction time, wall catalysis, survival or upstream prevention is established."
+    },
+    {
+      "speed_m_s": 7873.201822697548,
+      "pressure_Pa": 413.455467228755,
+      "ambient_K": 193.13340350111568,
+      "mixing_kg_per_new_kg": 30,
+      "equilibrium_hot_K": 837.4355102917111,
+      "hot_mass_fractions": {
+        "N2": 0.9920964073328493,
+        "O2": 0.007483451933534362,
+        "NO": 7.858945922158195e-07,
+        "Ar": 0.0004193548387099652
+      },
+      "oxygen_in_atomic_forms_fraction": 4.197131837836623e-11,
+      "enthalpy_error_J_kg": -7.1249669417738914e-06,
+      "element_error": 1.1419250961486327e-13,
+      "gas_volume_m3_per_new_kg": 18615.900795912432,
+      "cooling_to_1000K_J_per_new_kg": -5789302.220026682,
+      "frozen_vs_recombined_at_1000K_J_per_new_kg": -552.8072888777824,
+      "qualification": "Equilibrium complete-stagnation and ideal homogeneous injection bound; no reaction time, wall catalysis, survival or upstream prevention is established."
+    }
+  ],
+  "mixing_ratio_for_target_K": {
+    "1000": 25.16611412875534,
+    "2000": 11.783497059164514,
+    "3000": 6.457301070941933
+  },
+  "pressure_sensitivity": [
+    {
+      "speed_m_s": 7873.201822697548,
+      "pressure_Pa": 41.345546722875504,
+      "ambient_K": 193.13340350111568,
+      "mixing_kg_per_new_kg": 0.0,
+      "equilibrium_hot_K": 5151.517940735016,
+      "hot_mass_fractions": {
+        "N2": 0.1523382476021621,
+        "O2": 6.134008742866701e-07,
+        "NO": 0.0001614661659679113,
+        "N": 0.6023730544061687,
+        "O": 0.23171625023760897,
+        "N2+": 2.4515853023407527e-06,
+        "O2+": 8.811457614160582e-09,
+        "NO+": 0.00026988514669829564,
+        "N+": 8.48830741254656e-05,
+        "O+": 5.312944091549246e-05,
+        "e-": 1.0128717547217207e-08,
+        "Ar": 0.013000000000001054
+      },
+      "oxygen_in_atomic_forms_fraction": 0.9990059468901874,
+      "enthalpy_error_J_kg": -2.53431499004364e-05,
+      "element_error": 2.3314683517128287e-15,
+      "gas_volume_m3_per_new_kg": 65569.68250316095,
+      "cooling_to_1000K_J_per_new_kg": 30140400.267019767,
+      "frozen_vs_recombined_at_1000K_J_per_new_kg": 24179416.741557997,
+      "qualification": "Equilibrium complete-stagnation and ideal homogeneous injection bound; no reaction time, wall catalysis, survival or upstream prevention is established."
+    },
+    {
+      "speed_m_s": 7873.201822697548,
+      "pressure_Pa": 413.455467228755,
+      "ambient_K": 193.13340350111568,
+      "mixing_kg_per_new_kg": 0.0,
+      "equilibrium_hot_K": 5669.2802045547905,
+      "hot_mass_fractions": {
+        "N2": 0.17570679765704172,
+        "O2": 2.0668373590909726e-06,
+        "NO": 0.00038328816135151485,
+        "N": 0.5787982700871988,
+        "O": 0.2315236495107293,
+        "N2+": 6.295723641124493e-06,
+        "O2+": 2.9865059724950736e-08,
+        "NO+": 0.000366128778880725,
+        "N+": 0.00013879504520337716,
+        "O+": 7.466351966359002e-05,
+        "e-": 1.481387110716752e-08,
+        "Ar": 0.012999999999999819
+      },
+      "oxygen_in_atomic_forms_fraction": 0.998268590648252,
+      "enthalpy_error_J_kg": -2.5194138288497925e-05,
+      "element_error": 1.6653345369377348e-15,
+      "gas_volume_m3_per_new_kg": 7120.629951600493,
+      "cooling_to_1000K_J_per_new_kg": 30140400.28830421,
+      "frozen_vs_recombined_at_1000K_J_per_new_kg": 23387892.36450914,
+      "qualification": "Equilibrium complete-stagnation and ideal homogeneous injection bound; no reaction time, wall catalysis, survival or upstream prevention is established."
+    },
+    {
+      "speed_m_s": 7873.201822697548,
+      "pressure_Pa": 4134.554672287551,
+      "ambient_K": 193.13340350111568,
+      "mixing_kg_per_new_kg": 0.0,
+      "equilibrium_hot_K": 6289.284945961308,
+      "hot_mass_fractions": {
+        "N2": 0.2041515398491714,
+        "O2": 7.1186494843699444e-06,
+        "NO": 0.0009180234646645274,
+        "N": 0.5499547027091082,
+        "O": 0.2311362416196597,
+        "N2+": 1.5970156339705008e-05,
+        "O2+": 1.0119128247951901e-07,
+        "NO+": 0.0004966946431422169,
+        "N+": 0.0002173744153028297,
+        "O+": 0.00010221188792613635,
+        "e-": 2.1413918265053228e-08,
+        "Ar": 0.012999999999999994
+      },
+      "oxygen_in_atomic_forms_fraction": 0.9967174720154548,
+      "enthalpy_error_J_kg": 0.0002807043492794037,
+      "element_error": 5.551115123125783e-16,
+      "gas_volume_m3_per_new_kg": 776.959062220472,
+      "cooling_to_1000K_J_per_new_kg": 30140400.295340683,
+      "frozen_vs_recombined_at_1000K_J_per_new_kg": 22420406.512431234,
+      "qualification": "Equilibrium complete-stagnation and ideal homogeneous injection bound; no reaction time, wall catalysis, survival or upstream prevention is established."
+    }
+  ],
+  "library_versions": {
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0"
+  },
+  "thermochemical_data_sha256": {
+    "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+    "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+  },
+  "primary_cycle_changed": false,
+  "note": "Static pressure is a comparison boundary, not solved shock recovery. Perfect premixing has no kinetic or material-life validation."
+}

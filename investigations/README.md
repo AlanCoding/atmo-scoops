@@ -87,3 +87,9 @@ General component calculations and annotated references live in
 - [Finite-mother tether orbit families](tether_orbits/README.md): 3:2–10:9 release/capture roots, recoil, reaction torque and off-nominal misses; no free momentum reservoir.
 
 - [Component response maps and matched searches](map_validation/README.md): fresh derivatives succeed; reused derivatives exhaust a bounded search; all forward cycles complete.
+
+- [Plate-channel pressure and heat-transfer benchmarks](channel_hydraulics/README.md): positive suction/flow intersection and an independent Graetz comparison; current thermal-spacing credit remains unvalidated.
+- [Propulsion capability and chemical-energy audit](propulsion_calibration/README.md): measured gas-specific boundaries, efficiency sensitivity and tail footprint.
+- [Coast thermal recovery and warm-fluid phase audit](thermal_recovery/README.md): independent cooling integral, environmental limits and the ammonia critical-temperature mismatch.
+
+- [Reacting-inlet equilibrium and mixing bounds](reacting_inlet/README.md): element/enthalpy conservation, chemical-energy allocation and limits of upstream-quench claims.
