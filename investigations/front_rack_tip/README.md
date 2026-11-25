@@ -1,5 +1,7 @@
 # First-rack leading-edge temperature: preliminary conduction screen
 
+**The completed [axial sensitivity calculation](AXIAL_MODEL.md) extends this analytical screen with conservative heat redistribution, time histories and convergence checks.**
+
 This is offline pre-work for a local thermal constraint, not a new optimized design.
 The source is the independently replayed dynamic-shear candidate with a 279.04-day
 operating-orbit payoff. It does not revise the published v1.0.1 reference.

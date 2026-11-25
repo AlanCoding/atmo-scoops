@@ -1,0 +1,122 @@
+{
+  "source": "results/transient/reduced_optimization/dynamic_skin_closed/replay.json.gz",
+  "geometry": {
+    "mass_kg": 376992.60454762017,
+    "row_length_m": 0.8815477678634317,
+    "edge_area_m2": 33.30596005915806,
+    "rows": 4
+  },
+  "peak_free_stream_kinetic_flux_W_m2": 1777641.2119469666,
+  "interpretation": "Prescribed redistribution of saved heat, not a predicted edge heat flux or coupled-gas solution",
+  "resolution": [
+    {
+      "nodes": 128,
+      "dt_s": 1.0,
+      "maximum_edge_K": 984.7519703577032,
+      "maximum_energy_residual_J": 0.00018310546875
+    },
+    {
+      "nodes": 256,
+      "dt_s": 0.5,
+      "maximum_edge_K": 984.9151047932193,
+      "maximum_energy_residual_J": 0.00054931640625
+    },
+    {
+      "nodes": 512,
+      "dt_s": 0.25,
+      "maximum_edge_K": 984.937343198208,
+      "maximum_energy_residual_J": 0.000396728515625
+    },
+    {
+      "nodes": 1024,
+      "dt_s": 0.125,
+      "maximum_edge_K": 984.9335236482411,
+      "maximum_energy_residual_J": 0.00042724609375
+    }
+  ],
+  "conductivity": [
+    {
+      "k_W_m_K": 20.0,
+      "maximum_edge_K": 1044.9598886077076,
+      "maximum_energy_residual_J": 0.000579833984375
+    },
+    {
+      "k_W_m_K": 40.0,
+      "maximum_edge_K": 984.9746103132239,
+      "maximum_energy_residual_J": 0.0006103515625
+    },
+    {
+      "k_W_m_K": 80.0,
+      "maximum_edge_K": 945.0016082761567,
+      "maximum_energy_residual_J": 0.000579833984375
+    }
+  ],
+  "cases": {
+    "0.0": {
+      "maximum_edge_K": 865.0601358179854,
+      "maximum_bulk_K": 865.0601358179846,
+      "maximum_energy_residual_J": 0.0006103515625,
+      "redistributed_J": 0.0,
+      "heat_budget_clipped_steps": 0,
+      "nodes": 512,
+      "dt_s": 0.5,
+      "k_W_m_K": 40.0
+    },
+    "0.01": {
+      "maximum_edge_K": 874.3765431345097,
+      "maximum_bulk_K": 865.0601358179846,
+      "maximum_energy_residual_J": 0.000579833984375,
+      "redistributed_J": 102021002.40070665,
+      "heat_budget_clipped_steps": 353,
+      "nodes": 512,
+      "dt_s": 0.5,
+      "k_W_m_K": 40.0
+    },
+    "0.03": {
+      "maximum_edge_K": 895.9390707019053,
+      "maximum_bulk_K": 865.0601358179846,
+      "maximum_energy_residual_J": 0.000244140625,
+      "redistributed_J": 306063007.20212,
+      "heat_budget_clipped_steps": 378,
+      "nodes": 512,
+      "dt_s": 0.5,
+      "k_W_m_K": 40.0
+    },
+    "0.1": {
+      "maximum_edge_K": 984.9746103132239,
+      "maximum_bulk_K": 865.0601358179846,
+      "maximum_energy_residual_J": 0.0006103515625,
+      "redistributed_J": 1020209597.717932,
+      "heat_budget_clipped_steps": 390,
+      "nodes": 512,
+      "dt_s": 0.5,
+      "k_W_m_K": 40.0
+    },
+    "0.3": {
+      "maximum_edge_K": 1287.337845476441,
+      "maximum_bulk_K": 865.0601358179846,
+      "maximum_energy_residual_J": 0.000274658203125,
+      "redistributed_J": 3060627655.91838,
+      "heat_budget_clipped_steps": 395,
+      "nodes": 512,
+      "dt_s": 0.5,
+      "k_W_m_K": 40.0
+    },
+    "1.0": {
+      "maximum_edge_K": 2399.979065848826,
+      "maximum_bulk_K": 865.0601358179846,
+      "maximum_energy_residual_J": 0.000396728515625,
+      "redistributed_J": 10202079051.197979,
+      "heat_budget_clipped_steps": 401,
+      "nodes": 512,
+      "dt_s": 0.5,
+      "k_W_m_K": 40.0
+    }
+  },
+  "freestream_edge_regime": {
+    "mean_free_path_m": 0.009705464555928776,
+    "thickness_m": 0.0014318142281229283,
+    "Kn_half_thickness": 13.556876814462711,
+    "note": "Free-stream screen only; post-shock edge conditions remain unknown"
+  }
+}

@@ -72,3 +72,5 @@ General component calculations and annotated references live in
 - [Pressure-coordinate semantics and bounded column inversion](pressure_coordinates/README.md): distinguishes a pressure acceptance target from hardware sizing; no new feasible-design claim.
 
 - [One-pass design worksheet](design_worksheet/README.md): typed inputs, additive mass/volume accounting, scheduled cycle audit and conditional-perigee export.
+
+- [First-rack edge versus bulk temperature](front_rack_tip/AXIAL_MODEL.md): conservative axial heat redistribution, boundary uncertainty and numerical verification.
