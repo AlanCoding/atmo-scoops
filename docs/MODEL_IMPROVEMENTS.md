@@ -43,3 +43,5 @@ v1.1 and v2.0 concepts without assigning them numerical benefits.
 The [one-pass design worksheet](../investigations/design_worksheet/README.md) now exposes scalar roles, additive hardware budgets, conditional perigee and saved-cycle scheduled accounting (#2 complete). The [publication provenance guard](../investigations/publication_v1_0_1/PROVENANCE.md) protects the frozen v1.0.1 assets independently of new numerical development (#28 complete).
 
 The [first-rack axial conduction investigation](../investigations/front_rack_tip/AXIAL_MODEL.md) supplies conservative heat-localization sensitivities (#25). It does not identify the reacting-inlet heat flux or qualify reusable edge life.
+
+The [thermal score interface](../investigations/front_rack_tip/THERMAL_POLICY.md) separates synthetic preference days from physical payoff and supplies a hard edge-temperature gate (#26). Its material cap is provisional; it is not a reusable-flight qualification.

@@ -73,7 +73,7 @@ continuum stagnation correlation at a millimetre-scale edge. Check local Knudsen
 number before choosing that correlation. Keep axial conduction explicit and
 prevent double counting heat already transferred to the bulk rack.
 
-## Proposed optimization score, separate from physical payoff
+## Implemented offline score, separate from physical payoff
 
 Let `T_on` be the onset of a preferred thermal margin, and `T_lim` the declared
 maximum permitted edge temperature. For `T_on < T_peak < T_lim`, define
@@ -85,8 +85,7 @@ maximum permitted edge temperature. For `T_on < T_peak < T_lim`, define
 Below onset the penalty is zero. At or above the limit the candidate is infeasible.
 The penalty and its first derivative are continuous at onset; it diverges toward
 the limit. With D0 = 1 day, z = 0.5, 0.9 and 0.99 add 1, 81 and 9,801 days.
-These are policy examples, not estimated maintenance costs. Onset, limit and
-weight need explicit sensitivity runs; no numerical choices have been integrated.
+These are policy examples, not estimated maintenance costs. The [implemented policy and sensitivity sweep](THERMAL_POLICY.md) now test onset, limit and weight. The primary optimizer remains unchanged pending an identified edge boundary.
 The solver should handle infeasibility through explicit constraint residuals,
 not receive NaNs or an uncontrolled infinite objective during finite differences.
 Always report physical payoff, penalty and total score separately.

@@ -1,0 +1,1842 @@
+{
+  "source": "results/transient/reduced_optimization/dynamic_skin_closed/replay.json.gz",
+  "interpretation": "Policy sensitivity at fixed physical design; not a new optimum or measured operating cost",
+  "rows": [
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 134.93986418201462,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 125.62345686549031,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 104.06092929809472,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 3.1983565328667183,
+      "objective_days": 282.2420632624447,
+      "temperature_margin_K": 15.025389686776066,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.5010048663334508,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 2.4769558562519172e+16,
+      "objective_days": 2.4769558562519452e+16,
+      "temperature_margin_K": -287.3378454764411,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 172399213172045.53,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 5.879544156693222e+17,
+      "objective_days": 5.879544156693225e+17,
+      "temperature_margin_K": -1399.979065848826,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 839939439746661.5,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 134.93986418201462,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 125.62345686549031,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 104.06092929809472,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 31.983565328667183,
+      "objective_days": 311.0272720582451,
+      "temperature_margin_K": 15.025389686776066,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 5.010048663334507,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 2.476955856251917e+17,
+      "objective_days": 2.47695585625192e+17,
+      "temperature_margin_K": -287.3378454764411,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 1723992131720455.2,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 5.879544156693222e+18,
+      "objective_days": 5.879544156693222e+18,
+      "temperature_margin_K": -1399.979065848826,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 8399394397466614.0,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 134.93986418201462,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 125.62345686549031,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 104.06092929809472,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 319.8356532866718,
+      "objective_days": 598.8793600162497,
+      "temperature_margin_K": 15.025389686776066,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 50.10048663334507,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 2.4769558562519173e+18,
+      "objective_days": 2.476955856251918e+18,
+      "temperature_margin_K": -287.3378454764411,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 1.7239921317204554e+16,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 5.879544156693222e+19,
+      "objective_days": 5.879544156693222e+19,
+      "temperature_margin_K": -1399.979065848826,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 8.399394397466614e+16,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 900.0,
+        "limit_K": 1000.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.023246062104770624,
+      "objective_days": 279.0669527916827,
+      "temperature_margin_K": 134.93986418201462,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.001059141903882396,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.03505342825751912,
+      "objective_days": 279.07876015783546,
+      "temperature_margin_K": 125.62345686549031,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0015006650245133915,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.08499935201428221,
+      "objective_days": 279.1287060815922,
+      "temperature_margin_K": 104.06092929809472,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0034055902894995493,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 15.155586703262507,
+      "objective_days": 294.1992934328404,
+      "temperature_margin_K": 15.025389686776066,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 2.181196938084384,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 6192964318215570.0,
+      "objective_days": 6192964318215849.0,
+      "temperature_margin_K": -287.3378454764411,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 43101803143011.38,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 1.469914037104609e+17,
+      "objective_days": 1.469914037104612e+17,
+      "temperature_margin_K": -1399.979065848826,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 209986859786665.3,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.23246062104770623,
+      "objective_days": 279.27616735062566,
+      "temperature_margin_K": 134.93986418201462,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.01059141903882396,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.3505342825751912,
+      "objective_days": 279.39424101215315,
+      "temperature_margin_K": 125.62345686549031,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.015006650245133916,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.849993520142822,
+      "objective_days": 279.8937002497208,
+      "temperature_margin_K": 104.06092929809472,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.03405590289499549,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 151.55586703262506,
+      "objective_days": 430.599573762203,
+      "temperature_margin_K": 15.025389686776066,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 21.811969380843838,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 6.19296431821557e+16,
+      "objective_days": 6.1929643182155976e+16,
+      "temperature_margin_K": -287.3378454764411,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 431018031430113.8,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 1.4699140371046088e+18,
+      "objective_days": 1.469914037104609e+18,
+      "temperature_margin_K": -1399.979065848826,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 2099868597866653.0,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 2.324606210477062,
+      "objective_days": 281.368312940055,
+      "temperature_margin_K": 134.93986418201462,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.10591419038823957,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 3.505342825751912,
+      "objective_days": 282.5490495553299,
+      "temperature_margin_K": 125.62345686549031,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.15006650245133918,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 8.49993520142822,
+      "objective_days": 287.54364193100616,
+      "temperature_margin_K": 104.06092929809472,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.340559028949955,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 1515.5586703262506,
+      "objective_days": 1794.6023770558286,
+      "temperature_margin_K": 15.025389686776066,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 218.11969380843843,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 6.19296431821557e+17,
+      "objective_days": 6.192964318215572e+17,
+      "temperature_margin_K": -287.3378454764411,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 4310180314301138.5,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 1.4699140371046089e+19,
+      "objective_days": 1.4699140371046089e+19,
+      "temperature_margin_K": -1399.979065848826,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 2.0998685978666532e+16,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 800.0,
+        "limit_K": 1000.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 334.9398641820146,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 325.6234568654903,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 304.0609292980947,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 215.02538968677607,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 2288915928110064.5,
+      "objective_days": 2288915928110343.5,
+      "temperature_margin_K": -87.33784547644109,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 52407213172045.58,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 4.3196572771999e+17,
+      "objective_days": 4.319657277199903e+17,
+      "temperature_margin_K": -1199.979065848826,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 719947439746661.5,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 334.9398641820146,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 325.6234568654903,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 304.0609292980947,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 215.02538968677607,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 2.2889159281100644e+16,
+      "objective_days": 2.2889159281100924e+16,
+      "temperature_margin_K": -87.33784547644109,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 524072131720455.75,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 4.3196572771998996e+18,
+      "objective_days": 4.3196572771999e+18,
+      "temperature_margin_K": -1199.979065848826,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 7199474397466614.0,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 334.9398641820146,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 325.6234568654903,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 304.0609292980947,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 215.02538968677607,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 2.2889159281100643e+17,
+      "objective_days": 2.2889159281100672e+17,
+      "temperature_margin_K": -87.33784547644109,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 5240721317204557.0,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 4.3196572771999e+19,
+      "objective_days": 4.3196572771999e+19,
+      "temperature_margin_K": -1199.979065848826,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 7.1994743974666136e+16,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1100.0,
+        "limit_K": 1200.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 334.9398641820146,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 325.6234568654903,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 304.0609292980947,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 215.02538968677607,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 572403689613292.2,
+      "objective_days": 572403689613571.2,
+      "temperature_margin_K": -87.33784547644109,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 13103803143011.395,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 1.0799383175312782e+17,
+      "objective_days": 1.079938317531281e+17,
+      "temperature_margin_K": -1199.979065848826,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 179988859786665.38,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 334.9398641820146,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 325.6234568654903,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 304.0609292980947,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 215.02538968677607,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 5724036896132922.0,
+      "objective_days": 5724036896133201.0,
+      "temperature_margin_K": -87.33784547644109,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 131038031430113.94,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 1.0799383175312782e+18,
+      "objective_days": 1.0799383175312785e+18,
+      "temperature_margin_K": -1199.979065848826,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 1799888597866653.5,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 334.9398641820146,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 325.6234568654903,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 304.0609292980947,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 215.02538968677607,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 5.724036896132922e+16,
+      "objective_days": 5.7240368961329496e+16,
+      "temperature_margin_K": -87.33784547644109,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 1310380314301139.2,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 1.0799383175312781e+19,
+      "objective_days": 1.0799383175312781e+19,
+      "temperature_margin_K": -1199.979065848826,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 1.7998885978666534e+16,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1000.0,
+        "limit_K": 1200.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 534.9398641820146,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 525.6234568654903,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 504.0609292980947,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 415.02538968677607,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 112.66215452355891,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 2.9997543977065766e+17,
+      "objective_days": 2.999754397706579e+17,
+      "temperature_margin_K": -999.9790658488259,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 599955439746661.5,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 534.9398641820146,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 525.6234568654903,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 504.0609292980947,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 415.02538968677607,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 112.66215452355891,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 2.9997543977065764e+18,
+      "objective_days": 2.999754397706577e+18,
+      "temperature_margin_K": -999.9790658488259,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 5999554397466614.0,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 534.9398641820146,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 525.6234568654903,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 504.0609292980947,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 415.02538968677607,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 112.66215452355891,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 2.9997543977065763e+19,
+      "objective_days": 2.9997543977065763e+19,
+      "temperature_margin_K": -999.9790658488259,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 5.9995543974666136e+16,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1300.0,
+        "limit_K": 1400.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 534.9398641820146,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 525.6234568654903,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 504.0609292980947,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 415.02538968677607,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.06009645352396414,
+      "objective_days": 279.1038031831019,
+      "temperature_margin_K": 112.66215452355891,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.00244302723501672,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 7.499585979579474e+16,
+      "objective_days": 7.4995859795795e+16,
+      "temperature_margin_K": -999.9790658488259,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 149990859786665.38,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 0.1,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 534.9398641820146,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 525.6234568654903,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 504.0609292980947,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 415.02538968677607,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.6009645352396413,
+      "objective_days": 279.6446712648176,
+      "temperature_margin_K": 112.66215452355891,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.024430272350167197,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 7.499585979579474e+17,
+      "objective_days": 7.499585979579476e+17,
+      "temperature_margin_K": -999.9790658488259,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 1499908597866653.5,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 1.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.0,
+      "edge_K": 865.0601358179854,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 534.9398641820146,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.01,
+      "edge_K": 874.3765431345097,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 525.6234568654903,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.03,
+      "edge_K": 895.9390707019053,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 504.0609292980947,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.1,
+      "edge_K": 984.9746103132239,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 0.0,
+      "objective_days": 279.04370672957793,
+      "temperature_margin_K": 415.02538968677607,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.0,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 0.3,
+      "edge_K": 1287.337845476441,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 6.009645352396413,
+      "objective_days": 285.05335208197437,
+      "temperature_margin_K": 112.66215452355891,
+      "thermal_feasible": true,
+      "penalty_derivative_days_K": 0.244302723501672,
+      "numerical_continuation": false,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    },
+    {
+      "deposition_factor": 1.0,
+      "edge_K": 2399.979065848826,
+      "physical_payoff_days": 279.04370672957793,
+      "temperature_penalty_days": 7.499585979579474e+18,
+      "objective_days": 7.499585979579474e+18,
+      "temperature_margin_K": -999.9790658488259,
+      "thermal_feasible": false,
+      "penalty_derivative_days_K": 1.4999085978666534e+16,
+      "numerical_continuation": true,
+      "policy": {
+        "onset_K": 1200.0,
+        "limit_K": 1400.0,
+        "weight_days": 10.0,
+        "continuation_fraction": 0.0001
+      }
+    }
+  ]
+}
