@@ -24,8 +24,11 @@ class ConstraintViolation(RuntimeError):
 PROP_Y=np.array([.755,.232,0.])/.987
 LI={name:40+i for i,name in enumerate(LEDGERS)}
 
-def simulate(config,samples=1001,*,environment=None):
+def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=None):
  d,c=read_config(config);power_only=d.rack_loss_mode=='power_only';hydraulic_loss=c.rack_loss_multiplier if not power_only else 0.;hw=compile_hardware(d,c);th=properties();geom=hw['geometry'];mats=[material(n) for n in d.materials]
+ nominal_d=d
+ from .carry import physical_state,apply_controls,STATE_LAYOUT
+ d,control_report=apply_controls(d,hw,controls)
  th.table_enabled=d.compression_model=='HEOS_table'
  V=np.array([g['gas_m3'] for g in geom]);M=np.array([g['mass_kg'] for g in geom]);start,end=hw['start_s'],hw['end_s'];o=hw['orbit']
  y0=np.zeros(40+len(LEDGERS));y0[20:25]=[m.energy(T)*mass/1e6 for m,T,mass in zip(mats,d.rack_initial_K,M)]
@@ -39,12 +42,17 @@ def simulate(config,samples=1001,*,environment=None):
  if gas_mode:
   y0[35:38]=d.gas_reserve_kg*np.array(d.gas_initial_fractions)
   h0,_,R0=th.at(d.gas_initial_K,np.array(d.gas_initial_fractions));y0[38]=d.gas_reserve_kg*(np.array(d.gas_initial_fractions)@h0-R0*d.gas_initial_K)/1e6
+ if initial_state is not None:
+  y0[:40]=physical_state(initial_state)
+  if y0[25]>capacity*(1+1e-9):raise ValueError('Carried battery exceeds installed capacity')
  Emax=np.array([b['spin_energy_J'] for b in hw['banks']]+[sum(b['spin_energy_J'] for b in hw['coast_banks']),hw['gas_system']['fill_bank']['spin_energy_J']])
  masses_limit=np.array(list(d.motor_MW)+[d.coast_motor_MW,d.gas_fill_motor_MW if boosted else 0.])*1e6
  release=np.array([d.pump_stop_s+d.vent_duration_s]*4+[d.plant_stop_s+d.vent_duration_s]);vent_start=release-d.vent_duration_s
  purged=np.zeros(5,dtype=bool);safe_hatch=np.ones(5,dtype=bool);valve_open=False
  from .environment import apply as apply_environment
  env,forcing,environment_report=apply_environment(hw,c,environment);inlet_y=np.asarray(env.inlet_mass_fractions)
+ environment_report['required_impulse_Ns']*=control_report['arc']['impulse_multiplier']/hw['arc']['impulse_multiplier']
+ environment_report['scope']='Fixed trajectory and installed hardware; actual commanded finite-burn arc. No 3D navigation or reacting-composition correction.'
  absorbed=c.environment_W_m2*env.absorbed_flux_scale
  r,vr,vt=state_at(o,forcing['time']);f=np.arctan2(vr*o.h/(MU*o.e),(o.h**2/(MU*r)-1)/o.e)
  shadow=(r*np.cos(f)<0)&(abs(r*np.sin(f))<R_EARTH);sun=(~shadow).astype(float)
@@ -315,9 +323,9 @@ def simulate(config,samples=1001,*,environment=None):
  mr=species-initial_species-states[:,LI['in_N2']:LI['in_Ar']+1]+states[:,LI['lost_N2']:LI['lost_Ar']+1]+states[:,LI['prop_N2']:LI['prop_Ar']+1]
  energy=np.array([total_energy(y) for y in states]);er=energy-total_energy(y0)-states[:,LI['boundary_MJ']]-states[:,LI['solar_MJ']]+states[:,LI['radiated_MJ']]+states[:,LI['exhaust_MJ']]
  liquid_surplus=current[27:30]-y0[27:30];net=float(sum(liquid_surplus));history={k:[z[k] for z in diag] for k in diag[0]}
- initial_h=np.array([m.energy(T) for m,T in zip(mats,d.rack_initial_K)]);final_h=current[20:25]*1e6/M
- residuals=dict(rack_enthalpy_J_kg=(final_h-initial_h).tolist(),battery_MJ=float(current[25]-y0[25]),warm_MJ=float(current[26]-y0[26]),gas_kg=float((current[:15]-y0[:15]).sum()),gas_MJ=float(sum(current[15:20]-y0[15:20])),rotor_MJ=float(sum(current[30:35])),thrust_relative=float(current[LI['thrust_Ns']]/environment_report['required_impulse_Ns']-1),reserve_deficit_kg=np.minimum(liquid_surplus,0).tolist())
- residuals['gas_reserve_species_kg']=(current[35:38]-y0[35:38]).tolist();residuals['gas_reserve_MJ']=float(current[38]-y0[38]);residuals['rotor_MJ']+=float(current[39])
+ initial_h=y0[20:25]*1e6/M;final_h=current[20:25]*1e6/M
+ residuals=dict(rack_enthalpy_J_kg=(final_h-initial_h).tolist(),battery_MJ=float(current[25]-y0[25]),warm_MJ=float(current[26]-y0[26]),gas_kg=float((current[:15]-y0[:15]).sum()),gas_MJ=float(sum(current[15:20]-y0[15:20])),rotor_MJ=float(sum(current[30:35]-y0[30:35])),thrust_relative=float(current[LI['thrust_Ns']]/environment_report['required_impulse_Ns']-1),reserve_deficit_kg=np.minimum(liquid_surplus,0).tolist())
+ residuals['gas_reserve_species_kg']=(current[35:38]-y0[35:38]).tolist();residuals['gas_reserve_MJ']=float(current[38]-y0[38]);residuals['rotor_MJ']+=float(current[39]-y0[39])
  P=np.array(history['pressure_Pa']);Tm=np.array(history['rack_K']);Tgas=np.array(history['gas_K']);mass=states[:,:15].reshape(-1,5,3).sum(axis=2)
  closure=max(max(abs(np.array(residuals['rack_enthalpy_J_kg'])))/500.,abs(residuals['battery_MJ'])/100.,abs(residuals['warm_MJ'])/100.,abs(residuals['gas_kg'])/.1,abs(residuals['gas_MJ'])/.01,abs(residuals['rotor_MJ'])/.01,abs(residuals['thrust_relative'])/1e-4)
  if gas_mode:closure=max(closure,max(abs(current[35:38]-y0[35:38]))/.1,abs(current[38]-y0[38])/1.)
@@ -340,13 +348,14 @@ def simulate(config,samples=1001,*,environment=None):
  audits=dict(species_kg=float(abs(mr).max()),energy_MJ=float(abs(er).max()),min_gas_kg=float(states[:,:15].min()),forward_integrations=1,rhs_evaluations=evaluations[0])
  feasible=all(z>=-1e-6 for z in margins.values()) and all(safe_hatch) and audits['species_kg']<1e-4 and audits['energy_MJ']<.01 and audits['min_gas_kg']>-.0001
  output_hw={k:v for k,v in hw.items() if k not in ('orbit','forcing','rack_motion_s')};output_hw['rack_motion_s']=hw['rack_motion_s'].tolist()
- result=dict(model='transient-v2-interrupted-provisional' if max(d.plate_rows)>1 else 'transient-v2',inputs=dict(design=asdict(d),capabilities=asdict(c)),hardware=output_hw,time_s=tt.tolist(),history=history,gas_species_kg=states[:,:15].reshape(-1,5,3).tolist(),liquid_species_kg=states[:,27:30].tolist(),gas_reserve_species_kg=states[:,35:38].tolist(),ledger={name:states[:,index].tolist() for name,index in LI.items()},events=events,reserve_events=reserve_events,audits=audits,closure=residuals,margins=margins,feasible=bool(feasible),dry_kg=hw['dry_kg'],net_liquid_kg=net,diagnostic_payoff_days=hw['dry_kg']/net*o.period/86400 if net>0 else None,operating_payoff_days=hw['dry_kg']/net*o.period/86400 if net>0 and feasible else None,delivered_payoff_days=None)
+ result=dict(model='transient-v2-interrupted-provisional' if max(d.plate_rows)>1 else 'transient-v2',inputs=dict(design=asdict(nominal_d),capabilities=asdict(c)),hardware=output_hw,time_s=tt.tolist(),history=history,gas_species_kg=states[:,:15].reshape(-1,5,3).tolist(),liquid_species_kg=states[:,27:30].tolist(),gas_reserve_species_kg=states[:,35:38].tolist(),ledger={name:states[:,index].tolist() for name,index in LI.items()},events=events,reserve_events=reserve_events,audits=audits,closure=residuals,margins=margins,feasible=bool(feasible),dry_kg=hw['dry_kg'],net_liquid_kg=net,diagnostic_payoff_days=hw['dry_kg']/net*o.period/86400 if net>0 else None,operating_payoff_days=hw['dry_kg']/net*o.period/86400 if net>0 and feasible else None,delivered_payoff_days=None)
 
  # No extra trajectory: validate the realized property regime and report the
  # operating-orbit offload map explicitly after the pre-offload audit.
  from .validate import check
  result['thermodynamic_audit']=check(result)
  result['environment']=environment_report
+ result['controls']=control_report
  valid=result['thermodynamic_audit']['low_density_chamber_EOS_screen_passed'] and result['thermodynamic_audit']['max_compressor_work_relative_error']<1e-5
  result['feasible']=bool(result['feasible'] and valid)
  if not result['feasible']:result['operating_payoff_days']=None
@@ -355,4 +364,6 @@ def simulate(config,samples=1001,*,environment=None):
  result['offload_species_kg']=np.maximum(liquid_surplus,0).tolist()
  result['offload_enthalpy_MJ']=float(np.maximum(liquid_surplus,0)@th.liquid_h/1e6)
  result['post_offload_liquid_species_kg']=(current[27:30]-np.maximum(liquid_surplus,0)).tolist()
+ carried=current[:40].copy();carried[27:30]=result['post_offload_liquid_species_kg']
+ result['physical_state']=dict(layout=STATE_LAYOUT,initial=y0[:40].tolist(),terminal_before_offload=current[:40].tolist(),terminal_after_offload=carried.tolist(),ledgers_reset_only=True)
  return result

@@ -38,3 +38,8 @@ AGENTS.md
 
 # Environmental sensitivity histories: keep inputs, summaries and compact curves.
 /results/transient/robustness/**/cycle.json.gz
+
+# Multi-pass diagnostic histories; retain exact inputs, states and compact evidence.
+results/transient/multi_pass/**/cycle.json.gz
+# Superseded unpublished coolant-correlation experiment, retained locally.
+results/transient/fixed_stores/initial_transition_screen/

@@ -1,0 +1,66 @@
+{
+  "canonical_equation_sha256": "7581c322125f89da1701c1a42f4351cebf1b539b8fc61a0da5b4caf2ca8988df",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/multi_pass/primary_source.zip": "c76bac23cb8d91304c94f6730102b0a7818c8fdc740b91a6e377978f7d361cac"
+  },
+  "checkpoints": {
+    "results/transient/multi_pass": {
+      "original_validation": {
+        "status": "completed",
+        "forward_passes": 10,
+        "physical_state_carried": true,
+        "hardware_resized": false,
+        "qualified": false,
+        "maximum_species_residual_kg": 1.0732037480920553e-10,
+        "maximum_energy_residual_MJ": 2.7679561753757298e-08
+      },
+      "artifact_files": {
+        "results/transient/multi_pass/density/report.json": "93c1a5c1f4f7a62d41c0920cbdf53e32df2c701e3a7b547ff426d69cef85d4cc",
+        "results/transient/multi_pass/sunlight/report.json": "aefb8b4cf0d93490671b85a359b4c313a2eda259ea7ebb32c8c1c44590fa9b97",
+        "results/transient/multi_pass/sunlight/pass_1/input.json": "dc2ee458999df9ba0ccbf0647b341881e269bf94672e55639efadd975296cf8a",
+        "results/transient/multi_pass/sunlight/pass_1/curves.npz": "8afaaa4c1fc6a710afe164bf582fdd3e9740570ffaa78ff006c9c70cd5e67d84",
+        "results/transient/multi_pass/sunlight/pass_1/summary.json": "7cb160073d01e7c441843f2f2f2f3c143af06637a0e4b13ae923b719a96ec1e4",
+        "results/transient/multi_pass/sunlight/pass_2/input.json": "2d7cfa31e5dd4b7fba45a6fc51c8e6dbac5a74f8edc43d389efc873a73b8220c",
+        "results/transient/multi_pass/sunlight/pass_2/curves.npz": "c285570138901998cd2b3fdebfc86fb29a0295c3d829cfde238d4b4a50434996",
+        "results/transient/multi_pass/sunlight/pass_2/summary.json": "4b2c628700d848b36ffbaaeb3e77e953a2bc485298b03d6204f909c2f44af38b",
+        "results/transient/multi_pass/sunlight/pass_3/input.json": "c083c50f48c2c036ccab7608b207f7a20096b4e0b1d308d479d5fa3e67e32a39",
+        "results/transient/multi_pass/sunlight/pass_3/curves.npz": "54d9dd3049c3e93191840684542fe534bea29bbdf02d3d2f7564060b9daa648e",
+        "results/transient/multi_pass/sunlight/pass_3/summary.json": "07bf4069b3ba3f35edf82be9c977b8703bbb9d42c80d36555cb8cf5e0640f04d",
+        "results/transient/multi_pass/sunlight/pass_4/input.json": "b66ffb59c8b5348df0c22b4e5a251276496ee686e790f26463c38fc6a296ed0e",
+        "results/transient/multi_pass/sunlight/pass_4/curves.npz": "678ca9500a04b566b191251c17d27de1c3a01ddc3be0522cef6d7fd10149bdf3",
+        "results/transient/multi_pass/sunlight/pass_4/summary.json": "149c39f2c7bf03a65746e7d89926ab63cdd9ebf0ef94de9c3fea010b6ae27899",
+        "results/transient/multi_pass/sunlight/pass_5/input.json": "ce6d6904737d614d3069e4fb732932030319ebc21069340215aae42995815311",
+        "results/transient/multi_pass/sunlight/pass_5/curves.npz": "f72624f0a6b1ddbadd01c88ef16c1dc7ee2b229128516ffc69e1277d3697ef1b",
+        "results/transient/multi_pass/sunlight/pass_5/summary.json": "fce269059b5b875f8881f7df07758b0409568589e2cea14c03e5a45c9a3d8a7d",
+        "results/transient/multi_pass/density/pass_1/input.json": "dc2ee458999df9ba0ccbf0647b341881e269bf94672e55639efadd975296cf8a",
+        "results/transient/multi_pass/density/pass_1/curves.npz": "8afaaa4c1fc6a710afe164bf582fdd3e9740570ffaa78ff006c9c70cd5e67d84",
+        "results/transient/multi_pass/density/pass_1/summary.json": "b03f990b67e28523aae8a3e3197d3d4a88a659e0867e72ad1a92daabd58fe6e7",
+        "results/transient/multi_pass/density/pass_2/input.json": "5c783be02b4f61b369888107cc3a84838cbc1008952901de620f69154773ee31",
+        "results/transient/multi_pass/density/pass_2/curves.npz": "63d2f8618c47c8868b8bea4fa858c6098458fc2ad594fc179f91daff3e2b7df7",
+        "results/transient/multi_pass/density/pass_2/summary.json": "9b43646489151cb2782682e7ac754e7fb95e68f7a808d04a954507623f3e6142",
+        "results/transient/multi_pass/density/pass_3/input.json": "4bc28c147a85e3f27b9a40d6f1866a949d42c9929c3f6cad86f9c4ab7f5d8dbc",
+        "results/transient/multi_pass/density/pass_3/curves.npz": "94bfa4babaf86276a8f2698618d5697b9ad0d6d4617d6ee751349309e29722fe",
+        "results/transient/multi_pass/density/pass_3/summary.json": "9dbdb51a3a1f090770814eeab29c48e723400cd85e57dabcaa7a704d5ce03b19",
+        "results/transient/multi_pass/density/pass_4/input.json": "da8ec0221e9d43a2ca123ef522428c783485517ea1ebbb913aa0060bd04dfe34",
+        "results/transient/multi_pass/density/pass_4/curves.npz": "99d145323195a0a94dc33e3a123e636c59063bcea55a4dc77bea63b44e45ed6e",
+        "results/transient/multi_pass/density/pass_4/summary.json": "c445d6161aeb2ae653f1ba1f20f8e9a9597533d6387a4ccf09cc37345e5e2dd1",
+        "results/transient/multi_pass/density/pass_5/input.json": "468d461edeb888cc204f72c093ba76f527d7210ba54af16607aaf9e41ea10f7f",
+        "results/transient/multi_pass/density/pass_5/curves.npz": "19caa62536969bb364a58aabce2027f7bf5b849affef68042d39a50427450676",
+        "results/transient/multi_pass/density/pass_5/summary.json": "f13632e1257ef5e93b57edbf2f94aacbe101775821f8d673c13ab7c673c20b89",
+        "investigations/multi_pass/results.json": "d1191042ec3b15666416b4bded6d174115aeab44fc5c231e71108461cf48eab1"
+      }
+    }
+  }
+}

@@ -107,3 +107,5 @@ General component calculations and annotated references live in
 - [Compressor module scale and low-Re losses](compressor_map/README.md): corrected mass versus blade-chord Reynolds number, saved stage inlet states, and a conditional attached-blade dissipation screen; no invented surge/efficiency map.
 
 - [Fixed-hardware robustness](robustness/README.md): ten conserved atmosphere, sunlight, composition, radiative, numerical and held-out-design tests; physical drift separated from solver failure and nominal closure, with explicit recovery-policy calculations.
+
+- [Five-pass actual-state propagation and fixed-hardware controls](multi_pass/README.md): conserved handoff, density-driven burn commands and sunlight recovery without inventory resets.

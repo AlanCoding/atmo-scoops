@@ -226,3 +226,20 @@ optimizer workers still invoke the nominal default; an environmental study must
 not reuse a nominal cache key. Transient state drift is not automatically a
 failed hardware design, but it prevents a steady-payoff claim until a valid
 repeated-operation policy is demonstrated.
+
+### Explicit successive-cycle state and commands
+
+`simulate(..., initial_state=state, controls={"burn_s": seconds})` carries the
+40-entry physical vector documented in `transient/carry.py`. Ledgers are reset;
+inventory, energy and rotor states are not. The default remains one forward cycle
+from declared design initials. Result `physical_state` exposes pre/post-offload
+states; `controls` records runtime duration, unchanged installed thrust rating and
+actual finite-arc restoration factor. `inputs.design` continues to identify the
+nominal hardware sizing design. Consumers must use `controls.burn_s` when plotting
+or auditing a changed burn, rather than assume design duration was executed.
+
+[Five-pass validation](../../investigations/multi_pass/README.md) checks actual
+handoff, independent cumulative conservation and two deterministic disturbance
+sequences. Runtime controls never recompile larger propulsion hardware. Current
+feedback only adjusts centered duration with known density and uses existing
+SOC/thermal controls; it does not change perigee without maneuver accounting.

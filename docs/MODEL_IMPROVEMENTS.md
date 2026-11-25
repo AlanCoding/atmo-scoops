@@ -78,3 +78,10 @@ and conserve; a +2% density change already exceeds the reference's missed-captur
 target with unchanged commands. Reserve species and battery drift require an
 explicit carried-state feedback policy, tracked in #31, rather than enforcing
 one identical endpoint on every weather realization.
+
+The [five-pass carried-state study](../investigations/multi_pass/README.md)
+implements actual physical handoff and fixed-hardware burn commands (#31).
+Adjusted burns restore the reduced impulse balance under ±2% density, but do not
+recover complete collection. Two successive low-sunlight passes settle to a
+shifted battery handoff state and recover when nominal sunlight returns; the
+first deficit must not be extrapolated as indefinite energy loss.
