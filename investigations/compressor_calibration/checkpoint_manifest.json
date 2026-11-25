@@ -1,0 +1,55 @@
+{
+  "canonical_equation_sha256": "d5c8fed48c3fedef64be90e9a2417e919a248c6794b056d70e0b7e1a95c84341",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/compressor_calibration/primary_source.zip": "bd5889352b4f6a6c2363a80ea10143e547cea6494977cf8461de5c0ffadf25b9"
+  },
+  "checkpoints": {
+    "results/transient/blade_count": {
+      "original_validation": {
+        "status": "passed",
+        "kind": "bounded initial-state restoration, not a new optimum",
+        "payoff_days": 364.9709365729002,
+        "replay_change_days": 5.818465615448076e-05,
+        "dry_kg": 17983706.321304455,
+        "capture_fraction": 0.999739191735001,
+        "minimum_feed_ratio": 1.0598285890707195,
+        "pump_lead_s": 1150.0,
+        "initial_reserve_kg": 3056.114707432269,
+        "initial_reserve_K": 353.8460602361827
+      },
+      "artifact_files": {
+        "results/transient/blade_count/unchanged/config.json": "3cac79092bcc1ee6ed4b7ffda2a9681095f0ec73840b56f121b799c66c05fc78",
+        "results/transient/blade_count/unchanged/summary.json": "ef44462c28ca01a248820bef2fa1eda114f880f014c67cec1c47b62b19d190f8",
+        "results/transient/blade_count/early_start/config.json": "b8dc5f4b64dcad371f50800b774053fe4b2e8cc82c51a611da93203383b8aee6",
+        "results/transient/blade_count/early_start/summary.json": "60d4fd0b65496e7db3e002e94fcf7d1d6bbfd3424f50d9071ad60642d8a05a3f",
+        "results/transient/blade_count/mass_probe/input.json": "60fbc3da997eae40eea8b1e5b6877409f6de7500f95768f382e1fc9f61cc7dda",
+        "results/transient/blade_count/mass_probe/config.json": "60fbc3da997eae40eea8b1e5b6877409f6de7500f95768f382e1fc9f61cc7dda",
+        "results/transient/blade_count/mass_probe/summary.json": "bf31bdf893b40ba5856963cc7deec700b0d198a2868af5430800a78eddb077ec",
+        "results/transient/blade_count/temperature_probe/input.json": "128f7ea74488d447d7a1723da8f9ac9bf6c6a042ef1f57fd117fe288388427ed",
+        "results/transient/blade_count/temperature_probe/config.json": "128f7ea74488d447d7a1723da8f9ac9bf6c6a042ef1f57fd117fe288388427ed",
+        "results/transient/blade_count/temperature_probe/summary.json": "c317afdc94617c2bffa7825d1f8141727545b2fce0ad085ff0ea17a692ed68e4",
+        "results/transient/blade_count/restored/input.json": "aca6e5ec94d749035da6a6dca064b751c7c5e5fea6fd0dba16f150eaa39cb7bb",
+        "results/transient/blade_count/restored/correction.json": "dc4d9e3caf31563c64b8236a09aaf76643687fd9b22550e2ad6275a6ec6271a7",
+        "results/transient/blade_count/restored/config.json": "aca6e5ec94d749035da6a6dca064b751c7c5e5fea6fd0dba16f150eaa39cb7bb",
+        "results/transient/blade_count/restored/summary.json": "2ea82f239a4d0b7d1401daaf31f60da363904cc435d4e9a1fdd4e9322541836a",
+        "results/transient/blade_count/tighter/config.json": "c38da9611cd2344854f1a23da70d0d507b1cf29a8c5af228b1f3e249e8175945",
+        "results/transient/blade_count/tighter/summary.json": "757f2e5672001864c0eb3c40c20319b96afa540de4c6204abcf1d1dafdf327ed",
+        "results/transient/blade_count/restored/cycle.json.gz": "649e1e7202085f25313f3c299a869c79357eef42158bac6d04ca15af1d99660c",
+        "results/transient/blade_count/tighter/cycle.json.gz": "faa92cb18df61cd8cc2bf775b0515da2bf0046222da74907ccca42b775532ed6"
+      }
+    }
+  },
+  "meaning": "Historical correction checkpoint; never grants current-equation replay"
+}

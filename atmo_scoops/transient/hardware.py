@@ -14,7 +14,7 @@ from .drag import skin_impulse,flat_plate_laminar
 from .gas_feed import hardware as gas_hardware
 
 def compile_hardware(d,c):
- o=Orbit(d.perigee_km,d.apogee_km);start=-max(1200.,d.burn_s/2+c.spin_s+10);end=start+o.period
+ o=Orbit(d.perigee_km,d.apogee_km);start=-max(1200.,d.burn_s/2+c.spin_s+10,d.pump_lead_s+10);end=start+o.period
  if end<d.plant_stop_s+300:raise ValueError('Orbit leaves insufficient post-processing recovery window')
  times=np.linspace(start,end,2401);phase=np.where(times>o.period/2,times-o.period,times)
  atm=make_profile('reference')

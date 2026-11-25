@@ -79,7 +79,7 @@ def simulate(config,samples=1001):
   # Optional recycled LN2: transfer liquid mass/enthalpy internally, never fresh product.
   injection=admitted*d.mixing_ratio*float(np.clip(y[27]/10,0,1))
   dy[0]+=injection;dy[15]+=injection*th.liquid_h[0]/1e6;dy[27]-=injection;dy[LI['mix_kg']]=injection
-  active=np.array([-500<=t<d.pump_stop_s]*4+[d.plant_start_s<=t<d.plant_stop_s,boosted and d.plant_start_s<=t<d.plant_stop_s])
+  active=np.array([-d.pump_lead_s<=t<d.pump_stop_s]*4+[d.plant_start_s<=t<d.plant_stop_s,boosted and d.plant_start_s<=t<d.plant_stop_s])
   rotor=np.r_[y[30:35],y[39]]
   gs=gas_state(th,np.maximum(y[35:38],0),y[38],reserve_volume) if gas_mode else None
   spinfrac=np.clip(rotor*1e6/np.maximum(Emax,1),0,1);speed=np.sqrt(spinfrac)
@@ -247,7 +247,7 @@ def simulate(config,samples=1001):
   dy[26]=(warm-qr)/1e6;dy[LI['radiated_MJ']]=(rad+qr)/1e6
   return dy,dict(reserve_valve_open=bool(valve_mode and valve_open and t<max(d.pump_stop_s,d.burn_s/2)),valve_transfer_kg_s=valve_transfer,feed_capacity_kg_s=feed_capacity,incident_kg_s=S,admitted_kg_s=admitted,rack_loss_MW=(loss_paid/1e6).tolist(),compression_base_MW=float(flows@work+coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor/1e6,stage_compression_base_MW=(np.r_[flows*work/c.eta_motor,(coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor]/1e6).tolist(),buffer_Pa=gs['p'] if gas_mode else 0.,buffer_K=gs['T'] if gas_mode else 0.,buffer_kg=gs['mass'] if gas_mode else 0.,gas_fill_kg_s=gas_fill,gas_fill_MW=gasP/1e6,liquefaction_kg_s=liquid_flow,compressor_suction_Pa=suction.tolist(),coast_suction_Pa=coast_suction,rack_drop_Pa=[a['drop_Pa'] for a in rack_info],rack_Re=[a['Re'] for a in rack_info],rack_Kn=[a['Kn'] for a in rack_info],rack_pore_Mach=[a['pore_Mach'] for a in rack_info],pressure_Pa=p.tolist(),gas_K=T.tolist(),rack_K=Tm.tolist(),warm_K=float(Tw),SOC=float(y[25]/capacity),solar_MW=solar/1e6,load_MW=load/1e6,thrust_MW=thrust/1e6,coast_kg_s=coast_flow,pump_kg_s=flows.tolist(),heat_MW=(heats/1e6).tolist(),rack_exposure=exposures.tolist(),Bi=biots.tolist(),unmet_MW=max(0,demand-load)/1e6)
  # Event boundaries guarantee each hardware/control transition is visited once.
- breaks=sorted(set([start,end,-500.,d.pump_stop_s,*release,d.plant_start_s,d.plant_stop_s,-d.burn_s/2,d.burn_s/2]))
+ breaks=sorted(set([start,end,-d.pump_lead_s,d.pump_stop_s,*release,d.plant_start_s,d.plant_stop_s,-d.burn_s/2,d.burn_s/2]))
  # Optional numerical restarts carry the entire state/ledger forward unchanged.
  # They refresh BDF history/Jacobian; they are not repeated cycles or resets.
  if d.integration_segment_s:

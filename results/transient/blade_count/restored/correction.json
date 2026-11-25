@@ -1,0 +1,21 @@
+{
+  "method": "External two-state Newton correction; one forward cycle per vector, no internal iteration",
+  "fixed_hardware": true,
+  "jacobian": [
+    [
+      -0.4826115085863719,
+      -0.6705514873411218
+    ],
+    [
+      -0.0004242555218283428,
+      -1.8358511650253035
+    ]
+  ],
+  "scaled_condition": 3.810871298648478,
+  "source_residual": [
+    10.027996604123132,
+    -0.10585783907032464
+  ],
+  "mass_change_kg": 20.86542637531647,
+  "temperature_change_K": -0.0624833393962927
+}

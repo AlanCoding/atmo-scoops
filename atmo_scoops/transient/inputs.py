@@ -80,6 +80,7 @@ class Design:
     plant_start_s: float=650.
     plant_stop_s: float=4200.
     pump_stop_s: float=600.
+    pump_lead_s: float=500.
     vent_duration_s: float=120.
     cutoff_Pa: float=.1
     compression_model: str="HEOS"
@@ -162,6 +163,7 @@ def read_config(config):
     if not 75<=d.perigee_km<=110 or d.apogee_km<=250:raise ValueError('Perigee outside declared molecular-air study range or apogee below 250 km')
     if len(d.coast_suction_fractions)!=3 or any(z<=0 for z in d.coast_suction_fractions):raise ValueError('Three positive coast suction fractions required')
     if not 0<d.pump_stop_s<d.plant_start_s<d.plant_stop_s:raise ValueError('Invalid processing schedule')
+    if d.pump_lead_s<=0:raise ValueError('Positive compressor startup lead required')
     if d.warm_max_K<=d.warm_initial_K:raise ValueError('Warm-store operating range must be positive')
     if not 0<c.battery_usable<1 or d.battery_initial_soc<=1-c.battery_usable:raise ValueError('Invalid initial usable battery reserve')
     if min(c.spin_s,c.brake_s,c.vacuum_regularization_kg,c.deployment_m_s,c.machinery_kg_m3,c.buffer_cp_J_kg_K,c.battery_Wh_kg,c.battery_W_kg,c.solar_W_kg,c.carnot_fraction,c.exchanger_UA_per_kg,d.coast_suction_m3_s,d.coast_head_J_kg,d.coast_motor_MW,d.liquid_tank_m3,d.cutoff_Pa)<=0:raise ValueError('Positive capacity/capability required')

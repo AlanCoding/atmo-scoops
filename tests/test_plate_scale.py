@@ -32,4 +32,3 @@ def test_both_scaled_geometries_have_verified_historical_replays():
         assert abs(r['replay_difference_days'])<.001
         assert r['capture_fraction']>.999 and r['min_feed_ratio']>1
         assert not r['current_equation_replay']
-

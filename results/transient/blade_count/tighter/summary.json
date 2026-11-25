@@ -1,0 +1,102 @@
+{
+  "source": "results/transient/coupled_sizing/pressure1025/replay.json.gz",
+  "source_sha256": "8ad4ca3ff106a52295b7afd16191d580814e7d176b60f7942b6648a5a0890978",
+  "model_sha256": "d5c8fed48c3fedef64be90e9a2417e919a248c6794b056d70e0b7e1a95c84341",
+  "old_dry_kg": 13725149.910234716,
+  "new_compiled_dry_kg": 17983706.321304455,
+  "new_masses_kg": {
+    "racks": 454795.6212851,
+    "rack_mechanisms": 106698.86972402572,
+    "dive_compressors": 4235431.50949429,
+    "coast_compressors": 143648.5066117906,
+    "refrigerator": 149827.86321528134,
+    "external_exchangers": 2288.8187919859242,
+    "separator": 2665.806164953017,
+    "solar": 3274878.585421691,
+    "battery": 2369637.8222625214,
+    "bus": 847938.2498726369,
+    "thrusters": 1483913.0627942183,
+    "warm_store": 556434.9889566597,
+    "warm_radiator": 359079.0459910026,
+    "liquid_tanks": 6103.516778629131,
+    "auxiliary": 5000.0,
+    "gas_reserve_system": 2500.0,
+    "pressure_vessels": 259844.58801214368,
+    "hull": 126278.20166663387,
+    "margin": 3596741.264260891
+  },
+  "old_receiver_m3": 86068.86620206731,
+  "new_receiver_m3": 85524.46917166657,
+  "minimum_spin_s": [
+    970.5177153499818,
+    862.4056723031454,
+    229.63762419318422,
+    49.42978123305459
+  ],
+  "pump_lead_s": 1150.0,
+  "input_config": "results/transient/blade_count/restored/config.json",
+  "interpretation": "New blade accounting; only the explicitly recorded startup lead may change. No automatic hardware resizing, new design acceptance, or free initial rotor energy.",
+  "feasible": true,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      1.4551915228366852e-11,
+      1.4551915228366852e-11,
+      -2.9103830456733704e-11,
+      -2.920569386333227e-08,
+      -2.6775524020195007e-09
+    ],
+    "battery_MJ": -0.03384997113607824,
+    "warm_MJ": 0.699111039750278,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 1.7976376812670276e-11,
+    "thrust_relative": 8.881784197001252e-16,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      0.0010840799209290708,
+      0.00033312125140128046,
+      1.8666276766055034e-05
+    ],
+    "gas_reserve_MJ": 0.000133951474396099,
+    "missed_capture_kg": 1.8555495278669696,
+    "receiver_fill_Pa": 31.119134256688085
+  },
+  "margins": {
+    "reserve_kg": 47.165371315272836,
+    "material_K": 59.97221788824487,
+    "pressure_Pa": 1297.206214343446,
+    "warm_K": 19.061950329140302,
+    "SOC": 0.06305268345725323,
+    "liquid_kg": -4.89164971753974e-18,
+    "tank_m3": 16.17803627904841,
+    "Bi": 0.09945255715908846,
+    "gas_K": 1059.00092796423,
+    "unmet_MJ": 0.9999999999999988,
+    "product_kg": 3628.105485790213,
+    "periodic": 0.9891592007907093,
+    "gas_buffer_Pa": 2853.425380224181,
+    "gas_buffer_K": 118.58725445495281,
+    "gas_buffer_inventory_kg": 19.131265157041852,
+    "full_capture": 0.0007391917350010043,
+    "receiver_fill_Pa": 18.880865743311915,
+    "plate_Re": 887.114816767899
+  },
+  "audits": {
+    "species_kg": 3.888089850079268e-11,
+    "energy_MJ": 2.1187588572502136e-08,
+    "min_gas_kg": -1.3068535879768928e-10,
+    "forward_integrations": 1,
+    "rhs_evaluations": 229871
+  },
+  "diagnostic_payoff_days": 364.9709365729002,
+  "operating_payoff_days": 364.9709365729002,
+  "net_liquid_kg": 3628.105485790213,
+  "failed_margins": {
+    "liquid_kg": -4.89164971753974e-18
+  },
+  "seconds": 248.32792963797692
+}

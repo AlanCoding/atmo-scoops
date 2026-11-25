@@ -73,10 +73,19 @@ provides stagewise blade, disk, case and connecting-hardware accounting and
 comparison with four small aircraft engines. See printed pp. 8–16 and 52–53.
 Its engine-validation accuracy must not be assigned to our different model.
 
-The scanned printed p.14 equation (5) was visually checked: total row blade
-volume is written `V_B = K h_B³ / AR²`; do not multiply this total by blade
-count a second time. The screening implementation uses K=0.12 and the p.16
-2.54 mm equivalent case thickness as explicit reference assumptions. Its disk
+The scanned printed p.14 equation (5) calls `K h_B³ / AR²` a total volume.
+That wording caused an accounting error in our initial implementation: blade
+count was calculated but unused. The later
+[NASA/CR-2010-216794/VOL2, printed pp.135–136](https://ntrs.nasa.gov/api/citations/20100042398/downloads/20100042398.pdf)
+identifies the factor as **per-blade** thickness/chord and separately derives
+blade count from solidity. Geometric volume therefore requires
+`N K height chord²` per rotating row. The active compiler now uses this form;
+the [unchanged-geometry audit](../../investigations/compressor_calibration/README.md)
+shows the substantial consequences for mass and spin energy. Historical source
+and results remain archived with their original equations.
+
+K=0.12 and the older report's 2.54 mm equivalent case thickness remain explicit
+engine-derived assumptions, not thin custom scoop-blade qualification. Our disk
 stress screen, constant-annulus bank geometry, electric motors, module packing,
 and envelope sizing are our simplifications, not a complete WATE-S port.
 

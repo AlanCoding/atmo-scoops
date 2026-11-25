@@ -48,3 +48,16 @@ those assets archived before being supported by this entry point.
 Later physical versions receive a new named archive and manifest. Do not rewrite
 this historical archive to make a later implementation pass its checks. The
 published v1.0.1 assets retain their separate publication provenance guard.
+
+Current investigation entry points can also be run with explicitly archived
+physics, for example:
+
+```sh
+.venv/bin/python -m investigations.model_evidence.command investigations.reserve_sizing.identity
+.venv/bin/python -m investigations.model_evidence.command --manifest investigations/compressor_calibration/checkpoint_manifest.json investigations.compressor_calibration.checkpoint
+```
+
+The helper verifies the selected source archive and dependency/property-data
+fingerprints, imports that physical package in a subprocess, and leaves the
+checkout untouched. The equation fingerprint follows the actually imported
+package. This never makes an old result pass a live changed-equation gate.

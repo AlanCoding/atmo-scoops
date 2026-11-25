@@ -26,3 +26,10 @@ def test_all_frozen_checkpoints_are_integrity_checked():
     for folder in data['checkpoints']:
         r=historical_check(folder)
         assert r['status']=='passed' and not r['current_equation_replay']
+
+def test_equation_hash_tracks_selected_source_bytes(tmp_path):
+    from investigations.length_sizing.provenance import equation_hash
+    p=tmp_path/'atmo_scoops';p.mkdir();(p/'__init__.py').write_text('a=1\n')
+    first=equation_hash(p)
+    (p/'__init__.py').write_text('a=2\n')
+    assert equation_hash(p)!=first

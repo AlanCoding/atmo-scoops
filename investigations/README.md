@@ -101,3 +101,5 @@ General component calculations and annotated references live in
 - [Cryogenic circuit and process boundaries](cryogenic_process/README.md): real neon states, finite recuperation, pressure losses, laboratory comparison and product enthalpy/exergy; not an integrated replacement plant.
 
 - [Exterior shear and heating scenarios](aerothermal_envelope/README.md): integrated transition comparisons, separate wall heat and reboost demands, roughness/accommodation diagnostics, and why the turbulent extrapolation is not an improvement credit.
+
+- [Compressor blade-count correction](compressor_calibration/README.md): full row material and rotor inertia, explicit startup timing, and a restored 364.97-day cycle with finer replay; historical publication equations remain archived.

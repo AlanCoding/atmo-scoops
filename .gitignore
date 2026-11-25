@@ -30,3 +30,8 @@ AGENTS.md
 # Regenerable initialization trials; selected histories are retained.
 /results/transient/length_sizing/**/cycle.json.gz
 /results/transient/apogee_sizing/**/cycle.json.gz
+
+# Blade-count restoration probes are regenerable; retain the two checked cycles.
+/results/transient/blade_count/**/cycle.json.gz
+!/results/transient/blade_count/restored/cycle.json.gz
+!/results/transient/blade_count/tighter/cycle.json.gz

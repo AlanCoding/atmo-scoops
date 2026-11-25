@@ -7,9 +7,11 @@ from investigations.reserve_sizing.reduced import predict,SOURCE
 def source():return read_result(SOURCE)
 
 def test_equalization_reconstructs_reference_preload(source):
-    r=predict(source,125.)
-    assert r['initial_kg']==pytest.approx(source['inputs']['design']['gas_reserve_kg'],rel=3e-4)
-    assert abs(r['predicted_catch_s']-source['reserve_events'][0]['time_s'])<.1
+    import json
+    from investigations.model_evidence.command import run
+    r=json.loads(run('investigations.reserve_sizing.identity',capture=True).stdout)
+    assert r['initial_kg']==pytest.approx(r['source_initial_kg'],rel=3e-4)
+    assert abs(r['predicted_catch_s']-r['source_catch_s'])<.1
     assert source['inputs']['design']['reserve_depth_m']==125.
 
 def test_reserve_volume_trade_and_feed_failure_are_explicit(source):

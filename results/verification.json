@@ -31,11 +31,11 @@
       "relative_resolution_errors": {
         "captured_kg": 2.3796258734609665e-06,
         "retained_kg": 2.3870738332654184e-06,
-        "total_dry_kg": 2.3147712179483193e-05,
-        "compressor_kWh": 5.7753944696203874e-05,
+        "total_dry_kg": 6.125490991082394e-05,
+        "compressor_kWh": 7.249191338098981e-05,
         "hot_absorbed_GJ": 1.0098284716875128e-05
       },
-      "thermal_residual_J": 3.814697265625e-06
+      "thermal_residual_J": -7.62939453125e-06
     },
     {
       "design": {
@@ -67,8 +67,8 @@
       "relative_resolution_errors": {
         "captured_kg": 2.4769624165088544e-06,
         "retained_kg": 2.4852936402197656e-06,
-        "total_dry_kg": 4.254497678601865e-07,
-        "compressor_kWh": 2.5649707113828413e-07,
+        "total_dry_kg": 7.563446986491584e-07,
+        "compressor_kWh": 1.0567045356513205e-06,
         "hot_absorbed_GJ": 9.940810525410626e-06
       },
       "thermal_residual_J": -1.52587890625e-05
@@ -103,11 +103,11 @@
       "relative_resolution_errors": {
         "captured_kg": 1.6587967806014348e-06,
         "retained_kg": 1.6673681251244687e-06,
-        "total_dry_kg": 9.274121546276604e-07,
-        "compressor_kWh": 3.337345179099671e-06,
+        "total_dry_kg": 2.9015197660076097e-06,
+        "compressor_kWh": 3.906344209658741e-06,
         "hot_absorbed_GJ": 9.18465619137443e-06
       },
-      "thermal_residual_J": 9.5367431640625e-06
+      "thermal_residual_J": 2.288818359375e-05
     },
     {
       "design": {
@@ -139,11 +139,11 @@
       "relative_resolution_errors": {
         "captured_kg": 2.2542703190797653e-06,
         "retained_kg": 2.2693630068459925e-06,
-        "total_dry_kg": 7.3621165499471175e-06,
-        "compressor_kWh": 1.6169565252521778e-05,
+        "total_dry_kg": 1.8016134711862364e-05,
+        "compressor_kWh": 2.0752091142384188e-05,
         "hot_absorbed_GJ": 9.962103936667077e-06
       },
-      "thermal_residual_J": -1.9073486328125e-06
+      "thermal_residual_J": 0.0
     },
     {
       "design": {
@@ -175,11 +175,11 @@
       "relative_resolution_errors": {
         "captured_kg": 2.604175976195222e-06,
         "retained_kg": 2.6258305865223264e-06,
-        "total_dry_kg": 2.75449448783327e-06,
-        "compressor_kWh": 1.1193046645097127e-06,
+        "total_dry_kg": 7.1092583299181555e-06,
+        "compressor_kWh": 7.947362209659303e-06,
         "hot_absorbed_GJ": 1.1329699981521557e-05
       },
-      "thermal_residual_J": 1.52587890625e-05
+      "thermal_residual_J": 2.288818359375e-05
     },
     {
       "design": {
@@ -211,11 +211,11 @@
       "relative_resolution_errors": {
         "captured_kg": 2.903011598887062e-07,
         "retained_kg": 2.9028535963870894e-07,
-        "total_dry_kg": 1.4414047400101992e-06,
-        "compressor_kWh": 1.174186450292325e-06,
+        "total_dry_kg": 4.029548381634385e-06,
+        "compressor_kWh": 4.576918498422344e-06,
         "hot_absorbed_GJ": 6.406017645455009e-06
       },
-      "thermal_residual_J": 1.52587890625e-05
+      "thermal_residual_J": 7.62939453125e-06
     },
     {
       "design": {
@@ -247,11 +247,11 @@
       "relative_resolution_errors": {
         "captured_kg": 6.0611226102569304e-06,
         "retained_kg": 6.0695081476325186e-06,
-        "total_dry_kg": 2.384347068895565e-06,
-        "compressor_kWh": 6.972159527940391e-06,
+        "total_dry_kg": 6.2348844607207354e-06,
+        "compressor_kWh": 7.457440125202552e-06,
         "hot_absorbed_GJ": 1.3695806484914641e-05
       },
-      "thermal_residual_J": 1.1444091796875e-05
+      "thermal_residual_J": 7.62939453125e-06
     },
     {
       "design": {
@@ -283,11 +283,11 @@
       "relative_resolution_errors": {
         "captured_kg": 3.3075134233673253e-06,
         "retained_kg": 3.312896658558273e-06,
-        "total_dry_kg": 1.151085676087682e-05,
-        "compressor_kWh": 2.499896505825383e-05,
+        "total_dry_kg": 2.9404022917178807e-05,
+        "compressor_kWh": 3.419877503874069e-05,
         "hot_absorbed_GJ": 1.144186896495647e-05
       },
-      "thermal_residual_J": 1.9073486328125e-06
+      "thermal_residual_J": 7.62939453125e-06
     }
   ],
   "orbit_energy_angular_invariants": "passed",

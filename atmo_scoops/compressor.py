@@ -25,7 +25,7 @@ class Compressor:
     hub_tip_ratio: float = .5
     blade_aspect_ratio: float = 2.
     tip_solidity: float = 1.
-    blade_volume_factor: float = .12
+    blade_volume_factor: float = .12  # per blade: volume / (span * chord**2)
     tip_speed_m_s: float = 250.
     loading_coefficient: float = .4
     material_density_kg_m3: float = 7800.
@@ -118,7 +118,7 @@ class RealAir:
 
 
 def bank_mass(Q,work_J_kg,power_W,spec,inlet):
-    """Conservative constant-annulus axial row buildup with a stress-screened disk.
+    """Constant-annulus axial row screening with a stress-screened disk.
 
     WATE-S-inspired component accounting, NOT a reimplementation or validation
     of WATE-S. Uses bank maxima (Q/head/power may occur at different times).
@@ -132,9 +132,12 @@ def bank_mass(Q,work_J_kg,power_W,spec,inlet):
     diameter=math.sqrt(4*annulus/modules/math.pi/(1-h*h))
     rt=diameter/2;rh=h*rt;height=rt-rh;chord=height/spec.blade_aspect_ratio
     blades=max(3,math.ceil(spec.tip_solidity*math.pi*diameter/chord))
-    # NASA CR-168049 printed p.14 Eq.(5) defines TOTAL row blade volume,
-    # V_B=K*h_B**3/AR**2. Do not multiply that total by blade count again.
-    rotating_blades=spec.blade_volume_factor*height*chord**2*rho
+    # K is a per-blade mean thickness/chord volume factor. NASA/CR-2010-
+    # 216794/VOL2 pp.135-136 explicitly separates that factor from solidity
+    # and blade count. CR-168049 p.14's "total" wording is insufficient to
+    # omit N: doing so charged one blade regardless of the row's solidity.
+    single_blade_volume=spec.blade_volume_factor*height*chord**2
+    rotating_blades=blades*single_blade_volume*rho
     omega=U/rt;rm=(rt+rh)/2
     blade_stress=.5*rho*U**2*(1-h*h)
     disk_self=.5*rho*(U*h)**2
@@ -154,6 +157,8 @@ def bank_mass(Q,work_J_kg,power_W,spec,inlet):
     spin=.5*inertia*omega**2*modules*rows*spec.mass_multiplier
     return dict(total_kg=structural+motors,structural_kg=structural,motor_kg=motors,
         modules=modules,rows=rows,module_diameter_m=diameter,annulus_m2=annulus,
+        blades_per_row=blades,single_blade_volume_m3=single_blade_volume,
+        row_rotating_mass_kg=rotating_blades,row_polar_inertia_kg_m2=inertia,
         tip_speed_m_s=U,shaft_rpm=omega*60/(2*math.pi),row_chord_m=chord,
         bank_length_m=rows*stage_length,blade_root_stress_Pa=blade_stress,
         disk_gauge_m=disk_t,rotor_and_stator_kg=2*rotating_blades*modules*rows,

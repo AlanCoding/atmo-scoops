@@ -16,10 +16,17 @@ def canonical_inputs(current):
     if current==extended:return old
     return current
 
-def equation_hash():
+def equation_hash(physical_package=None):
+    # Fingerprint the code actually imported. An isolated archived replay must
+    # not claim the current checkout's equations, nor vice versa.
+    if physical_package is None:
+        import atmo_scoops
+        physical_package=Path(atmo_scoops.__file__).resolve().parent
+    physical_package=Path(physical_package)
     chunks=[]
-    for p in sorted((ROOT/'atmo_scoops').rglob('*.py')):
+    for p in sorted(physical_package.rglob('*.py')):
+        name='atmo_scoops/'+p.relative_to(physical_package).as_posix()
         data=p.read_bytes()
-        if p.relative_to(ROOT).as_posix()=='atmo_scoops/transient/inputs.py':data=canonical_inputs(data)
-        chunks.append(p.relative_to(ROOT).as_posix().encode()+data)
+        if name=='atmo_scoops/transient/inputs.py':data=canonical_inputs(data)
+        chunks.append(name.encode()+data)
     return hashlib.sha256(b''.join(chunks)).hexdigest()

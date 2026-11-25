@@ -1,0 +1,39 @@
+{
+  "source": "results/transient/coupled_sizing/pressure1025/replay.json.gz",
+  "source_sha256": "8ad4ca3ff106a52295b7afd16191d580814e7d176b60f7942b6648a5a0890978",
+  "model_sha256": "e39fb9c8ae0a9df3fa1cdedf8f75658b8842881d5a781beb5479c8171969b8c7",
+  "old_dry_kg": 13725149.910234716,
+  "new_compiled_dry_kg": 17983706.321304455,
+  "new_masses_kg": {
+    "racks": 454795.6212851,
+    "rack_mechanisms": 106698.86972402572,
+    "dive_compressors": 4235431.50949429,
+    "coast_compressors": 143648.5066117906,
+    "refrigerator": 149827.86321528134,
+    "external_exchangers": 2288.8187919859242,
+    "separator": 2665.806164953017,
+    "solar": 3274878.585421691,
+    "battery": 2369637.8222625214,
+    "bus": 847938.2498726369,
+    "thrusters": 1483913.0627942183,
+    "warm_store": 556434.9889566597,
+    "warm_radiator": 359079.0459910026,
+    "liquid_tanks": 6103.516778629131,
+    "auxiliary": 5000.0,
+    "gas_reserve_system": 2500.0,
+    "pressure_vessels": 259844.58801214368,
+    "hull": 126278.20166663387,
+    "margin": 3596741.264260891
+  },
+  "old_receiver_m3": 86068.86620206731,
+  "new_receiver_m3": 85524.46917166657,
+  "minimum_spin_s": [
+    970.5177153499818,
+    862.4056723031454,
+    229.63762419318422,
+    49.42978123305459
+  ],
+  "interpretation": "Same physical input vector, new blade accounting. No automatic hardware resizing, new design acceptance, or free initial rotor energy.",
+  "error": "RuntimeError('Numerical evaluation budget exceeded at t=0.784138 s; candidate unresolved, not physically ruled out')",
+  "seconds": 115.7607671400765
+}

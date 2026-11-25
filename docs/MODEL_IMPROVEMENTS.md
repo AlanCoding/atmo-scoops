@@ -63,3 +63,11 @@ now couples the edge policy to the grouped constrained optimizer (#27). Its
 278.86-day physical result passes independent cycle and spatial replays under a
 declared imposed-flux scenario. The reacting boundary and reusable material
 limit remain unqualified; no v1.0.2 release is implied.
+
+The [blade-count audit and correction](../investigations/compressor_calibration/README.md)
+found that the older compressor mass expression omitted the computed number of
+blades. Corrected row/disk/inertia accounting and explicit earlier startup produce
+a separately archived **364.97-day** restored operating-orbit point, with tighter
+replay. This material correction is not folded invisibly into the frozen 306.4-day
+publication or the earlier 278.56-day exploratory result. Low-Re maps and detailed
+blade structure remain capability questions rather than established hardware.

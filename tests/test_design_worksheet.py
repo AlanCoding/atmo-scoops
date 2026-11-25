@@ -9,8 +9,18 @@ from investigations.design_worksheet.worksheet import build,register
 def current():
     return read_result('results/transient/reduced_optimization/dynamic_skin_closed/replay.json.gz')
 
-def test_complete_current_ledgers_and_export(current):
-    config,report=build(current['inputs'],cycle=current)
+@pytest.fixture(scope='module')
+def archived_reports(tmp_path_factory):
+    from investigations.model_evidence.command import run
+    folder=tmp_path_factory.mktemp('historical-worksheets');rows=[]
+    for i,source in enumerate(('results/transient/reduced_optimization/dynamic_skin_closed/replay.json.gz','results/transient/valve_restore/selected_refined.json.gz')):
+        out=folder/str(i)
+        run('investigations.design_worksheet.worksheet',['--cycle',source,'--output',out],capture=True,timeout=60)
+        rows.append((json.loads((out/'config.json').read_text()),json.loads((out/'worksheet.json').read_text())))
+    return rows
+
+def test_complete_historical_ledgers_and_export(current,archived_reports):
+    config,report=archived_reports[0]
     assert config==current['inputs']
     assert report['forward_integrations']==0
     assert sum(report['mass_kg'].values())==pytest.approx(current['dry_kg'])
@@ -21,9 +31,8 @@ def test_complete_current_ledgers_and_export(current):
     assert report['cycle']['energy']['thrust_boundary_correction_MWh']>.03
     assert report['geometry']['reserve_depth_m']==125  # retained input, never silently resized
 
-def test_published_baseline_reconstructs_without_transient_run():
-    r=read_result('results/transient/valve_restore/selected_refined.json.gz')
-    _,report=build(r['inputs'],cycle=r)
+def test_published_baseline_reconstructs_under_its_archived_physics(archived_reports):
+    _,report=archived_reports[1]
     assert report['cycle']['operating_payoff_days']==pytest.approx(306.398724113)
     assert abs(report['volume']['sum_residual_m3'])<1e-6
     # Saved-history quadrature is not the integrated conservation test.
@@ -46,3 +55,9 @@ def test_config_only_export_never_claims_payoff_or_closure(current):
     assert report['cycle'] is None
     assert 'operating_payoff_days' not in report
     assert report['incident_kg']>0
+    assert sum(report['mass_kg'].values())==pytest.approx(report['dry_kg'])
+    assert abs(report['volume']['sum_residual_m3'])<1e-6
+
+def test_current_compiler_does_not_relabel_old_blade_accounting(current):
+    with pytest.raises(ValueError,match='dry mass mismatch'):
+        build(current['inputs'],cycle=current)

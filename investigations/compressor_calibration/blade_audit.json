@@ -1,0 +1,176 @@
+{
+  "dive": [
+    {
+      "blades_per_row": 26,
+      "single_blade_m3": 5.856521811966223e-05,
+      "row_rotating_m3": 0.001522695671111218,
+      "total_kg": 3066907.3266877388,
+      "structural_kg": 3033949.997220802,
+      "motor_kg": 32957.32946693653,
+      "rotor_and_stator_kg": 1544726.032080855,
+      "disk_kg": 493200.8432791015,
+      "case_kg": 295880.814809891,
+      "disk_gauge_m": 0.019814657695850536,
+      "spin_energy_J": 30386388493.37348,
+      "minimum_spin_s": 970.5177153499819,
+      "original_total_kg": 656628.2872233844,
+      "original_spin_J": 1976321213.9331133,
+      "unchanged": {
+        "modules": 1858,
+        "rows": 35,
+        "module_diameter_m": 0.49991882947488847,
+        "suction_m3_s": 27352.425511335026,
+        "head_J_kg": 940518.0499914465,
+        "electric_W": 32957329.46693653
+      }
+    },
+    {
+      "blades_per_row": 26,
+      "single_blade_m3": 5.849187795239851e-05,
+      "row_rotating_m3": 0.0015207888267623614,
+      "total_kg": 895725.733542285,
+      "structural_kg": 884908.6324822477,
+      "motor_kg": 10817.101060037417,
+      "rotor_and_stator_kg": 450524.565195389,
+      "disk_kg": 143843.69192833398,
+      "case_kg": 86330.69093954444,
+      "disk_gauge_m": 0.019806383061244093,
+      "spin_energy_J": 8862292846.45,
+      "minimum_spin_s": 862.4056723031451,
+      "original_total_kg": 192779.42337429887,
+      "original_spin_J": 576516858.3486428,
+      "unchanged": {
+        "modules": 422,
+        "rows": 45,
+        "module_diameter_m": 0.4997100625251748,
+        "suction_m3_s": 6207.257834725079,
+        "head_J_kg": 1217369.7198131913,
+        "electric_W": 10817101.060037417
+      }
+    },
+    {
+      "blades_per_row": 26,
+      "single_blade_m3": 5.8440116640637676e-05,
+      "row_rotating_m3": 0.0015194430326565796,
+      "total_kg": 193714.64712086297,
+      "structural_kg": 185212.379528037,
+      "motor_kg": 8502.267592825956,
+      "rotor_and_stator_kg": 94291.77238896283,
+      "disk_kg": 30105.520778899743,
+      "case_kg": 18073.768007550516,
+      "disk_gauge_m": 0.019800538905524998,
+      "spin_energy_J": 1854818503.7576933,
+      "minimum_spin_s": 229.63762419318422,
+      "original_total_kg": 46595.6111441537,
+      "original_spin_J": 120678289.04751082,
+      "unchanged": {
+        "modules": 117,
+        "rows": 34,
+        "module_diameter_m": 0.49956261594642476,
+        "suction_m3_s": 1719.9541458517108,
+        "head_J_kg": 932193.1059486169,
+        "electric_W": 8502267.592825957
+      }
+    },
+    {
+      "blades_per_row": 26,
+      "single_blade_m3": 5.801053668513493e-05,
+      "row_rotating_m3": 0.001508273953813508,
+      "total_kg": 79083.80214340336,
+      "structural_kg": 65186.219371782645,
+      "motor_kg": 13897.582771620711,
+      "rotor_and_stator_kg": 33175.993888081925,
+      "disk_kg": 10592.446700845047,
+      "case_kg": 6374.805081675065,
+      "disk_gauge_m": 0.019751903126299125,
+      "spin_energy_J": 652606752.2660062,
+      "minimum_spin_s": 49.42978123305459,
+      "original_total_kg": 27329.414878017713,
+      "original_spin_J": 42510357.066466644,
+      "unchanged": {
+        "modules": 47,
+        "rows": 30,
+        "module_diameter_m": 0.4983355474704303,
+        "suction_m3_s": 687.5317171233379,
+        "head_J_kg": 822446.9308199976,
+        "electric_W": 13897582.771620711
+      }
+    }
+  ],
+  "coast": [
+    {
+      "blades_per_row": 26,
+      "single_blade_m3": 5.6171386140945426e-05,
+      "row_rotating_m3": 0.001460456039664581,
+      "total_kg": 100291.93873261727,
+      "structural_kg": 92567.96438873089,
+      "motor_kg": 7723.9743438863825,
+      "rotor_and_stator_kg": 47047.13086175482,
+      "disk_kg": 15021.229741058163,
+      "case_kg": 9137.76585005693,
+      "disk_gauge_m": 0.019540921173504804,
+      "spin_energy_J": 925466630.4406748,
+      "minimum_spin_s": 126.12359351438546,
+      "original_total_kg": 26952.01761740735,
+      "original_spin_J": 60598590.62716645,
+      "unchanged": {
+        "modules": 35,
+        "rows": 59,
+        "module_diameter_m": 0.49301252587196215,
+        "suction_m3_s": 501.1123383170408,
+        "head_J_kg": 1624789.9607637322,
+        "electric_W": 7723974.343886383
+      }
+    },
+    {
+      "blades_per_row": 26,
+      "single_blade_m3": 5.384724105462742e-05,
+      "row_rotating_m3": 0.0014000282674203129,
+      "total_kg": 30583.82263399531,
+      "structural_kg": 22859.848290108926,
+      "motor_kg": 7723.9743438863825,
+      "rotor_and_stator_kg": 11597.274156002903,
+      "disk_kg": 3702.7830661820362,
+      "case_kg": 2284.4414625142326,
+      "disk_gauge_m": 0.01926760811628583,
+      "spin_energy_J": 228130600.92847496,
+      "minimum_spin_s": 31.0898850734304,
+      "original_total_kg": 12522.759734294832,
+      "original_spin_J": 15040650.849833703,
+      "unchanged": {
+        "modules": 9,
+        "rows": 59,
+        "module_diameter_m": 0.4861169061876653,
+        "suction_m3_s": 125.2780845792602,
+        "head_J_kg": 1624789.9607637322,
+        "electric_W": 7723974.343886383
+      }
+    },
+    {
+      "blades_per_row": 26,
+      "single_blade_m3": 3.497480900775877e-05,
+      "row_rotating_m3": 0.000909345034201728,
+      "total_kg": 12772.74524517802,
+      "structural_kg": 5048.770901291637,
+      "motor_kg": 7723.9743438863825,
+      "rotor_and_stator_kg": 2510.8835084378115,
+      "disk_kg": 801.6760500041197,
+      "case_kg": 571.110365628558,
+      "disk_gauge_m": 0.016686238098866765,
+      "spin_energy_J": 49391723.946167275,
+      "minimum_spin_s": 6.731157568582336,
+      "original_total_kg": 8904.24893996035,
+      "original_spin_J": 3502801.1612591376,
+      "unchanged": {
+        "modules": 3,
+        "rows": 59,
+        "module_diameter_m": 0.4209895899676149,
+        "suction_m3_s": 31.31952114481505,
+        "head_J_kg": 1624789.9607637322,
+        "electric_W": 7723974.343886383
+      }
+    }
+  ],
+  "source": "results/transient/coupled_sizing/pressure1025/replay.json.gz",
+  "scope": "Identical geometry/ratings; not a closed-cycle payoff or qualified map. K is per-blade volume divided by span*chord^2."
+}

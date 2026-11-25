@@ -61,7 +61,7 @@ power over the actual encounter. A bank must accommodate all three, even when
 they occur at different times. The default configuration uses:
 
 - Axial face velocity 80 m/s, maximum module diameter 1 m, hub/tip radius ratio 0.5.
-- Blade aspect ratio 2, tip solidity 1, total row volume factor 0.12.
+- Blade aspect ratio 2, tip solidity 1, per-blade volume factor 0.12.
 - Tip speed 250 m/s and row loading `delta_h / U_mean² = 0.4`.
 - Metal density 7,800 kg/m³, assumed allowable centrifugal stress 400 MPa.
 - Case thickness 2.54 mm, minimum disk thickness 5 mm, accessory factor 1.3.
@@ -80,7 +80,8 @@ compressor. Independent bank speed is permitted; a common bank shaft is assumed.
 The cold low-flow tail can set row count while peak capture sets total flow area.
 
 With `height=R_tip-R_hub` and `chord=height/AR`, row blade mass is
-`rho_material * K * height³ / AR²`. Stators receive the same allowance. Use row
+`N_blades * rho_material * K * height³ / AR²`. The blade count is
+`ceil(tip_solidity * pi * D / chord)`, with at least three blades. Stators receive the same allowance. Use row
 length `2.34 chord` and cylindrical case mass `pi D length gauge rho_material`.
 The disk is a uniform circular disk with a conservative self-stress screen
 `0.5 rho_material U_hub²`; blade centrifugal force adds a rim-load thickness
@@ -97,6 +98,16 @@ battery budget. For quadrature bookkeeping its energy is spread over the encount
 but bus/battery sizing separately includes its peak. Spin-down heat is conservatively
 charged to thermal rejection. Keeping rotors spinning or recovering their energy
 would be a separate quantified scenario. Coast machinery has its own spin-up.
+
+Those fixed-spin-time sizing rules describe the scalar path. The coupled
+`transient/` path installs motors first and integrates rotor energy with their
+finite power. Its default module is 0.5 m, tip speed 350 m/s and face velocity
+100 m/s. `pump_lead_s` explicitly commands dive-bank startup before perigee
+(default 500 s). Starting earlier than the previous cycle boundary also moves
+the cycle end earlier by the same amount; it does not create extra coast time.
+Initial rotor energy remains zero. See the
+[blade-count correction](../../investigations/compressor_calibration/README.md)
+before interpreting older saved compressor masses or startup schedules.
 
 New packing screens check aggregate first-bank module face area against 90% of
 front bore area and sum of dive bank lengths against the machinery allowance.
