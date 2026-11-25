@@ -99,3 +99,5 @@ General component calculations and annotated references live in
 - [Expanded searches with the conditional edge guard](front_rack_tip/EXPANDED_SEARCH.md): constrained thermal preference, physical payoff kept separate, tighter cycle replay and spatial refinement; no reusable-flight qualification.
 
 - [Cryogenic circuit and process boundaries](cryogenic_process/README.md): real neon states, finite recuperation, pressure losses, laboratory comparison and product enthalpy/exergy; not an integrated replacement plant.
+
+- [Exterior shear and heating scenarios](aerothermal_envelope/README.md): integrated transition comparisons, separate wall heat and reboost demands, roughness/accommodation diagnostics, and why the turbulent extrapolation is not an improvement credit.

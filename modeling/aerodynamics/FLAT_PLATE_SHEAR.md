@@ -111,3 +111,9 @@ This implementation retains the existing atmospheric-relative orbital kinematics
 it does not fix the separate sun-synchronous inclination/wind issue. A reacting
 axisymmetric boundary-layer calculation with the actual inlet-edge state is the
 appropriate refinement before treating this as a calibrated exterior drag model.
+
+The [conditional transition/heating study](../../investigations/aerothermal_envelope/README.md)
+now integrates supplied transition positions and a separate Stanton heat flux.
+Its turbulent rows fall below the supporting Reynolds-number regime and are
+explicitly rejected as improvement credits. Roughness and molecular accommodation
+are diagnostics, not invented blend coefficients or a qualified uncertainty band.
