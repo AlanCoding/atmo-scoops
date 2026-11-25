@@ -1,0 +1,106 @@
+{
+  "full_payoff_days": 364.9708724581076,
+  "reduced_payoff_days": 364.970873431837,
+  "tighter_payoff_days": 364.97093092963183,
+  "reduced_minus_full_days": 9.737294135447883e-07,
+  "tighter_minus_reduced_days": 5.7497794841765426e-05,
+  "full_seconds": 124.38383808906656,
+  "reduced_seconds": 111.18469864001963,
+  "tighter_seconds": 143.86157128808554,
+  "full_rhs": 157584,
+  "reduced_rhs": 130219,
+  "terminal_physical_state_delta": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.6370904631912708e-09,
+    2.000888343900442e-11,
+    2.2737367544323206e-12,
+    3.6941628422937356e-08,
+    3.984268914791755e-09,
+    -0.00014955038204789162,
+    4.511093720793724e-05,
+    -7.308150543394731e-06,
+    -2.2456731585407397e-06,
+    -1.2583525688114605e-07,
+    4.246757409585742e-53,
+    3.799593652103705e-55,
+    2.5153800543097515e-64,
+    1.0125315492760897e-66,
+    1.9583259335777348e-14,
+    3.0203798360162182e-05,
+    9.281166398977803e-06,
+    5.200653987458281e-07,
+    -1.0053634468931705e-05,
+    0.0
+  ],
+  "state_layout": {
+    "chamber_species_kg": [
+      0,
+      15
+    ],
+    "chamber_internal_energy_MJ": [
+      15,
+      20
+    ],
+    "rack_energy_MJ": [
+      20,
+      25
+    ],
+    "battery_MJ": [
+      25,
+      26
+    ],
+    "warm_energy_MJ": [
+      26,
+      27
+    ],
+    "liquid_species_kg": [
+      27,
+      30
+    ],
+    "compressor_rotor_MJ": [
+      30,
+      35
+    ],
+    "reserve_species_kg": [
+      35,
+      38
+    ],
+    "reserve_internal_energy_MJ": [
+      38,
+      39
+    ],
+    "reserve_booster_rotor_MJ": [
+      39,
+      40
+    ]
+  },
+  "coordinates": {
+    "mode": "fixed_air",
+    "integrated_physical_coordinates": 26,
+    "exported_physical_coordinates": 40,
+    "initial_roundoff": 0.0,
+    "maximum_invariant_rate_residual_kg_s": 4.336808689942018e-15
+  },
+  "pressure_trial_status": "unresolved within 300 seconds, stiff tail near +226 s",
+  "pressure_payoff_days": null,
+  "scope": "Exact invariant-subspace option, default full species retained. No reduction of physics or source/closure resets; pressure branch not yet numerically resolved."
+}

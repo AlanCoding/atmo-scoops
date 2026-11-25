@@ -51,6 +51,8 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  purged=np.zeros(5,dtype=bool);safe_hatch=np.ones(5,dtype=bool);valve_open=False
  from .environment import apply as apply_environment
  env,forcing,environment_report=apply_environment(hw,c,environment);inlet_y=np.asarray(env.inlet_mass_fractions)
+ from .coordinates import Coordinates
+ coordinates=Coordinates(d.state_coordinates,y0,inlet_y,d.mixing_ratio)
  environment_report['required_impulse_Ns']*=control_report['arc']['impulse_multiplier']/hw['arc']['impulse_multiplier']
  environment_report['scope']='Fixed trajectory and installed hardware; actual commanded finite-burn arc. No 3D navigation or reacting-composition correction.'
  absorbed=c.environment_W_m2*env.absorbed_flux_scale
@@ -272,18 +274,19 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
    counter=[0]
    def rhs(t,y):
     counter[0]+=1
-    if os.environ.get("ATMO_PROGRESS") and counter[0]%10000==0:print(f"  rhs {counter[0]} t={t:.6f} gas_kg={y[:15].reshape(5,3).sum(axis=1).tolist()}",file=sys.stderr,flush=True)
+    if os.environ.get("ATMO_PROGRESS") and counter[0]%10000==0:print(f"  rhs {counter[0]} t={t:.6f} gas_kg={coordinates.expand(y)[:15].reshape(5,3).sum(axis=1).tolist()}",file=sys.stderr,flush=True)
     # Use the interior one-sided control value at BOTH event boundaries.
     # A burn is off at exact |t|=burn/2 but on immediately to its right at
     # burn start; feeding the left value to BDF's initial derivative can force
     # sub-ULP steps when tolerances are tightened.
-    return rates(max(np.nextafter(left,right),min(t,np.nextafter(right,left))),y)[0]
+    return coordinates.derivative(rates(max(np.nextafter(left,right),min(t,np.nextafter(right,left))),coordinates.expand(y))[0])
    def jac(t,y):
     base=rhs(t,y);j=np.zeros((len(y),len(y)))
-    for k in range(40):
+    for k in range(coordinates.physical_size):
      delta=max(d.jacobian_absolute_step,d.jacobian_relative_step*max(abs(y[k]),1e-5));z=y.copy();z[k]+=delta;j[:,k]=(rhs(t,z)-base)/delta
     return j
    def hard_path(t,y):
+    y=coordinates.expand(y)
     _,mm,_,tg,tm,pp=decode(y)
     tw=y[26]*1e6/(d.warm_store_kg*c.buffer_cp_J_kg_K)
     return min(min((m.limit_K+100-tm[i])/100 for i,m in enumerate(mats)),
@@ -292,19 +295,20 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
                (y[25]/capacity-(1-c.battery_usable)+.05)/.1)
    hard_path.terminal=True;hard_path.direction=-1
    def pressure_catch(t,y):
+    y=coordinates.expand(y)
     pmain=decode(y)[-1][4]
     reserve=gas_state(th,np.maximum(y[35:38],0),y[38],reserve_volume)
     return pmain-reserve['p']
    pressure_catch.terminal=True;pressure_catch.direction=1
    catching=valve_mode and not valve_open and right<=max(d.pump_stop_s,d.burn_s/2)
    solver_events=([hard_path] if d.early_reject else [])+([pressure_catch] if catching else [])
-   sol=solve_ivp(rhs,(left,right),current,events=solver_events or None,method='BDF' if d.integrator=='BDF_auto' else d.integrator,jac=jac if d.integrator=='BDF' else None,rtol=d.rtol,atol=d.atol,max_step=d.max_step_s,dense_output=True)
+   sol=solve_ivp(rhs,(left,right),coordinates.pack(current),events=solver_events or None,method='BDF' if d.integrator=='BDF_auto' else d.integrator,jac=jac if d.integrator=='BDF' else None,rtol=d.rtol,atol=d.atol,max_step=d.max_step_s,dense_output=True)
    caught=bool(catching and len(sol.t_events[-1]))
    if sol.status==1 and not caught:raise ConstraintViolation(f'Hard path rejection at {sol.t[-1]:.3f} s: material/warm temperature, pressure or battery exceeded broad rejection threshold')
-   if not sol.success:raise RuntimeError(f'{sol.message}; t={sol.t[-1]}, state={sol.y[:40,-1].tolist()}')
-   selected=np.unique(np.r_[times[(times>=left)&(times<sol.t[-1])],sol.t[:-1]]);states=sol.sol(selected).T
+   if not sol.success:raise RuntimeError(f'{sol.message}; t={sol.t[-1]}, state={coordinates.expand(sol.y[:,-1])[:40].tolist()}')
+   selected=np.unique(np.r_[times[(times>=left)&(times<sol.t[-1])],sol.t[:-1]]);states=coordinates.expand(sol.sol(selected)).T
    for t,y in zip(selected,states):ts.append(float(t));ys.append(y);diag.append(rates(float(t),y,True)[1])
-   current=sol.y[:,-1]
+   current=coordinates.expand(sol.y[:,-1])
    if caught:
     left=float(sol.t[-1]);valve_open=True
     reserve_events.append(dict(time_s=left,event='reserve_pressure_catch',receiver_Pa=float(decode(current)[-1][4])))
@@ -356,6 +360,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  result['thermodynamic_audit']=check(result)
  result['environment']=environment_report
  result['controls']=control_report
+ result['coordinates']=coordinates.report()
  valid=result['thermodynamic_audit']['low_density_chamber_EOS_screen_passed'] and result['thermodynamic_audit']['max_compressor_work_relative_error']<1e-5
  result['feasible']=bool(result['feasible'] and valid)
  if not result['feasible']:result['operating_payoff_days']=None

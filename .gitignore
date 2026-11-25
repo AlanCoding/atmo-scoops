@@ -45,3 +45,5 @@ results/transient/multi_pass/**/cycle.json.gz
 results/transient/fixed_stores/initial_transition_screen/
 # Regenerable pressure-coupled plate comparison histories.
 results/transient/slit_cycle/**/cycle.json.gz
+# Exact-composition coordinate trial histories are regenerable.
+results/transient/fixed_composition/**/cycle.json.gz

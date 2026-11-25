@@ -1,0 +1,41 @@
+{
+  "canonical_equation_sha256": "245ca1b01e53833ace67fc1338e25538c4ca107cb173a9b5b60af0ead4e0a1d5",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/fixed_composition/primary_source.zip": "c5d484c6954115fd78d2d42adf663a5b10ddea651d477aa966a720ec7a31d7d6"
+  },
+  "checkpoints": {
+    "results/transient/fixed_composition": {
+      "original_validation": {
+        "status": "fixed-air-coordinates-verified-pressure-unresolved",
+        "qualified": false,
+        "nominal_and_tighter_feasible": true,
+        "delta_days": 5.7497794841765426e-05,
+        "exported_physical_states": 40,
+        "integrated_physical_coordinates": 26
+      },
+      "artifact_files": {
+        "results/transient/fixed_composition/fixed_air_power_only_1e-08/input.json": "d2525bfc12a1666305adae716629f4020ea6d777c8dfb4112f852e8d0dafc783",
+        "results/transient/fixed_composition/fixed_air_power_only_1e-08/curves.npz": "081d0898a1436dbd512ce080b44bedb886b75ffe5882d4ceb86c5f8341762380",
+        "results/transient/fixed_composition/fixed_air_power_only_1e-08/summary.json": "48f689d87f58ee07f0129782a8224c53acd2b2a24db201fe09bba5dff1cf50d3",
+        "results/transient/fixed_composition/fixed_air_pressure_1e-08/input.json": "2016b6981c38272465f200c63d39a84a2fb605689a58faf4c51de7cb8bcb96bf",
+        "results/transient/fixed_composition/fixed_air_pressure_1e-08/summary.json": "892d6f1a6d804c1ce2101b9771f6efbe344af267625bc68194f44846f3c8fea2",
+        "results/transient/fixed_composition/fixed_air_power_only_2e-09/input.json": "bb93941a2e0adb19359cf12e5cce39f04a66340a6687d6e81da5dc84a3ac5dd3",
+        "results/transient/fixed_composition/fixed_air_power_only_2e-09/curves.npz": "d3bf48ec40e8b83fe2c3d8b438505807a3b92135430bd2e66feea5d78a876efd",
+        "results/transient/fixed_composition/fixed_air_power_only_2e-09/summary.json": "9d7e56813dd999a3e86fffa1ce12f836e152f9e5d8f2fd5e6f618f396f7895be",
+        "investigations/fixed_composition/results.json": "000a8dccfd49edde07db1ff753a9d5de35f5dbea10143631d5befc50940e05ca"
+      }
+    }
+  }
+}

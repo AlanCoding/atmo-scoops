@@ -31,7 +31,7 @@
       "relative_resolution_errors": {
         "captured_kg": 2.3796258734609665e-06,
         "retained_kg": 2.3870738332654184e-06,
-        "total_dry_kg": 6.125490991082394e-05,
+        "total_dry_kg": 6.12549099106019e-05,
         "compressor_kWh": 7.249191338098981e-05,
         "hot_absorbed_GJ": 1.0098284716875128e-05
       },
@@ -67,7 +67,7 @@
       "relative_resolution_errors": {
         "captured_kg": 2.4769624165088544e-06,
         "retained_kg": 2.4852936402197656e-06,
-        "total_dry_kg": 7.563446986491584e-07,
+        "total_dry_kg": 7.563446984271138e-07,
         "compressor_kWh": 1.0567045356513205e-06,
         "hot_absorbed_GJ": 9.940810525410626e-06
       },
@@ -284,7 +284,7 @@
         "captured_kg": 3.3075134233673253e-06,
         "retained_kg": 3.312896658558273e-06,
         "total_dry_kg": 2.9404022917178807e-05,
-        "compressor_kWh": 3.419877503874069e-05,
+        "compressor_kWh": 3.4198775038962737e-05,
         "hot_absorbed_GJ": 1.144186896495647e-05
       },
       "thermal_residual_J": 7.62939453125e-06

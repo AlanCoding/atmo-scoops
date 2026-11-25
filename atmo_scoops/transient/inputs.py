@@ -85,6 +85,7 @@ class Design:
     cutoff_Pa: float=.1
     compression_model: str="HEOS"
     integrator: str="BDF"
+    state_coordinates: str="full"
     atol: float=1e-7
     max_step_s: float=10.
     integration_segment_s: float=0.
@@ -148,11 +149,12 @@ def read_config(config):
         if set(data)-{f.name for f in fields(cls)}:raise ValueError(f'Unknown {name} inputs')
         obj=cls(**data)
         for k,v in asdict(obj).items():
-            if k in ('materials','propellant_storage','rack_flow_layout','rack_pressure_model','rack_loss_mode','integrator','compression_model','plate_thermal_model','skin_model'):continue
+            if k in ('materials','propellant_storage','rack_flow_layout','rack_pressure_model','rack_loss_mode','integrator','compression_model','plate_thermal_model','skin_model','state_coordinates'):continue
             values=v if isinstance(v,(tuple,list)) else (v,)
             if any(not isinstance(z,(int,float)) or isinstance(z,bool) or not math.isfinite(z) or z<0 for z in values):raise ValueError(f'Invalid {name}.{k}')
         return obj
     d,c=make(Design,'design'),make(Capabilities,'capabilities')
+    if d.state_coordinates not in ('full','fixed_air'):raise ValueError('Invalid state coordinate choice')
     if c.skin_model not in ('constant','flat_plate_laminar') or c.skin_wall_K<=0:raise ValueError('Invalid external skin model/wall temperature')
     if any(len(getattr(d,k))!=n for k,n in [('rack_depth_m',5),('clear_depth_m',4),('rack_initial_K',5),('materials',5),('suction_m3_s',4),('head_J_kg',4),('motor_MW',4),('rated_pressure_Pa',4)]):raise ValueError('Invalid stage count')
     if (d.bore_m,d.clearance_m)!=(30.,.85) or not 8<=d.length_diameter<=15:raise ValueError('Study fixes 30 m bore / 31.7 m outside; L/D 8–15 is a search scope, not a structural qualification')

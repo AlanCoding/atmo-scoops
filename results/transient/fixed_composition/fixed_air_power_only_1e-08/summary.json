@@ -1,0 +1,177 @@
+{
+  "key": "9063eb33cffec3d23ee0ab789af41edea7e9dccec0dd49c08b14eb7860a9292b",
+  "model_sha256": "245ca1b01e53833ace67fc1338e25538c4ca107cb173a9b5b60af0ead4e0a1d5",
+  "mode": "power_only",
+  "feasible": true,
+  "operating_payoff_days": 364.970873431837,
+  "diagnostic_payoff_days": 364.970873431837,
+  "net_liquid_kg": 3628.106113463418,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      -1.1204974725842476e-09,
+      -2.6193447411060333e-10,
+      -4.3655745685100555e-11,
+      -2.221856266260147e-05,
+      -3.1122181098908186e-07
+    ],
+    "battery_MJ": -0.03402686328627169,
+    "warm_MJ": 0.6991626193048432,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 1.7998245896888794e-11,
+    "thrust_relative": 7.327471962526033e-15,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      0.0007500438437091361,
+      0.0002304770486034613,
+      1.2914662207208494e-05
+    ],
+    "gas_reserve_MJ": 0.00042008708871321687,
+    "missed_capture_kg": 1.8553636730293874,
+    "receiver_fill_Pa": 31.119327896819414
+  },
+  "margins": {
+    "reserve_kg": 47.16537947502443,
+    "material_K": 59.97220720017856,
+    "pressure_Pa": 1297.206206523159,
+    "warm_K": 19.061954895417614,
+    "SOC": 0.06305278656405278,
+    "liquid_kg": -1.8717883491471777e-18,
+    "tank_m3": 16.17803555814143,
+    "Bi": 0.09945255715364279,
+    "gas_K": 1059.0009116700862,
+    "unmet_MJ": 1.0,
+    "product_kg": 3628.106113463418,
+    "periodic": 0.9924995615629086,
+    "gas_buffer_Pa": 2853.425100942246,
+    "gas_buffer_K": 118.58724360392779,
+    "gas_buffer_inventory_kg": 19.13126399767152,
+    "full_capture": 0.0007392178579780542,
+    "receiver_fill_Pa": 18.880672103180586,
+    "plate_Re": 887.1148164750904
+  },
+  "audits": {
+    "species_kg": 1.9099388737231493e-11,
+    "energy_MJ": 6.868503987789154e-09,
+    "min_gas_kg": -1.3131136843147876e-10,
+    "forward_integrations": 1,
+    "rhs_evaluations": 130219
+  },
+  "dry_kg": 17983706.321304455,
+  "loss_power_audit": {
+    "loss_electric_MWh": 0.34772475990450674,
+    "base_compression_MWh": 2.214949162366893,
+    "energy_ratio": 0.15698995074583488,
+    "stage_loss_MWh": [
+      0.3440420236289767,
+      0.0035311553320025776,
+      0.0001095147446796149,
+      1.0626896552502938e-05,
+      3.1439302295339634e-05
+    ],
+    "stage_energy_ratios": [
+      0.6358386744750071,
+      0.007417233387105378,
+      0.00036012187282786844,
+      0.00019923436983253491,
+      3.741210618497663e-05
+    ],
+    "peak_loss_MW": 2.7018046909788835,
+    "peak_stage_ratio_above_1kW": [
+      238.5085692521414,
+      12.452438587204746,
+      0.5318801965318739,
+      0.04680560843666433,
+      0.009747911129380447
+    ],
+    "peak_total_ratio_above_1kW": 70.52991388681032,
+    "loss_energy_at_base_below_1kW_MWh": [
+      0.00028524058542134695,
+      2.113013998543555e-06,
+      3.7880515966363354e-07,
+      8.305553981852197e-06,
+      3.087359949514653e-19
+    ]
+  },
+  "coordinates": {
+    "mode": "fixed_air",
+    "integrated_physical_coordinates": 26,
+    "exported_physical_coordinates": 40,
+    "initial_roundoff": 0.0,
+    "maximum_invariant_rate_residual_kg_s": 4.336808689942018e-15
+  },
+  "stage_screens": [
+    {
+      "stage": 1,
+      "peak_flow_kg_s": 41.24744108028917,
+      "peak_time_s": 0.8399819618208593,
+      "pressure_Pa": 412.85074174963074,
+      "peak_drop_fraction": 0.18244038673561286,
+      "peak_Re": 92.64443855757276,
+      "peak_Kn": 0.002010791935817809,
+      "peak_Mach": 0.0628105413604523,
+      "mass_processed_kg": 7112.752360082654,
+      "outside_continuum_screen_mass_fraction": 0.07173598792742267
+    },
+    {
+      "stage": 2,
+      "peak_flow_kg_s": 41.245604631232666,
+      "peak_time_s": 0.9648451437215381,
+      "pressure_Pa": 840.1981444503061,
+      "peak_drop_fraction": 0.0037788065791612155,
+      "peak_Re": 77.78247946610014,
+      "peak_Kn": 0.0008320052937407142,
+      "peak_Mach": 0.02181995851424785,
+      "mass_processed_kg": 7112.7512675256,
+      "outside_continuum_screen_mass_fraction": 0.024529300004299467
+    },
+    {
+      "stage": 3,
+      "peak_flow_kg_s": 41.240380351583106,
+      "peak_time_s": 1.3906280689437855,
+      "pressure_Pa": 2814.895176391264,
+      "peak_drop_fraction": 0.00015738901451263731,
+      "peak_Re": 90.75418423597999,
+      "peak_Kn": 0.0002058565260562443,
+      "peak_Mach": 0.006299083203480675,
+      "mass_processed_kg": 7112.700785372057,
+      "outside_continuum_screen_mass_fraction": 0.005052058345598498
+    },
+    {
+      "stage": 4,
+      "peak_flow_kg_s": 41.22722426025485,
+      "peak_time_s": 2.844256464618691,
+      "pressure_Pa": 6602.688469754627,
+      "peak_drop_fraction": 1.999073628627248e-05,
+      "peak_Re": 112.46209526701209,
+      "peak_Kn": 6.983809922441835e-05,
+      "peak_Mach": 0.0026481624872029628,
+      "mass_processed_kg": 7111.134051751507,
+      "outside_continuum_screen_mass_fraction": 0.0009427731281601248
+    },
+    {
+      "stage": 5,
+      "peak_flow_kg_s": 1.8710854757659983,
+      "peak_time_s": 2612.382101103935,
+      "pressure_Pa": 369.18332667329076,
+      "peak_drop_fraction": 0.0003785482231922094,
+      "peak_Re": 7.277615215875321,
+      "peak_Kn": 0.0010772677673515218,
+      "peak_Mach": 0.0026433751523540273,
+      "mass_processed_kg": 3628.119760257031,
+      "outside_continuum_screen_mass_fraction": 0.0098576755501982
+    }
+  ],
+  "hardware_equal_to_source": true,
+  "capture_fraction": 0.999739217857978,
+  "failed": {},
+  "shaft_MJ": 7575.126135294774,
+  "plant_MJ": 37040.34728512047,
+  "nominal_payoff_delta_days": -4.956407053668954e-06,
+  "scope": "Continuum isothermal hydraulic hypothesis. Same provisional equivalent-gap heat transfer and compressor map; no new hardware qualification or optimized payoff.",
+  "seconds": 111.18469864001963
+}
