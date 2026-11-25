@@ -92,6 +92,11 @@ model. A halved integration step and tighter tolerance change final angle by
 
 ## Evidence and remaining flight model
 
+The [rotor-momentum audit](ROTORS.md) separately quantifies compressor spin
+reaction and gyroscopic loads: 59.63 MN m s for co-rotating dive machinery,
+with opposite-handed module pairing proposed to reduce the net momentum.
+Rotor energy stays charged; pairing and fault control still require engineering.
+
 [Eke, NASA/CR-1998-208246, Chapter 2](https://ntrs.nasa.gov/api/citations/19980210404/downloads/19980210404.pdf)
 derives translational and rotational equations for systems exchanging mass.
 It supports retaining flux, inertia and internal-flow terms; its rocket examples

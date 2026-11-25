@@ -95,5 +95,8 @@ validity gap; this screen does not silently convert that gap into a new payoff.
 The [head/displacement and cutoff study](HEAD_AND_CUTOFF.md) now also separates
 the installed head limit from actual work per kilogram. A prescribed-history
 capacity screen and an independent unchanged-hardware +240 s cutoff replay
-identify the cost of dilute residual pumping. Neither is promoted to a resized,
-periodic design.
+identify the cost of dilute residual pumping. The subsequent
+[coupled resizing replay](RESIZED_CYCLE.md) restores the conservative full-window
+proposal to periodicity at 355.8784 days with a tighter replay; the aggressive
+240 s resized candidate fails feed and closure. Physical map calibration remains
+open for both.

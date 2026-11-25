@@ -126,6 +126,15 @@ radiation, with 80 J net stored-energy drift. A doubled spatial grid and tighter
 tolerance change peak solid temperature by 0.0148 K. This resolves component
 thermal recurrence, not coupled gas response or a v1.1 spacecraft payoff.
 
+The [structural screen](../investigations/structural_screen/README.md) converts
+the hull allowance into an explicit uncut-shell comparison: radius/thickness
+10,699 lies outside NASA's empirical buckling-knockdown data range. Its ideal
+first bending period is 7.28 s; no real hatch/frame stiffness is established.
+[Rotor angular momentum](../investigations/attitude_flux/ROTORS.md) adds a concrete
+opposite-handed module pairing/control requirement. These #13 calculations
+constrain the next mechanical design without granting structural or stability
+credit to the primary payoff.
+
 The [apogee pickup/departure screen](../investigations/apogee_departure/README.md)
 exposes a separate delivery constraint (#11): current power-specific masses
 limit how quickly a matched carrier can raise its perigee before the next pass.

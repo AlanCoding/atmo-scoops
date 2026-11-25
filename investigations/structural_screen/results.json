@@ -1,0 +1,57 @@
+{
+  "source": "results/transient/blade_count/restored/cycle.json.gz",
+  "source_sha256": "649e1e7202085f25313f3c299a869c79357eef42158bac6d04ca15af1d99660c",
+  "layout_sha256": "d5038d20ea729923eae8537eec87191f8288a0e6fcdd2d9f87ae3a5bb9603485",
+  "force_sha256": "1b786b7fb005ee2e74df4f97b18e1439ab2f04e9db7df365a95226957a9325b3",
+  "shell": {
+    "radius_m": 15.85,
+    "thickness_m": 0.0014814814814814814,
+    "radius_thickness": 10698.75,
+    "E_Pa": 70000000000.0,
+    "poisson": 0.33,
+    "axial_area_m2": 0.14753849943525396,
+    "second_area_m4": 18.532495337186546,
+    "EI_Nm2": 1297274673603.0583,
+    "ideal_local_axial_stress_Pa": 4001668.8943080693,
+    "ideal_local_axial_force_N": 590400.2239029445,
+    "ideal_brazier_moment_Nm": 2546089.6516043185,
+    "empirical_knockdown_valid": false,
+    "scope": "All areal allowance assigned to uniform uncut Al shell; no hatches, stiffeners, thermal stress or imperfections."
+  },
+  "modes_Hz": {
+    "8": [
+      0.13735630858674996,
+      0.4643209794920087,
+      1.0719766504017096
+    ],
+    "12": [
+      0.13735460410790654,
+      0.463047128436756,
+      1.0649591014276811
+    ],
+    "16": [
+      0.13735056156341294,
+      0.46291900109063017,
+      1.06419687075237
+    ],
+    "24": [
+      0.13735013154734152,
+      0.4628720311830632,
+      1.0640939625801162
+    ],
+    "32": [
+      0.13735005507873524,
+      0.4628636855433541,
+      1.064075511675865
+    ]
+  },
+  "capture_reaction_N": 324810.2109440178,
+  "tail_thrust_N": 50105.40213283664,
+  "peak_axial_compression_N": 324810.2109440178,
+  "ideal_axial_utilization": 0.5501525876748535,
+  "axial_stress_MPa": 2.2015284972215543,
+  "tail_arm_mass_kg": 1854891.328492778,
+  "note": "Uncut shell and rigidly attached equipment; conditional load case and optimistic stiffness only. Tail support, cutouts, shell buckling imperfections and pressure-vessel load sharing are not resolved.",
+  "qualified": false,
+  "primary_mass_changed": false
+}

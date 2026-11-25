@@ -122,3 +122,6 @@ General component calculations and annotated references live in
 - [Fixed downstream solid stores and coast coolant channels](fixed_stores/README.md): spatial conduction, finite water inventories, radiator and hydraulic burdens; a component milestone for v1.1, not a coupled payoff claim.
 
 - [First-return clearance after apogee product pickup](apogee_departure/README.md): finite-thrust departure and power-specific-mass acceleration limits; no instantaneous circularization or delivered-payoff credit.
+
+- [Compressor angular momentum](attitude_flux/ROTORS.md): motor reaction, counter-rotating module pairs and gyroscopic attitude requirements.
+- [Package-derived structural screen](structural_screen/README.md): explicit ideal shell, inertially relieved axial load and flexible-body timescale; no extrapolated buckling qualification.

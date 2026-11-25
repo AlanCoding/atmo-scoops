@@ -1,0 +1,132 @@
+{
+  "source": "results/transient/blade_count/restored/cycle.json.gz",
+  "source_sha256": "649e1e7202085f25313f3c299a869c79357eef42158bac6d04ca15af1d99660c",
+  "layout_sha256": "d5038d20ea729923eae8537eec87191f8288a0e6fcdd2d9f87ae3a5bb9603485",
+  "inertia_kg_m2": 4077244489.726964,
+  "families": {
+    "dive": {
+      "banks": [
+        {
+          "modules": 1858,
+          "shaft_rad_s": 1400.2273143727664,
+          "angular_momentum_Nms": 43402079.33593282,
+          "polar_inertia_kg_m2": 30996.452426279684,
+          "paired_opposite_module_counts": [
+            929,
+            929
+          ],
+          "unpaired_modules": 0,
+          "paired_residual_Nms": 0.0
+        },
+        {
+          "modules": 422,
+          "shaft_rad_s": 1400.8122959595892,
+          "angular_momentum_Nms": 12653076.892616972,
+          "polar_inertia_kg_m2": 9032.671207350675,
+          "paired_opposite_module_counts": [
+            211,
+            211
+          ],
+          "unpaired_modules": 0,
+          "paired_residual_Nms": 0.0
+        },
+        {
+          "modules": 117,
+          "shaft_rad_s": 1401.225747594914,
+          "angular_momentum_Nms": 2647422.8109800764,
+          "polar_inertia_kg_m2": 1889.3620928134917,
+          "paired_opposite_module_counts": [
+            58,
+            58
+          ],
+          "unpaired_modules": 1,
+          "paired_residual_Nms": 22627.545392992106
+        },
+        {
+          "modules": 47,
+          "shaft_rad_s": 1404.6760331532157,
+          "angular_momentum_Nms": 929191.8376382276,
+          "polar_inertia_kg_m2": 661.4990330207162,
+          "paired_opposite_module_counts": [
+            23,
+            23
+          ],
+          "unpaired_modules": 1,
+          "paired_residual_Nms": 19770.039098685695
+        }
+      ],
+      "all_same_direction_Nms": 59631770.8771681,
+      "paired_residual_upper_Nms": 42397.5844916778,
+      "free_body": {
+        "body_rate_rad_s": -0.014625507748533714,
+        "body_angular_momentum_Nms": -59631770.8771681,
+        "total_angular_momentum_Nms": 0.0,
+        "total_inertial_energy_J": 41755670523.383675,
+        "body_rotation_energy_J": 436072.4635114045
+      },
+      "paired_free_body_rate_rad_s": -1.0398587722296975e-05,
+      "simultaneous_1percent_pair_speed_mismatch_upper_Nms": 638291.317418442,
+      "energy_J": 41756106595.84718
+    },
+    "coast": {
+      "banks": [
+        {
+          "modules": 35,
+          "shaft_rad_s": 1419.842221578349,
+          "angular_momentum_Nms": 1303618.9745250596,
+          "polar_inertia_kg_m2": 918.1435477217382,
+          "paired_opposite_module_counts": [
+            17,
+            17
+          ],
+          "unpaired_modules": 1,
+          "paired_residual_Nms": 37246.2564150017
+        },
+        {
+          "modules": 9,
+          "shaft_rad_s": 1439.982833532157,
+          "angular_momentum_Nms": 316851.8340859519,
+          "polar_inertia_kg_m2": 220.03861900821482,
+          "paired_opposite_module_counts": [
+            4,
+            4
+          ],
+          "unpaired_modules": 1,
+          "paired_residual_Nms": 35205.759342883546
+        },
+        {
+          "modules": 3,
+          "shaft_rad_s": 1662.748953136462,
+          "angular_momentum_Nms": 59409.71889111596,
+          "polar_inertia_kg_m2": 35.729818851517386,
+          "paired_opposite_module_counts": [
+            1,
+            1
+          ],
+          "unpaired_modules": 1,
+          "paired_residual_Nms": 19803.239630371987
+        }
+      ],
+      "all_same_direction_Nms": 1679880.5275021275,
+      "paired_residual_upper_Nms": 92255.25538825724,
+      "free_body": {
+        "body_rate_rad_s": -0.00041201368515789497,
+        "body_angular_momentum_Nms": -1679880.5275021275,
+        "total_angular_momentum_Nms": 0.0,
+        "total_inertial_energy_J": 1202988609.2484336,
+        "body_rotation_energy_J": 346.06688338057006
+      },
+      "paired_free_body_rate_rad_s": -2.2626863711681708e-05,
+      "simultaneous_1percent_pair_speed_mismatch_upper_Nms": 108131.50810939595,
+      "energy_J": 1202988955.315317
+    }
+  },
+  "nominal_max_pointing_rate_rad_s": 0.0011347057450142777,
+  "all_co_rotating_gyro_torque_Nm": 67664.51299969773,
+  "heading_derivative_relative_error": 7.4243981072819385e-09,
+  "paired_gyro_torque_upper_Nm": 48.108782697435046,
+  "equivalent_tail_gimbal_deg": 0.36199770715696755,
+  "qualified": false,
+  "physics_changed": false,
+  "interpretation": "Full-speed bounds, with synchronous equal-speed counter-rotating module pairs proposed. No actual actuator trajectory, paired-machine qualification or free control hardware is assumed."
+}
