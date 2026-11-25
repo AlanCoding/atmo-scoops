@@ -1,5 +1,11 @@
 # Reacting-inlet equilibrium and mixing bounds
 
+The subsequent [finite-rate quench study](KINETICS.md) adds reaction-time and
+chemical-energy histories for explicit closed-batch boundaries. It distinguishes
+instantaneous temperature reduction from the continuing heat removal needed
+to prevent recombination from reheating the parcel. It remains outside the
+capture and primary-cycle model.
+
 At the pressure-family reference speed, fully stagnating one kilogram of new air
 adds about **31 MJ**. A frozen-molecular temperature is a poor description of the
 uncooled state. An independent element- and enthalpy-conserving equilibrium

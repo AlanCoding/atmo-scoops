@@ -125,3 +125,4 @@ General component calculations and annotated references live in
 
 - [Compressor angular momentum](attitude_flux/ROTORS.md): motor reaction, counter-rotating module pairs and gyroscopic attitude requirements.
 - [Package-derived structural screen](structural_screen/README.md): explicit ideal shell, inertially relieved axial load and flexible-body timescale; no extrapolated buckling qualification.
+- [Finite-rate neutral-air quench](reacting_inlet/KINETICS.md): reaction heat, density-dependent recombination and reheating without a continuing sink; isolated from inlet/capture predictions.

@@ -135,6 +135,16 @@ opposite-handed module pairing/control requirement. These #13 calculations
 constrain the next mechanical design without granting structural or stability
 credit to the primary payoff.
 
+The [finite-rate quench study](../investigations/reacting_inlet/KINETICS.md)
+adds a chemical-energy boundary to #9: its neutral dissociated parcel removes
+4.364 MJ/kg in an ideal instantaneous 1,000 K quench, then requires another
+23.323 MJ/kg of reaction-heat removal over 600 s. Without continued cooling it
+reheats to 5,401 K. At fixed mass/volume/temperature, recombination also reduces
+pressure through particle count. Holding 413.455 Pa instead allows contraction:
+the 1,000 K oxygen half-time falls from 10.2 s to 0.139 s. Neither imposed bath
+is a solved inlet history; the molecular reduced model needs a reviewed chemistry closure
+before taking any heat-storage or capture credit from them.
+
 The [apogee pickup/departure screen](../investigations/apogee_departure/README.md)
 exposes a separate delivery constraint (#11): current power-specific masses
 limit how quickly a matched carrier can raise its perigee before the next pass.

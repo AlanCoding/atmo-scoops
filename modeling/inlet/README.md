@@ -1,6 +1,15 @@
 # Inlet, shock, diffuser and leakage
 
-**Status: research stub; not implemented or validated.**
+**Status: equilibrium and finite-rate component studies; reacting inlet map unqualified.**
+
+The [equilibrium comparison](../../investigations/reacting_inlet/README.md)
+balances elements and stagnation/mixing enthalpy. The
+[neutral Air-5 quench calculation](../../investigations/reacting_inlet/KINETICS.md)
+then separates finite-rate chemical heat from the initially removed sensible
+energy, with a documented rate-source cross-check and independent conservation
+tests. It is a single-temperature closed batch, not a shock or catalytic-wall
+solution. Primary gas-property/capture reduction still needs transport and
+reaction/particle-count closure before incorporating these results.
 
 ## Scope and interfaces
 
@@ -13,8 +22,10 @@ Resolve starting/unstart, rarefaction, non-equilibrium chemistry, rack obstructi
 ## Evidence to collect
 
 Hypersonic inlet tests and rarefied-flow benchmarks with geometry and flow conditions. Record multiple primary sources, exact page/table, operating range,
-measurement uncertainty and what each source establishes. No references or
-coefficients have yet been qualified for this subsystem in this dossier.
+measurement uncertainty and what each source establishes. The chemistry study
+annotates NASA RP-1232 and the SU2 Air-5 implementation, including discrepancies
+in the published parameter table. Neither establishes this inlet's heat flux,
+pressure recovery, erosion or lifetime.
 
 ## Deliverable and validation
 
