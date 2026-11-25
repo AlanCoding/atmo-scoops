@@ -1,0 +1,142 @@
+{
+  "success": true,
+  "source": "/home/arominge/repos/atmo-scoops/results/transient/reduced_optimization/dynamic_skin",
+  "seed": {
+    "method": "one measured-Jacobian Newton seed correction, then one-cycle verification",
+    "source_evaluation": 25,
+    "before_x": [
+      0.8791788608267767,
+      -0.49999999891679653,
+      0.4394555896754134,
+      0.09695575044182671,
+      1.1419287294043545
+    ],
+    "after_x": [
+      0.8791788608267767,
+      -0.49999999891679653,
+      0.4384675817182611,
+      0.09931493063524771,
+      1.1425528016824453
+    ],
+    "before_scaled_residual": [
+      0.2499654079094489,
+      -0.0006837716428263718,
+      0.04998277696652167
+    ],
+    "target_scaled_residual": [
+      0.22,
+      0.0,
+      0.0
+    ],
+    "closure_coordinates": [
+      "reserve_delta_1000kg",
+      "reserve_temperature_delta_100K",
+      "receiver_pressure_ratio"
+    ],
+    "signed_steps": [
+      0.0005,
+      0.005,
+      0.002,
+      0.002,
+      -0.002
+    ],
+    "scaled_jacobian": [
+      [
+        5.635550212414284,
+        2.898662191414589,
+        -50.05174397685096
+      ],
+      [
+        -4.104236166779103,
+        -1.4289906118172269,
+        -0.0
+      ],
+      [
+        -0.052173198091053086,
+        -21.20835222375774,
+        -0.0
+      ]
+    ],
+    "condition": 12.414811600148353,
+    "bounds": [
+      [
+        0.25,
+        1.5
+      ],
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        -1.5,
+        2.0
+      ],
+      [
+        -0.15,
+        0.15
+      ],
+      [
+        0.9523809523809523,
+        1.1428571428571428
+      ]
+    ]
+  },
+  "phase_records": [
+    {
+      "phase": "restore",
+      "status": "passed",
+      "command": [
+        "/home/arominge/repos/atmo-scoops/.venv/bin/python",
+        "/home/arominge/repos/atmo-scoops/investigations/reduced_optimization/restore_seed.py",
+        "--source",
+        "/home/arominge/repos/atmo-scoops/results/transient/reduced_optimization/dynamic_skin",
+        "--output",
+        "/home/arominge/repos/atmo-scoops/results/transient/reduced_optimization/issue21_workflow",
+        "--evaluation",
+        "25",
+        "--fill-residual-Pa",
+        "22.0"
+      ],
+      "seconds": 2.2188558919588104
+    },
+    {
+      "phase": "optimize",
+      "status": "passed",
+      "command": [
+        "/home/arominge/repos/atmo-scoops/.venv/bin/python",
+        "/home/arominge/repos/atmo-scoops/investigations/reduced_optimization/run.py",
+        "--config",
+        "/home/arominge/repos/atmo-scoops/results/transient/reduced_optimization/issue21_workflow/base.json",
+        "--output",
+        "/home/arominge/repos/atmo-scoops/results/transient/reduced_optimization/issue21_workflow",
+        "--pressure",
+        "--start-x",
+        "[0.8791788608267767, -0.49999999891679653, 0.4384675817182611, 0.09931493063524771, 1.1425528016824453]",
+        "--bounds-file",
+        "/home/arominge/repos/atmo-scoops/results/transient/reduced_optimization/issue21_workflow/bounds.json",
+        "--rtol",
+        "1e-08",
+        "--rack-step",
+        "0.0005",
+        "--maxiter",
+        "3",
+        "--max-evaluations",
+        "12"
+      ],
+      "seconds": 5.125104879029095
+    },
+    {
+      "phase": "replay",
+      "status": "passed",
+      "command": [
+        "/home/arominge/repos/atmo-scoops/.venv/bin/python",
+        "/home/arominge/repos/atmo-scoops/investigations/reduced_optimization/replay.py",
+        "/home/arominge/repos/atmo-scoops/results/transient/reduced_optimization/issue21_workflow"
+      ],
+      "seconds": 258.26375462894794
+    }
+  ],
+  "budget_seconds": 480.0,
+  "max_evaluations": 12,
+  "seconds": 265.60872581601143
+}

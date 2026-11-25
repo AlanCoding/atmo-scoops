@@ -7,20 +7,22 @@ Defaults reproduce the earlier fixed-Cf initialization.
 from pathlib import Path
 import argparse,json,shutil
 import numpy as np
-from investigations.reduced_optimization.run import evaluate,solver_jacobian,checked_bounds
+from investigations.reduced_optimization.run import evaluate,solver_jacobian,checked_bounds,difference_steps
 ROOT=Path(__file__).resolve().parents[2]
 
 def correction(manifest,rows,index=0,fill_residual_Pa=20.):
     x=np.array(rows[index]['x']);f=np.array(rows[index]['eq'])
     columns=[];signed_steps=[]
-    for i,(h,b) in enumerate(zip(manifest['steps'],manifest['bounds'])):
-        step=h if x[i]+h<=b[1] else -h
+    for i,step in enumerate(difference_steps(x,manifest['steps'],manifest['bounds'])):
         point=x.copy();point[i]+=step
         matches=[r for r in rows if 'eq' in r and np.allclose(r['x'],point,rtol=0,atol=1e-12)]
         if not matches:raise ValueError(f'Missing measured derivative for coordinate {i}')
         columns.append((np.array(matches[-1]['eq'])-f)/step);signed_steps.append(step)
     J=solver_jacobian(columns);controls=[2,3,4]
     target=np.array([fill_residual_Pa/100.,0.,0.])
+    condition=float(np.linalg.cond(J[:,controls]))
+    if not np.isfinite(condition) or condition>1e8:
+        raise ValueError('Closure Jacobian is singular/ill-conditioned; revise coordinates, do not iterate blindly')
     new=x.copy();new[controls]+=np.linalg.solve(J[:,controls],target-f)
     checked_bounds(manifest['bounds'],new)
     return dict(method='one measured-Jacobian Newton seed correction, then one-cycle verification',

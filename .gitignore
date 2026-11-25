@@ -16,3 +16,9 @@ AGENTS.md
 
 # Local issue drafts for review; not repository deliverables.
 /local-issue-drafts/
+
+# Duplicate trajectories/logs from bounded-workflow regression replays.
+/results/transient/reduced_optimization/issue21_replay/*.json.gz
+/results/transient/reduced_optimization/issue21_workflow/*.json.gz
+/results/transient/reduced_optimization/issue21_workflow/*.log
+/results/**/failed_*.json

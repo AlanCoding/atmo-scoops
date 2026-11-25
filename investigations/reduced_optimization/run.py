@@ -42,14 +42,14 @@ def config_at(base,x):
  d['bus_MW']=peak;d['battery_MW']=peak
  return c
 
-def evaluate(task):
+def _evaluate(task):
  base,x,out=task;out=Path(out);c=config_at(base,x)
  key=hashlib.sha256(json.dumps(c,sort_keys=True).encode()).hexdigest();path=out/f'eval_{key}.json'
  cached=json.loads(path.read_text()) if path.exists() else None
- if cached and cached.get('contract')=='guarded_bands_v2':return cached
+ if cached and cached.get('contract')=='guarded_bands_v2':return dict(cached,cache_hit=True)
  reused=bool(cached and (out/f'trajectory_{key}.json.gz').exists())
  def timeout(*_):raise TimeoutError('600-second numerical evaluation budget; not physical infeasibility')
- signal.signal(signal.SIGALRM,timeout);signal.alarm(600);start=time.monotonic()
+ signal.signal(signal.SIGALRM,timeout);signal.alarm(int(os.environ.get("ATMO_EVALUATION_SECONDS", "600")));start=time.monotonic()
  try:
   r=read_result(out/f'trajectory_{key}.json.gz') if reused else simulate(c,samples=501)
   names,vals=constraint_vector(r);cl=r['closure'];ins=[];iv=[]
@@ -73,15 +73,50 @@ def evaluate(task):
  finally:signal.alarm(0)
  path.write_text(json.dumps(row,indent=2)+'\n');return row
 
+def evaluate(task):
+ """Also record configuration/compilation failures; never invent an objective."""
+ started=time.monotonic()
+ try:
+  row=_evaluate(task)
+ except Exception as exc:
+  _,x,out=task
+  key=hashlib.sha256(json.dumps(x).encode()).hexdigest()
+  row=dict(x=list(x),error=repr(exc),error_kind=type(exc).__name__,phase='configuration_or_evaluation',seconds=time.monotonic()-started)
+  (Path(out)/f'failed_{key}.json').write_text(json.dumps(row,indent=2)+'\n')
+ if row.get('cache_hit'):
+  row['original_seconds']=row['seconds'];row['seconds']=time.monotonic()-started
+ else:row['cache_hit']=False
+ if 'error' in row:row.setdefault('error_kind','numerical_evaluation_failure')
+ return row
+
+def difference_steps(x,steps,bounds):
+ """Never probe outside a narrow interval, including at either endpoint."""
+ result=[]
+ for z,h,(lo,hi) in zip(x,steps,bounds):
+  if not np.isfinite(h) or h<=0:raise ValueError('Invalid difference step')
+  forward=hi-z;backward=z-lo
+  step=h if forward>=h else -h if backward>=h else forward if forward>=backward else -backward
+  if abs(step)<=np.finfo(float).eps*max(1.,abs(z)):raise ValueError('No resolvable in-bound derivative step')
+  result.append(step)
+ return np.asarray(result)
+
 def isolated(task):
  _,x,out=task;key=hashlib.sha256(json.dumps(x).encode()).hexdigest();path=Path(out)/f'task_{key}.json';path.write_text(json.dumps(task))
- p=subprocess.run([sys.executable,str(Path(__file__).resolve()),'--worker-task',str(path)],capture_output=True,text=True)
- if p.returncode:raise RuntimeError(p.stderr[-2000:])
- return json.loads(p.stdout)
+ started=time.monotonic()
+ try:
+  p=subprocess.run([sys.executable,str(Path(__file__).resolve()),'--worker-task',str(path)],capture_output=True,text=True,timeout=int(os.environ.get('ATMO_EVALUATION_SECONDS','600'))+15)
+  if p.returncode:raise RuntimeError(p.stderr[-2000:])
+  return json.loads(p.stdout)
+ except Exception as exc:
+  row=dict(x=list(x),error=repr(exc),error_kind=type(exc).__name__,phase='worker',seconds=time.monotonic()-started)
+  (Path(out)/f'failed_{key}.json').write_text(json.dumps(row,indent=2)+'\n')
+  return row
+
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('--config',required=True);p.add_argument('--output',required=True);p.add_argument('--pressure',action='store_true');p.add_argument('--maxiter',type=int,default=20);p.add_argument('--start-x');p.add_argument('--bounds-file',type=Path);p.add_argument('--rtol',type=float,default=1e-7);p.add_argument('--rack-step',type=float,default=.005);a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('--config',required=True);p.add_argument('--output',required=True);p.add_argument('--pressure',action='store_true');p.add_argument('--maxiter',type=int,default=20);p.add_argument('--max-evaluations',type=int,default=40);p.add_argument('--start-x');p.add_argument('--bounds-file',type=Path);p.add_argument('--rtol',type=float,default=1e-7);p.add_argument('--rack-step',type=float,default=.005);a=p.parse_args()
  base=json.loads(Path(a.config).read_text());base['design'].update(rtol=a.rtol,max_step_s=5.)
+ if a.max_evaluations<1 or a.maxiter<1:raise ValueError('Search budgets must be positive')
  if not 0<a.rtol<1 or not np.isfinite(a.rack_step) or a.rack_step<=0:raise ValueError('Invalid numerical resolution')
  out=Path(a.output);out.mkdir(parents=True,exist_ok=True)
  x0=np.array([1.,0.,0.,0.]+([1.] if a.pressure else []));steps=np.array([a.rack_step,.005,.002,.002]+([.002] if a.pressure else []))
@@ -91,7 +126,7 @@ def main():
   p0=base['design']['receiver_fill_Pa'];bounds.append((4766.8327597/p0,1.2*4766.8327597/p0))
  if a.bounds_file:bounds=json.loads(a.bounds_file.read_text())
  bounds=checked_bounds(bounds,x0)
- manifest=dict(base=base,coordinates=['total_rack_mass_ratio','perigee_delta_km','reserve_delta_1000kg','reserve_temperature_delta_100K']+(['receiver_pressure_ratio'] if a.pressure else []),bounds=bounds,start_x=x0.tolist(),steps=steps.tolist(),method='SLSQP',options=dict(maxiter=a.maxiter,ftol=.005),runner_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),model_sha256=hashlib.sha256(b''.join(p.relative_to(ROOT).as_posix().encode()+p.read_bytes() for p in sorted((ROOT/'atmo_scoops').rglob('*.py')))).hexdigest())
+ manifest=dict(base=base,coordinates=['total_rack_mass_ratio','perigee_delta_km','reserve_delta_1000kg','reserve_temperature_delta_100K']+(['receiver_pressure_ratio'] if a.pressure else []),bounds=bounds,start_x=x0.tolist(),steps=steps.tolist(),method='SLSQP',options=dict(maxiter=a.maxiter,ftol=.005),max_evaluations=a.max_evaluations,runner_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),model_sha256=hashlib.sha256(b''.join(p.relative_to(ROOT).as_posix().encode()+p.read_bytes() for p in sorted((ROOT/'atmo_scoops').rglob('*.py')))).hexdigest())
  # JSON normalizes tuples to lists.
  manifest=json.loads(json.dumps(manifest));mp=out/'manifest.json'
  if mp.exists() and json.loads(mp.read_text())!=manifest:raise ValueError('Changed search provenance: use another output directory')
@@ -102,7 +137,10 @@ def main():
   cache[tuple(r['x'])]=r
   print(json.dumps(dict(evaluation=len(rows),x=r['x'],days=r['days'],eq=r['eq'],min_ineq=min(r['ineq']),feasible=r['feasible'],seconds=r['seconds'])),flush=True)
   return r
+ def reserve_evaluations(count):
+  if len(rows)+count>a.max_evaluations:raise RuntimeError('evaluation_budget_exhausted: no convergence claimed')
  def get(x):
+  if tuple(float(v) for v in x) not in cache:reserve_evaluations(1)
   k=tuple(float(v) for v in x)
   return cache[k] if k in cache else accept(evaluate((base,list(k),str(out))))
  def vector(x):
@@ -113,9 +151,10 @@ def main():
    def jac(x):
     k=tuple(x)
     if k not in jac_cache:
-     f=vector(x);hs=np.array([h if z+h<=bound[1] else -h for z,h,bound in zip(x,steps,bounds)])
+     f=vector(x);hs=difference_steps(x,steps,bounds)
      points=[x+np.eye(len(x))[i]*hs[i] for i in range(len(x))]
      missing=[z for z in points if tuple(z) not in cache]
+     reserve_evaluations(len(missing))
      for r in pool.map(isolated,[(base,z.tolist(),str(out)) for z in missing]):accept(r)
      jac_cache.clear();jac_cache[k]=solver_jacobian([(vector(z)-f)/h for z,h in zip(points,hs)])
     return jac_cache[k]
@@ -129,7 +168,7 @@ def main():
    (out/'selected_summary.json').write_text(json.dumps(selected,indent=2)+'\n');(out/'selected_config.json').write_text(json.dumps(selected['inputs'],indent=2)+'\n')
    import shutil
    shutil.copyfile(out/f'trajectory_{selected["key"]}.json.gz',out/'selected.json.gz')
-   done=dict(success=bool(sol.success),status=int(sol.status),message=str(sol.message),nit=int(sol.nit),nfev=int(sol.nfev),cycles=len(rows),days=selected['days'],feasible=selected['feasible'],bound_hits=[n for n,v,b in zip(manifest['coordinates'],sol.x,bounds) if min(abs(v-b[0]),abs(v-b[1]))<1e-5])
+   done=dict(success=bool(sol.success) and selected['feasible'] and min(selected['ineq'])>=-1e-6,solver_success=bool(sol.success),status=int(sol.status),message=str(sol.message),nit=int(sol.nit),nfev=int(sol.nfev),cycles=len(rows),days=selected['days'],feasible=selected['feasible'],bound_hits=[n for n,v,b in zip(manifest['coordinates'],sol.x,bounds) if min(abs(v-b[0]),abs(v-b[1]))<1e-5])
  except Exception as e:done=dict(success=False,error=repr(e),cycles=len(rows))
  (out/'termination.json').write_text(json.dumps(done,indent=2)+'\n');print(json.dumps(done),flush=True)
  if not done['success']:raise SystemExit(1)

@@ -87,3 +87,63 @@ def test_saved_constrained_checkpoint_has_independent_feasible_replay():
     assert report['status']=='passed'
     assert report['operating_payoff_days']==pytest.approx(279.0437067296)
     assert report['replay_change_days']<.005
+
+
+def test_difference_probes_remain_in_narrow_bounds():
+    import numpy as np
+    from investigations.reduced_optimization.run import difference_steps
+    x=np.array([1.,1.00001,0.5]);b=[[1.,1.00001],[1.,1.00001],[0.,1.]]
+    h=difference_steps(x,[.1,.1,.1],b)
+    assert h[0]>0 and h[1]<0 and h[2]==pytest.approx(.1)
+    assert np.all(x+h>=np.array(b)[:,0]) and np.all(x+h<=np.array(b)[:,1])
+
+
+def test_configuration_errors_are_logged_before_integration(tmp_path):
+    from investigations.reduced_optimization.run import evaluate
+    result=evaluate(({},[1,0,0,0],str(tmp_path)))
+    assert 'error' in result and 'days' not in result
+    assert list(tmp_path.glob('failed_*.json'))
+
+
+def test_phase_deadline_stops_a_hung_process(tmp_path):
+    import subprocess,sys,time
+    from investigations.reduced_optimization.workflow import bounded_process
+    started=time.monotonic()
+    with pytest.raises(subprocess.TimeoutExpired):
+        bounded_process([sys.executable,'-c','import time; time.sleep(30)'],.15,tmp_path/'timeout.log')
+    assert time.monotonic()-started<3
+
+
+def test_phase_failure_cannot_be_reported_as_success(tmp_path):
+    import sys
+    from investigations.reduced_optimization.workflow import bounded_process
+    with pytest.raises(RuntimeError,match='exit code 3'):
+        bounded_process([sys.executable,'-c','raise SystemExit(3)'],3,tmp_path/'failed.log')
+
+
+def test_singular_restoration_is_diagnosed_without_forward_simulation():
+    import numpy as np
+    from investigations.reduced_optimization.restore_seed import correction
+    x=np.array([1.,0.,0.,0.,1.]);steps=[.001]*5
+    m=dict(steps=steps,bounds=[[.5,1.5],[-1,1],[-1,1],[-1,1],[.5,1.5]],coordinates=list('abcde'))
+    rows=[dict(x=x.tolist(),eq=[0.,0.,0.])]
+    for i,h in enumerate(steps):
+        z=x.copy();z[i]+=h;rows.append(dict(x=z.tolist(),eq=[0.,0.,0.]))
+    with pytest.raises(ValueError,match='ill-conditioned'):
+        correction(m,rows)
+
+
+def test_search_budget_stops_before_launching_gradient_batch(tmp_path,monkeypatch):
+    import sys
+    from investigations.reduced_optimization import run
+    config=tmp_path/'base.json';config.write_text('{"design":{}}')
+    out=tmp_path/'run';calls=[]
+    def fake(task):
+        _,x,_=task;calls.append(x)
+        return dict(x=x,days=10.,eq=[0.,0.,0.],ineq=[1.],feasible=True,seconds=0.)
+    monkeypatch.setattr(run,'evaluate',fake)
+    monkeypatch.setattr(sys,'argv',['run','--config',str(config),'--output',str(out),'--max-evaluations','1'])
+    with pytest.raises(SystemExit):run.main()
+    termination=json.loads((out/'termination.json').read_text())
+    assert len(calls)==1 and termination['cycles']==1
+    assert not termination['success'] and 'evaluation_budget_exhausted' in termination['error']
