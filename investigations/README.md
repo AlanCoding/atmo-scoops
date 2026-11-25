@@ -103,3 +103,5 @@ General component calculations and annotated references live in
 - [Exterior shear and heating scenarios](aerothermal_envelope/README.md): integrated transition comparisons, separate wall heat and reboost demands, roughness/accommodation diagnostics, and why the turbulent extrapolation is not an improvement credit.
 
 - [Compressor blade-count correction](compressor_calibration/README.md): full row material and rotor inertia, explicit startup timing, and a restored 364.97-day cycle with finer replay; historical publication equations remain archived.
+
+- [Compressor module scale and low-Re losses](compressor_map/README.md): corrected mass versus blade-chord Reynolds number, saved stage inlet states, and a conditional attached-blade dissipation screen; no invented surge/efficiency map.

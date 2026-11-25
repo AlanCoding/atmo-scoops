@@ -92,3 +92,9 @@ and envelope sizing are our simplifications, not a complete WATE-S port.
 This reference supplies the structural-estimation method missing from nominal
 pump mass/Q comparisons. It does not establish our low-Reynolds-number maps,
 high-temperature material allowables or the optimum number of parallel modules.
+
+The [module-scale study](../../investigations/compressor_map/README.md) now applies
+these geometry assumptions to the corrected cycle's actual bank inlet states.
+Its first-bank chord Re is about 723 at the 0.5 m module choice. Changing module
+size moves mass and viscous losses in opposing directions; the resulting
+attached-surface diagnostic is not a substitute for a measured compressor map.
