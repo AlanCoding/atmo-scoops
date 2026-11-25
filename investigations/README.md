@@ -1,5 +1,8 @@
 # Design investigations
 
+- [Retained cooling options](cooling_options/README.md): current-cycle LN2 mass/energy accounting, stage-temperature matching, and separate PCM/once-through/v1.1 model boundaries.
+- [Radial PCM accessibility](pcm_accessibility/README.md): conserved moving-front conduction, sensible and Stefan limits, finite pulse access and recovery; no new spacecraft payoff.
+
 - [Flat-plate exterior shear and altitude scaling](flat_plate_skin/RESULTS.md): referenced optional model and compiler comparison. The [constrained cycle comparison](flat_plate_skin/OPTIMIZATION.md) retains fixed rack fractions and documents closure restoration and tighter replay.
 
 - [Incremental total-rack-mass and receiver-pressure optimization](reduced_optimization/RESULTS.md): fixed stage allocation, constrained closure and independent replay gates.

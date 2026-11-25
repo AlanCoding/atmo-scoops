@@ -1,0 +1,55 @@
+{
+  "canonical_equation_sha256": "8f771b91f5adc381bf1c6b41801b3893b69af85c773504d704af745e2656c6ce",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/aerothermal_envelope/wall_primary_source.zip": "aa154c91eaf0fd613d7de36fce0462349d4193dc2d7e47b198b8637b9668f24a"
+  },
+  "checkpoints": {
+    "results/transient/cooling_options": {
+      "original_validation": {
+        "status": "conditional-options-accounting",
+        "qualified": false,
+        "zero_mixing_feasible": true,
+        "nonzero_mixing_feasible": false,
+        "primary_integrations_per_input": 1
+      },
+      "artifact_files": {
+        "results/transient/cooling_options/mixing_0/input.json": "8312452cca490372138aa31090d5b512ff07106d010f7889a0d0ac67e10ea373",
+        "results/transient/cooling_options/mixing_0/curves.npz": "c93d303b138b7305195535418ef79b07b12d5b80be7d7dc4a3deacc79e810b81",
+        "results/transient/cooling_options/mixing_0/summary.json": "55b35f59f86032e01370212bc776d382c94f718c6f1e2dc033a80d26f9e50a87",
+        "results/transient/cooling_options/mixing_0.1/input.json": "1be0aad5640b138b84d094a84c7782f74d7d6ced7d0f535c899a0c6e3ddd5e4a",
+        "results/transient/cooling_options/mixing_0.1/curves.npz": "73039e9a8a27d6e2c2bf8691c2ee39d443647c4f0636387184fa78194546cec5",
+        "results/transient/cooling_options/mixing_0.1/summary.json": "113a302775200a7bf8d8922c036129fe7f4716ff82b513521c7c9bd4fa1bdd71",
+        "results/transient/pcm_accessibility/benchmark_16.json": "e957b6152ad565c03341ea8d17dd1e0b1fe36393e16435dcb4a9b204f133ac08",
+        "results/transient/pcm_accessibility/benchmark_32.json": "79123002147c8b876d8eedab9f2048123b609d053c8e09f8c1cff07c13f81620",
+        "results/transient/pcm_accessibility/benchmark_64.json": "a825eece8558d2eb003436b60f5ebc53deff081c765acd4b7b9e42361bab30f3",
+        "results/transient/pcm_accessibility/benchmark_128.json": "d77944bccbf9b7d4aa948a5c596a953f3351b21b76e6f555baae1e4a60be2fb7",
+        "results/transient/pcm_accessibility/nitrate_eutectic_4.5mm_32_520K.json": "92cd8795c6c727b4af740d781312b794c3ecde4ecbf6ab0146928ca2478e9255",
+        "results/transient/pcm_accessibility/nitrate_eutectic_1.5mm_32_520K.json": "e268d7e2b8b30b36874e5cb96c9726434be214ead8130316ba664b49772fedbc",
+        "results/transient/pcm_accessibility/nitrate_eutectic_9.5mm_32_520K.json": "573b43ef52136ba081f17d4d4b88c6954df7d84d9bb2c5ff0fbb0136540a379b",
+        "results/transient/pcm_accessibility/nitrate_eutectic_4.5mm_64_520K.json": "ea5468b9ede6f1cc260f1e351bebe9320168fb69ca6c46ea621e062853814512",
+        "results/transient/pcm_accessibility/sodium_nitrate_4.5mm_32_520K.json": "dce2bb66e8e94eed499713aa26bb33fff66e5e2b32e372601514dfbaff3b9405",
+        "results/transient/pcm_accessibility/tin_4.5mm_32_520K.json": "c6c3d7e76ea1578998088592ece0f10cd96bef4215ce5aa11e7b0e24c95c342f",
+        "investigations/pcm_accessibility/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "investigations/pcm_accessibility/model.py": "1de1f8bc5a173ba9ee762715e9082aa156dc66c8d4e2e9eaa357d617948281c1",
+        "investigations/pcm_accessibility/benchmark.py": "0f80e746efad5684187061eaf76d586fa4daa29d1bd31c5dc40b4b19b85b25e0",
+        "investigations/pcm_accessibility/pulse.py": "2d07af9e9174c29d3b8e77078012f4461ddb656c24b94d6ea837b0c0c7f898dd",
+        "investigations/pcm_accessibility/report.py": "f17daa295dcdf2c223a68a155c0b8be5690c636ca28690c35bdd9d57ee8c793c",
+        "investigations/pcm_accessibility/radial_pulse.png": "0adb0a50fa1af601255c44f0de71f886a7c7d8e7ff0a20326484b9927286f90e",
+        "investigations/cooling_options/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "investigations/cooling_options/mixing.py": "a4669544756aa243d9d312434a83940186ba1cead05e470b9c4bbde922c61560"
+      }
+    }
+  }
+}

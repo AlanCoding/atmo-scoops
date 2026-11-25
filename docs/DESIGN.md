@@ -165,10 +165,12 @@ coast. Solid metal skins and internal heat spreaders retain the liquid and
 provide gas-contact and radiating surfaces. Thin cells need expansion space,
 compatible liners and cyclic pressure/thermal qualification.
 
-Different stages may use different cores and radii. The optional model now tracks
+Different stages may use different cores and radii. The optional legacy scalar model tracks
 separate casing/core temperatures, melting, finite conduction, displacement and
-coast refreezing. Solid-metal racks remain the reference: the tested PCM cases
-do not beat a similarly retuned solid-metal design. See the
+coast refreezing. It is not integrated into the current five-volume plate cycle.
+Solid-metal racks remain the reference; historical comparisons are conditional,
+and the [current options review](../investigations/cooling_options/README.md)
+retains PCM and mixing without claiming universal inferiority. See the
 [comparison](../investigations/pcm_racks/ANALYSIS.md),
 [model equations](../modeling/metal_coolers/PCM_MODEL.md) and
 [material survey](PHASE_CHANGE_COOLERS.md).
@@ -189,8 +191,8 @@ heat load. Coolant flow, cold/warm endpoints, fluid, pressure and per-stage
 exchanger allocation become design variables. Coolant tank volume and line fill
 must be charged explicitly.
 
-The optional [integrated ammonia model](../modeling/liquid_cooling/INTEGRATED_MODEL.md)
-now couples tube heat transfer and controlled coolant flow to the inlet and each
+The optional legacy scalar [integrated ammonia model](../modeling/liquid_cooling/INTEGRATED_MODEL.md)
+couples tube heat transfer and controlled coolant flow to the inlet and each
 compressor block. Available inventory, wall boiling, pumping, coast regeneration
 and added packing/deployment are included. Its initial
 [payoff comparison](../investigations/liquid_cooling/INTEGRATED.md) remains

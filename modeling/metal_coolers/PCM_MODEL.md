@@ -1,9 +1,16 @@
 # Encapsulated phase-change rack model
 
-The active model supports optional PCM cores independently in the front and each
-interstage rack. The default remains ordinary metal. This is a finite-rate,
+The **legacy scalar model** supports optional PCM cores independently in the front and each
+interstage rack. This is not an option in the current five-volume `transient/`
+plate cycle. The default remains ordinary metal. This is a finite-rate,
 two-temperature engineering model, not a qualified cell design. Comparative
 results and exact reproduction commands are in the [investigation](../../investigations/pcm_racks/ANALYSIS.md).
+
+The [radial-core benchmark](../../investigations/pcm_accessibility/README.md)
+now resolves a moving melt/freeze front and shows where the lumped-core
+approximation misses partial melting. The [current options review](../../investigations/cooling_options/README.md)
+checks temperature placement and retained accounting without promoting old
+scalar payoff results to the current hardware.
 
 ## Material inputs and evidence
 
@@ -98,8 +105,9 @@ Gas-side pressure loss remains omitted by scope. Wetting, void location,
 corrosion, fatigue, hermeticity, creep, freezing stress, supercooling and cell
 pressure qualification are unresolved. A radius increase lowers surface per
 volume and increases the core diffusion time approximately with radius squared.
-Thus capacity-per-kilogram alone cannot establish an improvement. An axial,
-spatial Stefan model and compatible conductive inserts are logical next tests.
+Thus capacity-per-kilogram alone cannot establish an improvement. The separate
+radial enthalpy calculation tests internal access; actual shell/contact geometry,
+axial heat placement and compatible conductive inserts remain unqualified.
 Core/shell redistribution during stowed deployment transitions is not separately
 resolved; the coast calculation starts from the encounter's final two-node state.
 

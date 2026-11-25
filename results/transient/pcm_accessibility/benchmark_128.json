@@ -1,0 +1,17 @@
+{
+  "config": {
+    "radius": 0.005,
+    "density": 2055.0,
+    "latent": 108000.0,
+    "conductivity": 0.3835,
+    "cp_s": 1.0,
+    "cp_l": 1.0,
+    "melt": 495.15,
+    "initial_h": 108000.0,
+    "cells": 128
+  },
+  "quasisteady_freeze_time_s": 723.4028683181226,
+  "Ste": 4.6296296296296294e-05,
+  "error": "TimeoutError('60-second radial benchmark cap')",
+  "seconds": 60.02313833590597
+}

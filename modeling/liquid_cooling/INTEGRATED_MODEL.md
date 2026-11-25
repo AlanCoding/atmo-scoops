@@ -1,10 +1,15 @@
-# Integrated ammonia option
+# Legacy scalar integrated ammonia option
 
-`system.simulate(..., ammonia=AmmoniaCooling(enabled=True))` now replaces the
+`system.simulate(..., ammonia=AmmoniaCooling(enabled=True))` replaces the
 front and interstage passive racks with fixed, once-through ammonia tube banks.
 The default remains the ordinary-metal architecture. PCM and gas mixing are
 retained. The earlier [standalone screen](README.md) remains reproducible but
 its fixed gas states are not used to predict the integrated payoff.
+
+This integration belongs to the legacy scalar model, not the current five-volume
+`transient/` plate cycle. The [options review](../../investigations/cooling_options/README.md)
+separates its evidence from current-cycle mixing and v1.1 coast-regenerated solid
+stores. Existing payoff comparisons retain their original assumptions.
 
 ## Independent inputs
 

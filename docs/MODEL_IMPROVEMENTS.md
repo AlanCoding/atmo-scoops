@@ -4,6 +4,13 @@ The accepted [v1.0.1 reference](publication/V1_0_1.md) is a repeat-cycle numeric
 study with a 306.4-day operating-orbit payoff. Its limitations are part of that
 result, not extra capabilities credited to the design.
 
+The [cooling-options comparison](../investigations/cooling_options/README.md)
+retains mixing, PCM and once-through liquid alternatives with explicit model
+boundaries. Same-hardware LN2 injection conserves mass/energy but fails collection
+and periodicity; the [radial PCM study](../investigations/pcm_accessibility/README.md)
+shows partial melting missed by the legacy lumped core. Neither is a new accepted
+payoff or a universal rejection of the alternative.
+
 Development tasks are tracked in the [GitHub issue queue](https://github.com/AlanCoding/atmo-scoops/issues).
 The [bounded adaptive-Jacobian investigation](../investigations/slit_tail/README.md)
 separates an inactive-column overflow from the pressure-coupled rack's physical

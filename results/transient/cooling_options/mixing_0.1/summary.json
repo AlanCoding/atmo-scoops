@@ -1,0 +1,90 @@
+{
+  "model_sha256": "8f771b91f5adc381bf1c6b41801b3893b69af85c773504d704af745e2656c6ce",
+  "ratio": 0.1,
+  "feasible": false,
+  "operating_payoff_days": null,
+  "diagnostic_payoff_days": 412.70170107356506,
+  "net_liquid_kg": 3208.4991500873352,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      -1.8189894035458565e-09,
+      -2.2916181478649378e-05,
+      -2.9103830456733704e-11,
+      -6.439376738853753e-05,
+      -1.1013617040589452e-06
+    ],
+    "battery_MJ": -0.04746663058176637,
+    "warm_MJ": 0.7036372468573973,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 1.7991499114356285e-11,
+    "thrust_relative": -1.887379141862766e-14,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      209.91727023998828,
+      -4.184546924218921,
+      -0.2344789224782815
+    ],
+    "gas_reserve_MJ": 6.979482656582434,
+    "missed_capture_kg": 215.61747241109515,
+    "receiver_fill_Pa": 433.51709409975865
+  },
+  "margins": {
+    "reserve_kg": 46.0719831075745,
+    "material_K": 50.46185969073741,
+    "pressure_Pa": 1127.837054558788,
+    "warm_K": 19.047712197937017,
+    "SOC": 0.06270526610374966,
+    "liquid_kg": 15.6,
+    "tank_m3": 15.312337532457715,
+    "Bi": 0.09945492102782277,
+    "gas_K": 1079.9462510660703,
+    "unmet_MJ": 1.0,
+    "product_kg": 3208.4991500873352,
+    "periodic": -2098.172702399883,
+    "gas_buffer_Pa": 2450.511819754639,
+    "gas_buffer_K": 112.04444188659039,
+    "gas_buffer_inventory_kg": 19.28751931556999,
+    "full_capture": -0.02930628826580058,
+    "receiver_fill_Pa": -383.51709409975865,
+    "plate_Re": 877.9500923543842
+  },
+  "audits": {
+    "species_kg": 3.205968823749572e-11,
+    "energy_MJ": 2.421438694000244e-08,
+    "min_gas_kg": -3.6883213986580543e-10,
+    "forward_integrations": 1,
+    "rhs_evaluations": 169383
+  },
+  "dry_kg": 17983706.321304455,
+  "hardware_equal": true,
+  "failed": {
+    "periodic": -2098.172702399883,
+    "full_capture": -0.02930628826580058,
+    "receiver_fill_Pa": -383.51709409975865
+  },
+  "injected_N2_kg": 689.8994205535947,
+  "incoming_kg": 6898.994205535978,
+  "lost_kg": 2.2228874815685016,
+  "propellant_kg": 3482.773923573764,
+  "gas_inventory_change_kg": 205.4982443932911,
+  "net_product_mass_check_kg": 3208.499150087355,
+  "shaft_MJ": 8146.30143182448,
+  "plant_MJ": 39583.68861988188,
+  "maximum_rack_K": [
+    850.3058862018079,
+    499.5381403092626,
+    456.76126467449416,
+    414.1051876448345,
+    350.84410106109584
+  ],
+  "capture_fraction": 0.9696937117341994,
+  "minimum_liquid_N2_kg": 216.10057944639266,
+  "initial_liquid_kg": 1200.0,
+  "qualified": false,
+  "seconds": 139.6787959059002
+}

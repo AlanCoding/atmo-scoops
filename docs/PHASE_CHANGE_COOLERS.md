@@ -1,8 +1,12 @@
 # Phase-change cores in deployable metal coolers
 
-**Optional finite-rate PCM cells are now implemented.** See the
+**Optional finite-rate PCM cells are implemented in the legacy scalar model.**
+They are not a current five-volume plate-cycle option. See the
 [model specification](../modeling/metal_coolers/PCM_MODEL.md) and
 [paired numerical investigation](../investigations/pcm_racks/ANALYSIS.md).
+The newer [radial-core study](../investigations/pcm_accessibility/README.md)
+checks finite melting/freezing access; the [options review](../investigations/cooling_options/README.md)
+locates the candidate transitions against current rack temperatures.
 The material survey below remains a design resource, not a selected flight material. Each rack can be made from sealed, thin metal cells containing a
 phase-change material (PCM). The external metal remains solid and provides the
 gas-contact surface, heat spreading, structural support and radiating coating.
