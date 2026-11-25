@@ -1,0 +1,8 @@
+{
+  "max_evaluations": 5,
+  "ftol_days": 0.002,
+  "guarded_closure": true,
+  "scaled_coordinates": true,
+  "physical_acceptance_unchanged": true,
+  "coordinator_sha256": "b96efc3c65e79066bd78458d82116e131af30f193918af5dea2ce2b969bd4b37"
+}

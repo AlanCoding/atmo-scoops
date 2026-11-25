@@ -90,6 +90,9 @@ def family(source,pressure_ratio):
                 coords=['batch_ratio','total_rack_ratio','reserve_delta_1000kg','reserve_temperature_delta_100K'])
 
 def candidate(source,family,x):
+    if family.get('kind')=='plate_scale':
+        from investigations.plate_scale.run import candidate as plate_candidate
+        return plate_candidate(source,family,x)
     if family.get('kind')=='apogee':
         from investigations.apogee_sizing.family import candidate as coast_candidate
         return coast_candidate(source,family,x)

@@ -62,7 +62,7 @@ General component calculations and annotated references live in
 
 - [Parallel-plate coolers and constrained optimization](plates/README.md): replaces rod-bank resistance with channel wall friction in the power-only approximation; records the actual COBYLA termination and closure checks.
 
-- [Plate scale sensitivity plan](../local-issue-drafts/specifications/investigations/plate_scale/PLAN.md): planned one-off 1×/2×/4× thickness and clearance comparison, with the other coordinates reoptimized.
+- [Plate thickness and clearance sensitivity](plate_scale/README.md): bounded constrained 2×/4× searches, independent replays, and the mass/space cost of recovering conductance.
 - [Collector-only mass yield](collector_metrics/README.md): frozen-reference one-pass battery and solar-assisted subsystem metrics; not a new optimized spacecraft.
 
 - [v1.0 axial placement and stability screen](v1_layout/README.md): complete mass-location register, CM calculation, and dawn–dusk sun-synchronous target.
@@ -97,3 +97,4 @@ General component calculations and annotated references live in
 - [Historical model evidence](model_evidence/README.md): immutable source/artifact archives, isolated replay and separate live-equation gates.
 
 - [Expanded searches with the conditional edge guard](front_rack_tip/EXPANDED_SEARCH.md): constrained thermal preference, physical payoff kept separate, tighter cycle replay and spatial refinement; no reusable-flight qualification.
+

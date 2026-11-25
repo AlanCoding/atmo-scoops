@@ -1,0 +1,10 @@
+{
+  "x": [
+    0.6605285083548509,
+    16.0,
+    0.5394247599172391,
+    -0.38768190244145945
+  ],
+  "from_row": "restored_2",
+  "method": "Explicit outer Newton correction using saved Jacobian; not a new accepted cycle"
+}

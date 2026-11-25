@@ -1,0 +1,45 @@
+{
+  "canonical_equation_sha256": "84af3929e562c7e773cd9d391e208a890e0db83e5e3bf017d83fb84ceeb6c7cf",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/model_evidence/primary_source.zip": "1ab36f5c51ec44311be79520827202712637bd089aaf6b3629ad1f9c06656b5e"
+  },
+  "checkpoints": {
+    "results/transient/plate_scale/2/optimization": {
+      "original_validation": {
+        "status": "passed",
+        "payoff_days": 310.5659399194359,
+        "replay_difference_days": 7.540550728890594e-05,
+        "min_feed_ratio": 1.1876580968910195,
+        "capture_fraction": 0.9998340244405757,
+        "numerical_solver_success": true,
+        "engineering_optimum": false,
+        "bound_hits": [
+          "batch_ratio",
+          "total_rack_ratio"
+        ]
+      },
+      "artifact_files": {
+        "results/transient/plate_scale/2/optimization/family.json": "03a8543e2e89ff201e826f2b03ecc940998c7dd0668f1c1bf4a21baf64bfe5d1",
+        "results/transient/plate_scale/2/optimization/termination.json": "5383ea8e9fe2cddd645ae643226d829bb515fdb31c5f2dbc89a0c3c8414a15e5",
+        "results/transient/plate_scale/2/optimization/selected_config.json": "f7a7984d955ed3d037ea2247435ccf4f341431461dae59b5db135a21cf664384",
+        "results/transient/plate_scale/2/optimization/selected_summary.json": "f3c3e5a683c748d0ba3cead556f51c2a876d951905fe9af332252aa47e2c5849",
+        "results/transient/plate_scale/2/optimization/replay.json.gz": "fd80cd0de1b13f5e20ea207bb4a11ca25c8e70ba1df6e248da25171585278bed",
+        "results/transient/plate_scale/2/optimization/replay_summary.json": "e7d4cf03ba961e9d601555a971dade2dc2b7e5202630bfd550476167f1c7c10e",
+        "results/transient/plate_scale/2/optimization/validation.json": "a7ed4dcaa213ca242db71c98a40c086f8ba13ae98294a9b1e03b79226738e0d2"
+      }
+    }
+  },
+  "meaning": "Historical checkpoint integrity; live model acceptance remains a separate replay"
+}

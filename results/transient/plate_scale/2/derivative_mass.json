@@ -1,0 +1,558 @@
+{
+  "x": [
+    1.0,
+    4.0,
+    0.02,
+    0.0
+  ],
+  "key": "13706abd4acc3c7c2fdf982ad11ef6d8eba103203749b565875eda322854fda3",
+  "inputs": {
+    "design": {
+      "perigee_km": 84.9992378687182,
+      "apogee_km": 2000.0,
+      "inlet_ceiling_km": 250.0,
+      "inlet_taper_km": 50.0,
+      "bore_m": 30.0,
+      "clearance_m": 0.85,
+      "length_diameter": 10.0,
+      "rack_depth_m": [
+        14.31633575010213,
+        0.8976688415472807,
+        0.459978269836307,
+        0.384226952515843,
+        0.6564133250082262
+      ],
+      "clear_depth_m": [
+        10.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rack_initial_K": [
+        300.03113992771216,
+        300.0972681655964,
+        300.05113089654174,
+        300.0224072287761,
+        302.4889539556908
+      ],
+      "materials": [
+        "sic",
+        "aluminum",
+        "aluminum",
+        "aluminum",
+        "aluminum"
+      ],
+      "rod_radius_m": 0.001,
+      "rod_pitch_m": 0.01,
+      "stage_pitch_m": [],
+      "stage_radius_m": [],
+      "plate_thickness_m": [
+        0.0028636284562458566,
+        0.0019786385229376173,
+        0.002094617837186562,
+        0.0027588120173814685,
+        0.002690894537281441
+      ],
+      "plate_gap_m": [
+        0.057911670426416616,
+        0.02973042549344951,
+        0.03337593055717055,
+        0.03999190158106677,
+        0.03815813076495737
+      ],
+      "chamber_initial_pressure_Pa": 0.0,
+      "plate_thermal_model": "offset_equivalent",
+      "plate_rows": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "plate_offset_fraction": 0.5,
+      "plate_row_clearance_m": 0.005,
+      "explicit_stage_packing": 1,
+      "stage_hatch_buffer_m": 1.3460671417799601,
+      "rack_flow_layout": "parallel_plates",
+      "rack_pressure_model": "layout",
+      "rack_loss_mode": "power_only",
+      "propellant_storage": "valve",
+      "reserve_depth_m": 106.63028263925789,
+      "reserve_valve_area_m2": 4.0,
+      "feed_area_m2": 1.0,
+      "feed_downstream_Pa": 100.0,
+      "receiver_fill_Pa": 5117.951802419871,
+      "receiver_fill_tolerance_Pa": 50.0,
+      "capture_tolerance": 0.001,
+      "gas_volume_m3": 0.0,
+      "gas_reserve_kg": 3055.2492810569524,
+      "gas_initial_K": 353.908543575579,
+      "gas_initial_fractions": [
+        0.755,
+        0.232,
+        0.013
+      ],
+      "gas_rated_Pa": 6500.0,
+      "gas_feed_min_Pa": 0.0,
+      "gas_feed_max_kg_s": 0.0,
+      "gas_tank_count": 0,
+      "gas_fill_suction_m3_s": 0.0,
+      "gas_fill_head_J_kg": 0.0,
+      "gas_fill_motor_MW": 0.0,
+      "gas_fill_UA_W_K": 0.0,
+      "gas_thermal_UA_W_K": 0.0,
+      "suction_m3_s": [
+        27352.425511335026,
+        6207.257834725079,
+        1719.9541458517108,
+        687.5317171233379
+      ],
+      "head_J_kg": [
+        940518.0499914465,
+        1217369.7198131913,
+        932193.1059486169,
+        822446.9308199976
+      ],
+      "motor_MW": [
+        32.95732946693653,
+        10.817101060037418,
+        8.502267592825957,
+        13.897582771620712
+      ],
+      "rated_pressure_Pa": [
+        2152.5,
+        10762.499999999998,
+        32287.499999999996,
+        7992.968190507455
+      ],
+      "coast_suction_m3_s": 501.1123383170408,
+      "coast_suction_fractions": [
+        1,
+        0.25,
+        0.0625
+      ],
+      "coast_head_J_kg": 4874369.882291197,
+      "coast_motor_MW": 23.171923031659148,
+      "plant_flow_kg_s": 2.1326449319624134,
+      "plant_electric_MW": 15.635514552447905,
+      "precool_UA_W_K": 203450.5592876377,
+      "condenser_UA_W_K": 254313.19910954713,
+      "solar_area_m2": 1964927.1512530148,
+      "battery_MWh": 355.4456733393782,
+      "battery_MW": 847.9382500514729,
+      "bus_MW": 847.9382500514729,
+      "warm_radiator_m2": 35907.90459910026,
+      "warm_store_kg": 556434.9889566597,
+      "warm_initial_K": 340.0,
+      "warm_max_K": 450.0,
+      "battery_initial_soc": 0.95,
+      "isp_s": 1811.9845098969965,
+      "burn_s": 1235.1391519837819,
+      "liquid_tank_m3": 20.34505592876377,
+      "reserve_kg": 0.0,
+      "mixing_ratio": 0.0,
+      "plant_start_s": 650.0,
+      "plant_stop_s": 4200.0,
+      "pump_stop_s": 600.0,
+      "vent_duration_s": 120.0,
+      "cutoff_Pa": 0.1,
+      "compression_model": "HEOS",
+      "integrator": "BDF",
+      "atol": 1e-10,
+      "max_step_s": 5.0,
+      "integration_segment_s": 0.0,
+      "rtol": 1e-08,
+      "early_reject": 0,
+      "max_rhs_evaluations": 250000,
+      "jacobian_relative_step": 1e-06,
+      "jacobian_absolute_step": 0.0
+    },
+    "capabilities": {
+      "plate_entrance_credit": 1.0,
+      "plate_restart_loss_K": 0.674,
+      "rack_loss_multiplier": 1.0,
+      "skin_friction_coefficient": 0.002,
+      "skin_area_multiplier": 1.0,
+      "skin_model": "flat_plate_laminar",
+      "skin_wall_K": 600.0,
+      "eta_compressor": 0.75,
+      "eta_motor": 0.95,
+      "eta_thruster": 0.6,
+      "retained_thruster_loss": 0.2,
+      "thruster_kg_kW": 2.0,
+      "bus_kg_kW": 1.0,
+      "solar_W_m2": 250.0,
+      "solar_W_kg": 150.0,
+      "battery_Wh_kg": 150.0,
+      "battery_W_kg": 1500.0,
+      "battery_usable": 0.8,
+      "charge_eta": 0.95,
+      "discharge_eta": 0.95,
+      "buffer_cp_J_kg_K": 2000.0,
+      "radiator_kg_m2": 5.0,
+      "radiator_emissivity": 0.85,
+      "radiator_view": 0.8,
+      "rack_view": 0.7,
+      "environment_W_m2": 80.0,
+      "deployment_m_s": 10.0,
+      "machinery_kg_m3": 250.0,
+      "fill_fraction": 0.7,
+      "margin": 0.25,
+      "idle_fraction": 0.01,
+      "spin_s": 120.0,
+      "brake_s": 30.0,
+      "vacuum_regularization_kg": 0.001,
+      "carnot_fraction": 0.15,
+      "separation_J_kg": 250000.0,
+      "auxiliary_W": 10000.0,
+      "tank_heat_W": 1000.0,
+      "heat_pump_kg_W_equivalent": 0.25,
+      "exchanger_UA_per_kg": 200.0,
+      "head_depth_m": 1.5,
+      "rack_mechanism_kg_m2": 1.0,
+      "upper_gas_K": 2000.0
+    }
+  },
+  "sizing": {
+    "column": {
+      "target_incident_kg": 7114.611677947073,
+      "perigee_km": 84.9992378687182,
+      "residual_kg": 1.732211785565596e-06,
+      "column_evaluations": 19,
+      "forward_integrations": 0,
+      "bracket_km": [
+        75.0,
+        110.0
+      ],
+      "evaluations": [
+        {
+          "perigee_km": 75.0,
+          "incident_kg": 38766.70037171123
+        },
+        {
+          "perigee_km": 80.83333333333333,
+          "incident_kg": 14627.606242111622
+        },
+        {
+          "perigee_km": 86.66666666666667,
+          "incident_kg": 5336.236461349478
+        },
+        {
+          "perigee_km": 92.5,
+          "incident_kg": 2017.983101341797
+        },
+        {
+          "perigee_km": 98.33333333333333,
+          "incident_kg": 790.0985361997697
+        },
+        {
+          "perigee_km": 104.16666666666666,
+          "incident_kg": 287.1203448305399
+        },
+        {
+          "perigee_km": 110.0,
+          "incident_kg": 102.71168077711532
+        },
+        {
+          "perigee_km": 75.0,
+          "incident_kg": 38766.70037171123
+        },
+        {
+          "perigee_km": 110.0,
+          "incident_kg": 102.71168077711532
+        },
+        {
+          "perigee_km": 103.65258194485006,
+          "incident_kg": 314.910240561299
+        },
+        {
+          "perigee_km": 89.32629097242503,
+          "incident_kg": 3398.0338119761923
+        },
+        {
+          "perigee_km": 82.16314548621251,
+          "incident_kg": 11630.438430200495
+        },
+        {
+          "perigee_km": 86.09243777893015,
+          "incident_kg": 5890.277697416292
+        },
+        {
+          "perigee_km": 84.84263097940124,
+          "incident_kg": 7310.15901608797
+        },
+        {
+          "perigee_km": 85.014755501095,
+          "incident_kg": 7095.5270048974635
+        },
+        {
+          "perigee_km": 84.99945051372556,
+          "incident_kg": 7114.349812856561
+        },
+        {
+          "perigee_km": 84.99923787371823,
+          "incident_kg": 7114.611673522168
+        },
+        {
+          "perigee_km": 84.9992378687182,
+          "incident_kg": 7114.611679679285
+        },
+        {
+          "perigee_km": 84.9992378687182,
+          "incident_kg": 7114.611679679285
+        }
+      ],
+      "qualification": "Incident supply only; collection, heat, packing, propulsion and closure require separate checks"
+    },
+    "shell": {
+      "rows": [
+        {
+          "component": "chamber_2",
+          "barrel_m3": 0.08601701183295732,
+          "heads_m3": 1.4278538610565612,
+          "head_allowance_m3": 1056.7532288512668,
+          "head_margin_m3": 1055.3253749902103,
+          "radial_margin_m": 0.849
+        },
+        {
+          "component": "chamber_3",
+          "barrel_m3": 0.07226854185021248,
+          "heads_m3": 5.820356231781544,
+          "head_allowance_m3": 1056.7532288512666,
+          "head_margin_m3": 1050.9328726194851,
+          "radial_margin_m": 0.848385625
+        },
+        {
+          "component": "chamber_4",
+          "barrel_m3": 0.18222865060058752,
+          "heads_m3": 17.46106869534463,
+          "head_allowance_m3": 1056.7532288512668,
+          "head_margin_m3": 1039.2921601559221,
+          "radial_margin_m": 0.845156875
+        },
+        {
+          "component": "chamber_5",
+          "barrel_m3": 12.112467469417266,
+          "heads_m3": 2.352147022956137,
+          "head_allowance_m3": 775.8226719245285,
+          "head_margin_m3": 773.4705249015724,
+          "radial_margin_m": 0.8489720884905201
+        },
+        {
+          "component": "reserve",
+          "barrel_m3": 11.71000697426593,
+          "heads_m3": 4.322594398889823,
+          "head_allowance_m3": 1056.7532288512593,
+          "head_margin_m3": 1052.4306344523695,
+          "radial_margin_m": 0.8488010547714239
+        }
+      ],
+      "radial_clearance_m3": 26114.591034726393,
+      "barrel_occupied_m3": 24.162988647966955,
+      "head_occupied_m3": 31.38402021002869,
+      "remaining_radial_m3": 26090.428046078425,
+      "interpretation": "First-order shell occupancy in already reserved non-gas space; supports/attachments still unqualified"
+    },
+    "topology": [
+      [
+        1858,
+        35
+      ],
+      [
+        422,
+        45
+      ],
+      [
+        117,
+        34
+      ],
+      [
+        47,
+        30
+      ]
+    ],
+    "rack_total_kg": 1819182.4851404,
+    "dry_kg": 15555358.667807275,
+    "receiver_volume_m3": 76521.84751894185,
+    "reserve_volume_m3": 74315.7521038303,
+    "fixed_group": "Suction/head/row allocation fixed in this density-scaled bank family; motors and extensive capacities scale with batch"
+  },
+  "seconds": 131.66105127707124,
+  "model_sha256": "84af3929e562c7e773cd9d391e208a890e0db83e5e3bf017d83fb84ceeb6c7cf",
+  "days": 326.192734703011,
+  "feasible": false,
+  "eq": [
+    -0.35919299532381954,
+    1.1786076921078652,
+    -5.144905812779902
+  ],
+  "inequality_names": [
+    "Bi",
+    "SOC",
+    "full_capture",
+    "gas_K",
+    "gas_buffer_K",
+    "gas_buffer_Pa",
+    "gas_buffer_inventory_kg",
+    "liquid_kg",
+    "material_K",
+    "plate_Re",
+    "pressure_Pa",
+    "product_kg",
+    "receiver_fill_Pa",
+    "reserve_kg",
+    "tank_m3",
+    "unmet_MJ",
+    "warm_K",
+    "rack_enthalpy_J_kg:0:upper",
+    "rack_enthalpy_J_kg:0:lower",
+    "rack_enthalpy_J_kg:1:upper",
+    "rack_enthalpy_J_kg:1:lower",
+    "rack_enthalpy_J_kg:2:upper",
+    "rack_enthalpy_J_kg:2:lower",
+    "rack_enthalpy_J_kg:3:upper",
+    "rack_enthalpy_J_kg:3:lower",
+    "rack_enthalpy_J_kg:4:upper",
+    "rack_enthalpy_J_kg:4:lower",
+    "battery_MJ:0:upper",
+    "battery_MJ:0:lower",
+    "warm_MJ:0:upper",
+    "warm_MJ:0:lower",
+    "gas_kg:0:upper",
+    "gas_kg:0:lower",
+    "gas_MJ:0:upper",
+    "gas_MJ:0:lower",
+    "rotor_MJ:0:upper",
+    "rotor_MJ:0:lower",
+    "thrust_relative:0:upper",
+    "thrust_relative:0:lower",
+    "gas_reserve_species_kg:0:upper",
+    "gas_reserve_species_kg:0:lower",
+    "gas_reserve_species_kg:1:upper",
+    "gas_reserve_species_kg:1:lower",
+    "gas_reserve_species_kg:2:upper",
+    "gas_reserve_species_kg:2:lower",
+    "gas_reserve_MJ:0:upper",
+    "gas_reserve_MJ:0:lower",
+    "audit:species_kg",
+    "audit:energy_MJ",
+    "audit:inventory",
+    "other_validity"
+  ],
+  "ineq": [
+    0.9955441309043985,
+    0.7617418573462625,
+    0.000835039973868499,
+    1.2965064583572707,
+    1.3482174810535081,
+    0.002920752616174363,
+    0.19239081043255168,
+    1e-06,
+    2.1220132536267964,
+    0.7562937806124542,
+    1.453440786529558,
+    3.5112740857561024,
+    14.080700467618044,
+    0.45646563114829086,
+    1.6312221666312545,
+    1.0,
+    0.20627300763552114,
+    1.0000000000000873,
+    0.9999999999999127,
+    1.0000001080484653,
+    0.9999998919515347,
+    1.0000000003142049,
+    0.999999999685795,
+    1.0000000000593718,
+    0.9999999999406282,
+    1.0,
+    1.0,
+    1.0000401334650815,
+    0.9999598665349185,
+    0.9931110737158452,
+    1.006888926284155,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9999999999002153,
+    1.0000000000997846,
+    1.0000000000333067,
+    0.9999999999666933,
+    -888.848807541398,
+    890.848807541398,
+    -272.4369845690651,
+    274.4369845690651,
+    -14.321899997402042,
+    16.321899997402042,
+    52.44905812779902,
+    -50.44905812779902,
+    0.9999998044586391,
+    0.99999935971573,
+    0.9999992733592847,
+    1.0
+  ],
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      -4.3655745685100555e-11,
+      -5.402423266787082e-05,
+      -1.5710247680544853e-07,
+      -2.9685907065868378e-08,
+      0.0
+    ],
+    "battery_MJ": -0.004013346508145332,
+    "warm_MJ": 0.6888926284154877,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 9.978471046928896e-13,
+    "thrust_relative": -3.3306690738754696e-15,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      88.9848807541398,
+      27.34369845690651,
+      1.5321899997402042
+    ],
+    "gas_reserve_MJ": -51.44905812779902,
+    "missed_capture_kg": 1.1736265285953777,
+    "receiver_fill_Pa": -35.919299532381956
+  },
+  "margins": {
+    "reserve_kg": 45.646563114829085,
+    "material_K": 212.20132536267965,
+    "pressure_Pa": 1453.440786529558,
+    "warm_K": 20.627300763552114,
+    "SOC": 0.07617418573462625,
+    "liquid_kg": 0.0,
+    "tank_m3": 16.312221666312546,
+    "Bi": 0.09955441309043986,
+    "gas_K": 1296.5064583572707,
+    "unmet_MJ": 1.0,
+    "product_kg": 3511.2740857561025,
+    "periodic": -888.848807541398,
+    "gas_buffer_Pa": 2920.7526161743626,
+    "gas_buffer_K": 134.82174810535082,
+    "gas_buffer_inventory_kg": 19.23908104325517,
+    "full_capture": 0.000835039973868499,
+    "receiver_fill_Pa": 14.080700467618044,
+    "plate_Re": 756.2937806124543
+  },
+  "audits": {
+    "species_kg": 1.9554136088117957e-11,
+    "energy_MJ": 6.402842700481415e-09,
+    "min_gas_kg": -7.266407153032564e-11,
+    "forward_integrations": 1,
+    "rhs_evaluations": 135174
+  },
+  "dry_kg": 15555358.667807275,
+  "liquid_kg": 3511.2740857561025,
+  "failed": {
+    "gas_reserve_species_kg:0:upper": -888.848807541398,
+    "gas_reserve_species_kg:1:upper": -272.4369845690651,
+    "gas_reserve_species_kg:2:upper": -14.321899997402042,
+    "gas_reserve_MJ:0:lower": -50.44905812779902
+  }
+}
