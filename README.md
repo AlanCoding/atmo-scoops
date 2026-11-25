@@ -13,6 +13,12 @@ See the [version design document](docs/publication/V1_0_1.md), [validated result
 and [version comparison](docs/VERSION_ROADMAP.md). v1.1 downstream coolant tubes and
 v2.0 propulsion-free diver/tether mothership remain future architectures.
 
+**Active-model correction:** the [compressor blade-count audit](investigations/compressor_calibration/README.md)
+corrects row mass and rotor inertia and restores a separate **364.97-day** cycle
+with earlier startup. This is a verified exploratory point, not a new optimum or
+version release. Published results keep their original equations in an archive;
+they are not silently relabeled as results of the corrected compiler.
+
 The concept is a spacecraft that collects air during repeated 7–8 km/s
 atmospheric passes, transfers it into rear tanks, and makes useful cryogenic
 liquids during the coast. A solid metal rack absorbs entry heat. Once clear of
@@ -93,18 +99,26 @@ The [original 278.02-day plate study](investigations/plates/README.md) remains a
 historical reference, not the current layout or payoff. The [comparison](investigations/publication_v1_0_1/README.md)
 explains the changed budgets. Neither result includes circular-apogee delivery.
 
+Reproduce the publication with explicitly archived physics, or run the corrected
+point with the active package:
+
 ```bash
-.venv/bin/python -m atmo_scoops.transient --config configs/transient_v1_0_1_valve.json
+.venv/bin/python -m investigations.model_evidence.command atmo_scoops.transient --config configs/transient_v1_0_1_valve.json --output /tmp/atmo-published-v1-0-1.json
+.venv/bin/python -m atmo_scoops.transient --config results/transient/blade_count/restored/config.json --output /tmp/atmo-corrected-reference.json
 ```
 
-The [skin-friction sensitivity](investigations/skin_friction/ANALYSIS.md) adds explicit external drag: a Cf=0.002 capacity proposal gives about 308 days, versus the 285-day zero-skin comparison. Cf is an illustrative scenario, not a calibrated prediction. [Planned refinements](local-issue-drafts/specifications/docs/NEXT_REFINEMENTS.md) cover gaseous propellant bypass, rack pitch and omitted penalties.
+The historical [skin-friction sensitivity](investigations/skin_friction/ANALYSIS.md) adds explicit external drag: a Cf=0.002 capacity proposal gives about 308 days, versus the 285-day zero-skin comparison. Cf is an illustrative scenario, not a calibrated prediction. Current development is tracked in the [issue queue](https://github.com/AlanCoding/atmo-scoops/issues).
 
-The geometry is fixed at 30 m bore and 317 m overall length. The current search fixes the orbit at 85 × 2,000 km and holds suction/head
-capabilities, peak electrical ratings and processing schedule fixed; it is not a
-global optimization of every stage and hardware allocation. Read the [implementation assumptions](modeling/primary/TRANSIENT_IMPLEMENTATION.md)
-and [study scope](investigations/transient/README.md) alongside the numbers.
+The published geometry is fixed at 30 m bore and 317 m overall length.
+Later [grouped sizing studies](investigations/coupled_sizing/RESULTS.md) vary
+pressure/batch and total rack inventory while preserving explicit subsystem
+interfaces. Their original equations are also archived. None is a global
+optimization of every component capability. Read the
+[implementation assumptions](modeling/primary/TRANSIENT_IMPLEMENTATION.md) and
+[fixed-hardware environmental tests](investigations/robustness/README.md) alongside
+the numerical claims.
 
-## Reproduce the legacy scalar cycle
+## Run the scalar cycle
 
 Use the project-local virtual environment:
 

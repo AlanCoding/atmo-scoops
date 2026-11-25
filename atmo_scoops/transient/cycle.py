@@ -24,7 +24,7 @@ class ConstraintViolation(RuntimeError):
 PROP_Y=np.array([.755,.232,0.])/.987
 LI={name:40+i for i,name in enumerate(LEDGERS)}
 
-def simulate(config,samples=1001):
+def simulate(config,samples=1001,*,environment=None):
  d,c=read_config(config);power_only=d.rack_loss_mode=='power_only';hydraulic_loss=c.rack_loss_multiplier if not power_only else 0.;hw=compile_hardware(d,c);th=properties();geom=hw['geometry'];mats=[material(n) for n in d.materials]
  th.table_enabled=d.compression_model=='HEOS_table'
  V=np.array([g['gas_m3'] for g in geom]);M=np.array([g['mass_kg'] for g in geom]);start,end=hw['start_s'],hw['end_s'];o=hw['orbit']
@@ -43,7 +43,10 @@ def simulate(config,samples=1001):
  masses_limit=np.array(list(d.motor_MW)+[d.coast_motor_MW,d.gas_fill_motor_MW if boosted else 0.])*1e6
  release=np.array([d.pump_stop_s+d.vent_duration_s]*4+[d.plant_stop_s+d.vent_duration_s]);vent_start=release-d.vent_duration_s
  purged=np.zeros(5,dtype=bool);safe_hatch=np.ones(5,dtype=bool);valve_open=False
- forcing=hw['forcing'];r,vr,vt=state_at(o,forcing['time']);f=np.arctan2(vr*o.h/(MU*o.e),(o.h**2/(MU*r)-1)/o.e)
+ from .environment import apply as apply_environment
+ env,forcing,environment_report=apply_environment(hw,c,environment);inlet_y=np.asarray(env.inlet_mass_fractions)
+ absorbed=c.environment_W_m2*env.absorbed_flux_scale
+ r,vr,vt=state_at(o,forcing['time']);f=np.arctan2(vr*o.h/(MU*o.e),(o.h**2/(MU*r)-1)/o.e)
  shadow=(r*np.cos(f)<0)&(abs(r*np.sin(f))<R_EARTH);sun=(~shadow).astype(float)
  initial_liquid_h=float(y0[27:30]@th.liquid_h)
  def decode(y):
@@ -62,7 +65,7 @@ def simulate(config,samples=1001):
   state=[th.at(T[i],yy[i]) for i in range(5)];hs=np.array([s[0] for s in state]);cp=np.array([s[1] for s in state]);R=np.array([s[2] for s in state])
   phase=t if t<=o.period/2 else t-o.period
   solar_exposure=float(np.clip((abs(phase)-hw['safe_s'])/hw['array_motion_s'],0,1));rad_exposure=float(np.clip((abs(phase)-hw['safe_s'])/hw['radiator_motion_s'],0,1))
-  solar=d.solar_area_m2*c.solar_W_m2*solar_exposure*float(np.interp(t,forcing['time'],sun))
+  solar=d.solar_area_m2*c.solar_W_m2*env.solar_scale*solar_exposure*float(np.interp(t,forcing['time'],sun))
   S=float(np.interp(t,forcing['time'],forcing['supply']));support=float(np.interp(t,forcing['time'],forcing['pressure']));Tamb=float(np.interp(t,forcing['time'],forcing['temperature']));v=float(np.interp(t,forcing['time'],forcing['speed']))
   hin=th.at(Tamb)[0]+v*v/2
   def port(up,down):
@@ -73,9 +76,9 @@ def simulate(config,samples=1001):
   # No inlet door: after withdrawal the front remains open; insignificant next-entry forcing can refill it.
   if purged[0]:admitted=min(S,port(support,p[0]))
   leak=min(port(p[0],support),total[0]*100)
-  dy[:3]+=admitted*Y-leak*yy[0];dy[15]+=(admitted*(Y@hin)-leak*(yy[0]@hs[0]))/1e6
-  dy[LI['in_N2']:LI['in_Ar']+1]+=admitted*Y;dy[LI['lost_N2']:LI['lost_Ar']+1]+=leak*yy[0]
-  dy[LI['boundary_MJ']]+=(admitted*(Y@hin)-leak*(yy[0]@hs[0]))/1e6
+  dy[:3]+=admitted*inlet_y-leak*yy[0];dy[15]+=(admitted*(inlet_y@hin)-leak*(yy[0]@hs[0]))/1e6
+  dy[LI['in_N2']:LI['in_Ar']+1]+=admitted*inlet_y;dy[LI['lost_N2']:LI['lost_Ar']+1]+=leak*yy[0]
+  dy[LI['boundary_MJ']]+=(admitted*(inlet_y@hin)-leak*(yy[0]@hs[0]))/1e6
   # Optional recycled LN2: transfer liquid mass/enthalpy internally, never fresh product.
   injection=admitted*d.mixing_ratio*float(np.clip(y[27]/10,0,1))
   dy[0]+=injection;dy[15]+=injection*th.liquid_h[0]/1e6;dy[27]-=injection;dy[LI['mix_kg']]=injection
@@ -241,9 +244,9 @@ def simulate(config,samples=1001):
     dy[15+i]-=heats[i]/1e6;dy[20+i]+=heats[i]/1e6
    elif safe_hatch[i]:
     motion=hw['rack_motion_s'][i];exposures[i]=min(np.clip((t-release[i])/motion,0,1),np.clip((end-10-t)/motion,0,1))
-    q=exposures[i]*g['wetted_m2']*c.rack_view*max(0,mats[i].emissivity*5.670374419e-8*Tm[i]**4-c.environment_W_m2)*np.clip((Tm[i]-d.rack_initial_K[i])/.5,0,1)
+    q=exposures[i]*g['wetted_m2']*c.rack_view*max(0,mats[i].emissivity*5.670374419e-8*Tm[i]**4-absorbed)*np.clip((Tm[i]-d.rack_initial_K[i])/.5,0,1)
     dy[20+i]-=q/1e6;rad+=q
-  qr=rad_exposure*2*d.warm_radiator_m2*max(0,c.radiator_emissivity*c.radiator_view*5.670374419e-8*Tw**4-c.environment_W_m2)*np.clip((Tw-d.warm_initial_K)/.5,0,1)
+  qr=rad_exposure*2*d.warm_radiator_m2*max(0,c.radiator_emissivity*c.radiator_view*5.670374419e-8*Tw**4-absorbed)*np.clip((Tw-d.warm_initial_K)/.5,0,1)
   dy[26]=(warm-qr)/1e6;dy[LI['radiated_MJ']]=(rad+qr)/1e6
   return dy,dict(reserve_valve_open=bool(valve_mode and valve_open and t<max(d.pump_stop_s,d.burn_s/2)),valve_transfer_kg_s=valve_transfer,feed_capacity_kg_s=feed_capacity,incident_kg_s=S,admitted_kg_s=admitted,rack_loss_MW=(loss_paid/1e6).tolist(),compression_base_MW=float(flows@work+coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor/1e6,stage_compression_base_MW=(np.r_[flows*work/c.eta_motor,(coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor]/1e6).tolist(),buffer_Pa=gs['p'] if gas_mode else 0.,buffer_K=gs['T'] if gas_mode else 0.,buffer_kg=gs['mass'] if gas_mode else 0.,gas_fill_kg_s=gas_fill,gas_fill_MW=gasP/1e6,liquefaction_kg_s=liquid_flow,compressor_suction_Pa=suction.tolist(),coast_suction_Pa=coast_suction,rack_drop_Pa=[a['drop_Pa'] for a in rack_info],rack_Re=[a['Re'] for a in rack_info],rack_Kn=[a['Kn'] for a in rack_info],rack_pore_Mach=[a['pore_Mach'] for a in rack_info],pressure_Pa=p.tolist(),gas_K=T.tolist(),rack_K=Tm.tolist(),warm_K=float(Tw),SOC=float(y[25]/capacity),solar_MW=solar/1e6,load_MW=load/1e6,thrust_MW=thrust/1e6,coast_kg_s=coast_flow,pump_kg_s=flows.tolist(),heat_MW=(heats/1e6).tolist(),rack_exposure=exposures.tolist(),Bi=biots.tolist(),unmet_MW=max(0,demand-load)/1e6)
  # Event boundaries guarantee each hardware/control transition is visited once.
@@ -313,7 +316,7 @@ def simulate(config,samples=1001):
  energy=np.array([total_energy(y) for y in states]);er=energy-total_energy(y0)-states[:,LI['boundary_MJ']]-states[:,LI['solar_MJ']]+states[:,LI['radiated_MJ']]+states[:,LI['exhaust_MJ']]
  liquid_surplus=current[27:30]-y0[27:30];net=float(sum(liquid_surplus));history={k:[z[k] for z in diag] for k in diag[0]}
  initial_h=np.array([m.energy(T) for m,T in zip(mats,d.rack_initial_K)]);final_h=current[20:25]*1e6/M
- residuals=dict(rack_enthalpy_J_kg=(final_h-initial_h).tolist(),battery_MJ=float(current[25]-y0[25]),warm_MJ=float(current[26]-y0[26]),gas_kg=float((current[:15]-y0[:15]).sum()),gas_MJ=float(sum(current[15:20]-y0[15:20])),rotor_MJ=float(sum(current[30:35])),thrust_relative=float(current[LI['thrust_Ns']]/hw['required_impulse_Ns']-1),reserve_deficit_kg=np.minimum(liquid_surplus,0).tolist())
+ residuals=dict(rack_enthalpy_J_kg=(final_h-initial_h).tolist(),battery_MJ=float(current[25]-y0[25]),warm_MJ=float(current[26]-y0[26]),gas_kg=float((current[:15]-y0[:15]).sum()),gas_MJ=float(sum(current[15:20]-y0[15:20])),rotor_MJ=float(sum(current[30:35])),thrust_relative=float(current[LI['thrust_Ns']]/environment_report['required_impulse_Ns']-1),reserve_deficit_kg=np.minimum(liquid_surplus,0).tolist())
  residuals['gas_reserve_species_kg']=(current[35:38]-y0[35:38]).tolist();residuals['gas_reserve_MJ']=float(current[38]-y0[38]);residuals['rotor_MJ']+=float(current[39])
  P=np.array(history['pressure_Pa']);Tm=np.array(history['rack_K']);Tgas=np.array(history['gas_K']);mass=states[:,:15].reshape(-1,5,3).sum(axis=2)
  closure=max(max(abs(np.array(residuals['rack_enthalpy_J_kg'])))/500.,abs(residuals['battery_MJ'])/100.,abs(residuals['warm_MJ'])/100.,abs(residuals['gas_kg'])/.1,abs(residuals['gas_MJ'])/.01,abs(residuals['rotor_MJ'])/.01,abs(residuals['thrust_relative'])/1e-4)
@@ -343,6 +346,7 @@ def simulate(config,samples=1001):
  # operating-orbit offload map explicitly after the pre-offload audit.
  from .validate import check
  result['thermodynamic_audit']=check(result)
+ result['environment']=environment_report
  valid=result['thermodynamic_audit']['low_density_chamber_EOS_screen_passed'] and result['thermodynamic_audit']['max_compressor_work_relative_error']<1e-5
  result['feasible']=bool(result['feasible'] and valid)
  if not result['feasible']:result['operating_payoff_days']=None

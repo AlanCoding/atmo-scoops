@@ -1,0 +1,43 @@
+{
+  "source": "results/transient/blade_count/restored/cycle.json.gz",
+  "source_sha256": "649e1e7202085f25313f3c299a869c79357eef42158bac6d04ca15af1d99660c",
+  "cases": [
+    {
+      "perigee_km": 84.89923787012555,
+      "incident_mass_kg": 7238.9939837057245,
+      "incident_momentum_Ns": 56968604.96623288,
+      "arrival_kinetic_J": 224162604287.6366,
+      "peak_density_kg_m3": 7.544954796864479e-06,
+      "perigee_relative_speed_m_s": 7873.301782987173,
+      "height_offset_m": -100.0,
+      "mass_ratio": 1.0174624149375755,
+      "momentum_ratio": 1.017475628736342,
+      "arrival_energy_ratio": 1.0174888416623131
+    },
+    {
+      "perigee_km": 84.99923787012554,
+      "incident_mass_kg": 7114.753210957537,
+      "incident_momentum_Ns": 55990142.03120056,
+      "arrival_kinetic_J": 220309643810.35666,
+      "peak_density_kg_m3": 7.413484991692453e-06,
+      "perigee_relative_speed_m_s": 7873.201822697548,
+      "height_offset_m": 0.0,
+      "mass_ratio": 1.0,
+      "momentum_ratio": 1.0,
+      "arrival_energy_ratio": 1.0
+    },
+    {
+      "perigee_km": 85.09923787012553,
+      "incident_mass_kg": 6992.669802420359,
+      "incident_momentum_Ns": 55028681.65621768,
+      "arrival_kinetic_J": 216523683345.18536,
+      "peak_density_kg_m3": 7.2841297249942e-06,
+      "perigee_relative_speed_m_s": 7873.101864625237,
+      "height_offset_m": 100.0,
+      "mass_ratio": 0.9828408091022531,
+      "momentum_ratio": 0.9828280418640999,
+      "arrival_energy_ratio": 0.9828152758104849
+    }
+  ],
+  "scope": "Exact Kepler encounter projection at fixed apogee and mouth area. No hardware resizing or claim to restore a navigation-error orbit. Density-driven effects are compared with the coupled \u00b12% scenarios; full 3D guidance remains #11/#31."
+}

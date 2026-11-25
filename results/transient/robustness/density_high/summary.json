@@ -1,0 +1,93 @@
+{
+  "case": "density_high",
+  "key": "2542c2d6aa523eb1bb34f339d08d7d0b21a73ba45cb67d7c5dedec989b759c83",
+  "model_sha256": "3940e57d85ee30d1ccd007c2ae0421e82931102a67abfaaf1f1712a782e739bb",
+  "feasible": false,
+  "operating_payoff_days": null,
+  "diagnostic_payoff_days": 357.5187421984331,
+  "net_liquid_kg": 3703.730464567333,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      -2.5902409106492996e-09,
+      -2.1827872842550278e-09,
+      -1.4551915228366852e-11,
+      -7.965358963701874e-05,
+      -6.108894012868404e-07
+    ],
+    "battery_MJ": -0.03715996723622084,
+    "warm_MJ": 0.7002129515749402,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 1.7990634542054963e-11,
+    "thrust_relative": -0.019413210278467208,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      42.913297849071114,
+      13.186602782758087,
+      0.7389044662750734
+    ],
+    "gas_reserve_MJ": 1.848396112439957,
+    "missed_capture_kg": 11.603141434155077,
+    "receiver_fill_Pa": 137.4644044839888
+  },
+  "margins": {
+    "reserve_kg": 48.14849603937522,
+    "material_K": 54.87828510854814,
+    "pressure_Pa": 1261.4419882030784,
+    "warm_K": 19.04805651674951,
+    "SOC": 0.06295319980237896,
+    "liquid_kg": 0.0,
+    "tank_m3": 16.09117806232682,
+    "Bi": 0.09944671431360116,
+    "gas_K": 1050.7029605822577,
+    "unmet_MJ": 1.0,
+    "product_kg": 3703.730464567333,
+    "periodic": -428.13297849071114,
+    "gas_buffer_Pa": 2746.9386606134485,
+    "gas_buffer_K": 116.77519276908924,
+    "gas_buffer_inventory_kg": 19.16352459276582,
+    "full_capture": -0.0005989107166980657,
+    "receiver_fill_Pa": -87.4644044839888,
+    "plate_Re": 885.2642138446741
+  },
+  "audits": {
+    "species_kg": 2.864908310584724e-11,
+    "energy_MJ": 5.820766091346741e-09,
+    "min_gas_kg": -4.5004712659401925e-10,
+    "forward_integrations": 1,
+    "rhs_evaluations": 164650
+  },
+  "environment": {
+    "scenario": {
+      "density_scale": 1.02,
+      "solar_scale": 1.0,
+      "inlet_mass_fractions": [
+        0.755,
+        0.232,
+        0.013
+      ],
+      "absorbed_flux_scale": 1.0
+    },
+    "required_impulse_Ns": 63112357.36485266,
+    "nominal_required_impulse_Ns": 61887143.90015823,
+    "hardware_resized": false,
+    "scope": "Fixed trajectory and nominal burn command; disturbance impulse uses the same reduced restoration law. No 3D navigation or reacting-composition correction."
+  },
+  "dry_kg": 17983706.321304455,
+  "hardware_equal_to_source": true,
+  "capture_fraction": 0.998401089283302,
+  "minimum_feed_ratio": 1.0619709123273295,
+  "thrust_impulse_error_Ns": -1225213.4646936506,
+  "failed": {
+    "periodic": -428.13297849071114,
+    "full_capture": -0.0005989107166980657,
+    "receiver_fill_Pa": -87.4644044839888
+  },
+  "qualified": false,
+  "interpretation": "A one-cycle disturbance is not required to return to identical inventories, but its drift must be controlled before repeated operation. No new payoff from an unclosed trajectory.",
+  "seconds": 170.12447941303253
+}

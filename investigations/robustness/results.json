@@ -1,0 +1,469 @@
+{
+  "source": "results/transient/blade_count/restored/cycle.json.gz",
+  "cases": {
+    "nominal": {
+      "environment": {},
+      "design_change": null,
+      "hardware_signature": "95ab9ce48afedd648aa41199ad0f2ed3ae1bb25bfadccbaddded6ae850b67b93",
+      "dry_kg": 17983706.321304455,
+      "seconds": 159.95370384003036,
+      "repeat_cycle_feasible": true,
+      "path_limits_pass": true,
+      "product_kg": 3628.1060641927174,
+      "capture_fraction": 0.9997392062604379,
+      "minimum_feed_ratio": 1.0598287089540095,
+      "reserve_mass_change_kg": 0.000960261738192969,
+      "reserve_species_change_kg": [
+        0.0007249976115417667,
+        0.00022278072435710783,
+        1.2483402294094503e-05
+      ],
+      "battery_change_MJ": -0.03397895232774317,
+      "warm_change_MJ": 0.6991476627881639,
+      "impulse_error_Ns": 5.140900611877441e-07,
+      "fill_target_error_Pa": 31.119232976897365,
+      "pressure_margin_Pa": 1297.2061977477738,
+      "material_margin_K": 59.97221159852597,
+      "SOC_margin": 0.0630527565381715,
+      "failed": {},
+      "audits": {
+        "species_kg": 3.092281986027956e-11,
+        "energy_MJ": 9.022187441587448e-09,
+        "min_gas_kg": -1.5937256241337137e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 158327
+      }
+    },
+    "density_low": {
+      "environment": {
+        "density_scale": 0.98
+      },
+      "design_change": null,
+      "hardware_signature": "95ab9ce48afedd648aa41199ad0f2ed3ae1bb25bfadccbaddded6ae850b67b93",
+      "dry_kg": 17983706.321304455,
+      "seconds": 160.41526894306298,
+      "repeat_cycle_feasible": false,
+      "path_limits_pass": true,
+      "product_kg": 3546.884285592182,
+      "capture_fraction": 0.9997458649346518,
+      "minimum_feed_ratio": 1.0576309142851439,
+      "reserve_mass_change_kg": -60.90350683930409,
+      "reserve_species_change_kg": [
+        -45.98214766367073,
+        -14.12961358672203,
+        -0.7917455889113327
+      ],
+      "battery_change_MJ": -0.030757963424548507,
+      "warm_change_MJ": 0.6980710266507231,
+      "impulse_error_Ns": 1225338.1571890786,
+      "fill_target_error_Pa": -81.8313865446662,
+      "pressure_margin_Pa": 1321.5746236428704,
+      "material_margin_K": 65.28037500390747,
+      "SOC_margin": 0.06315744449830302,
+      "failed": {
+        "periodic": -458.8214766367073,
+        "receiver_fill_Pa": -31.831386544666202
+      },
+      "audits": {
+        "species_kg": 1.014086592476815e-10,
+        "energy_MJ": 8.207280188798904e-09,
+        "min_gas_kg": -4.242658274077605e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 156826
+      }
+    },
+    "density_high": {
+      "environment": {
+        "density_scale": 1.02
+      },
+      "design_change": null,
+      "hardware_signature": "95ab9ce48afedd648aa41199ad0f2ed3ae1bb25bfadccbaddded6ae850b67b93",
+      "dry_kg": 17983706.321304455,
+      "seconds": 170.12447941303253,
+      "repeat_cycle_feasible": false,
+      "path_limits_pass": true,
+      "product_kg": 3703.730464567333,
+      "capture_fraction": 0.998401089283302,
+      "minimum_feed_ratio": 1.0619709123273295,
+      "reserve_mass_change_kg": 56.838805098104274,
+      "reserve_species_change_kg": [
+        42.913297849071114,
+        13.186602782758087,
+        0.7389044662750734
+      ],
+      "battery_change_MJ": -0.03715996723622084,
+      "warm_change_MJ": 0.7002129515749402,
+      "impulse_error_Ns": -1225213.4646936506,
+      "fill_target_error_Pa": 137.4644044839888,
+      "pressure_margin_Pa": 1261.4419882030784,
+      "material_margin_K": 54.87828510854814,
+      "SOC_margin": 0.06295319980237896,
+      "failed": {
+        "periodic": -428.13297849071114,
+        "full_capture": -0.0005989107166980657,
+        "receiver_fill_Pa": -87.4644044839888
+      },
+      "audits": {
+        "species_kg": 2.864908310584724e-11,
+        "energy_MJ": 5.820766091346741e-09,
+        "min_gas_kg": -4.5004712659401925e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 164650
+      }
+    },
+    "solar_low": {
+      "environment": {
+        "solar_scale": 0.9
+      },
+      "design_change": null,
+      "hardware_signature": "95ab9ce48afedd648aa41199ad0f2ed3ae1bb25bfadccbaddded6ae850b67b93",
+      "dry_kg": 17983706.321304455,
+      "seconds": 159.43294262106065,
+      "repeat_cycle_feasible": false,
+      "path_limits_pass": true,
+      "product_kg": 3628.1109580526127,
+      "capture_fraction": 0.9997392026531073,
+      "minimum_feed_ratio": 1.0598288204679724,
+      "reserve_mass_change_kg": 0.0010023473911999758,
+      "reserve_species_change_kg": [
+        0.0007567722764179052,
+        0.00023254459858890186,
+        1.303051619316875e-05
+      ],
+      "battery_change_MJ": -6279.932362724328,
+      "warm_change_MJ": 376.98394558002474,
+      "impulse_error_Ns": 5.3942203521728516e-06,
+      "fill_target_error_Pa": 31.11929842006066,
+      "pressure_margin_Pa": 1297.206200070314,
+      "material_margin_K": 59.97221212131291,
+      "SOC_margin": 0.05430668241562625,
+      "failed": {
+        "periodic": -61.79932362724328
+      },
+      "audits": {
+        "species_kg": 4.7066350816749036e-11,
+        "energy_MJ": 4.511093720793724e-09,
+        "min_gas_kg": -3.1064383165279385e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 157044
+      }
+    },
+    "composition": {
+      "environment": {
+        "inlet_mass_fractions": [
+          0.75,
+          0.237,
+          0.013
+        ]
+      },
+      "design_change": null,
+      "hardware_signature": "95ab9ce48afedd648aa41199ad0f2ed3ae1bb25bfadccbaddded6ae850b67b93",
+      "dry_kg": 17983706.321304455,
+      "seconds": 166.78421143593732,
+      "repeat_cycle_feasible": false,
+      "path_limits_pass": true,
+      "product_kg": 3628.3139431638824,
+      "capture_fraction": 0.9997399597865432,
+      "minimum_feed_ratio": 1.0597609233750056,
+      "reserve_mass_change_kg": -0.19690152892653856,
+      "reserve_species_change_kg": [
+        -11.555584242715668,
+        11.361242433665097,
+        -0.0025597198759683693
+      ],
+      "battery_change_MJ": -0.03379312250763178,
+      "warm_change_MJ": 0.6990888278232887,
+      "impulse_error_Ns": 5.21540641784668e-08,
+      "fill_target_error_Pa": 27.745155614214127,
+      "pressure_margin_Pa": 1297.8582336436752,
+      "material_margin_K": 60.034195106247466,
+      "SOC_margin": 0.06305530507075191,
+      "failed": {
+        "periodic": -114.55584242715668
+      },
+      "audits": {
+        "species_kg": 1.750777300912887e-11,
+        "energy_MJ": 1.1059455573558807e-08,
+        "min_gas_kg": -3.368560055831502e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 158559
+      }
+    },
+    "radiative_high": {
+      "environment": {
+        "absorbed_flux_scale": 1.2
+      },
+      "design_change": null,
+      "hardware_signature": "95ab9ce48afedd648aa41199ad0f2ed3ae1bb25bfadccbaddded6ae850b67b93",
+      "dry_kg": 17983706.321304455,
+      "seconds": 163.33474798698444,
+      "repeat_cycle_feasible": true,
+      "path_limits_pass": true,
+      "product_kg": 3628.101243774308,
+      "capture_fraction": 0.9997392159528548,
+      "minimum_feed_ratio": 1.059828755642012,
+      "reserve_mass_change_kg": 0.0010245139866853492,
+      "reserve_species_change_kg": [
+        0.000773508063502959,
+        0.00023768724133788055,
+        1.3318681844509683e-05
+      ],
+      "battery_change_MJ": -0.03436084883287549,
+      "warm_change_MJ": 0.728359937609639,
+      "impulse_error_Ns": -2.7567148208618164e-07,
+      "fill_target_error_Pa": 31.119358250434743,
+      "pressure_margin_Pa": 1297.206186222323,
+      "material_margin_K": 59.972209163706566,
+      "SOC_margin": 0.06305274297355701,
+      "failed": {},
+      "audits": {
+        "species_kg": 2.773958840407431e-11,
+        "energy_MJ": 5.820766091346741e-09,
+        "min_gas_kg": -3.939887955252534e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 159617
+      }
+    },
+    "vacuum_half": {
+      "environment": {},
+      "design_change": null,
+      "hardware_signature": "95ab9ce48afedd648aa41199ad0f2ed3ae1bb25bfadccbaddded6ae850b67b93",
+      "dry_kg": 17983706.321304455,
+      "seconds": 161.70046015502885,
+      "repeat_cycle_feasible": true,
+      "path_limits_pass": true,
+      "product_kg": 3628.1061095931127,
+      "capture_fraction": 0.9997392059049665,
+      "minimum_feed_ratio": 1.0598288390919919,
+      "reserve_mass_change_kg": 0.0009120059822294024,
+      "reserve_species_change_kg": [
+        0.0006885645152578945,
+        0.00021158538936560944,
+        1.1856077605898463e-05
+      ],
+      "battery_change_MJ": -0.03388297162018716,
+      "warm_change_MJ": 0.6991192966816016,
+      "impulse_error_Ns": 1.1622905731201172e-06,
+      "fill_target_error_Pa": 31.119327128390978,
+      "pressure_margin_Pa": 1297.2062128649209,
+      "material_margin_K": 59.97220799779967,
+      "SOC_margin": 0.06305277816562604,
+      "failed": {},
+      "audits": {
+        "species_kg": 3.205968823749572e-11,
+        "energy_MJ": 1.5832483768463135e-08,
+        "min_gas_kg": -9.390775117143882e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 158221
+      }
+    },
+    "density_holdout": {
+      "environment": {
+        "density_scale": 1.05
+      },
+      "design_change": null,
+      "hardware_signature": "95ab9ce48afedd648aa41199ad0f2ed3ae1bb25bfadccbaddded6ae850b67b93",
+      "dry_kg": 17983706.321304455,
+      "seconds": 173.44215335103218,
+      "repeat_cycle_feasible": false,
+      "path_limits_pass": true,
+      "product_kg": 3808.0588767573495,
+      "capture_fraction": 0.9943454174366946,
+      "minimum_feed_ratio": 1.0650866123626843,
+      "reserve_mass_change_kg": 135.18744721107265,
+      "reserve_species_change_kg": [
+        102.06652264435843,
+        31.3634877529704,
+        1.7574368137438299
+      ],
+      "battery_change_MJ": -0.04207210382446647,
+      "warm_change_MJ": 0.7018489890615456,
+      "impulse_error_Ns": -3062807.7995533496,
+      "fill_target_error_Pa": 285.3894929443577,
+      "pressure_margin_Pa": 1189.0183696444249,
+      "material_margin_K": 47.31739441305791,
+      "SOC_margin": 0.06281283427219447,
+      "failed": {
+        "periodic": -1019.6652264435843,
+        "full_capture": -0.004654582563305426,
+        "receiver_fill_Pa": -235.3894929443577
+      },
+      "audits": {
+        "species_kg": 3.3651303965598345e-11,
+        "energy_MJ": 7.334165275096893e-09,
+        "min_gas_kg": -6.220824065927964e-11,
+        "forward_integrations": 1,
+        "rhs_evaluations": 165282
+      }
+    },
+    "design_holdout": {
+      "environment": {},
+      "design_change": {
+        "solar_area_multiplier": 1.02,
+        "reserve_preload_volume_ratio": 1.004119585087655,
+        "scope": "Declared independent hardware point, selected before evaluation. Initial preload adjusted by frozen equalization-volume algebra; no transient tuning."
+      },
+      "hardware_signature": "1f6a8b4a9a41dc7a8d2dcf3ad85ff44c9709bd2f1a609aed75ecdb973c654cfe",
+      "dry_kg": 18065157.259321123,
+      "seconds": 160.27732186892536,
+      "repeat_cycle_feasible": false,
+      "path_limits_pass": true,
+      "product_kg": 3627.7626920958974,
+      "capture_fraction": 0.9997391207700348,
+      "minimum_feed_ratio": 1.0692111235672133,
+      "reserve_mass_change_kg": 0.34130529001488696,
+      "reserve_species_change_kg": [
+        0.2576854939588884,
+        0.0791828272855355,
+        0.004436968770463068
+      ],
+      "battery_change_MJ": -0.004716048715636134,
+      "warm_change_MJ": 0.6891429451643489,
+      "impulse_error_Ns": -4.470348358154297e-08,
+      "fill_target_error_Pa": 50.5518346080662,
+      "pressure_margin_Pa": 1297.2061804875684,
+      "material_margin_K": 59.972150030872,
+      "SOC_margin": 0.06422629814832576,
+      "failed": {
+        "periodic": -1.576854939588884,
+        "receiver_fill_Pa": -0.5518346080662013
+      },
+      "audits": {
+        "species_kg": 5.911715561524034e-11,
+        "energy_MJ": 6.28642737865448e-09,
+        "min_gas_kg": -8.10321969940035e-12,
+        "forward_integrations": 1,
+        "rhs_evaluations": 157662
+      }
+    },
+    "design_holdout_dense": {
+      "environment": {
+        "density_scale": 1.02
+      },
+      "design_change": {
+        "solar_area_multiplier": 1.02,
+        "reserve_preload_volume_ratio": 1.004119585087655,
+        "scope": "Declared independent hardware point, selected before evaluation. Initial preload adjusted by frozen equalization-volume algebra; no transient tuning."
+      },
+      "hardware_signature": "1f6a8b4a9a41dc7a8d2dcf3ad85ff44c9709bd2f1a609aed75ecdb973c654cfe",
+      "dry_kg": 18065157.259321123,
+      "seconds": 167.1694192510331,
+      "repeat_cycle_feasible": false,
+      "path_limits_pass": true,
+      "product_kg": 3703.2494832701004,
+      "capture_fraction": 0.9984009183153161,
+      "minimum_feed_ratio": 1.0713613871008363,
+      "reserve_mass_change_kg": 57.3165533908635,
+      "reserve_species_change_kg": [
+        43.273997810107176,
+        13.29744038667502,
+        0.7451151940813006
+      ],
+      "battery_change_MJ": -0.004903408931568265,
+      "warm_change_MJ": 0.6892106902669184,
+      "impulse_error_Ns": -1225213.4646948352,
+      "fill_target_error_Pa": 157.16995385307018,
+      "pressure_margin_Pa": 1261.44196759853,
+      "material_margin_K": 54.87824162663401,
+      "SOC_margin": 0.06412673770854727,
+      "failed": {
+        "periodic": -431.73997810107176,
+        "full_capture": -0.0005990816846838879,
+        "receiver_fill_Pa": -107.16995385307018
+      },
+      "audits": {
+        "species_kg": 3.5925040720030665e-11,
+        "energy_MJ": 8.265487849712372e-09,
+        "min_gas_kg": -4.0280630766650817e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 162805
+      }
+    }
+  },
+  "numerical_regularization_comparison": {
+    "payoff_change_days": -4.5670720396628894e-06,
+    "net_product_change_kg": 4.540039526546025e-05,
+    "peak_pressure_changes_Pa": [
+      -4.927086928319113e-05,
+      -1.511714708612999e-05,
+      7.091225643307553e-05,
+      -5.111011068947846e-05,
+      9.41514936130261e-05
+    ],
+    "peak_rack_temperature_changes_K": [
+      2.6660495677788276e-07,
+      3.600726302011026e-06,
+      4.450558606095001e-06,
+      4.166384712789295e-06,
+      9.333101615993655e-07
+    ],
+    "max_audit_energy_MJ": 1.5832483768463135e-08
+  },
+  "guidance": {
+    "0.98": {
+      "column": {
+        "perigee_km": 84.88254079307588,
+        "offset_m": -116.6970770496647,
+        "relative_column_error": -2.6575985856425177e-10,
+        "scope": "Fixed diameter/apogee; scalar column-matching proposal, not flight-control or hardware replay"
+      },
+      "burn": {
+        "burn_s": 1206.934547587711,
+        "extra_s": -28.204604396070863,
+        "thrust_N": 50105.40213283664,
+        "extra_propellant_kg": -79.52971173942747,
+        "extra_electric_J": -20926590447.136395,
+        "scope": "Fixed installed thrust power, wider finite-burn arc; battery, reserve and full cycle still require validation"
+      }
+    },
+    "1.0": {
+      "column": {
+        "perigee_km": 84.9992378716308,
+        "offset_m": 1.5052563639983418e-06,
+        "relative_column_error": -2.6076629744409274e-10,
+        "scope": "Fixed diameter/apogee; scalar column-matching proposal, not flight-control or hardware replay"
+      },
+      "burn": {
+        "burn_s": 1235.1391519837841,
+        "extra_s": 2.2737367544323206e-12,
+        "thrust_N": 50105.40213283664,
+        "extra_propellant_kg": 6.411351356395374e-12,
+        "extra_electric_J": 0.001687013835628725,
+        "scope": "Fixed installed thrust power, wider finite-burn arc; battery, reserve and full cycle still require validation"
+      }
+    },
+    "1.02": {
+      "column": {
+        "perigee_km": 85.11365342290989,
+        "offset_m": 114.4155527843509,
+        "relative_column_error": -2.2963753121274522e-10,
+        "scope": "Fixed diameter/apogee; scalar column-matching proposal, not flight-control or hardware replay"
+      },
+      "burn": {
+        "burn_s": 1263.5782168551993,
+        "extra_s": 28.439064871417486,
+        "thrust_N": 50105.40213283664,
+        "extra_propellant_kg": 80.19082982343802,
+        "extra_electric_J": 21100549928.174294,
+        "scope": "Fixed installed thrust power, wider finite-burn arc; battery, reserve and full cycle still require validation"
+      }
+    },
+    "1.05": {
+      "column": {
+        "perigee_km": 85.28122269534097,
+        "offset_m": 281.98482521543156,
+        "relative_column_error": -1.9826573716130724e-10,
+        "scope": "Fixed diameter/apogee; scalar column-matching proposal, not flight-control or hardware replay"
+      },
+      "burn": {
+        "burn_s": 1306.688054752245,
+        "extra_s": 71.54890276846322,
+        "thrust_N": 50105.40213283664,
+        "extra_propellant_kg": 201.7494566681781,
+        "extra_electric_J": 53086175723.357994,
+        "scope": "Fixed installed thrust power, wider finite-burn arc; battery, reserve and full cycle still require validation"
+      }
+    }
+  },
+  "claim": "Finite deterministic scenarios, no probability or qualification claim; identical endpoint inventories are not a realistic constraint for every uncommanded weather realization."
+}

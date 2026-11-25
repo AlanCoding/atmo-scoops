@@ -71,3 +71,10 @@ a separately archived **364.97-day** restored operating-orbit point, with tighte
 replay. This material correction is not folded invisibly into the frozen 306.4-day
 publication or the earlier 278.56-day exploratory result. Low-Re maps and detailed
 blade structure remain capability questions rather than established hardware.
+
+The [fixed-hardware environmental study](../investigations/robustness/README.md)
+separates design sizing from one-cycle disturbances (#19). All ten trials finish
+and conserve; a +2% density change already exceeds the reference's missed-capture
+target with unchanged commands. Reserve species and battery drift require an
+explicit carried-state feedback policy, tracked in #31, rather than enforcing
+one identical endpoint on every weather realization.

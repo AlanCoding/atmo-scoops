@@ -1,0 +1,34 @@
+{
+  "canonical_equation_sha256": "3940e57d85ee30d1ccd007c2ae0421e82931102a67abfaaf1f1712a782e739bb",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/robustness/primary_source.zip": "e34eb8e422d02d577f4c89ce3d2355b21cac6805d76e4e508a9a8f155a0ebcf9"
+  },
+  "checkpoints": {
+    "results/transient/robustness/numerical_restart": {
+      "original_validation": {
+        "status": "passed",
+        "numerical_check_passed": true,
+        "payoff_change_days": 1.8472911733624642e-06,
+        "qualified": false
+      },
+      "artifact_files": {
+        "results/transient/robustness/numerical_restart/input.json": "ccb990f3c41b32d3ba7ecff553f3c2c1dd2d0533af3bac5f848cefc27435ddc3",
+        "results/transient/robustness/numerical_restart/summary.json": "9a4a98a36cd09d28b89c06fe71831e67bcb46be3eda642e40528f6845b8c538b",
+        "results/transient/robustness/numerical_restart/curves.npz": "aeaa4a85ee26828f9e2d026777e7ff92050392377ba3f2a9aeec6cfc174ee6c7",
+        "investigations/robustness/navigation.json": "17bdd015f30ac068f90f9be5a7823d0a2fc1ce604802bd729f9ee0be8bb0d708"
+      }
+    }
+  }
+}

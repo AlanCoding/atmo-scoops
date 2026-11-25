@@ -207,3 +207,22 @@ The evaluator also returns the explicit surplus offload and liquid reserve map. 
 See [mass allowance definitions](MASS_ALLOWANCES.md) for bus, rack mechanisms and contingency. The [next refinement plan](../../local-issue-drafts/specifications/docs/NEXT_REFINEMENTS.md) covers gaseous propellant bypass, pressure-loss-constrained pitch and the geometry handoff.
 
 The [gas-reserve branch](../propellant_feed/GAS_RESERVE.md) conserves mass and enthalpy through coast refill and next-pass drawdown. It shares the coast compressor and warm loop with the product branch; only the product branch pays liquefaction. See the [coupled comparison](../../investigations/feed_pitch/RESULTS.md).
+
+## Fixed-hardware environmental scenarios
+
+`simulate(config, environment={...})` accepts separate `density_scale`,
+`solar_scale`, `inlet_mass_fractions` (N₂/O₂/Ar), and `absorbed_flux_scale`.
+Defaults reproduce the nominal model. Compilation precedes disturbance
+application: solar watts/kg and installed thrust rating do not change with
+weather. The burn remains the installed nominal command, while its restoration
+residual uses the disturbed atmospheric impulse under the selected reduced
+exterior law. Temperature, trajectory and the external gas-property approximation
+are otherwise retained; this is not a reacting/three-dimensional weather solver.
+
+[The ten-case investigation](../../investigations/robustness/README.md) distinguishes
+path limits, complete collection, fill targets, species inventory drift and orbit
+restoration. Environmental values belong in evaluation/cache identity. Existing
+optimizer workers still invoke the nominal default; an environmental study must
+not reuse a nominal cache key. Transient state drift is not automatically a
+failed hardware design, but it prevents a steady-payoff claim until a valid
+repeated-operation policy is demonstrated.

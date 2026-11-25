@@ -1,0 +1,64 @@
+{
+  "canonical_equation_sha256": "3940e57d85ee30d1ccd007c2ae0421e82931102a67abfaaf1f1712a782e739bb",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/robustness/primary_source.zip": "e34eb8e422d02d577f4c89ce3d2355b21cac6805d76e4e508a9a8f155a0ebcf9"
+  },
+  "checkpoints": {
+    "results/transient/robustness": {
+      "original_validation": {
+        "status": "study_completed",
+        "cases": 10,
+        "unresolved_numerical_trials": 0,
+        "maximum_energy_residual_MJ": 1.5832483768463135e-08,
+        "maximum_species_residual_kg": 1.014086592476815e-10,
+        "qualified": false,
+        "meaning": "Conserved one-cycle sensitivity study; closure failures retained, not promoted to repeated-flight acceptance"
+      },
+      "artifact_files": {
+        "results/transient/robustness/nominal/input.json": "9c312c1c03a7129c9080dc84275e13c1ab42c7e709250325740a5e7a49e54d73",
+        "results/transient/robustness/nominal/summary.json": "b95ff82325942b7dfaf821d214fcf16baa95fc9d3415d65618228a590a6c94f6",
+        "results/transient/robustness/nominal/curves.npz": "8afaaa4c1fc6a710afe164bf582fdd3e9740570ffaa78ff006c9c70cd5e67d84",
+        "results/transient/robustness/density_high/input.json": "cdb9b746a341a5dd9ce1b5a8d916391257ee83203b30442f1c16ef5b6ca951eb",
+        "results/transient/robustness/density_high/summary.json": "2e673b69cc555e6782d41ead1884b567835257a91b5ef5669d0bf65e76c552fc",
+        "results/transient/robustness/density_high/curves.npz": "0ac82f8c3f22ce736b5506dea8c623fbfb5f49b65bb32f4a5c3670b706f5eb9c",
+        "results/transient/robustness/solar_low/input.json": "02ce7fd7ef2a1c39a6d68e94d19e7b778ac50c51cda81fdc2e20b63d5f14d63e",
+        "results/transient/robustness/solar_low/summary.json": "61f8fdf8e27548313f2f113168ac6f20878ba52b33aeff53357175a18dd479ef",
+        "results/transient/robustness/solar_low/curves.npz": "6949d5d760e29202eff1f0a7180fc8b51af27f2163e5de9b074aff88a230eb4d",
+        "results/transient/robustness/density_low/input.json": "15d8c67937c0ac08a4fc1c53c4f64b57730965652d896bdd08a8d3e1b304d24d",
+        "results/transient/robustness/density_low/summary.json": "a67f121284c4eff32cd608b1252d84044afa6e9e0123050ecbbf7848a5600e00",
+        "results/transient/robustness/density_low/curves.npz": "28b959f9ec141fdf64f53960cc8a4231d63a4b1c3eb4d4ebe76333d25d8bc218",
+        "results/transient/robustness/composition/input.json": "18d081258bbd856e40b2dd01b64d89ec334c84e5bc41a0a372dfd3b4014ece2e",
+        "results/transient/robustness/composition/curves.npz": "0c6e36e3dadc4a500baf20854c0cbe164a5009096b85878c5ad004358d361fbc",
+        "results/transient/robustness/composition/summary.json": "02b99d2b3cfdb2a341e6ce742dd8f476e8dbb48294a3860700fc22d874e7c27b",
+        "results/transient/robustness/vacuum_half/input.json": "6f00e9687ca5920ad66e220d19fa230259512f9d4987c5044cc98c76c325c330",
+        "results/transient/robustness/vacuum_half/curves.npz": "4a04ed34092f0dadf6f2bb2fbd4e778b570707a931896fe3d92982bec7664221",
+        "results/transient/robustness/vacuum_half/summary.json": "1676ea2857bd70cf4a250f991ee4a59c2dd0d012735b09edaf1e9b91e8987cf7",
+        "results/transient/robustness/density_holdout/input.json": "3dc79e9ebe8f394696ece7354207f7073242cafb6386e585d460508b41b9d2eb",
+        "results/transient/robustness/density_holdout/curves.npz": "50ba9d3fb325b4b3cf79a6bc551b5f0081e4e40c13c99ed75730af21c0ae0d63",
+        "results/transient/robustness/density_holdout/summary.json": "b98577402747df33cbb5f8dfb23223d90622b438ee677f3e1ae2a40b773d2dcf",
+        "results/transient/robustness/radiative_high/input.json": "b9aaa6a3e4763afcf3c9eef7d4e80672398ebadf34a49f6f15c87ccede2957cd",
+        "results/transient/robustness/radiative_high/curves.npz": "784cec32ebdd5887f9568fe38b0b843fc9699f3fb144f1a6a90193af27220dab",
+        "results/transient/robustness/radiative_high/summary.json": "99a041e8bb8ef77ee8fd1fd0d20bc767770deb12a3e82ba77d4c5e10f03781f6",
+        "results/transient/robustness/design_holdout/input.json": "3d57c8857a3272b10cd7f167078a7db218db4d432402fb43e2439aade7d24983",
+        "results/transient/robustness/design_holdout/curves.npz": "fc1bafc5426a8dbea4f618720e021c2f4ebc56a5e86e7b4fb84ff8091bd5efae",
+        "results/transient/robustness/design_holdout/summary.json": "1775793540fc3e2027bee7989fc7d375e564eab8c40ff1df7ac9c6a450246848",
+        "results/transient/robustness/design_holdout_dense/input.json": "e0e966a7f043ac16d52ef8a9e3cf41d442b5fb89684385484b2cf670ab6843c4",
+        "results/transient/robustness/design_holdout_dense/curves.npz": "97b63c611217ddcb8440271405ce53d6d4a832c855b5ddd42bc53391bd0317bb",
+        "results/transient/robustness/design_holdout_dense/summary.json": "4c86469c0650ae7c54d015be84779cd2282f10db178af19c5cebbc0085147052",
+        "investigations/robustness/results.json": "c283b40f925b583bf9bb81a9c0f1f1a8fceebd4ea764fadc7e47f74a2fb029f3"
+      }
+    }
+  }
+}
