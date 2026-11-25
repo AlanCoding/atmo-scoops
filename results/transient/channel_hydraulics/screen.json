@@ -1,0 +1,181 @@
+{
+  "source": "results/transient/coupled_sizing/pressure1025/replay.json.gz",
+  "scope": "Frozen demands and states; fixed-displacement algebraic screen, not a new captured batch or a compressor map",
+  "stages": [
+    {
+      "stage": 1,
+      "peak": {
+        "j": 16615,
+        "time_s": 0.8370089352226869,
+        "demand_kg_s": 41.24783456586016,
+        "inlet_Pa": 414.5767772120641,
+        "old_drop_ratio": 0.1808925469068546,
+        "same_Q_flow_ratio": 0.8360832619793963,
+        "suction_for_same_demand_Pa": 331.19856226610455,
+        "required_Q_multiplier": 1.2517469109028576,
+        "suction_Pa": 346.620704232368,
+        "mass_kg_s": 34.48662407341086,
+        "Re": 77.46473807245896,
+        "Kn": 0.002394690135135344,
+        "Mach": 0.06377360564714483,
+        "developed_length_ratio": 3.9890707517126454,
+        "valid_screen": true,
+        "developed_core": true
+      },
+      "thermal": {
+        "xi": 3.757966519840577,
+        "physical_gap_m": 0.028955835213208308,
+        "credited_thermal_gap_m": 0.00616509813220988,
+        "aligned_mean_Nu": 7.565449778580156,
+        "perfect_remix_mean_Nu": 7.640447289145623,
+        "credited_equivalent_Nu": 35.41338561456625,
+        "assumptions": "Constant properties, isothermal walls; continuum benchmark only; mixing and rarefaction are not solved"
+      },
+      "weighted_same_Q_flow_ratio": 0.7233944080887517,
+      "substantial_no_slit_solution_samples": 4675,
+      "substantial_samples": 13863,
+      "valid_samples": 9898,
+      "developed_core_samples": 13863
+    },
+    {
+      "stage": 2,
+      "peak": {
+        "j": 16623,
+        "time_s": 0.9768704729501078,
+        "demand_kg_s": 41.24640984130348,
+        "inlet_Pa": 846.0225708761601,
+        "old_drop_ratio": 0.003729455507281497,
+        "same_Q_flow_ratio": 0.9962799632610787,
+        "suction_for_same_demand_Pa": 842.8614616988816,
+        "required_Q_multiplier": 1.0037504492979272,
+        "suction_Pa": 842.8753358305441,
+        "mass_kg_s": 41.092971681345226,
+        "Re": 77.47220219778593,
+        "Kn": 0.0008297727574761815,
+        "Mach": 0.021724717316790175,
+        "developed_length_ratio": 0.48716843110974895,
+        "valid_screen": true,
+        "developed_core": false
+      },
+      "thermal": {
+        "xi": 0.5468801652371584,
+        "physical_gap_m": 0.014865212746724756,
+        "credited_thermal_gap_m": 0.0029743137405795826,
+        "aligned_mean_Nu": 7.712236038845885,
+        "perfect_remix_mean_Nu": 8.22758256717145,
+        "credited_equivalent_Nu": 37.68388740606219,
+        "assumptions": "Constant properties, isothermal walls; continuum benchmark only; mixing and rarefaction are not solved"
+      },
+      "weighted_same_Q_flow_ratio": 0.9905918725677334,
+      "substantial_no_slit_solution_samples": 0,
+      "substantial_samples": 13854,
+      "valid_samples": 13854,
+      "developed_core_samples": 5341
+    },
+    {
+      "stage": 3,
+      "peak": {
+        "j": 16640,
+        "time_s": 1.410810259556045,
+        "demand_kg_s": 41.24307227053737,
+        "inlet_Pa": 2840.782529864387,
+        "old_drop_ratio": 0.00015469927338537264,
+        "same_Q_flow_ratio": 0.9998453212273752,
+        "suction_for_same_demand_Pa": 2840.343028873299,
+        "required_Q_multiplier": 1.0001547351804414,
+        "suction_Pa": 2840.343121109374,
+        "mass_kg_s": 41.23669284273929,
+        "Re": 90.70231783195487,
+        "Kn": 0.00020417924801314482,
+        "Mach": 0.0062546788786749085,
+        "developed_length_ratio": 0.189930871027875,
+        "valid_screen": true,
+        "developed_core": false
+      },
+      "thermal": {
+        "xi": 0.21397351296209677,
+        "physical_gap_m": 0.016687965278585275,
+        "credited_thermal_gap_m": 0.0033865096307013585,
+        "aligned_mean_Nu": 7.979505144190499,
+        "perfect_remix_mean_Nu": 9.279997877401826,
+        "credited_equivalent_Nu": 37.1554408290502,
+        "assumptions": "Constant properties, isothermal walls; continuum benchmark only; mixing and rarefaction are not solved"
+      },
+      "weighted_same_Q_flow_ratio": 0.9996351118517601,
+      "substantial_no_slit_solution_samples": 0,
+      "substantial_samples": 13840,
+      "valid_samples": 13840,
+      "developed_core_samples": 1455
+    },
+    {
+      "stage": 4,
+      "peak": {
+        "j": 16710,
+        "time_s": 2.854367120959305,
+        "demand_kg_s": 41.23415966154357,
+        "inlet_Pa": 6654.436204635016,
+        "old_drop_ratio": 1.9687187136861003e-05,
+        "same_Q_flow_ratio": 0.9999803131991064,
+        "suction_for_same_demand_Pa": 6654.305196214558,
+        "required_Q_multiplier": 1.0000196877685341,
+        "suction_Pa": 6654.305200074397,
+        "mass_kg_s": 41.2333478928523,
+        "Re": 112.47516384370998,
+        "Kn": 6.93001607553139e-05,
+        "Mach": 0.002631540919656629,
+        "developed_length_ratio": 0.10677489420388636,
+        "valid_screen": true,
+        "developed_core": false
+      },
+      "thermal": {
+        "xi": 0.12030737143414506,
+        "physical_gap_m": 0.019995950790533384,
+        "credited_thermal_gap_m": 0.003964433191115295,
+        "aligned_mean_Nu": 8.321294120255583,
+        "perfect_remix_mean_Nu": 10.479162847114619,
+        "credited_equivalent_Nu": 38.030523328911606,
+        "assumptions": "Constant properties, isothermal walls; continuum benchmark only; mixing and rarefaction are not solved"
+      },
+      "weighted_same_Q_flow_ratio": 0.9999623916102218,
+      "substantial_no_slit_solution_samples": 0,
+      "substantial_samples": 13813,
+      "valid_samples": 13813,
+      "developed_core_samples": 84
+    },
+    {
+      "stage": 5,
+      "peak": {
+        "j": 30583,
+        "time_s": 2505.2754960418615,
+        "demand_kg_s": 1.941024151698454,
+        "inlet_Pa": 381.941488682411,
+        "old_drop_ratio": 0.00036256339465287645,
+        "same_Q_flow_ratio": 0.9996375058889884,
+        "suction_for_same_demand_Pa": 381.8029855670824,
+        "required_Q_multiplier": 1.0003627606922008,
+        "suction_Pa": 381.8030371420126,
+        "mass_kg_s": 1.940320541874132,
+        "Re": 7.4997568554836205,
+        "Kn": 0.0010415259341654925,
+        "Mach": 0.002634541998243931,
+        "developed_length_ratio": 3.7852396440651694,
+        "valid_screen": true,
+        "developed_core": true
+      },
+      "thermal": {
+        "xi": 4.26351269519485,
+        "physical_gap_m": 0.019079065382478683,
+        "credited_thermal_gap_m": 0.0037606808941391305,
+        "aligned_mean_Nu": 7.562485501051425,
+        "perfect_remix_mean_Nu": 7.628590179030702,
+        "credited_equivalent_Nu": 38.2526880193646,
+        "assumptions": "Constant properties, isothermal walls; continuum benchmark only; mixing and rarefaction are not solved"
+      },
+      "weighted_same_Q_flow_ratio": 0.9997622172792453,
+      "substantial_no_slit_solution_samples": 0,
+      "substantial_samples": 1709,
+      "valid_samples": 1709,
+      "developed_core_samples": 1709
+    }
+  ]
+}
