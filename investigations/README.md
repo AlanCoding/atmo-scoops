@@ -66,3 +66,7 @@ General component calculations and annotated references live in
 - [Collector-only mass yield](collector_metrics/README.md): frozen-reference one-pass battery and solar-assisted subsystem metrics; not a new optimized spacecraft.
 
 - [v1.0 axial placement and stability screen](v1_layout/README.md): complete mass-location register, CM calculation, and dawn–dusk sun-synchronous target.
+
+- [First-rack leading-edge conduction screen](front_rack_tip/README.md): current geometry, local diffusion scales, and proposed temperature-score separation; no new flight-temperature prediction.
+
+- [Pressure-coordinate semantics and bounded column inversion](pressure_coordinates/README.md): distinguishes a pressure acceptance target from hardware sizing; no new feasible-design claim.

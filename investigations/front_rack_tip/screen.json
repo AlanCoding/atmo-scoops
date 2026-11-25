@@ -1,0 +1,33 @@
+{
+  "source": "results/transient/reduced_optimization/dynamic_skin_closed/replay.json.gz",
+  "rack_mass_kg": 376992.60454762017,
+  "bulk_peak_K": 865.0601358254625,
+  "study_cap_K": 1000.0,
+  "cp_J_kg_K": 1164.8044529016995,
+  "conductivity_W_m_K": 40.0,
+  "diffusivity_m2_s": 1.06979838195062e-05,
+  "thickness_m": 0.0014318142281229283,
+  "gap_m": 0.028955835213208308,
+  "row_length_m": 0.8815477678634317,
+  "row_count": 4,
+  "projected_first_row_edge_m2": 33.30596005915806,
+  "half_thickness_diffusion_s": 0.04790837270003195,
+  "row_length_diffusion_s": 72642.32963299338,
+  "constant_flux_sensitivity": [
+    {
+      "duration_s": 60.0,
+      "diffusion_length_m": 0.02533533163726838,
+      "flux_to_study_cap_W_m2": 188807.22409411796
+    },
+    {
+      "duration_s": 120.0,
+      "diffusion_length_m": 0.03582956960864509,
+      "flux_to_study_cap_W_m2": 133506.86849395893
+    },
+    {
+      "duration_s": 180.0,
+      "diffusion_length_m": 0.04388208162235602,
+      "flux_to_study_cap_W_m2": 109007.90165568501
+    }
+  ]
+}

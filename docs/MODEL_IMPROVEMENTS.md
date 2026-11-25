@@ -4,8 +4,8 @@ The accepted [v1.0.1 reference](publication/V1_0_1.md) is a repeat-cycle numeric
 study with a 306.4-day operating-orbit payoff. Its limitations are part of that
 result, not extra capabilities credited to the design.
 
-Development tasks have been consolidated into [issue drafts for review](../local-issue-drafts/README.md).
-The [acceptance review](../local-issue-drafts/PROGRESS.md) distinguishes completed numerical milestones from remaining issue scope. An optional [flat-plate shear screen](../modeling/aerodynamics/FLAT_PLATE_SHEAR.md) now provides a physical alternative to the constant coefficient, with explicit applicability limits; it does not replace the published result.
+Development tasks are tracked in the [GitHub issue queue](https://github.com/AlanCoding/atmo-scoops/issues).
+The working-optimizer acceptance (#1) and bounded initialization/search/replay workflow (#21) are complete. [Pressure-sizing work](https://github.com/AlanCoding/atmo-scoops/issues/22) remains open; the [coordinate investigation](../investigations/pressure_coordinates/README.md) distinguishes a pressure acceptance target from actual hardware sizing. An optional [flat-plate shear screen](../modeling/aerodynamics/FLAT_PLATE_SHEAR.md) now provides a physical alternative to the constant coefficient, with explicit applicability limits; it does not replace the published result.
 The former improvement register is preserved there as supporting context; some
 of its statements predate the implemented coupled model.
 
