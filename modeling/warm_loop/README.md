@@ -31,3 +31,5 @@ and supply validated reduced relations to the primary model.
 ## Close-pass volume research
 
 [Radiator and fluid-loop package boundaries](PACKAGING.md).
+
+[Saved-cycle phase and heat-path audit](../../investigations/thermal_recovery/README.md): the buffer reaches 429.59 K, above ammonia’s critical temperature; a common-temperature liquid-ammonia interpretation is invalid.

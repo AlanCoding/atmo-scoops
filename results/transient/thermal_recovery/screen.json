@@ -1,0 +1,323 @@
+{
+  "source": "results/transient/coupled_sizing/pressure1025/replay.json.gz",
+  "physical_cycle_changed": false,
+  "racks": [
+    {
+      "rack": 1,
+      "material": "sic",
+      "mass_kg": 382647.49361583445,
+      "peak_K": 866.111104950215,
+      "release_K": 866.1111028018041,
+      "start_K": 300.03113992771216,
+      "end_K": 300.03113992771216,
+      "release_s": 720.0,
+      "exposure_s": 4402.830209492792,
+      "wetted_and_emitting_m2": 166508.7891016057,
+      "peak_stored_J": 215703454775.4609,
+      "diffusion_half_thickness_s": 0.04792279295029428,
+      "diffusion_1m_s": 93503.69315658527,
+      "maximum_Bi": 0.0005476985350060067,
+      "assumed_k_W_m_K": 40.0,
+      "scenarios": [
+        {
+          "emissivity": 0.8,
+          "view": 0.7,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 792.9978795099678,
+          "schedule_margin_s": 3609.8323299828244
+        },
+        {
+          "emissivity": 0.4,
+          "view": 0.7,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 1794.3160556338335,
+          "schedule_margin_s": 2608.5141538589587
+        },
+        {
+          "emissivity": 0.8,
+          "view": 0.35,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 1585.9957590199356,
+          "schedule_margin_s": 2816.8344504728566
+        },
+        {
+          "emissivity": 0.8,
+          "view": 0.7,
+          "absorbed_W_m2": 240,
+          "required_exposure_s": 1064.6712094851202,
+          "schedule_margin_s": 3338.159000007672
+        },
+        {
+          "emissivity": 0.4,
+          "view": 0.35,
+          "absorbed_W_m2": 240,
+          "required_exposure_s": null,
+          "schedule_margin_s": null
+        }
+      ],
+      "hatch_allowed": true
+    },
+    {
+      "rack": 2,
+      "material": "aluminum",
+      "mass_kg": 26726.08541491407,
+      "peak_K": 490.21493702339865,
+      "release_K": 490.21492991324044,
+      "start_K": 300.0972681655964,
+      "end_K": 300.0972681655964,
+      "release_s": 720.0,
+      "exposure_s": 4421.690894377447,
+      "wetted_and_emitting_m2": 20010.830758466862,
+      "peak_stored_J": 4830390011.249908,
+      "diffusion_half_thickness_s": 0.00436519433369895,
+      "diffusion_1m_s": 17839.82726067517,
+      "maximum_Bi": 0.00013762086575110874,
+      "assumed_k_W_m_K": 150.0,
+      "scenarios": [
+        {
+          "emissivity": 0.8,
+          "view": 0.7,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 426.60353199053907,
+          "schedule_margin_s": 3995.087362386908
+        },
+        {
+          "emissivity": 0.4,
+          "view": 0.7,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 999.3805901989292,
+          "schedule_margin_s": 3422.310304178518
+        },
+        {
+          "emissivity": 0.8,
+          "view": 0.35,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 853.2070639810781,
+          "schedule_margin_s": 3568.483830396369
+        },
+        {
+          "emissivity": 0.8,
+          "view": 0.7,
+          "absorbed_W_m2": 240,
+          "required_exposure_s": 619.6550323622578,
+          "schedule_margin_s": 3802.035862015189
+        },
+        {
+          "emissivity": 0.4,
+          "view": 0.35,
+          "absorbed_W_m2": 240,
+          "required_exposure_s": null,
+          "schedule_margin_s": null
+        }
+      ],
+      "hatch_allowed": true
+    },
+    {
+      "rack": 3,
+      "material": "aluminum",
+      "mass_kg": 12960.160310695279,
+      "peak_K": 447.26801825202085,
+      "release_K": 447.26744995225624,
+      "start_K": 300.05113089654174,
+      "end_K": 300.05113089654174,
+      "release_s": 720.0,
+      "exposure_s": 4424.8440387854425,
+      "wetted_and_emitting_m2": 9166.463283400477,
+      "peak_stored_J": 1795799614.0022175,
+      "diffusion_half_thickness_s": 0.004811164076252926,
+      "diffusion_1m_s": 17545.290187990693,
+      "maximum_Bi": 0.00013047917999034635,
+      "assumed_k_W_m_K": 150.0,
+      "scenarios": [
+        {
+          "emissivity": 0.8,
+          "view": 0.7,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 411.19781956212415,
+          "schedule_margin_s": 4013.6462192233184
+        },
+        {
+          "emissivity": 0.4,
+          "view": 0.7,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 974.0893215621314,
+          "schedule_margin_s": 3450.754717223311
+        },
+        {
+          "emissivity": 0.8,
+          "view": 0.35,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 822.3956391242483,
+          "schedule_margin_s": 3602.4483996611943
+        },
+        {
+          "emissivity": 0.8,
+          "view": 0.7,
+          "absorbed_W_m2": 240,
+          "required_exposure_s": 612.5216020039059,
+          "schedule_margin_s": 3812.3224367815365
+        },
+        {
+          "emissivity": 0.4,
+          "view": 0.35,
+          "absorbed_W_m2": 240,
+          "required_exposure_s": null,
+          "schedule_margin_s": null
+        }
+      ],
+      "hatch_allowed": true
+    },
+    {
+      "rack": 4,
+      "material": "aluminum",
+      "mass_kg": 11830.489939299463,
+      "peak_K": 405.56356652939814,
+      "release_K": 405.5459801728993,
+      "start_K": 300.0224072287761,
+      "end_K": 300.0224072287757,
+      "release_s": 720.0,
+      "exposure_s": 4426.001555275427,
+      "wetted_and_emitting_m2": 6352.970645154933,
+      "peak_stored_J": 1162762292.6165872,
+      "diffusion_half_thickness_s": 0.008201256958000336,
+      "diffusion_1m_s": 17240.751161815995,
+      "maximum_Bi": 0.00014080194721082496,
+      "assumed_k_W_m_K": 150.0,
+      "scenarios": [
+        {
+          "emissivity": 0.8,
+          "view": 0.7,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 465.61976354820297,
+          "schedule_margin_s": 3960.3817917272236
+        },
+        {
+          "emissivity": 0.4,
+          "view": 0.7,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 1121.8879069743302,
+          "schedule_margin_s": 3304.1136483010964
+        },
+        {
+          "emissivity": 0.8,
+          "view": 0.35,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 931.2395270964059,
+          "schedule_margin_s": 3494.7620281790205
+        },
+        {
+          "emissivity": 0.8,
+          "view": 0.7,
+          "absorbed_W_m2": 240,
+          "required_exposure_s": 721.1340707477028,
+          "schedule_margin_s": 3704.8674845277237
+        },
+        {
+          "emissivity": 0.4,
+          "view": 0.35,
+          "absorbed_W_m2": 240,
+          "required_exposure_s": null,
+          "schedule_margin_s": null
+        }
+      ],
+      "hatch_allowed": true
+    },
+    {
+      "rack": 5,
+      "material": "aluminum",
+      "mass_kg": 20631.392004356745,
+      "peak_K": 346.5472427724637,
+      "release_K": 326.5319628371439,
+      "start_K": 302.4889539556908,
+      "end_K": 302.48895395519645,
+      "release_s": 4320.0,
+      "exposure_s": 824.1625127876509,
+      "wetted_and_emitting_m2": 11358.685659423456,
+      "peak_stored_J": 832340558.6182822,
+      "diffusion_half_thickness_s": 0.0075700525270664815,
+      "diffusion_1m_s": 16727.28750669666,
+      "maximum_Bi": 0.0001304542237403374,
+      "assumed_k_W_m_K": 150.0,
+      "scenarios": [
+        {
+          "emissivity": 0.8,
+          "view": 0.7,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 159.42991049628048,
+          "schedule_margin_s": 664.7326022913704
+        },
+        {
+          "emissivity": 0.4,
+          "view": 0.7,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 411.6929384949037,
+          "schedule_margin_s": 412.46957429274727
+        },
+        {
+          "emissivity": 0.8,
+          "view": 0.35,
+          "absorbed_W_m2": 80,
+          "required_exposure_s": 318.85982099256097,
+          "schedule_margin_s": 505.30269179508997
+        },
+        {
+          "emissivity": 0.8,
+          "view": 0.7,
+          "absorbed_W_m2": 240,
+          "required_exposure_s": 291.89506136269574,
+          "schedule_margin_s": 532.2674514249552
+        },
+        {
+          "emissivity": 0.4,
+          "view": 0.35,
+          "absorbed_W_m2": 240,
+          "required_exposure_s": null,
+          "schedule_margin_s": null
+        }
+      ],
+      "hatch_allowed": true
+    }
+  ],
+  "warm": {
+    "start_K": 340.0,
+    "peak_K": 429.5920001710763,
+    "stored_heat_rise_J": 99704247251.59576,
+    "buffer_kg": 556434.9889566597,
+    "buffer_cp_J_kg_K": 2000.0,
+    "ammonia_at_peak": {
+      "fluid": "Ammonia",
+      "T_K": 429.5920001710763,
+      "critical_K": 405.55999997326353,
+      "triple_K": 195.495,
+      "saturation_Pa": null,
+      "liquid_possible": false,
+      "liquid_at_pressure": null
+    },
+    "ammonia_at_340K": {
+      "fluid": "Ammonia",
+      "T_K": 340,
+      "critical_K": 405.55999997326353,
+      "triple_K": 195.495,
+      "saturation_Pa": 3079210.4615886384,
+      "liquid_possible": true,
+      "liquid_at_pressure": null
+    },
+    "water_at_peak": {
+      "fluid": "Water",
+      "T_K": 429.5920001710763,
+      "critical_K": 647.0959999999873,
+      "triple_K": 273.16,
+      "saturation_Pa": 564269.6790317178,
+      "liquid_possible": true,
+      "liquid_at_pressure": true
+    },
+    "water_example_100MW_340to400K_1MPa_200kPa_head": {
+      "flow_kg_s": 395.566942902794,
+      "density_kg_m3": 961.0101128868006,
+      "enthalpy_rise_J_kg": 252801.71104837203,
+      "pump_W": 117604.51323884058
+    },
+    "two_face_radiator_peak_MW": 88.5664083169419
+  },
+  "qualification": "Heat-path and phase audit only. No qualified coating, radiator network, buffer material, pressure vessel or cyclic fatigue life is selected."
+}
