@@ -1,0 +1,1416 @@
+{
+  "register": [
+    {
+      "name": "design.perigee_km",
+      "value": 85.09807269360793,
+      "role": "conditional orbit input"
+    },
+    {
+      "name": "design.apogee_km",
+      "value": 2000.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.inlet_ceiling_km",
+      "value": 250.0,
+      "role": "control setting"
+    },
+    {
+      "name": "design.inlet_taper_km",
+      "value": 50.0,
+      "role": "control setting"
+    },
+    {
+      "name": "design.bore_m",
+      "value": 30.0,
+      "role": "fixed geometry scope"
+    },
+    {
+      "name": "design.clearance_m",
+      "value": 0.85,
+      "role": "fixed geometry scope"
+    },
+    {
+      "name": "design.length_diameter",
+      "value": 10.0,
+      "role": "fixed geometry scope"
+    },
+    {
+      "name": "design.rack_depth_m[0]",
+      "value": 3.526191071453727,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rack_depth_m[1]",
+      "value": 0.2211006998884928,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rack_depth_m[2]",
+      "value": 0.11329514035377021,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rack_depth_m[3]",
+      "value": 0.09463718042262144,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rack_depth_m[4]",
+      "value": 0.16167815886902126,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.clear_depth_m[0]",
+      "value": 10.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.clear_depth_m[1]",
+      "value": 0.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.clear_depth_m[2]",
+      "value": 0.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.clear_depth_m[3]",
+      "value": 0.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rack_initial_K[0]",
+      "value": 300.03113992771216,
+      "role": "initial state"
+    },
+    {
+      "name": "design.rack_initial_K[1]",
+      "value": 300.0972681655964,
+      "role": "initial state"
+    },
+    {
+      "name": "design.rack_initial_K[2]",
+      "value": 300.05113089654174,
+      "role": "initial state"
+    },
+    {
+      "name": "design.rack_initial_K[3]",
+      "value": 300.0224072287761,
+      "role": "initial state"
+    },
+    {
+      "name": "design.rack_initial_K[4]",
+      "value": 302.4889539556908,
+      "role": "initial state"
+    },
+    {
+      "name": "design.materials[0]",
+      "value": "sic",
+      "role": "installed design input"
+    },
+    {
+      "name": "design.materials[1]",
+      "value": "aluminum",
+      "role": "installed design input"
+    },
+    {
+      "name": "design.materials[2]",
+      "value": "aluminum",
+      "role": "installed design input"
+    },
+    {
+      "name": "design.materials[3]",
+      "value": "aluminum",
+      "role": "installed design input"
+    },
+    {
+      "name": "design.materials[4]",
+      "value": "aluminum",
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rod_radius_m",
+      "value": 0.001,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rod_pitch_m",
+      "value": 0.01,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.stage_pitch_m",
+      "value": [],
+      "role": "installed design input"
+    },
+    {
+      "name": "design.stage_radius_m",
+      "value": [],
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_thickness_m[0]",
+      "value": 0.0014318142281229283,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_thickness_m[1]",
+      "value": 0.0009893192614688086,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_thickness_m[2]",
+      "value": 0.001047308918593281,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_thickness_m[3]",
+      "value": 0.0013794060086907342,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_thickness_m[4]",
+      "value": 0.0013454472686407204,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_gap_m[0]",
+      "value": 0.028955835213208308,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_gap_m[1]",
+      "value": 0.014865212746724756,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_gap_m[2]",
+      "value": 0.016687965278585275,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_gap_m[3]",
+      "value": 0.019995950790533384,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_gap_m[4]",
+      "value": 0.019079065382478683,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.chamber_initial_pressure_Pa",
+      "value": 0.0,
+      "role": "initial state"
+    },
+    {
+      "name": "design.plate_thermal_model",
+      "value": "offset_equivalent",
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_rows[0]",
+      "value": 4,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_rows[1]",
+      "value": 4,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_rows[2]",
+      "value": 4,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_rows[3]",
+      "value": 4,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_rows[4]",
+      "value": 4,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_offset_fraction",
+      "value": 0.5,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plate_row_clearance_m",
+      "value": 0.005,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.explicit_stage_packing",
+      "value": 1,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.stage_hatch_buffer_m",
+      "value": 1.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rack_flow_layout",
+      "value": "parallel_plates",
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rack_pressure_model",
+      "value": "layout",
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rack_loss_mode",
+      "value": "power_only",
+      "role": "installed design input"
+    },
+    {
+      "name": "design.propellant_storage",
+      "value": "valve",
+      "role": "installed design input"
+    },
+    {
+      "name": "design.reserve_depth_m",
+      "value": 125.0,
+      "role": "internal partition, provisional"
+    },
+    {
+      "name": "design.reserve_valve_area_m2",
+      "value": 4.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.feed_area_m2",
+      "value": 1.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.feed_downstream_Pa",
+      "value": 100.0,
+      "role": "control setting"
+    },
+    {
+      "name": "design.receiver_fill_Pa",
+      "value": 5718.745608668063,
+      "role": "acceptance target, not a gas-path command"
+    },
+    {
+      "name": "design.receiver_fill_tolerance_Pa",
+      "value": 50.0,
+      "role": "acceptance tolerance"
+    },
+    {
+      "name": "design.capture_tolerance",
+      "value": 0.001,
+      "role": "acceptance tolerance"
+    },
+    {
+      "name": "design.gas_volume_m3",
+      "value": 0.0,
+      "role": "inactive legacy boosted-reserve input"
+    },
+    {
+      "name": "design.gas_reserve_kg",
+      "value": 4158.27421720192,
+      "role": "initial state"
+    },
+    {
+      "name": "design.gas_initial_K",
+      "value": 350.26739992278937,
+      "role": "initial state"
+    },
+    {
+      "name": "design.gas_initial_fractions[0]",
+      "value": 0.755,
+      "role": "initial state"
+    },
+    {
+      "name": "design.gas_initial_fractions[1]",
+      "value": 0.232,
+      "role": "initial state"
+    },
+    {
+      "name": "design.gas_initial_fractions[2]",
+      "value": 0.013,
+      "role": "initial state"
+    },
+    {
+      "name": "design.gas_rated_Pa",
+      "value": 6500.0,
+      "role": "inactive legacy boosted-reserve input"
+    },
+    {
+      "name": "design.gas_feed_min_Pa",
+      "value": 0.0,
+      "role": "inactive legacy boosted-reserve input"
+    },
+    {
+      "name": "design.gas_feed_max_kg_s",
+      "value": 0.0,
+      "role": "inactive legacy boosted-reserve input"
+    },
+    {
+      "name": "design.gas_tank_count",
+      "value": 0,
+      "role": "inactive legacy boosted-reserve input"
+    },
+    {
+      "name": "design.gas_fill_suction_m3_s",
+      "value": 0.0,
+      "role": "inactive legacy boosted-reserve input"
+    },
+    {
+      "name": "design.gas_fill_head_J_kg",
+      "value": 0.0,
+      "role": "inactive legacy boosted-reserve input"
+    },
+    {
+      "name": "design.gas_fill_motor_MW",
+      "value": 0.0,
+      "role": "inactive legacy boosted-reserve input"
+    },
+    {
+      "name": "design.gas_fill_UA_W_K",
+      "value": 0.0,
+      "role": "inactive legacy boosted-reserve input"
+    },
+    {
+      "name": "design.gas_thermal_UA_W_K",
+      "value": 0.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.suction_m3_s[0]",
+      "value": 27352.425511335026,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.suction_m3_s[1]",
+      "value": 6207.257834725079,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.suction_m3_s[2]",
+      "value": 1719.9541458517108,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.suction_m3_s[3]",
+      "value": 687.5317171233379,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.head_J_kg[0]",
+      "value": 940518.0499914465,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.head_J_kg[1]",
+      "value": 1217369.7198131913,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.head_J_kg[2]",
+      "value": 932193.1059486169,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.head_J_kg[3]",
+      "value": 822446.9308199976,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.motor_MW[0]",
+      "value": 32.39836703554259,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.motor_MW[1]",
+      "value": 10.633641016188347,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.motor_MW[2]",
+      "value": 8.358067554688292,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.motor_MW[3]",
+      "value": 13.661877185574463,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rated_pressure_Pa[0]",
+      "value": 2100.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rated_pressure_Pa[1]",
+      "value": 10500.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rated_pressure_Pa[2]",
+      "value": 31500.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.rated_pressure_Pa[3]",
+      "value": 7798.017746836542,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.coast_suction_m3_s",
+      "value": 501.1123383170408,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.coast_suction_fractions[0]",
+      "value": 1,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.coast_suction_fractions[1]",
+      "value": 0.25,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.coast_suction_fractions[2]",
+      "value": 0.0625,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.coast_head_J_kg",
+      "value": 4874369.882291197,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.coast_motor_MW",
+      "value": 22.77892291158439,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plant_flow_kg_s",
+      "value": 2.096474877660363,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.plant_electric_MW",
+      "value": 15.370333320482514,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.precool_UA_W_K",
+      "value": 200000.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.condenser_UA_W_K",
+      "value": 250000.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.solar_area_m2",
+      "value": 1931601.6216745882,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.battery_MWh",
+      "value": 349.4172486759796,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.battery_MW",
+      "value": 833.6997494121367,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.bus_MW",
+      "value": 833.6997494121367,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.warm_radiator_m2",
+      "value": 35298.89986523338,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.warm_store_kg",
+      "value": 546997.7481555839,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.warm_initial_K",
+      "value": 340.0,
+      "role": "initial state"
+    },
+    {
+      "name": "design.warm_max_K",
+      "value": 450.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.battery_initial_soc",
+      "value": 0.95,
+      "role": "initial state"
+    },
+    {
+      "name": "design.isp_s",
+      "value": 1811.9845098969965,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.burn_s",
+      "value": 1235.1391519837819,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.liquid_tank_m3",
+      "value": 20.0,
+      "role": "installed design input"
+    },
+    {
+      "name": "design.reserve_kg",
+      "value": 0.0,
+      "role": "initial state"
+    },
+    {
+      "name": "design.mixing_ratio",
+      "value": 0.0,
+      "role": "control setting"
+    },
+    {
+      "name": "design.plant_start_s",
+      "value": 650.0,
+      "role": "control setting"
+    },
+    {
+      "name": "design.plant_stop_s",
+      "value": 4200.0,
+      "role": "control setting"
+    },
+    {
+      "name": "design.pump_stop_s",
+      "value": 600.0,
+      "role": "control setting"
+    },
+    {
+      "name": "design.vent_duration_s",
+      "value": 120.0,
+      "role": "control setting"
+    },
+    {
+      "name": "design.cutoff_Pa",
+      "value": 0.1,
+      "role": "control setting"
+    },
+    {
+      "name": "design.compression_model",
+      "value": "HEOS",
+      "role": "installed design input"
+    },
+    {
+      "name": "design.integrator",
+      "value": "BDF",
+      "role": "numerical setting"
+    },
+    {
+      "name": "design.atol",
+      "value": 1e-10,
+      "role": "numerical setting"
+    },
+    {
+      "name": "design.max_step_s",
+      "value": 2.5,
+      "role": "numerical setting"
+    },
+    {
+      "name": "design.integration_segment_s",
+      "value": 0.0,
+      "role": "numerical setting"
+    },
+    {
+      "name": "design.rtol",
+      "value": 1e-09,
+      "role": "numerical setting"
+    },
+    {
+      "name": "design.early_reject",
+      "value": 0,
+      "role": "numerical setting"
+    },
+    {
+      "name": "design.max_rhs_evaluations",
+      "value": 250000,
+      "role": "numerical setting"
+    },
+    {
+      "name": "design.jacobian_relative_step",
+      "value": 1e-06,
+      "role": "numerical setting"
+    },
+    {
+      "name": "design.jacobian_absolute_step",
+      "value": 0.0,
+      "role": "numerical setting"
+    },
+    {
+      "name": "capabilities.plate_entrance_credit",
+      "value": 1.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.plate_restart_loss_K",
+      "value": 0.674,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.rack_loss_multiplier",
+      "value": 1.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.skin_friction_coefficient",
+      "value": 0.002,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.skin_area_multiplier",
+      "value": 1.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.skin_model",
+      "value": "flat_plate_laminar",
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.skin_wall_K",
+      "value": 600.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.eta_compressor",
+      "value": 0.75,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.eta_motor",
+      "value": 0.95,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.eta_thruster",
+      "value": 0.6,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.retained_thruster_loss",
+      "value": 0.2,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.thruster_kg_kW",
+      "value": 2.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.bus_kg_kW",
+      "value": 1.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.solar_W_m2",
+      "value": 250.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.solar_W_kg",
+      "value": 150.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.battery_Wh_kg",
+      "value": 150.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.battery_W_kg",
+      "value": 1500.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.battery_usable",
+      "value": 0.8,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.charge_eta",
+      "value": 0.95,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.discharge_eta",
+      "value": 0.95,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.buffer_cp_J_kg_K",
+      "value": 2000.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.radiator_kg_m2",
+      "value": 5.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.radiator_emissivity",
+      "value": 0.85,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.radiator_view",
+      "value": 0.8,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.rack_view",
+      "value": 0.7,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.environment_W_m2",
+      "value": 80.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.deployment_m_s",
+      "value": 10.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.machinery_kg_m3",
+      "value": 250.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.fill_fraction",
+      "value": 0.7,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.margin",
+      "value": 0.25,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.idle_fraction",
+      "value": 0.01,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.spin_s",
+      "value": 120.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.brake_s",
+      "value": 30.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.vacuum_regularization_kg",
+      "value": 0.001,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.carnot_fraction",
+      "value": 0.15,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.separation_J_kg",
+      "value": 250000.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.auxiliary_W",
+      "value": 10000.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.tank_heat_W",
+      "value": 1000.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.heat_pump_kg_W_equivalent",
+      "value": 0.25,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.exchanger_UA_per_kg",
+      "value": 200.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.head_depth_m",
+      "value": 1.5,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.rack_mechanism_kg_m2",
+      "value": 1.0,
+      "role": "capability assumption"
+    },
+    {
+      "name": "capabilities.upper_gas_K",
+      "value": 2000.0,
+      "role": "capability assumption"
+    }
+  ],
+  "mass_kg": {
+    "racks": 448074.5037291626,
+    "rack_mechanisms": 105122.03913697114,
+    "dive_compressors": 922210.4085204278,
+    "coast_compressors": 47986.02617158778,
+    "refrigerator": 147286.75481639273,
+    "external_exchangers": 2250.0,
+    "separator": 2620.5935970754535,
+    "solar": 3219336.0361243137,
+    "battery": 2329448.3245065305,
+    "bus": 833699.7494121367,
+    "thrusters": 1458997.0807761524,
+    "warm_store": 546997.7481555839,
+    "warm_radiator": 352988.99865233386,
+    "liquid_tanks": 6000.0,
+    "auxiliary": 5000.0,
+    "gas_reserve_system": 2500.0,
+    "pressure_vessels": 254531.86172419568,
+    "hull": 126278.20166663387,
+    "margin": 2702832.0817473745
+  },
+  "dry_kg": 13514160.408736873,
+  "volume": {
+    "rows": [
+      {
+        "component": "Chamber 1 gas",
+        "volume_m3": 9454.260758973516,
+        "location": [
+          0.0,
+          13.541191071453728
+        ]
+      },
+      {
+        "component": "Rack 1 solid",
+        "volume_m3": 117.44317898679756,
+        "location": [
+          0.0,
+          13.541191071453728
+        ]
+      },
+      {
+        "component": "Chamber 1 head/shape allowance",
+        "volume_m3": 0.0,
+        "location": [
+          0.0,
+          13.541191071453728
+        ]
+      },
+      {
+        "component": "Compressor 1",
+        "volume_m3": 3617.6437765545056,
+        "location": [
+          13.541191071453728,
+          18.659110088202898
+        ]
+      },
+      {
+        "component": "Hatch 1",
+        "volume_m3": 706.8583470577034,
+        "location": [
+          18.659110088202898,
+          19.659110088202898
+        ]
+      },
+      {
+        "component": "Chamber 2 gas",
+        "volume_m3": 1220.9592966229375,
+        "location": [
+          19.659110088202898,
+          22.89521078809139
+        ]
+      },
+      {
+        "component": "Rack 2 solid",
+        "volume_m3": 9.752266161253083,
+        "location": [
+          19.659110088202898,
+          22.89521078809139
+        ]
+      },
+      {
+        "component": "Chamber 2 head/shape allowance",
+        "volume_m3": 1056.7532288512668,
+        "location": [
+          19.659110088202898,
+          22.89521078809139
+        ]
+      },
+      {
+        "component": "Compressor 2",
+        "volume_m3": 4649.313911641162,
+        "location": [
+          22.89521078809139,
+          29.472644486079005
+        ]
+      },
+      {
+        "component": "Hatch 2",
+        "volume_m3": 706.8583470577034,
+        "location": [
+          29.472644486079005,
+          30.472644486079005
+        ]
+      },
+      {
+        "component": "Chamber 3 gas",
+        "volume_m3": 1149.7791806315581,
+        "location": [
+          30.472644486079005,
+          33.600939626432776
+        ]
+      },
+      {
+        "component": "Rack 3 solid",
+        "volume_m3": 4.729122536287276,
+        "location": [
+          30.472644486079005,
+          33.600939626432776
+        ]
+      },
+      {
+        "component": "Chamber 3 head/shape allowance",
+        "volume_m3": 1056.7532288512666,
+        "location": [
+          30.472644486079005,
+          33.600939626432776
+        ]
+      },
+      {
+        "component": "Compressor 3",
+        "volume_m3": 3511.778449324337,
+        "location": [
+          33.600939626432776,
+          38.56908984201997
+        ]
+      },
+      {
+        "component": "Hatch 3",
+        "volume_m3": 706.8583470577034,
+        "location": [
+          38.56908984201997,
+          39.56908984201997
+        ]
+      },
+      {
+        "component": "Chamber 4 gas",
+        "volume_m3": 1137.0028591504783,
+        "location": [
+          39.56908984201997,
+          42.678727022442594
+        ]
+      },
+      {
+        "component": "Rack 4 solid",
+        "volume_m3": 4.316909300966781,
+        "location": [
+          39.56908984201997,
+          42.678727022442594
+        ]
+      },
+      {
+        "component": "Chamber 4 head/shape allowance",
+        "volume_m3": 1056.7532288512668,
+        "location": [
+          39.56908984201997,
+          42.678727022442594
+        ]
+      },
+      {
+        "component": "Compressor 4",
+        "volume_m3": 3091.0169279782617,
+        "location": [
+          42.678727022442594,
+          47.05162145149562
+        ]
+      },
+      {
+        "component": "Hatch 4",
+        "volume_m3": 706.8583470577034,
+        "location": [
+          47.05162145149562,
+          48.05162145149562
+        ]
+      },
+      {
+        "component": "Receiver gas",
+        "volume_m3": 73589.50647849192,
+        "location": [
+          48.05162145149562,
+          192.0
+        ]
+      },
+      {
+        "component": "Receiver rack solid",
+        "volume_m3": 7.528331327990055,
+        "location": [
+          48.05162145149562,
+          192.0
+        ]
+      },
+      {
+        "component": "Aft package: solar",
+        "volume_m3": 12072.510135466177,
+        "location": [
+          48.05162145149562,
+          192.0
+        ]
+      },
+      {
+        "component": "Aft package: warm_radiator",
+        "volume_m3": 705.9779973046677,
+        "location": [
+          48.05162145149562,
+          192.0
+        ]
+      },
+      {
+        "component": "Aft package: battery",
+        "volume_m3": 1294.1379580591836,
+        "location": [
+          48.05162145149562,
+          192.0
+        ]
+      },
+      {
+        "component": "Aft package: warm_store",
+        "volume_m3": 683.7471851944798,
+        "location": [
+          48.05162145149562,
+          192.0
+        ]
+      },
+      {
+        "component": "Aft package: machines",
+        "volume_m3": 4177.7541426083235,
+        "location": [
+          48.05162145149562,
+          192.0
+        ]
+      },
+      {
+        "component": "Aft package: liquid_tanks",
+        "volume_m3": 24.0,
+        "location": [
+          48.05162145149562,
+          192.0
+        ]
+      },
+      {
+        "component": "Aft package: gas_reserve_system",
+        "volume_m3": 10.0,
+        "location": [
+          48.05162145149562,
+          192.0
+        ]
+      },
+      {
+        "component": "Aft packing clearance",
+        "volume_m3": 8129.197465128356,
+        "location": [
+          48.05162145149562,
+          192.0
+        ]
+      },
+      {
+        "component": "Receiver head/shape allowance",
+        "volume_m3": 1056.753228851263,
+        "location": [
+          48.05162145149562,
+          192.0
+        ]
+      },
+      {
+        "component": "Reserve gas",
+        "volume_m3": 87300.54015336165,
+        "location": [
+          192.0,
+          317.0
+        ]
+      },
+      {
+        "component": "Reserve head/shape allowance",
+        "volume_m3": 1056.753228851274,
+        "location": [
+          192.0,
+          317.0
+        ]
+      }
+    ],
+    "bore_envelope_m3": 224074.096017292,
+    "sum_residual_m3": -2.9103830456733704e-11,
+    "limitation": "Shell displacement not separately resolved; rack pore gas is counted once, not added again as a rack envelope"
+  },
+  "column_root": null,
+  "incident_kg": 6993.946540255095,
+  "period_s": 6361.7568550803035,
+  "geometry": {
+    "outside_m": 31.7,
+    "length_m": 317.0,
+    "stages": [
+      {
+        "stage": 1,
+        "gas_start_m": 0.0,
+        "gas_end_m": 13.541191071453728,
+        "rack_start_m": 10.0,
+        "rack_end_m": 13.541191071453728,
+        "compressor_start_m": 13.541191071453728,
+        "compressor_end_m": 18.659110088202898,
+        "hatch_start_m": 18.659110088202898,
+        "hatch_end_m": 19.659110088202898
+      },
+      {
+        "stage": 2,
+        "gas_start_m": 19.659110088202898,
+        "gas_end_m": 22.89521078809139,
+        "rack_start_m": 21.159110088202898,
+        "rack_end_m": 21.39521078809139,
+        "compressor_start_m": 22.89521078809139,
+        "compressor_end_m": 29.472644486079005,
+        "hatch_start_m": 29.472644486079005,
+        "hatch_end_m": 30.472644486079005
+      },
+      {
+        "stage": 3,
+        "gas_start_m": 30.472644486079005,
+        "gas_end_m": 33.600939626432776,
+        "rack_start_m": 31.972644486079005,
+        "rack_end_m": 32.100939626432776,
+        "compressor_start_m": 33.600939626432776,
+        "compressor_end_m": 38.56908984201997,
+        "hatch_start_m": 38.56908984201997,
+        "hatch_end_m": 39.56908984201997
+      },
+      {
+        "stage": 4,
+        "gas_start_m": 39.56908984201997,
+        "gas_end_m": 42.678727022442594,
+        "rack_start_m": 41.06908984201997,
+        "rack_end_m": 41.178727022442594,
+        "compressor_start_m": 42.678727022442594,
+        "compressor_end_m": 47.05162145149562,
+        "hatch_start_m": 47.05162145149562,
+        "hatch_end_m": 48.05162145149562
+      }
+    ],
+    "receiver_radius_m": 12.823779415614096,
+    "reserve_depth_m": 125.0
+  },
+  "racks": [
+    {
+      "mass_kg": 376992.60454762017,
+      "solid_m3": 117.44317898679756,
+      "envelope_m3": 2492.5175921774135,
+      "rack_depth_m": 3.526191071453727,
+      "gas_m3": 9454.260758973516
+    },
+    {
+      "mass_kg": 26331.11863538332,
+      "solid_m3": 9.752266161253083,
+      "envelope_m3": 156.28687525648138,
+      "rack_depth_m": 0.2211006998884928,
+      "gas_m3": 1220.9592966229375
+    },
+    {
+      "mass_kg": 12768.630847975646,
+      "solid_m3": 4.729122536287276,
+      "envelope_m3": 80.08361564013653,
+      "rack_depth_m": 0.11329514035377021,
+      "gas_m3": 1149.7791806315581
+    },
+    {
+      "mass_kg": 11655.65511261031,
+      "solid_m3": 4.316909300966781,
+      "envelope_m3": 66.89508092373585,
+      "rack_depth_m": 0.09463718042262144,
+      "gas_m3": 1137.0028591504783
+    },
+    {
+      "mass_kg": 20326.49458557315,
+      "solid_m3": 7.528331327990055,
+      "envelope_m3": 114.28355613348914,
+      "rack_depth_m": 0.2212084919370296,
+      "gas_m3": 73589.50647849192
+    }
+  ],
+  "schedule": {
+    "start_s": -1200.0,
+    "end_s": 5161.7568550803035,
+    "burn_interval_s": [
+      -617.5695759918909,
+      617.5695759918909
+    ],
+    "pump_stop_s": 600.0,
+    "processing_interval_s": [
+      650.0,
+      4200.0
+    ],
+    "array_motion_s": 138.98207156588896,
+    "radiator_motion_s": 18.78800145444783,
+    "rack_motion_s": [
+      28.639838344550736,
+      9.928520583534553,
+      6.71974638984573,
+      5.594231126554832,
+      7.4802484282865915
+    ]
+  },
+  "installed": {
+    "dive_motor_MW": [
+      32.39836703554259,
+      10.633641016188347,
+      8.358067554688292,
+      13.661877185574463
+    ],
+    "coast_motor_MW": 22.77892291158439,
+    "plant_MW": 15.370333320482514,
+    "bus_MW": 833.6997494121367,
+    "battery_MW": 833.6997494121367,
+    "battery_MWh": 349.4172486759796,
+    "solar_nominal_MW": 482.90040541864704,
+    "warm_storage_usable_MWh": 33.42764016506346
+  },
+  "forward_integrations": 0,
+  "cycle": {
+    "feasible": true,
+    "failed_constraints": {},
+    "closure": {
+      "rack_enthalpy_J_kg": [
+        0.0,
+        1.4551915228366852e-11,
+        -2.9103830456733704e-11,
+        -1.4551915228366852e-11,
+        -5.77434548176825e-07
+      ],
+      "battery_MJ": -0.004075632663443685,
+      "warm_MJ": 0.6889172216760926,
+      "gas_kg": 0.0,
+      "gas_MJ": 0.0,
+      "rotor_MJ": 9.452848884845982e-13,
+      "thrust_relative": -6.861178292183467e-14,
+      "reserve_deficit_kg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gas_reserve_species_kg": [
+        -0.009034425582740369,
+        -0.0027761413584812544,
+        -0.0001555596457762931
+      ],
+      "gas_reserve_MJ": 0.02241678369426836,
+      "missed_capture_kg": 1.7069869103852398,
+      "receiver_fill_Pa": 22.122151068850144
+    },
+    "audits": {
+      "species_kg": 9.231371222995222e-11,
+      "energy_MJ": 8.614733815193176e-09,
+      "min_gas_kg": -1.8892677498820547e-11,
+      "forward_integrations": 1,
+      "rhs_evaluations": 231384
+    },
+    "supply_kg": 6993.946540255095,
+    "admitted_kg": 6992.23955334471,
+    "consumed_propellant_kg": 3424.295610639732,
+    "net_liquid_kg": 3565.990330428297,
+    "diagnostic_payoff_days": 279.043706729578,
+    "operating_payoff_days": 279.043706729578,
+    "energy": {
+      "thrust_MWh": 250.2867245967426,
+      "dive_motors_spin_idle_losses_MWh": 2.7053111736340822,
+      "coast_processing_MWh": 9.614051748394587,
+      "holding_MWh": 0.05402108129283849,
+      "auxiliary_MWh": 0.01767154681966751,
+      "delivered_MWh": 262.6777801468838,
+      "raw_sampled_load_MWh": 262.6387578995377,
+      "thrust_boundary_correction_MWh": 0.03902224734605397,
+      "solar_used_MWh": 287.2105798694697,
+      "solar_available_MWh": 401.8868888176321,
+      "battery_charge_input_MWh": 251.61857226319543,
+      "battery_discharge_output_MWh": 227.08576254304808,
+      "battery_losses_MWh": 24.532810852267602,
+      "battery_net_change_MWh": -1.132120246438717e-06,
+      "sampled_electrical_residual_MWh": -9.997561420505008e-06,
+      "total_radiated_MWh": 117.27032716041234,
+      "compression_shaft_MWh": 2.032579627498883,
+      "note": "Thrust energy uses integrated impulse, correcting sampled pulse boundaries. Remaining electrical residual is history quadrature error; exact coupled energy residual is reported separately. Shaft work/radiation are not extra electrical loads."
+    },
+    "limiting_times": {
+      "SOC": {
+        "value": 0.27596380515487856,
+        "time_s": 617.5695759918909
+      },
+      "warm_K": {
+        "value": 429.56850345477847,
+        "time_s": 496.2210035035415
+      },
+      "load_MW": {
+        "value": 760.819516089358,
+        "time_s": 10.314242273821629
+      },
+      "reserve_kg": {
+        "value": 2552.893712443395,
+        "time_s": -38.28530069195657
+      }
+    },
+    "valve_events": [
+      {
+        "time_s": -38.62296092620455,
+        "event": "reserve_pressure_catch",
+        "receiver_Pa": 2420.259860425734
+      }
+    ],
+    "state_register": [
+      "five chamber species inventories and energies",
+      "five rack enthalpies",
+      "battery energy",
+      "waste-heat buffer energy",
+      "rotor energies",
+      "reserve species and energy",
+      "liquid product species"
+    ],
+    "disposition": "Observed saved-cycle audit; no state reset, capacity resizing, or new simulation"
+  },
+  "fixed_scope": "31.7 m outside diameter, L/D=10. Reserve partition is an internal provisional input, not a project requirement.",
+  "unresolved": [
+    "pressure target does not size batch or compressors (#22)",
+    "shell thickness is charged in mass but not yet separate fluid displacement (#22)",
+    "reserve partition not automatically sized (#4)",
+    "component ratings retained as explicit provisional inputs; automatic pressure/coast resizing belongs to #22/#24",
+    "numerically matched incident supply does not establish capture or survivability"
+  ],
+  "sources": {
+    "cycle": {
+      "path": "results/transient/reduced_optimization/dynamic_skin_closed/replay.json.gz",
+      "sha256": "e71d2bfbe11b40cfc3d74f1869c0e318bb99b3534988054197dc27c2c2112b30"
+    }
+  }
+}
