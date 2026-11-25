@@ -1,9 +1,11 @@
 # v2.0 source handoff — retained research brief
 
-This is the supplied two-craft/tether handoff, retained as planning source
-material. Its requests to implement, sweep and optimize are **future work**, not
-authorization to implement them now. The [version roadmap](VERSION_ROADMAP.md)
-is the controlling disposition of the current plan.
+This is the supplied two-craft/tether handoff, retained as historical planning
+source. The authorized issue work now includes the
+[orbit families](../investigations/tether_orbits/README.md) and
+[static tether/actuator screen](../investigations/tether_hardware/README.md).
+Neither is a complete v2.0 system. The [version roadmap](VERSION_ROADMAP.md)
+records the current design disposition; hypotheses below are not accepted results.
 
 Two explicit overrides from the accompanying user request:
 

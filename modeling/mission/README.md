@@ -33,6 +33,12 @@ and supply validated reduced relations to the primary model.
 
 The [orbit audit](../../investigations/orbit_audit/README.md) identifies the equatorial forcing versus intended sun-synchronous geometry, checks distributed scheduled forces with changing mass, and supplies seasonal illumination envelopes. The [tether family study](../../investigations/tether_orbits/README.md) closes impulsive position/velocity/epoch with finite mother recoil. Neither supplies a qualified delivered-payoff result or changes the published production cycle.
 
+The [tether hardware screen](../../investigations/tether_hardware/README.md)
+sizes both cables and a finite counterweight for a separate circular capture
+configuration. Its 5:4, equal-length example adds 20,906 tonnes of support under
+an explicit factor-three yarn-strength allowance. The earlier point-mass recoil
+family must be re-solved with that hardware; static balance does not close a sortie.
+
 The [apogee departure screen](../../investigations/apogee_departure/README.md)
 checks whether a matching pickup carrier clears the next atmospheric encounter.
 It combines actual finite-thrust trajectory integration with optimistic

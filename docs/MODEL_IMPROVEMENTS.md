@@ -160,6 +160,14 @@ recuperator effectiveness can lower that work substantially, but increases
 required conductance. No imposed-history result is a new closed-cycle payoff;
 separator performance, exchanger geometry and cold inventory still need closure.
 
+The [two-sided tether calculation](../investigations/tether_hardware/README.md)
+adds bare-cable self-mass and a real upper counterweight to #18. A 5:4 circular
+capture example needs 20,906 tonnes of support with equal 347 km spans; longer
+upper spans trade end ballast for more cable. Its separate actuator ledger
+distinguishes mechanical work from orbital energy/angular-momentum transfer.
+These static/point-payload calculations are not a combined dynamic sortie,
+and their masses cannot be added to the earlier recoil solution without re-solving it.
+
 The [pressure-coupled plate trial](../investigations/slit_cycle/README.md) now
 supports an implicit suction/flow/head/motor intersection. The unchanged
 power-only checkpoint reproduces, but the full pressure-coupled trial remains

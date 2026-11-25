@@ -127,3 +127,4 @@ General component calculations and annotated references live in
 - [Package-derived structural screen](structural_screen/README.md): explicit ideal shell, inertially relieved axial load and flexible-body timescale; no extrapolated buckling qualification.
 - [Finite-rate neutral-air quench](reacting_inlet/KINETICS.md): reaction heat, density-dependent recombination and reheating without a continuing sink; isolated from inlet/capture predictions.
 - [Finite cryogenic product train](cryogenic_process/PRODUCT_TRAIN.md): sensible/latent temperature levels, freezing margins, saved-coast load reconstruction and recuperator conductance/work trade.
+- [Two-sided tether support and actuator work](tether_hardware/README.md): self-mass, finite counterweight and the distinction between mechanical and orbital work; no closed v2.0 sortie yet.
