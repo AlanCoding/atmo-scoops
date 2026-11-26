@@ -37,6 +37,13 @@ or 355.5 t at 99.5%. These are core-only screens with explicitly unqualified
 dense-Neon transport and separate hardware costs; the 149.83 t whole-plant
 allowance is not validated by them.
 
+The [five-batch product-storage calculation](../../investigations/cryogenic_process/STORAGE.md)
+now closes both liquid and vapor inventory through fill and export. It
+distinguishes ambient-heat refrigeration from displaced-vapor condensation,
+sizes 23.52 m³ for the example, and identifies the existing generic holding
+load that a finite model must replace. It does not qualify tank hardware or
+the separator supplying these pure products.
+
 The [current optimized receiver/plant readout](../../investigations/staggered_stage_a/RECEIVER_COAST.md) records actual draw-down, processing limits, energy use, and the distinction between withdrawal and final venting. This is an audit of existing equations, not a new plant model.
 
 ## Scope and interfaces

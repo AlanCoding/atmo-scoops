@@ -211,6 +211,14 @@ or 355.5 t at 99.5%. This is not a replacement whole-plant mass: product
 exchangers, machinery, containment, dense-Neon transport and coast off-design
 qualification remain separate.
 
+The [five-cycle product-storage balance](../investigations/cryogenic_process/STORAGE.md)
+requires 23.52 m³ versus the retained 20.35 m³ for its specified heel/ullage
+policy. It includes displaced-vapor condensation and restores both phases
+after export. Cold holding power is already present in the primary model;
+this finite calculation must replace, rather than duplicate, that allowance.
+Tank/transfer hardware and coupling to retained-product trajectory mass are
+not established by the equilibrium inventory calculation.
+
 The [one-through thermal-wave screen](../investigations/thermal_wave/README.md)
 separates gas enthalpy transport from local SiC heat storage. It finds a large
 front/bulk temperature separation under that flow hypothesis, but the hot

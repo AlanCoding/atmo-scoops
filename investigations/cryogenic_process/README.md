@@ -7,6 +7,8 @@ along the saved coast history. It exposes refrigeration power and recuperator
 conductance separately from the existing condenser allowance.
 The [finite-core sizing](RECUPERATOR.md) gives that recuperator conductance
 physical passage dimensions, metal mass, conduction and pressure loss.
+The [five-cycle storage balance](STORAGE.md) adds separate liquid/vapor
+inventories, displaced-vapor condensation, heat leak and export restoration.
 It separates the air-feed compressor from the refrigerator's closed refrigerant
 circuit. The latter now has six HEOS neon states, isentropic compressor/expander
 efficiencies, finite recuperation, explicit pressure losses, warm rejection and
