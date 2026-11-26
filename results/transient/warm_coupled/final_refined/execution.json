@@ -1,0 +1,8 @@
+{
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "ATMO_PROGRESS": "1"
+  },
+  "scope": "Single-thread BLAS for a bounded independent tighter replay; no change to physical equations, installed hardware or initial state."
+}

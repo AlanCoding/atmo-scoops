@@ -73,3 +73,6 @@ results/transient/fixed_stores/coupled/**/curves.npz
 # Spatial warm-loop histories are regenerable; curated profiles and final states stay tracked.
 /results/transient/warm_loop/**/profiles.npz
 /results/transient/warm_loop/uncontrolled/
+
+# Coupled warm-loop trajectories are regenerable; retain inputs, carried states and compact evidence.
+/results/transient/warm_coupled/**/cycle.json.gz

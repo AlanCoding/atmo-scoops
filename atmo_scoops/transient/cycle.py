@@ -25,7 +25,7 @@ class ConstraintViolation(RuntimeError):
 PROP_Y=np.array([.755,.232,0.])/.987
 LI={name:40+i for i,name in enumerate(LEDGERS)}
 
-def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=None,cooling=None,initial_cooling_state=None):
+def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=None,cooling=None,initial_cooling_state=None,warm_network=None,initial_warm_state=None):
  d,c=read_config(config);power_only=d.rack_loss_mode=='power_only';hydraulic_loss=c.rack_loss_multiplier if not power_only else 0.;hw=compile_hardware(d,c);th=properties();geom=hw['geometry'];mats=[material(n) for n in d.materials]
  warm_store=warm_store_model(d,c)
  wall_enabled=c.wall_thermal_model=='lumped';base_size=41 if wall_enabled else 40
@@ -35,8 +35,16 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
   if not set(cooling.fixed_racks)<=set(range(5)):raise ValueError('Unknown fixed cooling rack')
   if initial_state is not None and initial_cooling_state is None:raise ValueError('Carry all cooling states with the base spacecraft states')
  elif initial_cooling_state is not None:raise ValueError('Cooling state supplied without its hardware')
- physical_size=base_size+(cooling.state_size if cooling is not None else 0)
- extra_slice=slice(base_size,physical_size)
+ cooling_end=base_size+(cooling.state_size if cooling is not None else 0)
+ extra_slice=slice(base_size,cooling_end)
+ if warm_network is not None:
+  if cooling is not None:raise ValueError('Joint fixed-rack and warm-network package compilation is not yet implemented')
+  hw=warm_network.prepare(d,c,hw);geom=hw['geometry']
+  if not isinstance(warm_network.state_size,int) or warm_network.state_size<1:raise ValueError('Positive warm-network state size required')
+  if initial_state is not None and initial_warm_state is None:raise ValueError('Carry all warm-network states with the base spacecraft states')
+ elif initial_warm_state is not None:raise ValueError('Warm-network state supplied without its hardware')
+ physical_size=cooling_end+(warm_network.state_size if warm_network is not None else 0)
+ warm_slice=slice(cooling_end,physical_size)
  ledgers=LEDGERS+(['skin_Ns','wall_heat_MJ','wall_emission_MJ','wall_to_buffer_MJ'] if wall_enabled else [])
  LI={name:physical_size+i for i,name in enumerate(ledgers)}
  nominal_d=d
@@ -67,12 +75,19 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  if cooling is not None:
   extra=cooling.initial_state(y0[20:25]) if initial_cooling_state is None else initial_cooling_state
   y0[extra_slice]=cooling.validate_state(extra)
+ if warm_network is not None:
+  y0[warm_slice]=warm_network.validate_state(warm_network.initial_state() if initial_warm_state is None else initial_warm_state)
+  # Its complete fluid/metal energy lives in the extension. Never retain the
+  # old lumped store as a second, unearned heat reservoir.
+  if initial_state is not None and abs(y0[26])>1e-9:raise ValueError('Carried lumped warm energy cannot be combined with a distributed warm network')
+  y0[26]=0.;layout['warm_energy_MJ_reserved_zero']=layout.pop('warm_energy_MJ')
  Emax=np.array([b['spin_energy_J'] for b in hw['banks']]+[sum(b['spin_energy_J'] for b in hw['coast_banks']),hw['gas_system']['fill_bank']['spin_energy_J']])
  masses_limit=np.array(list(d.motor_MW)+[d.coast_motor_MW,d.gas_fill_motor_MW if boosted else 0.])*1e6
  release=np.array([d.pump_stop_s+d.vent_duration_s]*4+[d.plant_stop_s+d.vent_duration_s]);vent_start=release-d.vent_duration_s
  purged=np.zeros(5,dtype=bool);safe_hatch=np.ones(5,dtype=bool);valve_open=False
  from .environment import apply as apply_environment
  env,forcing,environment_report=apply_environment(hw,c,environment);inlet_y=np.asarray(env.inlet_mass_fractions)
+ if warm_network is not None and env.absorbed_flux_scale!=1.:raise ValueError('Warm-network absorbed-environment rescaling is not implemented')
  from .coordinates import Coordinates
  coordinates=Coordinates(d.state_coordinates,y0,inlet_y,d.mixing_ratio,physical_size)
  environment_report['required_impulse_Ns']*=control_report['arc']['impulse_multiplier']/hw['arc']['impulse_multiplier']
@@ -94,7 +109,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  def rates(t,y,detail=False):
   if not detail:evaluations[0]+=1
   if evaluations[0]>d.max_rhs_evaluations:raise RuntimeError(f"Numerical evaluation budget exceeded at t={t:.6f} s; candidate unresolved, not physically ruled out")
-  dy=np.zeros_like(y);mass,total,yy,T,Tm,p=decode(y);Tw=warm_store.temperature(y[26]*1e6)
+  dy=np.zeros_like(y);mass,total,yy,T,Tm,p=decode(y);Tw=warm_network.temperature(y[warm_slice]) if warm_network is not None else warm_store.temperature(y[26]*1e6)
   state=[th.at(T[i],yy[i]) for i in range(5)];hs=np.array([s[0] for s in state]);cp=np.array([s[1] for s in state]);R=np.array([s[2] for s in state])
   phase=t if t<=o.period/2 else t-o.period
   solar_exposure=float(np.clip((abs(phase)-hw['safe_s'])/hw['array_motion_s'],0,1));rad_exposure=float(np.clip((abs(phase)-hw['safe_s'])/hw['radiator_motion_s'],0,1))
@@ -218,6 +233,9 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
    feed_capacity=valve_flow(gs['p'],d.feed_downstream_Pa,gs['T'],d.feed_area_m2,gs['R'],gs['cp'])
    thrust_limit=min(thrust_limit,feed_capacity*(d.isp_s*9.80665)**2/(2*c.eta_thruster))
   thrust=allocate(thrust_limit);base=allocate(c.auxiliary_W+holdP)
+  warm_request=warm_network.power_request_W(y[warm_slice]) if warm_network is not None else 0.
+  if not np.isfinite(warm_request) or warm_request<0:raise ValueError('Invalid warm-network power request')
+  warmP=allocate(warm_request)
   spins=np.array([allocate(z) for z in spin_request]);pumpP=np.array([allocate(z) for z in pump_request])
   cooling_request=cooling.power_request_W(t,y[20:25],y[extra_slice]) if cooling is not None else 0.
   if not np.isfinite(cooling_request) or cooling_request<0:raise ValueError('Invalid cooling power request')
@@ -239,8 +257,8 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
      g=geom[i];beta=1-2*g['wire_radius_m']/g['pitch_m'];mu=viscosity(T[i]);rho=total[i]/V[i]
      _,chi=rack_power_charge(f,p[i],T[i],rho,g,c.eta_motor*c.eta_compressor)
      rack_info[i]=dict(drop_Pa=c.rack_loss_multiplier*chi*p[i]/2,Re=f/g['frontal_m2']*2*g['wire_radius_m']/(beta*mu),Kn=mu/p[i]*math.sqrt(math.pi*R[i]*T[i]/2)/(2*g['wire_radius_m']),pore_Mach=f/(rho*g['frontal_m2']*beta*math.sqrt(1.4*R[i]*T[i])))
-  demand=thrust_request+c.auxiliary_W+holdP+sum(spin_request)+sum(pump_request)+coast_request+gas_request+cooling_request
-  load=thrust+base+sum(spins)+sum(pumpP)+coastP+gasP+coolingP
+  demand=thrust_request+c.auxiliary_W+holdP+sum(spin_request)+sum(pump_request)+coast_request+gas_request+cooling_request+warm_request
+  load=thrust+base+sum(spins)+sum(pumpP)+coastP+gasP+coolingP+warmP
   dy[LI['unmet_MJ']]=max(0,demand-load)/1e6
   from_sun=min(solar,load);discharge=load-from_sun
   charge=min(max(solar-load,0),d.battery_MW*1e6,max(0,(capacity*d.battery_initial_soc-y[25])*1e6/20/c.charge_eta),max(0,d.bus_MW*1e6-load))
@@ -302,9 +320,14 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
    dy[LI['skin_Ns']]=boundary['force_N'];dy[LI['wall_heat_MJ']]=boundary['heat_W']/1e6
    dy[LI['wall_emission_MJ']]=wr['emission_W']/1e6;dy[LI['wall_to_buffer_MJ']]=wr['buffer_W']/1e6
    wall_diag.update(wall_K=wallT,wall_heat_MW=boundary['heat_W']/1e6,wall_to_buffer_MW=wr['buffer_W']/1e6,skin_force_N=boundary['force_N'])
-  dy[26]=(warm-qr)/1e6;dy[LI['radiated_MJ']]=(rad+qr)/1e6
+  if warm_network is not None:
+   wr=warm_network.rates(y[warm_slice],warm,rad_exposure,warmP)
+   dy[warm_slice]=wr['derivative'];qr=wr['radiated_W']
+   wall_diag.update(warm_pump_MW=warmP/1e6,warm_load_MW=warm/1e6,warm_radiation_MW=qr/1e6,**wr['details'])
+  else:dy[26]=(warm-qr)/1e6
+  dy[LI['radiated_MJ']]=(rad+qr)/1e6
   if wall_enabled:dy[LI['radiated_MJ']]+=wall_radiated/1e6
-  return dy,dict(**wall_diag,reserve_valve_open=bool(valve_mode and valve_open and t<max(d.pump_stop_s,d.burn_s/2)),valve_transfer_kg_s=valve_transfer,feed_capacity_kg_s=feed_capacity,incident_kg_s=S,admitted_kg_s=admitted,rack_loss_MW=(loss_paid/1e6).tolist(),compression_base_MW=float(flows@work+coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor/1e6,stage_compression_base_MW=(np.r_[flows*work/c.eta_motor,(coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor]/1e6).tolist(),buffer_Pa=gs['p'] if gas_mode else 0.,buffer_K=gs['T'] if gas_mode else 0.,buffer_kg=gs['mass'] if gas_mode else 0.,gas_fill_kg_s=gas_fill,gas_fill_MW=gasP/1e6,liquefaction_kg_s=liquid_flow,compressor_suction_Pa=suction.tolist(),coast_suction_Pa=coast_suction,rack_drop_Pa=[a['drop_Pa'] for a in rack_info],rack_Re=[a['Re'] for a in rack_info],rack_Kn=[a['Kn'] for a in rack_info],rack_pore_Mach=[a['pore_Mach'] for a in rack_info],pressure_Pa=p.tolist(),gas_K=T.tolist(),rack_K=Tm.tolist(),warm_K=float(Tw),warm_store_Pa=warm_store.pressure(Tw),SOC=float(y[25]/capacity),solar_MW=solar/1e6,load_MW=load/1e6,thrust_MW=thrust/1e6,coast_kg_s=coast_flow,pump_kg_s=flows.tolist(),heat_MW=(heats/1e6).tolist(),rack_exposure=exposures.tolist(),Bi=biots.tolist(),unmet_MW=max(0,demand-load)/1e6)
+  return dy,dict(**wall_diag,reserve_valve_open=bool(valve_mode and valve_open and t<max(d.pump_stop_s,d.burn_s/2)),valve_transfer_kg_s=valve_transfer,feed_capacity_kg_s=feed_capacity,incident_kg_s=S,admitted_kg_s=admitted,rack_loss_MW=(loss_paid/1e6).tolist(),compression_base_MW=float(flows@work+coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor/1e6,stage_compression_base_MW=(np.r_[flows*work/c.eta_motor,(coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor]/1e6).tolist(),buffer_Pa=gs['p'] if gas_mode else 0.,buffer_K=gs['T'] if gas_mode else 0.,buffer_kg=gs['mass'] if gas_mode else 0.,gas_fill_kg_s=gas_fill,gas_fill_MW=gasP/1e6,liquefaction_kg_s=liquid_flow,compressor_suction_Pa=suction.tolist(),coast_suction_Pa=coast_suction,rack_drop_Pa=[a['drop_Pa'] for a in rack_info],rack_Re=[a['Re'] for a in rack_info],rack_Kn=[a['Kn'] for a in rack_info],rack_pore_Mach=[a['pore_Mach'] for a in rack_info],pressure_Pa=p.tolist(),gas_K=T.tolist(),rack_K=Tm.tolist(),warm_K=float(Tw),warm_store_Pa=warm_network.pressure(y[warm_slice]) if warm_network is not None else warm_store.pressure(Tw),SOC=float(y[25]/capacity),solar_MW=solar/1e6,load_MW=load/1e6,thrust_MW=thrust/1e6,coast_kg_s=coast_flow,pump_kg_s=flows.tolist(),heat_MW=(heats/1e6).tolist(),rack_exposure=exposures.tolist(),Bi=biots.tolist(),unmet_MW=max(0,demand-load)/1e6)
  # Event boundaries guarantee each hardware/control transition is visited once.
  breaks=sorted(set([start,end,-d.pump_lead_s,d.pump_stop_s,*release,d.plant_start_s,d.plant_stop_s,-d.burn_s/2,d.burn_s/2]))
  if cooling is not None:
@@ -316,7 +339,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  if d.integration_segment_s:
   breaks=sorted(set(breaks+np.arange(start,end,d.integration_segment_s).tolist()))
  breaks=[t for t in breaks if start<=t<=end];times=np.unique(np.r_[np.linspace(start,end,samples),breaks]);ys=[];ts=[];diag=[];current=y0.copy();events=[];reserve_events=[]
- def total_energy(y):return float(sum(y[15:27])+sum(y[30:35])+y[38]+y[39]+y[27:30]@th.liquid_h/1e6+(y[40] if wall_enabled else 0.)+(cooling.energy_MJ(y[extra_slice]) if cooling is not None else 0.))
+ def total_energy(y):return float(sum(y[15:27])+sum(y[30:35])+y[38]+y[39]+y[27:30]@th.liquid_h/1e6+(y[40] if wall_enabled else 0.)+(cooling.energy_MJ(y[extra_slice]) if cooling is not None else 0.)+(warm_network.energy_MJ(y[warm_slice]) if warm_network is not None else 0.))
  jacobian_reports=[]
  for segment_left,right in zip(breaks[:-1],breaks[1:]):
   left=segment_left
@@ -333,13 +356,26 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
     return coordinates.derivative(rates(max(np.nextafter(left,right),min(t,np.nextafter(right,left))),coordinates.expand(y))[0])
    def jac(t,y):
     base=rhs(t,y);j=np.zeros((len(y),len(y)))
+    passive={}
+    if warm_network is not None and hasattr(warm_network,'passive_jacobian'):
+     full=coordinates.expand(y);te=max(np.nextafter(left,right),min(t,np.nextafter(right,left)))
+     phase=te if te<=o.period/2 else te-o.period
+     exposure=float(np.clip((abs(phase)-hw['safe_s'])/hw['radiator_motion_s'],0,1))
+     indices,thermal,emission=warm_network.passive_jacobian(full[warm_slice],exposure)
+     if thermal.shape!=(warm_network.state_size,len(indices)) or emission.shape!=(len(indices),):raise ValueError('Warm-network passive Jacobian shape mismatch')
+     for col,index in enumerate(indices):
+      full_index=warm_slice.start+index
+      k=full_index if coordinates.mode=='full' else int(np.flatnonzero(coordinates.E[full_index])[0])
+      derivative=np.zeros_like(full);derivative[warm_slice]=thermal[:,col];derivative[LI['radiated_MJ']]=emission[col]/1e6
+      passive[k]=coordinates.pack(derivative)
     for k in range(coordinates.physical_size):
+     if k in passive:j[:,k]=passive[k];continue
      delta=max(d.jacobian_absolute_step,d.jacobian_relative_step*max(abs(y[k]),1e-5));z=y.copy();z[k]+=delta;j[:,k]=(rhs(t,z)-base)/delta
     return j
    def hard_path(t,y):
     y=coordinates.expand(y)
     _,mm,_,tg,tm,pp=decode(y)
-    tw=warm_store.temperature(y[26]*1e6)
+    tw=warm_network.temperature(y[warm_slice]) if warm_network is not None else warm_store.temperature(y[26]*1e6)
     return min(min((m.limit_K+100-tm[i])/100 for i,m in enumerate(mats)),
                min((1.5*d.rated_pressure_Pa[i-1]-pp[i])/1000 for i in range(1,5)),
                (d.warm_max_K+100-tw)/100,
@@ -391,6 +427,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  initial_h=y0[20:25]*1e6/M;final_h=current[20:25]*1e6/M
  residuals=dict(rack_enthalpy_J_kg=(final_h-initial_h).tolist(),battery_MJ=float(current[25]-y0[25]),warm_MJ=float(current[26]-y0[26]),gas_kg=float((current[:15]-y0[:15]).sum()),gas_MJ=float(sum(current[15:20]-y0[15:20])),rotor_MJ=float(sum(current[30:35]-y0[30:35])),thrust_relative=float(current[LI['thrust_Ns']]/environment_report['required_impulse_Ns']-1),reserve_deficit_kg=np.minimum(liquid_surplus,0).tolist())
  residuals['gas_reserve_species_kg']=(current[35:38]-y0[35:38]).tolist();residuals['gas_reserve_MJ']=float(current[38]-y0[38]);residuals['rotor_MJ']+=float(current[39]-y0[39])
+ if warm_network is not None:residuals['warm_MJ']=float(warm_network.energy_MJ(current[warm_slice])-warm_network.energy_MJ(y0[warm_slice]))
  P=np.array(history['pressure_Pa']);Tm=np.array(history['rack_K']);Tgas=np.array(history['gas_K']);mass=states[:,:15].reshape(-1,5,3).sum(axis=2)
  closure=max(max(abs(np.array(residuals['rack_enthalpy_J_kg'])))/500.,abs(residuals['battery_MJ'])/100.,abs(residuals['warm_MJ'])/100.,abs(residuals['gas_kg'])/.1,abs(residuals['gas_MJ'])/.01,abs(residuals['rotor_MJ'])/.01,abs(residuals['thrust_relative'])/1e-4)
  if gas_mode:closure=max(closure,max(abs(current[35:38]-y0[35:38]))/.1,abs(current[38]-y0[38])/1.)
@@ -426,6 +463,15 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
    if not np.isfinite(value):raise ValueError('Nonfinite thermal physical margin')
    margins['cooling_'+key]=float(value)
  audits=dict(species_kg=float(abs(mr).max()),energy_MJ=float(abs(er).max()),min_gas_kg=float(states[:,:15].min()),forward_integrations=1,rhs_evaluations=evaluations[0])
+ warm_assessment=None
+ if warm_network is not None:
+  warm_assessment=warm_network.assess(tt,states[:,warm_slice],history)
+  if not {'closure','margins','hardware_complete'}<=warm_assessment.keys():raise ValueError('Incomplete warm-network assessment')
+  if not np.isfinite(warm_assessment['closure']) or warm_assessment['closure']<0:raise ValueError('Invalid warm-network closure')
+  closure=max(closure,warm_assessment['closure']);margins['periodic']=1.-closure
+  for key,value in warm_assessment['margins'].items():
+   if not np.isfinite(value):raise ValueError('Nonfinite warm-network physical margin')
+   margins['warm_network_'+key]=float(value)
  feasible=all(z>=-1e-6 for z in margins.values()) and all(safe_hatch) and audits['species_kg']<1e-4 and audits['energy_MJ']<.01 and audits['min_gas_kg']>-.0001
  output_hw={k:v for k,v in hw.items() if k not in ('orbit','forcing','rack_motion_s')};output_hw['rack_motion_s']=hw['rack_motion_s'].tolist()
  result=dict(model='transient-v2-interrupted-provisional' if max(d.plate_rows)>1 else 'transient-v2',inputs=dict(design=asdict(nominal_d),capabilities=asdict(c)),hardware=output_hw,time_s=tt.tolist(),history=history,gas_species_kg=states[:,:15].reshape(-1,5,3).tolist(),liquid_species_kg=states[:,27:30].tolist(),gas_reserve_species_kg=states[:,35:38].tolist(),ledger={name:states[:,index].tolist() for name,index in LI.items()},events=events,reserve_events=reserve_events,audits=audits,closure=residuals,margins=margins,feasible=bool(feasible),dry_kg=hw['dry_kg'],net_liquid_kg=net,diagnostic_payoff_days=hw['dry_kg']/net*o.period/86400 if net>0 else None,operating_payoff_days=hw['dry_kg']/net*o.period/86400 if net>0 and feasible else None,delivered_payoff_days=None)
@@ -453,5 +499,11 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
       initial_state_MJ=y0[extra_slice].tolist(),terminal_state_MJ=current[extra_slice].tolist(),
       state_history_MJ=states[:,extra_slice].tolist(),must_carry_with_base_state=True)
   if not cooling_assessment['hardware_complete']:
+   result['feasible']=False;result['operating_payoff_days']=None
+ if warm_network is not None:
+  result['warm_network']=dict(description=warm_network.describe(),assessment=warm_assessment,
+      initial_state=y0[warm_slice].tolist(),terminal_state=current[warm_slice].tolist(),
+      state_history=states[:,warm_slice].tolist(),must_carry_with_base_state=True)
+  if not warm_assessment['hardware_complete']:
    result['feasible']=False;result['operating_payoff_days']=None
  return result

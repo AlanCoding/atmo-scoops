@@ -143,3 +143,4 @@ General component calculations and annotated references live in
 - [Ionization, Isp and retained propulsion heat](propulsion_calibration/ION_BUDGET.md): energy-consistent molecular/atomic capability comparisons and a separately labeled analytic Isp worksheet.
 
 - [Transient warm radiator and expansion inventory](thermal_recovery/TRANSIENT_RADIATOR.md): finite water/fin temperatures, paid pumping, stronger pressure hardware and five explicit carried component cycles.
+- [Warm-loop coupling to the primary cycle](thermal_recovery/WARM_COUPLED.md): finite water and radiator-metal states, live heat-sink temperature, paid pumping and folded-volume replacement.

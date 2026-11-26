@@ -1,0 +1,26 @@
+{
+  "baseline_residual_kg": 1.929917910158423,
+  "probe_residual_kg": 0.9603324992044975,
+  "derivative_kg_per_kg": -0.48479270547696274,
+  "delta_kg": 3.9809136737312816,
+  "predicted_energy_residuals_MJ": {
+    "gas_reserve_MJ": -0.18983848314691093,
+    "warm_MJ": 53.240683056395554
+  },
+  "initial_warm_state_unchanged": true,
+  "hardware_unchanged": true,
+  "source_sha256": {
+    "results/transient/warm_coupled/pass3/summary.json": "ee3b8fda1d2dec2839bcf5e1b47417deb51d47bec0857c7a9b4bdb44b328fdc2",
+    "results/transient/warm_coupled/reserve_probe/summary.json": "9a1a5fdd2e6a58aa0d0b5b3f468411c6a75be999b5ec91ed8b03b407b52ae38a"
+  },
+  "method": "One measured external Newton step for initial reserve mass at fixed initial gas temperature and complete warm thermal state; actual final constraints still require a forward replay.",
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "investigations.thermal_recovery.warm_probe",
+    "--delta-kg",
+    "3.9809136737312816",
+    "--output",
+    "results/transient/warm_coupled/restored"
+  ]
+}

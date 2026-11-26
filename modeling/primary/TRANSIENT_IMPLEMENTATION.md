@@ -254,3 +254,14 @@ handoff, independent cumulative conservation and two deterministic disturbance
 sequences. Runtime controls never recompile larger propulsion hardware. Current
 feedback only adjusts centered duration with known density and uses existing
 SOC/thermal controls; it does not change perigee without maneuver accounting.
+
+## Optional distributed warm-loop state
+
+The development [`warm_network` interface](../../investigations/thermal_recovery/WARM_COUPLED.md)
+replaces the lumped warm-energy reservoir and ideal radiator together. It
+compiles physical water/metal inventory and folded packages before one forward
+cycle, allocates pump electricity, feeds the live accumulator temperature back
+into compression/processing, and carries all fluid/solid temperatures and
+pressure. Network energy enters the global ledger once; base state 26 is zero
+in this mode. State handoff must include the separate warm-network vector.
+The default and published configurations retain their existing behavior.

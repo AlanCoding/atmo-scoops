@@ -1,0 +1,151 @@
+{
+  "dry_kg": 17222323.753014207,
+  "net_liquid_kg": 3621.217341815781,
+  "diagnostic_payoff_days": 350.1838742827071,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      1.4551915228366852e-11,
+      -8.294591680169106e-10,
+      -4.3655745685100555e-11,
+      -6.736780051141977e-06,
+      -2.89292074739933e-08
+    ],
+    "battery_MJ": -0.03043288248591125,
+    "warm_MJ": 670.7694918484776,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 1.798261866165863e-11,
+    "thrust_relative": 1.0191847366058937e-13,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      5.506505111302886,
+      1.6920651467845573,
+      0.09481399529396128
+    ],
+    "gas_reserve_MJ": -0.05249789092431456,
+    "missed_capture_kg": 1.3878970940277213,
+    "receiver_fill_Pa": -8.822200277902994
+  },
+  "margins": {
+    "reserve_kg": 47.07582544360515,
+    "material_K": 50.85888445888111,
+    "pressure_Pa": 1281.6572841995503,
+    "warm_K": 14.835889612610629,
+    "SOC": 0.06548218693553515,
+    "liquid_kg": 0.0,
+    "tank_m3": 16.185947579148134,
+    "Bi": 0.09945744261681387,
+    "gas_K": 1057.3222273486053,
+    "unmet_MJ": 0.9999999999999835,
+    "product_kg": 3621.217341815781,
+    "periodic": -54.06505111302886,
+    "gas_buffer_Pa": 2904.2730416629392,
+    "gas_buffer_K": 117.76759869335785,
+    "gas_buffer_inventory_kg": 18.591880414798805,
+    "warm_store_Pa": 450240.32717804424,
+    "full_capture": 0.0008049230011625596,
+    "receiver_fill_Pa": 41.17779972209701,
+    "plate_Re": 887.2279836797757,
+    "warm_network_rating_Pa": 289449.9275947109,
+    "warm_network_boiling_Pa": 1817876.4219280442,
+    "warm_network_mass_kg": 0.08444904346251861,
+    "warm_network_pump_W": 72046.50607999883
+  },
+  "audits": {
+    "species_kg": 6.571099220309407e-11,
+    "energy_MJ": 0.006907329545356333,
+    "min_gas_kg": -2.935818429419638e-10,
+    "forward_integrations": 1,
+    "rhs_evaluations": 177338
+  },
+  "qualified": false,
+  "operating_payoff_days": null,
+  "equation_constraints_passed": false,
+  "peak_warm_K": 435.16411038738937,
+  "warm_network": {
+    "closure": 5.034571236975012,
+    "hardware_complete": false,
+    "endpoint_temperature_K": 0.5034571236975012,
+    "endpoint_pressure_Pa": 4377.140528215095,
+    "cache": {
+      "hits": 418161,
+      "misses": 294051,
+      "fluid_entries": 256,
+      "transport_entries": 256,
+      "limit": 256,
+      "rounded": false
+    },
+    "maximum_water_mass_error_kg": 0.015550956537481397,
+    "margins": {
+      "rating_Pa": 289449.9275947109,
+      "boiling_Pa": 1817876.4219280442,
+      "mass_kg": 0.08444904346251861,
+      "pump_W": 72046.50607999883
+    }
+  },
+  "receiver_peak_Pa": 5098.3612565790145,
+  "masses_kg": {
+    "racks": 454795.6212851,
+    "rack_mechanisms": 106698.86972402572,
+    "dive_compressors": 3878045.8977012797,
+    "coast_compressors": 143648.5066117906,
+    "refrigerator": 149827.86321528134,
+    "external_exchangers": 2288.8187919859242,
+    "separator": 2665.806164953017,
+    "solar": 3274878.585421691,
+    "battery": 2369637.8222625214,
+    "bus": 847938.2498726369,
+    "thrusters": 1483913.0627942183,
+    "warm_store": 427594.70482140506,
+    "warm_radiator": 235546.28081046208,
+    "liquid_tanks": 6103.516778629131,
+    "auxiliary": 5000.0,
+    "gas_reserve_system": 2500.0,
+    "pressure_vessels": 260497.19448875004,
+    "hull": 126278.20166663387,
+    "margin": 3444464.750602841
+  },
+  "packages_m3": {
+    "solar": 12280.794695331342,
+    "warm_radiator": 809.0019500869995,
+    "battery": 1316.4654568125118,
+    "warm_store": 762.7030618295483,
+    "machines": 20544.45604832781,
+    "liquid_tanks": 24.414067114516524,
+    "gas_reserve_system": 10.0
+  },
+  "hardware": {
+    "panel": {
+      "branches": 17953,
+      "physical_area_m2": 35906.0,
+      "emitting_faces_m2": 71812.0,
+      "tube_length_m": 359060.0,
+      "header_wall_m": 0.007940635187662248,
+      "liquid_volume_m3": 67.47041462482119,
+      "solid_volume_m3": 19.22814827266638,
+      "masses_kg": {
+        "fins": 29083.859999999997,
+        "tubes": 47554.514034980086,
+        "headers": 20349.962594530967,
+        "coolant": 66145.94418095102,
+        "pump": 600.0,
+        "supports": 71812.0
+      },
+      "total_kg": 235546.28081046208,
+      "panel_stack_m3": 764.7977999999999,
+      "header_cylinder_m3": 41.804150086999556,
+      "inventory_boundary": "All loop fluid charged here. Subtract/repartition shared store fluid before coupled integration."
+    },
+    "package_m3": 809.0019500869995,
+    "pump_rating_W": 300000.0,
+    "receiver_radius_m": 13.015748199445278,
+    "receiver_gas_volume_change_m3": -129.7769401500118,
+    "physical_hardware_complete": false,
+    "limitations": "Pump specific power and deployment supports are capability allowances; pressure skins, bonds, penetrations, deployment life and distributed heat pickup are not qualified."
+  },
+  "seconds": 276.0118675879203
+}

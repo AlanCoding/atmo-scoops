@@ -60,3 +60,11 @@ and package envelopes. Its 441 K reference rejects 68.95 MW against an
 isothermal-area estimate of 99.03 MW. Pumping is 0.228 MW. This is a component
 map with analytic/resolution checks; 28.5 s branch residence and 66 t of loop
 water prevent treating it as a storage-free multiplier in a transient replay.
+
+The [transient network](../../investigations/thermal_recovery/TRANSIENT_RADIATOR.md)
+carries water mass/energy, accumulator gas expansion and finite radiator metal
+through five component cycles. Its [primary-cycle adapter](../../investigations/thermal_recovery/WARM_COUPLED.md)
+adds explicit pump allocation, live heat-sink feedback, receiver displacement
+and complete-state handoff. These are conditional engineering calculations;
+pressure skins, distributed heat pickup and deployment/lifetime qualification
+remain separate from numerical conservation and recurrence.

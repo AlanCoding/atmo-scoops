@@ -1,0 +1,6 @@
+{
+  "error": "TimeoutError('300-second coupled cycle cap')",
+  "qualified": false,
+  "operating_payoff_days": null,
+  "seconds": 300.07169349188916
+}

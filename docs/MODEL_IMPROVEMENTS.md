@@ -289,5 +289,12 @@ The [transient warm-loop component](../investigations/thermal_recovery/TRANSIENT
 now solves finite-volume water mass, real-fluid energy, nitrogen expansion and
 spatial radiator temperatures. Five carried prescribed-load passes approach a
 repeatable state; the 3 MPa case fails the head-inclusive pressure screen while
-3.5 MPa hardware passes. This is a component milestone for #14, pending full
-spacecraft state/power/package coupling and repeated-life hardware limits.
+3.5 MPa hardware passes. The subsequent
+[coupled warm-loop experiment](../investigations/thermal_recovery/WARM_COUPLED.md)
+now includes pump electricity, evolving heat-sink temperature, all carried
+thermal states, radiator mass and receiver-volume displacement. Its externally
+restored development case satisfies the current cycle constraints at a
+conditional **349.481-day** diagnostic. This is compared with the separate
+350.699-day water-store case, not with the published reference. Pump/support
+capabilities, distributed heat pickup and repeated-life hardware remain
+unqualified; failed bounded numerical attempts are retained with the result.

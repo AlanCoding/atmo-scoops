@@ -1,0 +1,6 @@
+{
+  "error": "TimeoutError('300-second external warm-loop trial cap')",
+  "qualified": false,
+  "operating_payoff_days": null,
+  "seconds": 300.1177689640317
+}
