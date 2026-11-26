@@ -1,0 +1,108 @@
+{
+  "canonical_equation_sha256": "ce2a2e38349a3d962c2c9bc196903aaba79e583d2c191a4c13a6ee72da382c22",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/thermal_recovery/water_primary_source.zip": "5565c109bab2215a9b92107fcffdba965079b296b4ac1c65080595cca56c6c22"
+  },
+  "checkpoints": {
+    "results/transient/slit_passage/factor4": {
+      "original_validation": {
+        "qualified": false,
+        "feasible": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/slit_tail/slip.py": "7f3371f336a496bc5a7a3b4a1889ba1199afc4cb55e57d5ff9b7cadc1edbbe6c",
+        "investigations/slit_tail/slip_report.py": "a688fc6e3b9de3e5859e83401dba4a41ba87e55257e6a5f4bce052e7d63805b5",
+        "investigations/slit_tail/slip_results.json": "3b6ac9ce72d225802e860a2e924b6989c423e1faef1b6ebdc1387bad4e4014aa",
+        "investigations/slit_tail/passage_run.py": "d4aa94fe21df0d22f38cdbb7bd8e9dd0810e5ac35dee2aa58c646782269ff0b1",
+        "investigations/slit_tail/passage_report.py": "cb02eddcd54f6ad64ce0e289b1711b5dc2e6b940f609a319dfb79b10991fab74",
+        "results/properties/air_heos.npz": "baeb16de1eeb00bc43205331a5ff07390eba6a50133deb58575411245812e9bc",
+        "results/transient/slit_table/front_1.3_1e-08/input.json": "e4e919c97ccaa6e373759d140aca7368af4314e40a5db371f6b11858d078280f",
+        "results/transient/slit_table/front_1.3_1e-08/summary.json": "2dfe521764bda9758543615b0345fb3beca41b9644c7a3a64edbbdbd7d3bde26",
+        "results/transient/slit_passage/factor4/input.json": "0706e57235733da532bc3b2445f688c52923c2f04089e4e4301add9d507b4d96",
+        "results/transient/slit_passage/factor4/summary.json": "21b51cdf1036e1bea90db24829d4a6a1f1391536e1e8a71435a0ef156e3307da",
+        "results/transient/slit_passage/factor4/curves.npz": "b48565b8a19a5c12cf23e56b68e8c8529b1d2a660e550f364adac3d009e49d5d",
+        "investigations/slit_tail/passage_capture.json": "633c2ff87bbfbc686f56758942b7988106d5d958e29c4cb26477249558ad9e90",
+        "investigations/slit_tail/passage_results.json": "c3470aece74655939e0f0a6297efadc74f5f450d09319a1f8f0051bb2a8d9344"
+      }
+    },
+    "results/transient/slit_passage/factor4_refined": {
+      "original_validation": {
+        "qualified": false,
+        "feasible": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/slit_tail/slip.py": "7f3371f336a496bc5a7a3b4a1889ba1199afc4cb55e57d5ff9b7cadc1edbbe6c",
+        "investigations/slit_tail/slip_report.py": "a688fc6e3b9de3e5859e83401dba4a41ba87e55257e6a5f4bce052e7d63805b5",
+        "investigations/slit_tail/slip_results.json": "3b6ac9ce72d225802e860a2e924b6989c423e1faef1b6ebdc1387bad4e4014aa",
+        "investigations/slit_tail/passage_run.py": "d4aa94fe21df0d22f38cdbb7bd8e9dd0810e5ac35dee2aa58c646782269ff0b1",
+        "investigations/slit_tail/passage_report.py": "cb02eddcd54f6ad64ce0e289b1711b5dc2e6b940f609a319dfb79b10991fab74",
+        "results/properties/air_heos.npz": "baeb16de1eeb00bc43205331a5ff07390eba6a50133deb58575411245812e9bc",
+        "results/transient/slit_table/front_1.3_1e-08/input.json": "e4e919c97ccaa6e373759d140aca7368af4314e40a5db371f6b11858d078280f",
+        "results/transient/slit_table/front_1.3_1e-08/summary.json": "2dfe521764bda9758543615b0345fb3beca41b9644c7a3a64edbbdbd7d3bde26",
+        "results/transient/slit_passage/factor4_refined/input.json": "4ff1ca894e2ea3d4b2d86b518563410af7e9b65848e8cd1b3629b27bc4dd19ba",
+        "results/transient/slit_passage/factor4_refined/summary.json": "b937fdf4439cb90ae96ac17eb20de5a033904db1ff3677946635766358c88e97",
+        "results/transient/slit_passage/factor4_refined/curves.npz": "39e5fbf3f7494828e47700f46174c9e95aaa19e4d53e74ec122c5dff1e01d25f",
+        "investigations/slit_tail/passage_capture.json": "633c2ff87bbfbc686f56758942b7988106d5d958e29c4cb26477249558ad9e90",
+        "investigations/slit_tail/passage_results.json": "c3470aece74655939e0f0a6297efadc74f5f450d09319a1f8f0051bb2a8d9344"
+      }
+    },
+    "results/transient/slit_passage/factor4_setup_rejected": {
+      "original_validation": {
+        "qualified": false,
+        "feasible": false,
+        "operating_payoff_days": null,
+        "error": "Interrupted setup defect: pitch/rows changed but rack_depth_m was not scaled. Geometry invariant test caught a four-fold metal-mass reduction. No completed cycle or physical conclusion accepted."
+      },
+      "artifact_files": {
+        "investigations/slit_tail/slip.py": "7f3371f336a496bc5a7a3b4a1889ba1199afc4cb55e57d5ff9b7cadc1edbbe6c",
+        "investigations/slit_tail/slip_report.py": "a688fc6e3b9de3e5859e83401dba4a41ba87e55257e6a5f4bce052e7d63805b5",
+        "investigations/slit_tail/slip_results.json": "3b6ac9ce72d225802e860a2e924b6989c423e1faef1b6ebdc1387bad4e4014aa",
+        "investigations/slit_tail/passage_run.py": "d4aa94fe21df0d22f38cdbb7bd8e9dd0810e5ac35dee2aa58c646782269ff0b1",
+        "investigations/slit_tail/passage_report.py": "cb02eddcd54f6ad64ce0e289b1711b5dc2e6b940f609a319dfb79b10991fab74",
+        "results/properties/air_heos.npz": "baeb16de1eeb00bc43205331a5ff07390eba6a50133deb58575411245812e9bc",
+        "results/transient/slit_table/front_1.3_1e-08/input.json": "e4e919c97ccaa6e373759d140aca7368af4314e40a5db371f6b11858d078280f",
+        "results/transient/slit_table/front_1.3_1e-08/summary.json": "2dfe521764bda9758543615b0345fb3beca41b9644c7a3a64edbbdbd7d3bde26",
+        "results/transient/slit_passage/factor4_setup_rejected/input.json": "10c7eacacd4ff6594af08110f9aa7079be3f9c70dd2996aaaffa08189e09a1a9",
+        "results/transient/slit_passage/factor4_setup_rejected/summary.json": "54443039c332a3aef0014997d3be2bb75d3ccfc732e5f4c43944c2474000bc8d",
+        "investigations/slit_tail/passage_capture.json": "633c2ff87bbfbc686f56758942b7988106d5d958e29c4cb26477249558ad9e90",
+        "investigations/slit_tail/passage_results.json": "c3470aece74655939e0f0a6297efadc74f5f450d09319a1f8f0051bb2a8d9344"
+      }
+    },
+    "results/transient/slit_passage/factor8": {
+      "original_validation": {
+        "qualified": false,
+        "feasible": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/slit_tail/slip.py": "7f3371f336a496bc5a7a3b4a1889ba1199afc4cb55e57d5ff9b7cadc1edbbe6c",
+        "investigations/slit_tail/slip_report.py": "a688fc6e3b9de3e5859e83401dba4a41ba87e55257e6a5f4bce052e7d63805b5",
+        "investigations/slit_tail/slip_results.json": "3b6ac9ce72d225802e860a2e924b6989c423e1faef1b6ebdc1387bad4e4014aa",
+        "investigations/slit_tail/passage_run.py": "d4aa94fe21df0d22f38cdbb7bd8e9dd0810e5ac35dee2aa58c646782269ff0b1",
+        "investigations/slit_tail/passage_report.py": "cb02eddcd54f6ad64ce0e289b1711b5dc2e6b940f609a319dfb79b10991fab74",
+        "results/properties/air_heos.npz": "baeb16de1eeb00bc43205331a5ff07390eba6a50133deb58575411245812e9bc",
+        "results/transient/slit_table/front_1.3_1e-08/input.json": "e4e919c97ccaa6e373759d140aca7368af4314e40a5db371f6b11858d078280f",
+        "results/transient/slit_table/front_1.3_1e-08/summary.json": "2dfe521764bda9758543615b0345fb3beca41b9644c7a3a64edbbdbd7d3bde26",
+        "results/transient/slit_passage/factor8/input.json": "10fb8f7df636eaf956623fc1b2785377952d12a9891ea87fb3fa3ac640d098ac",
+        "results/transient/slit_passage/factor8/summary.json": "553f9f7f84e71bd48c7e13a379a4eb198becc28204bbb473a02954981f27ed50",
+        "results/transient/slit_passage/factor8/curves.npz": "add7810b8b6e811f933eeacd6643836cc440ed9b09d51959d048bb71dd62ee6a",
+        "investigations/slit_tail/passage_capture.json": "633c2ff87bbfbc686f56758942b7988106d5d958e29c4cb26477249558ad9e90",
+        "investigations/slit_tail/passage_results.json": "c3470aece74655939e0f0a6297efadc74f5f450d09319a1f8f0051bb2a8d9344"
+      }
+    }
+  }
+}

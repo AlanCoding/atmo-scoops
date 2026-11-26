@@ -1,0 +1,6 @@
+{
+  "qualified": false,
+  "feasible": false,
+  "operating_payoff_days": null,
+  "error": "Interrupted setup defect: pitch/rows changed but rack_depth_m was not scaled. Geometry invariant test caught a four-fold metal-mass reduction. No completed cycle or physical conclusion accepted."
+}

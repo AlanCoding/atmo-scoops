@@ -31,6 +31,10 @@ initially exceeded the resource cap. The [HEOS-table replay](../investigations/s
 now completes the tighter integration with sampled property-error checks. It
 retains the physical capture deficit; a 30% larger first bank still does not
 close. A repeatable numerical trajectory is not an accepted spacecraft.
+The [slip/passages comparison](../investigations/slit_tail/SLIP.md) finds only a
+small first-order slip correction during the main late-pass deficit. Paid
+physical passage enlargement is a stronger lever, but developing-flow loss,
+offset thermal equivalence and the rarefied tail still need a common model.
 The optional [finite side-wall comparison](../investigations/aerothermal_envelope/WALL_CYCLE.md)
 now carries wall heat storage, external radiation and realized shear explicitly.
 Its restored isolated-wall case passes tighter replay at 365.025 days on the

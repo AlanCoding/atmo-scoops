@@ -90,6 +90,9 @@ suction penalty. A further trial should trade passage resistance, cooling and
 stage head/displacement together, and establish the rarefied-tail boundary;
 blindly scaling the first bank is not an established route to full capture.
 
+The follow-on [slip and passage study](SLIP.md) checks the rarefaction correction
+and a volume-paid geometry change before further compressor sizing.
+
 ## Reproduction and source preservation
 
 ```
