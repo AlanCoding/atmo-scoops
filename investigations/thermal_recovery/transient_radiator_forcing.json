@@ -1,0 +1,12 @@
+{
+  "source": "results/transient/water_store/smaller_refined/cycle.json.gz",
+  "source_sha256": "e747c1f4b135d44f644e2e8fb0456589fca639e1453378d06b72462b051ed66c",
+  "period_s": 6361.693306838341,
+  "safe_s": 439.26439164862364,
+  "radiator_motion_s": 18.9493811506076,
+  "source_radiator_area_m2": 35907.90459910026,
+  "source_store_water_kg": 222573.9955826639,
+  "source_initial_K": 340.0,
+  "load_integral_J": 247800649864.69403,
+  "scope": "Imposed total warm load reconstructed from conserved store energy plus its original rejected heat. Gas, battery and cryogenic histories are not re-solved."
+}

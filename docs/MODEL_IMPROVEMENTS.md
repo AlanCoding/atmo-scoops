@@ -284,3 +284,10 @@ links Isp to chemical/kinetic exhaust energy and retained heat before sizing the
 power system. It distinguishes fixed-orbit coupled capability comparisons from
 a separate analytic Isp optimum; neither is a measured air-thruster map. The
 existing scalar interface and published reference remain unchanged.
+
+The [transient warm-loop component](../investigations/thermal_recovery/TRANSIENT_RADIATOR.md)
+now solves finite-volume water mass, real-fluid energy, nitrogen expansion and
+spatial radiator temperatures. Five carried prescribed-load passes approach a
+repeatable state; the 3 MPa case fails the head-inclusive pressure screen while
+3.5 MPa hardware passes. This is a component milestone for #14, pending full
+spacecraft state/power/package coupling and repeated-life hardware limits.

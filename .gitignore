@@ -69,3 +69,7 @@ results/transient/water_store/**/cycle.json.gz
 results/transient/fixed_stores/routed/
 # The coupled-store report retains profiles.npz; the generic compact copy is redundant.
 results/transient/fixed_stores/coupled/**/curves.npz
+
+# Spatial warm-loop histories are regenerable; curated profiles and final states stay tracked.
+/results/transient/warm_loop/**/profiles.npz
+/results/transient/warm_loop/uncontrolled/

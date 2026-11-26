@@ -188,3 +188,8 @@ and [temperature/geometry comparison](radiator_transport.png). The numerical
 domain checks, pressure walls and explicit inventories are implemented. Full
 transient loop integration, coatings, freeze protection, leak isolation,
 deployment connections and repeated-cycle mechanical life remain in #14/#12.
+
+The [transient loop study](TRANSIENT_RADIATOR.md) now carries finite water and metal
+energy, nitrogen-backed expansion and pump demand through five prescribed-load
+cycles. It replaces the steady component assumption for that investigation,
+without yet promoting a new coupled spacecraft payoff.

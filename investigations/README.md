@@ -141,3 +141,5 @@ General component calculations and annotated references live in
 - [Finite water thermal inventory](thermal_recovery/WATER_STORE.md): real expansion/pressure, charged containment and coupled cycle sensitivity.
 
 - [Ionization, Isp and retained propulsion heat](propulsion_calibration/ION_BUDGET.md): energy-consistent molecular/atomic capability comparisons and a separately labeled analytic Isp worksheet.
+
+- [Transient warm radiator and expansion inventory](thermal_recovery/TRANSIENT_RADIATOR.md): finite water/fin temperatures, paid pumping, stronger pressure hardware and five explicit carried component cycles.

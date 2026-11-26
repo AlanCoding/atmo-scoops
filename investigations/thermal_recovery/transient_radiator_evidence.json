@@ -1,0 +1,158 @@
+{
+  "canonical_equation_sha256": "b37ec3dc034bfe206771caa8ae85241d7b77a0982382e99906297731891d9ebc",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/thermal_recovery/transient_radiator_source.zip": "8a1a23c68dc8f6bd1b7db6898bca91a2603b2607089b9f1b56f74d626ac3b7e9"
+  },
+  "scope": "Historical component equations and imposed load, not current primary-cycle acceptance.",
+  "checkpoints": {
+    "results/transient/warm_loop": {
+      "original_validation": {
+        "cases": {
+          "uncontrolled_replay": {
+            "completed_cycle": true,
+            "driver_archive_path": "investigations/thermal_recovery/transient_radiator_run.py",
+            "rating_passed": false,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "rated35_pass1": {
+            "completed_cycle": true,
+            "driver_archive_path": "historical_driver/rated35_pass1.py",
+            "rating_passed": true,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "rated35_pass2": {
+            "completed_cycle": true,
+            "driver_archive_path": "investigations/thermal_recovery/transient_radiator_run.py",
+            "rating_passed": true,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "rated35_pass3": {
+            "completed_cycle": true,
+            "driver_archive_path": "investigations/thermal_recovery/transient_radiator_run.py",
+            "rating_passed": true,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "rated35_pass4": {
+            "completed_cycle": true,
+            "driver_archive_path": "investigations/thermal_recovery/transient_radiator_run.py",
+            "rating_passed": true,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "rated35_pass5": {
+            "completed_cycle": true,
+            "driver_archive_path": "investigations/thermal_recovery/transient_radiator_run.py",
+            "rating_passed": true,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "rated35_tight": {
+            "completed_cycle": true,
+            "driver_archive_path": "investigations/thermal_recovery/transient_radiator_run.py",
+            "rating_passed": true,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "refined_pass1": {
+            "completed_cycle": true,
+            "driver_archive_path": "investigations/thermal_recovery/transient_radiator_run.py",
+            "rating_passed": true,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "refined_pass2": {
+            "completed_cycle": true,
+            "driver_archive_path": "investigations/thermal_recovery/transient_radiator_run.py",
+            "rating_passed": true,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "refined_pass3": {
+            "completed_cycle": true,
+            "driver_archive_path": "investigations/thermal_recovery/transient_radiator_run.py",
+            "rating_passed": true,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "refined_pass4": {
+            "completed_cycle": true,
+            "driver_archive_path": "investigations/thermal_recovery/transient_radiator_run.py",
+            "rating_passed": true,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "refined_pass5": {
+            "completed_cycle": true,
+            "driver_archive_path": "investigations/thermal_recovery/transient_radiator_run.py",
+            "rating_passed": true,
+            "qualified": false,
+            "operating_payoff_days": null
+          }
+        },
+        "exact_carried_states": true,
+        "qualified": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "results/transient/warm_loop/uncontrolled_replay/input.json": "dfd659079be55c4b954d0b780bbe6acfaba89bca0f01b24b8fdd561a1fcf8a68",
+        "results/transient/warm_loop/uncontrolled_replay/summary.json": "fe08146e6773c2832b5a27eab4de68dd3ef19cc44b9655b82fd39c2dc5e1f78e",
+        "results/transient/warm_loop/uncontrolled_replay/final_state.json": "db4b51523d09c2205b198e77bb70e1aa08e2cb856e19d9dc7c9d435f792ff614",
+        "results/transient/warm_loop/rated35_pass1/input.json": "705c2d80e84bbe8fd48ac19d9959f870b0034052f671a8c90e427a1d69b38aed",
+        "results/transient/warm_loop/rated35_pass1/summary.json": "86aafb8440674651ef15a7628bc7731827fddd210a12c100b7f815f50178199b",
+        "results/transient/warm_loop/rated35_pass1/final_state.json": "4c58960f2dbb1be6e7f5e5ed41e6afd55bc87287d1fc606e5b47cb7d08cfb3d7",
+        "results/transient/warm_loop/rated35_pass2/input.json": "ad675a8ea03d203bd50217d0a1ea703dc74f5948ec01cafd639bd3cde93b247e",
+        "results/transient/warm_loop/rated35_pass2/summary.json": "b5617c9b9f5ce83a75f1b7bb9a5519bf2ceaf0a6fb20570b59eb6c585623fd98",
+        "results/transient/warm_loop/rated35_pass2/final_state.json": "77987bee736624d8a69652ea798c9663a5b841e78bff41cf4e428df6b9624aec",
+        "results/transient/warm_loop/rated35_pass3/input.json": "c66c763e7325e08a6a2d1d5fb645479c1e381c0a4e0394a4acb0622995c64ff0",
+        "results/transient/warm_loop/rated35_pass3/summary.json": "6d9301602f3a7e0ad93edbdb4077e1ef8aef3fcb3f5746ce01153647d2f3d569",
+        "results/transient/warm_loop/rated35_pass3/final_state.json": "893a35424c0c2d0fd2a45f14b19881d2082dc953dfa880d2f11a10d6e9494566",
+        "results/transient/warm_loop/rated35_pass4/input.json": "ceedfc4609b5c48596af5bdb24fae01aed809d1b312670206f0e4c7feb32792b",
+        "results/transient/warm_loop/rated35_pass4/summary.json": "b06c7eef5e339100322980ec163cad314bc28c1dc5542404ecee0ab3e5ef1dd8",
+        "results/transient/warm_loop/rated35_pass4/final_state.json": "a81e83d97a1a25175ebcd54aeb9f290e0f18ab7a8c0864598a75a0dfebb53504",
+        "results/transient/warm_loop/rated35_pass5/input.json": "90e8b851ebe66e7ea38a77c9b42b5ee3e2540887b3da208094102293a779ba70",
+        "results/transient/warm_loop/rated35_pass5/summary.json": "e22696cef151b4bba7dd70f991d4d9751caa7f58a177500e557e0da54ae885e8",
+        "results/transient/warm_loop/rated35_pass5/final_state.json": "1e73017e64d499ec4d5474412b3f525e8272c1864fa71605f20efe38485ed54f",
+        "results/transient/warm_loop/rated35_tight/input.json": "e3327dd4d35cc0e2643b54d9efc608b50f5d0f55164b5ae1d70b5d5370401b9f",
+        "results/transient/warm_loop/rated35_tight/summary.json": "698cd1783f24bbed9ae5aef06fd740b773d41c29416f4a267ef06183bda537bf",
+        "results/transient/warm_loop/rated35_tight/final_state.json": "627f85291d2190ec3f1f0ee6b2ded9972ab51848e3c4f27c36768c9265b5ae4c",
+        "results/transient/warm_loop/refined_pass1/input.json": "89245b1483b7a3f000e5068dd4621eca71c70393f6c1a1a7f5f81e4e825ca3b7",
+        "results/transient/warm_loop/refined_pass1/summary.json": "f085d3e34eda9c971422573d680519fc2f0d6ada0d2b508df4db67b8e636422a",
+        "results/transient/warm_loop/refined_pass1/final_state.json": "4cbcd15fc86dae8f4fc7f946a73808a6da6d791fcb7fa4c2e8949975f04ed35e",
+        "results/transient/warm_loop/refined_pass2/input.json": "06394c76918f79222d6fd14986ccac6243bfade4118dea8c388f1393c1126fb6",
+        "results/transient/warm_loop/refined_pass2/summary.json": "a1160388fe0ebeded82fa2f4e8fb3bfee8238db226bab3ff432e832010544e16",
+        "results/transient/warm_loop/refined_pass2/final_state.json": "2e8fc99d6dd3f132a2ac4d8945122bac63963664725d2762b73fc91b380ac162",
+        "results/transient/warm_loop/refined_pass3/input.json": "295ff1d05e9449be352fb95b16b0cdd4d28f2e60ac1bb3a8876ec95f9d48cd17",
+        "results/transient/warm_loop/refined_pass3/summary.json": "fd8966287a17b2e80235ebe793bfc847c82c64bc084f6c89d5fc42ee6537619b",
+        "results/transient/warm_loop/refined_pass3/final_state.json": "acb2017b5ff40b2dbf5b54606eaa1093b15187c45bddbed6a1b6c1613ef013ea",
+        "results/transient/warm_loop/refined_pass4/input.json": "593fbfd1ab3814df3fa869d384ec2cb14b1649cf28d23fd1cd7d109aa0b190ca",
+        "results/transient/warm_loop/refined_pass4/summary.json": "3ef46d5a1c9adbe93e8be9139ac579a235cdf1ed953078323eed2cb3d6e71bd0",
+        "results/transient/warm_loop/refined_pass4/final_state.json": "9d911dd25e9fdf3e072bc4467502c07a81aa1ce638fdb94351e404dfda855197",
+        "results/transient/warm_loop/refined_pass5/input.json": "ddfc6754d8fc71d2b738a94b1bd051acd71bd350b4177e2a03ec1971f331b0d7",
+        "results/transient/warm_loop/refined_pass5/summary.json": "88a399dd27eeb19fdace24192fb731261c8dff98f32238b2a2dbf9f91a6455d8",
+        "results/transient/warm_loop/refined_pass5/final_state.json": "5a37235da7885be71a306cbef2d9dd107c31ecc5ff8bdcb23042cc5c0f152ec7",
+        "investigations/thermal_recovery/transient_radiator_forcing.json": "6d89f44dc18ce439aa74d2875adbf40fd615d83d256f27ef540829022793d7d7",
+        "investigations/thermal_recovery/transient_radiator_forcing.npz": "8ace755ed6a10233914aedf6817f7e4d64183e3e6655cf24588843a5a58ae5e7",
+        "investigations/thermal_recovery/transient_radiator_results.json": "277bddf996bc1ceb0e6248d3c07ef4212e942f4c8fb9ec19e0b329e466023756",
+        "investigations/thermal_recovery/transient_radiator_curves.npz": "78c948161989c5b04b1ef851d685e799779fc8dc70025a14e7238522da9e9c54",
+        "investigations/thermal_recovery/transient_radiator.png": "3ec92c2999b5303d780e51270739cfd503a1ecb613c26616b498aea06240d7e3",
+        "investigations/thermal_recovery/transient_radiator.svg": "abe6fa03a111276def82ebe40741793d4586ea45bc653f7595b23216a3ec0682"
+      }
+    }
+  }
+}
