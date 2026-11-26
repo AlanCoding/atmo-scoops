@@ -5,7 +5,7 @@ Current implementation and results: [feed/rack comparison](../feed_pitch/RESULTS
 **Historical research scope.** Gaseous feed and liquefaction bypass are now
 implemented. The accepted reference uses a valve-only reserve, not the older
 boosted tank. See [v1.0.1](../../docs/publication/V1_0_1.md). Unresolved propulsion
-capability work is tracked in [draft 10](../../local-issue-drafts/10-calibrate-propulsion-and-plume-clearance-tradeoffs.md).
+capability work is tracked in [propulsion issue #10](https://github.com/AlanCoding/atmo-scoops/issues/10).
 
 ## What the evidence supports
 

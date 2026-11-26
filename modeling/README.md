@@ -6,7 +6,7 @@ Research dossiers develop evidence-backed replacement models before code updates
 
 - [External flat-plate shear](aerodynamics/FLAT_PLATE_SHEAR.md): finite-length boundary-layer derivation, reference enthalpy, applicability checks and an optional impulse model.
 
-- [Post-v1.0.1 staged design workflow](../local-issue-drafts/specifications/modeling/optimization/STAGED_DESIGN_PLAN.md): worksheet sizing, derived altitude, coordinated subsystem studies and transient correction maps (planned).
+- [implemented staged worksheet](../investigations/design_worksheet/README.md): worksheet accounting, derived altitude and configuration export; linked investigations cover implemented subsystem sizing and correction maps.
 
 - [Staged refinement and release gates](../investigations/staged_refinement/README.md): active gas bypass at fixed geometry, followed by separately validated pressure, pitch and radius stages.
 
@@ -17,7 +17,7 @@ Research dossiers develop evidence-backed replacement models before code updates
 - [Transverse rack planes](metal_coolers/TRANSVERSE_PLANES.md): drawable geometry, independent spacing, hydraulic coupling and validity limits.
 
 
-- [Mass allowance boundaries](primary/MASS_ALLOWANCES.md) and [ordered refinement plan](../local-issue-drafts/specifications/docs/NEXT_REFINEMENTS.md).
+- [Mass allowance boundaries](primary/MASS_ALLOWANCES.md) and [GitHub issue queue](https://github.com/AlanCoding/atmo-scoops/issues).
 
 - [Coupled forward-cycle implementation](primary/TRANSIENT_IMPLEMENTATION.md): installed hardware, state-resolved compression/cooling, finite power and plant, closure checks; [initial results](../investigations/transient/RESULTS.md).
 
@@ -25,7 +25,6 @@ Research dossiers develop evidence-backed replacement models before code updates
 
 - [Primary model](primary/MODEL.md) and [input parameters](primary/PARAMETERS.md).
 - [Periodic optimization specification](primary/TRANSIENT_OPTIMIZATION_SPEC.md): independent design/control/initial-state coordinates, net-liquid payoff, closure equations and path constraints.
-- [Coupled transient primary-model plan](../local-issue-drafts/specifications/modeling/primary/TRANSIENT_MODEL_PLAN.md): one forward cycle per candidate, installed capacities as design inputs, and external optimization; first implementation now available.
 - [Altitude sensitivity](../investigations/altitude_sensitivity/ANALYSIS.md): 50–150 km before finite racks and packaging constraints.
 - [Optimization](optimization/RESULTS.md).
 - [Detailed fluid studies](fluid/README.md), outside the optimizer.

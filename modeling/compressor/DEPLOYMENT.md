@@ -56,11 +56,10 @@ assign a deployment time or qualified hatch mass.
 
 This arrangement moves some compression heat into directly radiating metal;
 it does not eliminate the warm loop or the refrigerator's heat-rejection duty.
-The primary numerical model still uses a lumped front rack and approximate
-compression duties. Multiple finite-capacity racks, interstage states,
-pressure hatches and their recovery sequence are **specified here but not yet
-implemented or included in reported payoff**. The
-[compressor calculation dossier](README.md)
-and [refinement plan](../../local-issue-drafts/specifications/modeling/compressor/MODEL_PLAN.md) define
-the next model work.
-
+The [coupled primary model](../primary/TRANSIENT_IMPLEMENTATION.md) now includes
+five finite gas/rack inventories, interstage states, pressure-gated rack release
+and recovery schedules. Physical hatches, supports and repeatable deployment
+remain capability assumptions; [issue #12](https://github.com/AlanCoding/atmo-scoops/issues/12)
+tracks that hardware. [Issue #6](https://github.com/AlanCoding/atmo-scoops/issues/6)
+tracks compressor-map and mass calibration. This conceptual deployment note is
+not proof of a qualified mechanism.

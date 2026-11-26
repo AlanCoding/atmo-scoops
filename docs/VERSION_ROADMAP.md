@@ -44,8 +44,8 @@ attributed concept brief, not a solved flight sequence or implementation mandate
 
 ## Development tracking
 
-The proposed sequence, dependencies and acceptance criteria now live in the
-[temporary issue-review folder](../local-issue-drafts/README.md). No issues have been
-filed. The full earlier roadmap, including tether equations and resonance scope,
-is preserved in that folder's supporting specifications. These tasks do not
-change the accepted v1.0.1 inputs or publication numbers.
+The sequence, dependencies, acceptance criteria and supporting specifications are
+filed in the [GitHub issue queue](https://github.com/AlanCoding/atmo-scoops/issues).
+Completed and ongoing development results are indexed in
+[investigations](../investigations/README.md). These tasks do not change the
+accepted v1.0.1 inputs or publication numbers.

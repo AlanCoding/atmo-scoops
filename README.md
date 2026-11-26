@@ -215,4 +215,4 @@ Publication assets for the current snapshot: [v1.0.1 design and publication refe
 
 Accepted v1.0.1 publication reference: **306.4 days operating-orbit payoff**, with a 125 m valve-connected reserve. The 46-variable constrained solve completed successfully. See the [results and validation](investigations/valve_reserve/README.md) and [current scale drawing](docs/images/v1_perigee_scale.svg). The 275.7-day boosted-reserve candidate is [rejected and archived](docs/design_archive/v1.0.1_rejected_boosted/README.md). Circular-apogee delivery remains unmodeled.
 
-Development proposals are collected as [issue drafts for review](local-issue-drafts/README.md), with dependencies and acceptance criteria. No replacement model or GitHub issues are created by those drafts.
+Development work, dependencies and acceptance criteria are tracked in the [GitHub issue queue](https://github.com/AlanCoding/atmo-scoops/issues). The [implemented staged worksheet](investigations/design_worksheet/README.md) and subsequent investigations are development results; the published v1.0.1 snapshot remains frozen.

@@ -313,7 +313,7 @@ through the cooler hatches and spread during coast to expose both radiating
 faces. See [equations and limitations](../modeling/metal_coolers/PLATES.md).
 
 Packaging and mass distribution will be resolved before a v1.0 Blender snapshot;
-see the [layout requirements and proposed solar location](../local-issue-drafts/specifications/docs/PACKAGING_AND_BLENDER_PLAN.md).
+see the [packaging and deployment issue #12](https://github.com/AlanCoding/atmo-scoops/issues/12).
 The planned [v1.1 architecture](V1_1_FIXED_THERMAL_STORES.md) keeps solid heat
 storage but embeds coolant channels in fixed gas-contact structures. The solids
 accept dive heat; coolant restores them during coast through external radiators.

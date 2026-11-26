@@ -58,8 +58,8 @@ These are checks of the existing model. The finite feed opening is 1 m² dischar
 to 100 Pa; qualification of the actual thruster distribution/feed hardware remains
 open. Inventory availability alone is not proof that a real thruster accepts it.
 
-The reduced/staged next-work proposal is in
-[the methodology plan](../../local-issue-drafts/specifications/modeling/optimization/STAGED_DESIGN_PLAN.md).
+Subsequent staged development is documented in
+[implemented staged worksheet](../design_worksheet/README.md).
 
 ## Fill-while-thrusting audit
 

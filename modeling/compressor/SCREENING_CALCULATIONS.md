@@ -6,8 +6,10 @@ banks. This note uses saved reference quantities and pencil-and-paper ideal-gas
 calculations. It changes no simulation inputs, component coefficients or payoff
 results. Mixing remains supported and is not excluded by this proposal.
 
-The planned state-resolved replacement is specified in [MODEL_PLAN.md](../../local-issue-drafts/specifications/modeling/compressor/MODEL_PLAN.md),
-including independent rack masses and lattice heat-transfer inputs.
+The [coupled implementation](../primary/TRANSIENT_IMPLEMENTATION.md) now evolves
+separate gas/rack states. [Compressor refinement issue #6](https://github.com/AlanCoding/atmo-scoops/issues/6)
+tracks remaining hardware/map calibration. The arithmetic below remains a
+historical screening calculation.
 
 General equations and annotated sources are indexed in the
 [compressor calculation dossier](README.md).

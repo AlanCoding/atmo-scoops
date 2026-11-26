@@ -1,6 +1,6 @@
 # Longer, more widely spaced, staggered plate cooler
 
-Status: the provisional reduced implementation is part of accepted v1.0.1; offline validation is not established. See the [implemented approximation](INTERRUPTED_REDUCED_MODEL.md) and [validation issue draft](../../local-issue-drafts/05-validate-staggered-plate-heat-transfer-and-hydraulic-limits.md). [Illustration SVG](../../docs/images/staggered_plate_cooler.svg) ·
+Status: the provisional reduced implementation is part of accepted v1.0.1; offline validation is not established. See the [implemented approximation](INTERRUPTED_REDUCED_MODEL.md) and [validation issue #5](https://github.com/AlanCoding/atmo-scoops/issues/5). [Illustration SVG](../../docs/images/staggered_plate_cooler.svg) ·
 [PNG](../../docs/images/staggered_plate_cooler.png).
 
 ## Design being investigated
@@ -126,7 +126,7 @@ Splitting a rack adds mechanical complexity even with unchanged plate area.
 The cycle model uses a provisional thermal-spacing equivalence and energy-only
 resistance surcharge. Channel, offset-row and rarefied-flow validation is not
 established by a converged system optimization. The benchmark and release gates
-are recorded in [draft 05](../../local-issue-drafts/05-validate-staggered-plate-heat-transfer-and-hydraulic-limits.md).
+are recorded in [validation issue #5](https://github.com/AlanCoding/atmo-scoops/issues/5).
 
 ## Research starting points
 
