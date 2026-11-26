@@ -87,6 +87,28 @@ def test_handoff_keeps_both_fluid_states_and_does_not_claim_complete_hardware(pr
     assert net.end-net.shapes[0]['radiator_motion_s'] in net.event_times_s()
 
 
+def test_hydraulic_cache_is_exact_bounded_and_invalidated_by_hardware(prepared):
+    d,c,old,net,hw,E,x=prepared
+    for T in (290.,310.,400.,495.):
+        cached=net.hydraulics(0,T,300.)
+        direct=net._calculate_hydraulics(0,T,300.)
+        assert cached==direct
+        assert net.hydraulics(0,T,300.) is cached
+        with pytest.raises(TypeError):cached[1]['h']=0
+    before=net.hydraulic_cache_info()['misses']
+    net.hydraulics(0,np.nextafter(495.,500.),300.)
+    assert net.hydraulic_cache_info()['misses']==before+1
+    for T in np.linspace(290.,495.,520):net.hydraulics(0,float(T),300.)
+    assert net.hydraulic_cache_info()['size']==512
+    net.prepare(d,c,old)
+    assert net.hydraulic_cache_info()==dict(enabled=True,hits=0,misses=0,size=0,limit=512)
+    net.cache_hydraulics=False
+    first=net.hydraulics(0,300.,300.);second=net.hydraulics(0,300.,300.)
+    assert first==second and first is not second
+    assert net.hydraulic_cache_info()['size']==0
+    net.cache_hydraulics=True
+
+
 def test_coupled_evidence_preserves_unclosed_states_and_grid_replay():
     from pathlib import Path
     from investigations.model_evidence.archive import historical_check

@@ -5,6 +5,8 @@ extra solid coordinates resolve lateral conduction, not a new gas-flow field.
 This development component explicitly declines hardware qualification.
 """
 from dataclasses import replace,asdict
+from collections import OrderedDict
+from types import MappingProxyType
 import math
 import numpy as np
 from scipy.optimize import brentq
@@ -19,15 +21,19 @@ from .coupled_hardware import compile_routed
 class RoutedCooling:
     fixed_racks=(1,2,3,4)
 
-    def __init__(self,nodes=8,speed=.3):
+    def __init__(self,nodes=8,speed=.3,cache_hydraulics=True):
         if not isinstance(nodes,int) or not 2<=nodes<=60:raise ValueError('2–60 solid cells per rack required')
         self.nodes=nodes;self.state_size=4*(nodes+1)
         self.routing=replace(Routing(),liquid_speed_m_s=speed)
         self.channel=replace(Channel(),outer_m=self.routing.outer_m,wall_m=self.routing.wall_m,
             liquid_speed_m_s=speed)
         self.water=Water(self.channel.pressure_Pa);self.al=material('aluminum')
+        self.cache_hydraulics=cache_hydraulics
+        self._hydraulic_cache=OrderedDict();self._cache_hits=0;self._cache_misses=0
 
     def prepare(self,d,c,hw):
+        # Exact temperature keys are reusable only within this compiled network.
+        self._hydraulic_cache.clear();self._cache_hits=0;self._cache_misses=0
         hw,shapes=compile_routed(d,c,hw,self.channel,self.routing,self.water)
         self.hw=hw;self.shapes=shapes;self.end=hw['end_s'];self.coast_start=max(650.,hw['safe_s'])
         self.masses=np.array([g['mass_kg'] for g in hw['geometry'][1:]])
@@ -74,6 +80,25 @@ class RoutedCooling:
         return temps
 
     def hydraulics(self,j,Tl,Tr):
+        key=(j,float(Tl),float(Tr))
+        if self.cache_hydraulics and key in self._hydraulic_cache:
+            self._cache_hits+=1;self._hydraulic_cache.move_to_end(key)
+            return self._hydraulic_cache[key]
+        self._cache_misses+=1
+        result=self._calculate_hydraulics(*key)
+        # Cached results cannot be modified by a caller. No temperature bins,
+        # rounding, new property interpolation, or cross-candidate reuse.
+        result=(MappingProxyType(result[0]),MappingProxyType(result[1]),*result[2:])
+        if self.cache_hydraulics:
+            self._hydraulic_cache[key]=result
+            if len(self._hydraulic_cache)>512:self._hydraulic_cache.popitem(last=False)
+        return result
+
+    def hydraulic_cache_info(self):
+        return dict(enabled=self.cache_hydraulics,hits=self._cache_hits,misses=self._cache_misses,
+            size=len(self._hydraulic_cache),limit=512)
+
+    def _calculate_hydraulics(self,j,Tl,Tr):
         g=self.shapes[j];w=self.water;c=self.channel;di=c.outer_m-2*c.wall_m
         local=pipe(g['flow_kg_s']/g['parallel_paths'],w.value('D',Tl),w.value('V',Tl),w.value('L',Tl),w.value('C',Tl),di,c.path_m)
         remote=pipe(g['flow_kg_s']/g['radiator_paths'],w.value('D',Tr),w.value('V',Tr),w.value('L',Tr),w.value('C',Tr),g['rad_inner_m'],c.radiator_branch_m)

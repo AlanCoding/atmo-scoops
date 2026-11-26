@@ -93,3 +93,17 @@ to reproduce this checkpoint after further component changes.
 
 Completed paths refuse overwrite. Restore into a clean reproduction workspace
 or use fresh output paths and update the analysis inputs deliberately.
+
+## Exact hydraulic reuse
+
+The subsequent [memoization replay](cache_evidence.json) repeats the restored
+input with a bounded, per-network cache of hydraulic results keyed by exact
+rack/local-temperature/remote-temperature values. It performs no rounding or
+property approximation. Recompiling hardware clears the cache; entries are
+immutable and cannot leak between candidates. The 512-entry limit bounds memory.
+
+Every saved state, closure residual, conservation result, payoff and RHS count
+is **bit-for-bit identical** to the uncached restored run. Runtime changes from
+255.4 to 247.4 seconds in these individual runs; that modest difference is not
+a statistical speed benchmark. The purpose is to eliminate redundant property
+work safely, not to loosen numerical tolerances or increase the run budget.

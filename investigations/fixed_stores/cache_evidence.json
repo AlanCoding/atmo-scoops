@@ -1,0 +1,39 @@
+{
+  "canonical_equation_sha256": "f88c702175ca59ce41a27c398cddc3c89a596c5c1ab16ac61471924ec06fc7d6",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/fixed_stores/closure_source.zip": "fe6d95c9e79d9ab4040c1bd010c59150f2b245498fd2e9e21a7d15ef9ed790e9",
+    "investigations/fixed_stores/cache_source.zip": "dde2f989f4ee70195819da5635d547cb29d5bf658217749cdf1ff80fc96530a0"
+  },
+  "checkpoints": {
+    "results/transient/fixed_stores/closure/cache_replay": {
+      "original_validation": {
+        "exact_all_summary_states_and_results": true,
+        "primary_equations_unchanged": true,
+        "original_seconds": 255.39139005192555,
+        "cached_seconds": 247.40316432178952,
+        "rhs_evaluations": 213258,
+        "qualified": false,
+        "operating_payoff_days": null,
+        "reproduction": "Extract closure_source.zip, then overlay cache_source.zip; use the recorded identical initial states/config"
+      },
+      "artifact_files": {
+        "results/transient/fixed_stores/closure/restored/input.json": "b041be06d544f05a559008caa86163dc48b879bb491a0d3aed185ad980e14004",
+        "results/transient/fixed_stores/closure/restored/summary.json": "a3529bc8119c8ccd0cc2db50b2a7b2648bd6f98843d20387d7846994de3061d9",
+        "results/transient/fixed_stores/closure/cache_replay/input.json": "0d798633f7a8c2f9ed418418bd197be058464578c6d08fd2a8e21d84a3a5b950",
+        "results/transient/fixed_stores/closure/cache_replay/summary.json": "603167985318d8b3d0df2ffbb0086cb4acf4f55d9ba858c38e6fe1ccdee83a3a"
+      }
+    }
+  }
+}

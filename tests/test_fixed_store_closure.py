@@ -47,3 +47,11 @@ def test_reserve_probe_does_not_reset_the_thermal_state_or_change_the_mission():
         assert r['config']['design']['rated_pressure_Pa'][-1]>7900
     np.testing.assert_array_equal(np.array(restored['initial_state'])[:35],np.array(base['initial_state'])[:35])
     np.testing.assert_array_equal(np.array(restored['initial_state'])[39:],np.array(base['initial_state'])[39:])
+
+
+def test_exact_hydraulic_memoization_preserves_the_entire_closed_cycle():
+    check=historical_check(str(ROOT/'cache_replay'),manifest_path='investigations/fixed_stores/cache_evidence.json')
+    assert check['exact_all_summary_states_and_results'] and check['primary_equations_unchanged']
+    a=json.loads((ROOT/'restored/summary.json').read_text())
+    b=json.loads((ROOT/'cache_replay/summary.json').read_text())
+    assert {k:v for k,v in a.items() if k!='seconds'}=={k:v for k,v in b.items() if k!='seconds'}
