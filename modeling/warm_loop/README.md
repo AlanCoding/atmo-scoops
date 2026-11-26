@@ -50,3 +50,13 @@ Shell density, allowable stress, heat capacity and support allowance are explici
 capabilities. Initial temperature is the conserved state's reference condition.
 Pressure, gas charge, shell thickness, containment mass and package volume are
 outputs. Pressure is not an independently imposed temperature history.
+
+## Radiator-side transport
+
+The [finite tube-and-fin calculation](../../investigations/thermal_recovery/RADIATOR.md)
+resolves real-water axial cooling, nonlinear transverse fin conduction, liquid
+film and bond resistance, smooth-pipe/header losses, pressure skins, loop fluid
+and package envelopes. Its 441 K reference rejects 68.95 MW against an
+isothermal-area estimate of 99.03 MW. Pumping is 0.228 MW. This is a component
+map with analytic/resolution checks; 28.5 s branch residence and 66 t of loop
+water prevent treating it as a storage-free multiplier in a transient replay.

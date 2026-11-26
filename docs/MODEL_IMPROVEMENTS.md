@@ -197,3 +197,11 @@ packages (#14). Two capacities replay feasibly at **352.927 / 350.699 days**
 versus the 355.878-day source, including tighter checks and retained failed
 closure evidence. Radiator gradients, pumping/heat-exchanger hardware and
 cyclic diaphragm/material qualification remain separate open requirements.
+
+The [finite radiator transport screen](../investigations/thermal_recovery/RADIATOR.md)
+now resolves water-film/bond resistance, transverse fin temperature, axial
+coolant cooling and pipe/header pumping. Its reference rejects 68.95 MW rather
+than the isothermal-area estimate of 99.03 MW; 0.228 MW pumping is secondary.
+Matching that peak requires 49.4% more physical area. Explicit panel/fluid masses
+fit some former allowance choices, but deployment and a carried-energy loop
+replay remain necessary before using this as a new cycle or payoff result.

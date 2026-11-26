@@ -131,3 +131,8 @@ identifies a fluid-identity error; it does not qualify the mechanism or lifetime
 The subsequent [water inventory model](WATER_STORE.md) replaces the generic store
 optionally with finite fluid expansion, pressure containment and conserved
 internal energy. Its cycle comparisons are separate from this earlier audit.
+
+The [radiator transport calculation](RADIATOR.md) then resolves the cooler fin
+and coolant temperatures, pipe/header pumping and installed material/fluid
+volumes. It replaces neither the heat-store history nor the primary payoff with
+a static heat-rejection percentage.
