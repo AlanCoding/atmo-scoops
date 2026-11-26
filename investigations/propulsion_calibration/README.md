@@ -15,6 +15,11 @@ case passes nominal/tighter replay at **460.73 days**, versus **355.88 days** at
 60%. Those values are distinct from the older paper-only rows below. They still
 do not establish a measured air-propulsion efficiency or qualified hardware.
 
+The [ionization-consistent capability study](ION_BUDGET.md) now separates
+escaping chemical energy from retained heat, compares molecular/atomic exhaust
+at fixed orbit, and derives an analytic Isp trade. Its assumed conversion
+capability is explicitly distinct from the laboratory measurements below.
+
 ## Comparable evidence, with boundaries kept intact
 
 | Evidence | What it actually establishes | What must not be transferred |

@@ -1,0 +1,41 @@
+{
+  "source_sha256": {
+    "results/transient/ion_propulsion/molecular/input.json": "a20e1f0d88e0f7d4b2fd6c267aedcc556ce74c54233283ba0983306902eaf9cf",
+    "results/transient/ion_propulsion/molecular/summary.json": "dee328cda0103d45aafac6426f4a3f1d4d785006309e4608c182872ab8324da4",
+    "results/transient/ion_propulsion/molecular_mass/input.json": "ed7cc774ddc0e6f6dd7fc05667cbd1b33eeadb529dce4be26d69c5ef41af28f7",
+    "results/transient/ion_propulsion/molecular_mass/summary.json": "e9bd29853c5f96e91f29cf29d201c1c818e0fad31e47754a499084733eba16e3",
+    "results/transient/ion_propulsion/molecular_temperature/input.json": "99ceb73204d35462a0cfb4776c236372c9ffa65c46bf75378077db07a7ecde43",
+    "results/transient/ion_propulsion/molecular_temperature/summary.json": "984928ce70318b463f4ea838c5c6aa78744fa5a513004cc2b182db18c6a58a30"
+  },
+  "jacobian": [
+    [
+      -0.4870125479878382,
+      -0.6456122599180105
+    ],
+    [
+      -0.0004301608654913025,
+      -1.8233979491028833
+    ]
+  ],
+  "scaled_condition": 7.749321406587723,
+  "delta_mass_kg": -1.3871450979879734,
+  "delta_temperature_K": 0.0934608928370491,
+  "target_delta_Pa": -20.441612981449907,
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "investigations.propulsion_calibration.ion_run",
+    "--path",
+    "molecular",
+    "--reserve-delta-kg",
+    "-1.3871450979879734",
+    "--temperature-delta-K",
+    "0.0934608928370491",
+    "--target-delta-Pa",
+    "-20.441612981449907",
+    "--output",
+    "results/transient/ion_propulsion/molecular_restored"
+  ],
+  "qualified": false,
+  "target_policy": "Fixed orbit and >=99.9% capture. Match reported receiver pressure to initial changed-thermal-state peak; vessel rating unchanged. This is not restoration to the old pressure target or a new optimized orbit."
+}

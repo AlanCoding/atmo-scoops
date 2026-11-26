@@ -1,0 +1,66 @@
+{
+  "canonical_equation_sha256": "d2715cfbfb2313bbf34974c69183200658960936696c0b30ce50a0c69ce134cd",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/propulsion_calibration/ion_source.zip": "d23f280576b4815df6c6cc369d80dd670256b2a712d00f379a31cf84ff371f95"
+  },
+  "checkpoints": {
+    "results/transient/ion_propulsion": {
+      "original_validation": {
+        "accepted_equation_cases": [
+          "atomic_restored",
+          "atomic_tight",
+          "fixed",
+          "molecular_restored",
+          "molecular_tight"
+        ],
+        "qualified": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "results/transient/ion_propulsion/atomic/input.json": "c31b95422330ab39eb012999c33a236c27dbb9a658c613e3fc254ec7a0a6314e",
+        "results/transient/ion_propulsion/atomic/summary.json": "68ff2dbf3c802db17cecbb341d62dee70d7aeb1199801dcaa75d32e7b51aec6e",
+        "results/transient/ion_propulsion/atomic_mass/input.json": "9d900ee0e099b7170f149a91b4b3fcf81102768b11f96bed733022d320a87036",
+        "results/transient/ion_propulsion/atomic_mass/summary.json": "80cf1d76fad4d2ce6d1ae58ad4abb8c52e7d8a3a570be0c16d3ec44e0453e05f",
+        "results/transient/ion_propulsion/atomic_restored/input.json": "7ed5904125ff1ffa471ac59982d36ca539677c6a4052403ff30c9966fbb9e7f6",
+        "results/transient/ion_propulsion/atomic_restored/summary.json": "c98eb8de35c8d4f4ef5674a24a0ef549624dc82482f77ff2ec726b304aa2b5da",
+        "results/transient/ion_propulsion/atomic_temperature/input.json": "399cec728b79806f2c29d1ce1165279b9a7085eb2339362b7f8560d9b20f2a45",
+        "results/transient/ion_propulsion/atomic_temperature/summary.json": "02039e7ada99f773bd52011c1a2d01318538eb4b871770261f7249c68385d33d",
+        "results/transient/ion_propulsion/atomic_tight/input.json": "cce0c66d725fc61206e23fc775734c672ff76cdadd81a390dde5e91c565a7444",
+        "results/transient/ion_propulsion/atomic_tight/summary.json": "e26fc8726f42c50027ce3b43265acbf2c4531a23edddb6709f10d67a775d244a",
+        "results/transient/ion_propulsion/fixed/input.json": "82ca64ea616a3a893cfb9518a000dd50a669cb367cf3f383625494f0780149e5",
+        "results/transient/ion_propulsion/fixed/summary.json": "dbe6866aacf3fcb282a26974ef35d08257c0973acaa8d946b8a0304a5cb94007",
+        "results/transient/ion_propulsion/molecular/input.json": "a20e1f0d88e0f7d4b2fd6c267aedcc556ce74c54233283ba0983306902eaf9cf",
+        "results/transient/ion_propulsion/molecular/summary.json": "dee328cda0103d45aafac6426f4a3f1d4d785006309e4608c182872ab8324da4",
+        "results/transient/ion_propulsion/molecular_mass/input.json": "ed7cc774ddc0e6f6dd7fc05667cbd1b33eeadb529dce4be26d69c5ef41af28f7",
+        "results/transient/ion_propulsion/molecular_mass/summary.json": "e9bd29853c5f96e91f29cf29d201c1c818e0fad31e47754a499084733eba16e3",
+        "results/transient/ion_propulsion/molecular_restored/input.json": "d4ed1118a5d4294ed2c44abf16f241000700cdb88c7cf556b0564cda66275af1",
+        "results/transient/ion_propulsion/molecular_restored/summary.json": "dc82c7b993739d76ecec96ef1be615264505916bc5c68fb1a7bcb3187741e481",
+        "results/transient/ion_propulsion/molecular_temperature/input.json": "99ceb73204d35462a0cfb4776c236372c9ffa65c46bf75378077db07a7ecde43",
+        "results/transient/ion_propulsion/molecular_temperature/summary.json": "984928ce70318b463f4ea838c5c6aa78744fa5a513004cc2b182db18c6a58a30",
+        "results/transient/ion_propulsion/molecular_tight/input.json": "95ef2cd0dfb0791a7236318dfc9db6e0b5151ce564369d542510084a894461e7",
+        "results/transient/ion_propulsion/molecular_tight/summary.json": "ffa0eefaedf7d3665b7af2098a0f0d012e7bf951e2dc231ad5b56b18129dfe7f",
+        "results/transient/ion_propulsion/atomic_correction.json": "638b1f03f9d22ff171d048b272b0d0fe33394e35036e47ceb73dfe04b646adec",
+        "results/transient/ion_propulsion/molecular_correction.json": "4dc6228bbdbffa062ef40546f1f7ce4b2e7d74770f737181b33ab5cc2dc955f4",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "investigations/propulsion_calibration/ion_results.json": "a69757d597a62b148ec12ee736ea42bdf9b5ef0976936c325e550774eec8541c",
+        "investigations/propulsion_calibration/ion_curves.npz": "64a5a4d77a4a031b631882fdb5c52bdcd67327ecfd14d150de9c41ad94a54225",
+        "investigations/propulsion_calibration/ion_paper.json": "f9c17ce44f22155f9ed0172fa7215c90ba03fbc4257b0ba385cb0781982a5e44",
+        "investigations/propulsion_calibration/ion_isp.svg": "92dfa4ea6508de1533ce1ef4c6058d0635fe5db95e35208948d04aef2c670845",
+        "investigations/propulsion_calibration/ion_isp.png": "f034b36fe9f8657dce4790696d554b01ed5d1fa160dbc295950f3035d8061a3a"
+      }
+    }
+  },
+  "profile_format": "Exact saved-state subset: 1001 whole-cycle times plus 301 perigee times and burn endpoints. Full histories regenerable. Runtime unchanged; report script archived with this compact serialization."
+}

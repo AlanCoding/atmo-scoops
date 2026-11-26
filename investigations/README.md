@@ -139,3 +139,5 @@ General component calculations and annotated references live in
 - [Coupled propulsion efficiency sensitivity](propulsion_calibration/COUPLED.md): explicit power/thermal resizing and reserve/perigee correction, with a 460.73-day 40% case; no measured air-thruster map claimed.
 
 - [Finite water thermal inventory](thermal_recovery/WATER_STORE.md): real expansion/pressure, charged containment and coupled cycle sensitivity.
+
+- [Ionization, Isp and retained propulsion heat](propulsion_calibration/ION_BUDGET.md): energy-consistent molecular/atomic capability comparisons and a separately labeled analytic Isp worksheet.

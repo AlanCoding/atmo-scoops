@@ -278,3 +278,9 @@ than the isothermal-area estimate of 99.03 MW; 0.228 MW pumping is secondary.
 Matching that peak requires 49.4% more physical area. Explicit panel/fluid masses
 fit some former allowance choices, but deployment and a carried-energy loop
 replay remain necessary before using this as a new cycle or payoff result.
+
+The [ionization-consistent propulsion worksheet](../investigations/propulsion_calibration/ION_BUDGET.md)
+links Isp to chemical/kinetic exhaust energy and retained heat before sizing the
+power system. It distinguishes fixed-orbit coupled capability comparisons from
+a separate analytic Isp optimum; neither is a measured air-thruster map. The
+existing scalar interface and published reference remain unchanged.
