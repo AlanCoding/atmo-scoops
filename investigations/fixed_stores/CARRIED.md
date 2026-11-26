@@ -75,3 +75,48 @@ MPLCONFIGDIR=/tmp/atmo-mpl .venv/bin/python -m investigations.fixed_stores.seque
 ```
 
 Completed evidence paths deliberately refuse overwrite.
+
+## Faster coast circulation: five carried passes
+
+A separate case raises tube speed from 0.3 to **1 m/s** and pays for the
+corresponding manifold, coolant and pump sizing. Craft mass becomes **17,655.43 t**,
+23.08 t above the slow-circulation case. The gas sheets, metal inventories,
+2 mm tube diameter, 0.5 m coolant-spine spacing and four radiator areas stay fixed.
+No gas-side performance improvement is assigned to the additional plumbing.
+
+Before this run, the fixed receiver-pressure target was explicitly changed from
+a stopping rule to an observed residual. This allows thermal recovery to be
+examined without interpreting an old target match as a hardware limit. Its
+failed margin is still recorded, and no periodic payoff is accepted. Actual
+pressure ratings, collection, gas supply, power, phase and material limits still
+stop the sequence if violated.
+
+| Pass | New liquid | Peak local coolant | Thermal closure norm (≤1 passes) | Reserve mass change | Reserve energy change | Receiver target error |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 3,617.039 kg | 496.354 K | 38.628 | +11.451 kg | −1.351 MJ | −9.120 Pa |
+| 2 | 3,630.879 kg | 495.213 K | 0.784 | −2.277 kg | −22.551 MJ | −159.339 Pa |
+| 3 | 3,622.757 kg | 495.113 K | 0.054 | +5.853 kg | −3.890 MJ | −176.178 Pa |
+| 4 | 3,624.460 kg | 495.103 K | 0.0054 | +4.150 kg | −0.876 MJ | −175.209 Pa |
+| 5 | 3,626.259 kg | 495.102 K | 0.0034 | +2.349 kg | −0.314 MJ | −173.408 Pa |
+
+All five forward passes finish in 249–259 s with every physical path screen
+passing. The local/remote thermal closure norm tests every spatial solid cell
+and both coolant inventories, not just mean rack temperature. The fifth pass's
+**358.49-day quotient remains diagnostic** because the reserve is still gaining
+gas and the chosen receiver target is unmatched. Continuing arbitrary passes
+is not necessary to identify this distinction: thermal recovery is fast enough
+in this model, while reserve initial state needs a separate closure solve.
+
+![Five carried faster-circulation passes](carried_fast.png)
+
+The [faster-case evidence](carried_fast_evidence.json) preserves exact handoffs,
+unchanged hardware, all target misses and the explicitly declared stopping
+policy. A receiver pressure target is a design-matching condition; it is not
+the pressure-vessel rating. Whether to select a new perigee or a different
+derived target depends on the intended design comparison, and must be stated
+before interpreting a restored result.
+
+```sh
+.venv/bin/python -m investigations.fixed_stores.coupled_sequence --nodes 8 --speed 1 --observe-fill-target --output results/transient/fixed_stores/coupled_sequence/fast_n8
+MPLCONFIGDIR=/tmp/atmo-mpl .venv/bin/python -m investigations.fixed_stores.sequence_evidence results/transient/fixed_stores/coupled_sequence/fast_n8 carried_fast
+```

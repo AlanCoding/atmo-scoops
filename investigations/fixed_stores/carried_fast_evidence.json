@@ -1,0 +1,45 @@
+{
+  "canonical_equation_sha256": "f88c702175ca59ce41a27c398cddc3c89a596c5c1ab16ac61471924ec06fc7d6",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/fixed_stores/carried_fast_source.zip": "b4890b82f1ee7e17711fc4bae61c891e1452c17f812731830c767ae1c591cebe"
+  },
+  "checkpoints": {
+    "results/transient/fixed_stores/coupled_sequence/fast_n8": {
+      "original_validation": {
+        "completed_passes": 5,
+        "requested_passes": 5,
+        "stop": null,
+        "exact_handoffs": true,
+        "hardware_unchanged": true,
+        "qualified": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "results/transient/fixed_stores/coupled_sequence/fast_n8/input.json": "e58650550f437cce8b745b7d6ed4af45662ec353d9c2ecbc520bcb6c6eb9bf4d",
+        "results/transient/fixed_stores/coupled_sequence/fast_n8/summary.json": "ff25e9659194410b9e4fb1767113e3725dbb56727689c03f2898b1e14ddca138",
+        "results/transient/fixed_stores/coupled_sequence/fast_n8/pass_1/summary.json": "e7b947911e2d6eaebf8b5e805fe0f204ab08e50747589a5a7fa593ed0e894a7e",
+        "results/transient/fixed_stores/coupled_sequence/fast_n8/pass_2/summary.json": "b4530397b2acd23a278b313e1d6231ea6c8aedd726565c9d0fced4d1eff0aa40",
+        "results/transient/fixed_stores/coupled_sequence/fast_n8/pass_3/summary.json": "1738ec8e074e54de83dc025ce27b922368f315fc41836671ad891f2fee2c32bd",
+        "results/transient/fixed_stores/coupled_sequence/fast_n8/pass_4/summary.json": "8c9f68f252e21712ef08639cc709202ca2778540d980d2d2134e2ca8642b3234",
+        "results/transient/fixed_stores/coupled_sequence/fast_n8/pass_5/summary.json": "e58e5e606b38bddea22c07b528fab3141792bcbc92e50b52c1dbece6d5dd3a59",
+        "results/transient/fixed_stores/coupled_sequence/fast_n8/pass_1/profiles.npz": "b7a787822f92979d2f6126cab6668f72c57dc7b29859d1fe08d59c834703332c",
+        "results/transient/fixed_stores/coupled_sequence/fast_n8/pass_2/profiles.npz": "e82cd79bf9963474237d31f6cf99fcea790a04ed93f02646f4e3f14200167801",
+        "results/transient/fixed_stores/coupled_sequence/fast_n8/pass_3/profiles.npz": "82609be4ebdc9eef539090ad4ba819646ae658795e74134584a1c4fccceb51f0",
+        "results/transient/fixed_stores/coupled_sequence/fast_n8/pass_4/profiles.npz": "89f061eac0f7c43a7f53cd90d0b7b32b1bc8e0b9cda72e5d1fd7c76504b88404",
+        "results/transient/fixed_stores/coupled_sequence/fast_n8/pass_5/profiles.npz": "00038927bc0f062b91c588d71687a436e8c631f06833ea767804eb5a2aca7489"
+      }
+    }
+  }
+}

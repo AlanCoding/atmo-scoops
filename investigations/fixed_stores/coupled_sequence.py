@@ -18,6 +18,7 @@ from .coupled_run import BASIS
 def main():
     p=argparse.ArgumentParser();p.add_argument('--nodes',type=int,default=8)
     p.add_argument('--speed',type=float,default=.3);p.add_argument('--cycles',type=int,default=5)
+    p.add_argument('--observe-fill-target',action='store_true',help='Record fixed receiver-target misses without stopping; never waive material, phase, pressure, power or capture screens')
     p.add_argument('--output',type=Path,required=True);a=p.parse_args()
     if not 1<=a.cycles<=5:p.error('At most five explicit passes')
     if (a.output/'input.json').exists():raise FileExistsError('Preserve complete and interrupted sequences')
@@ -26,6 +27,7 @@ def main():
     cfg['design'].update(rtol=1e-8,integrator='BDF_adaptive',compression_model='HEOS_table',
         state_coordinates='fixed_air',max_rhs_evaluations=250000)
     req=dict(config=cfg,nodes=a.nodes,speed_m_s=a.speed,cycles=a.cycles,
+        observe_fill_target=a.observe_fill_target,
         primary_sha256=model_hash(),source=str(BASIS),source_sha256=hashlib.sha256(BASIS.read_bytes()).hexdigest(),
         component_sha256={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in Path(__file__).parent.glob('*.py')})
     (a.output/'input.json').write_text(json.dumps(req,indent=2)+'\n')
@@ -56,7 +58,9 @@ def main():
             base=r['physical_state']['terminal_after_offload'];thermal=r['cooling']['terminal_state_MJ']
             # Closure drift is allowed to evolve. Invalid material/phase/pressure,
             # power or capture paths are not granted additional unsafe passes.
-            failed={k:v for k,v in r['margins'].items() if k!='periodic' and v < -1e-6}
+            observed={'periodic'}|({'receiver_fill_Pa'} if a.observe_fill_target else set())
+            failed={k:v for k,v in r['margins'].items() if k not in observed and v < -1e-6}
+            row['observed_target_failure']={k:v for k,v in r['margins'].items() if k=='receiver_fill_Pa' and v < -1e-6}
             if failed:stop=dict(reason='physical path or fixed-target failure',failed=failed)
         except Exception as exc:
             row=dict(pass_number=i+1,error=repr(exc),qualified=False,operating_payoff_days=None)
@@ -67,6 +71,7 @@ def main():
         print(json.dumps({k:row.get(k) for k in ('pass_number','seconds','net_liquid_kg','diagnostic_payoff_days','error')}),flush=True)
         if stop:break
     report=dict(passes=rows,stop=stop,requested_passes=a.cycles,completed_passes=sum('error' not in r for r in rows),
+        receiver_fill_target_observed_only=a.observe_fill_target,
         physical_state_reset=False,hardware_resized=False,qualified=False,operating_payoff_days=None,
         scope='Externally carried operating-orbit passes; all thermal/base states preserved and fresh liquid offloaded. No accepted v1.1 hardware or delivered payoff.')
     (a.output/'summary.json').write_text(json.dumps(report,indent=2,allow_nan=False)+'\n')
