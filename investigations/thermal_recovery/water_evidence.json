@@ -1,0 +1,135 @@
+{
+  "canonical_equation_sha256": "ce2a2e38349a3d962c2c9bc196903aaba79e583d2c191a4c13a6ee72da382c22",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/thermal_recovery/water_primary_source.zip": "5565c109bab2215a9b92107fcffdba965079b296b4ac1c65080595cca56c6c22"
+  },
+  "checkpoints": {
+    "results/transient/water_store/nominal": {
+      "original_validation": {
+        "feasible": true,
+        "qualified": false,
+        "operating_payoff_days": 352.926956519863
+      },
+      "artifact_files": {
+        "investigations/thermal_recovery/water_cycle.py": "1ae22ef3284a823fd508dbb6fab8a2658a0c617413683a433807fa2b174ba573",
+        "investigations/thermal_recovery/water_restore.py": "fde0f81cfb07503e79c932316d4220b841d9ebe16c10d64681dced92f4a620a9",
+        "investigations/thermal_recovery/water_screen.py": "7ada6459614e87f0b7c0f398068bc74b2af9fbf1ec34457a1a11f1e182e32292",
+        "investigations/thermal_recovery/water_screen.json": "785479c980ba37a4bf6f228fbcaaaa54d43178985286dec9e7674f3d6dd6986e",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "results/transient/water_store/restoration.json": "fdd81a9ea4c67af5399955a2c898d3e9dea066784791a8a4c2a332d1a7deb3fb",
+        "results/transient/water_store/nominal/input.json": "6f93dbc679a46f305bded3f0a2ef7fcec21e12f98c9dd12f2dc857c133f0b634",
+        "results/transient/water_store/nominal/summary.json": "a1f90f0a2895e0391dd87b658c04797f2703209df4f7646cea4ba478a6ab6689",
+        "results/transient/water_store/nominal/curves.npz": "76cf40c606a4ae8397f1fd11c1055f4af4b460ee4a1e9ac073b73a4c93a6517a",
+        "results/transient/water_store/nominal/warm.npz": "811bfd53254817b48e86ec61333115f5c23b4de53a2618804b4705abc406c38d"
+      }
+    },
+    "results/transient/water_store/tighter": {
+      "original_validation": {
+        "feasible": true,
+        "qualified": false,
+        "operating_payoff_days": 352.92700755324165
+      },
+      "artifact_files": {
+        "investigations/thermal_recovery/water_cycle.py": "1ae22ef3284a823fd508dbb6fab8a2658a0c617413683a433807fa2b174ba573",
+        "investigations/thermal_recovery/water_restore.py": "fde0f81cfb07503e79c932316d4220b841d9ebe16c10d64681dced92f4a620a9",
+        "investigations/thermal_recovery/water_screen.py": "7ada6459614e87f0b7c0f398068bc74b2af9fbf1ec34457a1a11f1e182e32292",
+        "investigations/thermal_recovery/water_screen.json": "785479c980ba37a4bf6f228fbcaaaa54d43178985286dec9e7674f3d6dd6986e",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "results/transient/water_store/restoration.json": "fdd81a9ea4c67af5399955a2c898d3e9dea066784791a8a4c2a332d1a7deb3fb",
+        "results/transient/water_store/tighter/input.json": "e03c3592b051ca4f5978f23da91ec96f19730a5fa705a93c8fa137f153bcd52b",
+        "results/transient/water_store/tighter/summary.json": "5559161c0e0fad4b2cb12704361eecb708b1a3362ea87b5d419b4e4c39a50bef",
+        "results/transient/water_store/tighter/curves.npz": "44fbfc73fa9b5e2a21c869a467634ad7d227539b2048beb10df32552e91cedd9",
+        "results/transient/water_store/tighter/warm.npz": "1e056b7f3b9ff71cd1597c987a5394544440012be94d6bbd6cd8ca0af703c4ca"
+      }
+    },
+    "results/transient/water_store/smaller": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/thermal_recovery/water_cycle.py": "1ae22ef3284a823fd508dbb6fab8a2658a0c617413683a433807fa2b174ba573",
+        "investigations/thermal_recovery/water_restore.py": "fde0f81cfb07503e79c932316d4220b841d9ebe16c10d64681dced92f4a620a9",
+        "investigations/thermal_recovery/water_screen.py": "7ada6459614e87f0b7c0f398068bc74b2af9fbf1ec34457a1a11f1e182e32292",
+        "investigations/thermal_recovery/water_screen.json": "785479c980ba37a4bf6f228fbcaaaa54d43178985286dec9e7674f3d6dd6986e",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "results/transient/water_store/restoration.json": "fdd81a9ea4c67af5399955a2c898d3e9dea066784791a8a4c2a332d1a7deb3fb",
+        "results/transient/water_store/smaller/input.json": "bca297449b35d912830970eaf76aa27f8ecea371754c1cc00a5bc340711ec8f5",
+        "results/transient/water_store/smaller/summary.json": "c3270de3aa005dfeb7ae2f985df62d5f24c3f31f177b3d6aaf9a27ac7e43d755",
+        "results/transient/water_store/smaller/curves.npz": "db010de743527a3e70bf10cc4d19548c34ac9c3ff44cbd9097a0c333185098c7",
+        "results/transient/water_store/smaller/warm.npz": "7633f3caa9cacde77488245e6d48fdf868b6f0e1c1ae9d66d05aac10c0d12614"
+      }
+    },
+    "results/transient/water_store/smaller_probe": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/thermal_recovery/water_cycle.py": "1ae22ef3284a823fd508dbb6fab8a2658a0c617413683a433807fa2b174ba573",
+        "investigations/thermal_recovery/water_restore.py": "fde0f81cfb07503e79c932316d4220b841d9ebe16c10d64681dced92f4a620a9",
+        "investigations/thermal_recovery/water_screen.py": "7ada6459614e87f0b7c0f398068bc74b2af9fbf1ec34457a1a11f1e182e32292",
+        "investigations/thermal_recovery/water_screen.json": "785479c980ba37a4bf6f228fbcaaaa54d43178985286dec9e7674f3d6dd6986e",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "results/transient/water_store/restoration.json": "fdd81a9ea4c67af5399955a2c898d3e9dea066784791a8a4c2a332d1a7deb3fb",
+        "results/transient/water_store/smaller_probe/input.json": "53f4d8e310bc11fbdee950325da7a5ddb0b14a1014304e26797a01b53315b841",
+        "results/transient/water_store/smaller_probe/summary.json": "68bc5e706ee94f0bb88952919685994ea4841997e87641b44cbface75f2bb146",
+        "results/transient/water_store/smaller_probe/curves.npz": "b4a739a2709104d7073ec451b956277a3ee5a1b0e82cb205415b84391411df06",
+        "results/transient/water_store/smaller_probe/warm.npz": "7db11a72bf9dc437f6f394b9468ae09957f2f6a0a9a1643a5e6d1755f1c824fb"
+      }
+    },
+    "results/transient/water_store/smaller_restored": {
+      "original_validation": {
+        "feasible": true,
+        "qualified": false,
+        "operating_payoff_days": 350.69931785803874
+      },
+      "artifact_files": {
+        "investigations/thermal_recovery/water_cycle.py": "1ae22ef3284a823fd508dbb6fab8a2658a0c617413683a433807fa2b174ba573",
+        "investigations/thermal_recovery/water_restore.py": "fde0f81cfb07503e79c932316d4220b841d9ebe16c10d64681dced92f4a620a9",
+        "investigations/thermal_recovery/water_screen.py": "7ada6459614e87f0b7c0f398068bc74b2af9fbf1ec34457a1a11f1e182e32292",
+        "investigations/thermal_recovery/water_screen.json": "785479c980ba37a4bf6f228fbcaaaa54d43178985286dec9e7674f3d6dd6986e",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "results/transient/water_store/restoration.json": "fdd81a9ea4c67af5399955a2c898d3e9dea066784791a8a4c2a332d1a7deb3fb",
+        "results/transient/water_store/smaller_restored/input.json": "467d67529d49b4a929701dd2d2266ea94404e87c41e917dc9f7cf31956ed3154",
+        "results/transient/water_store/smaller_restored/summary.json": "996bb025214596154b040a263fa9c518fcbba5d11dabe3ad6dc9a7bb666ee0f5",
+        "results/transient/water_store/smaller_restored/curves.npz": "74c83a488cd9b9e3fc73a86c69d492090a70351725890f37f66e96617b61a065",
+        "results/transient/water_store/smaller_restored/warm.npz": "14bad85375b3e0b75b9554281f04903aed3850ebd0154e602ca0f0c361d6f035"
+      }
+    },
+    "results/transient/water_store/smaller_refined": {
+      "original_validation": {
+        "feasible": true,
+        "qualified": false,
+        "operating_payoff_days": 350.69936777016096
+      },
+      "artifact_files": {
+        "investigations/thermal_recovery/water_cycle.py": "1ae22ef3284a823fd508dbb6fab8a2658a0c617413683a433807fa2b174ba573",
+        "investigations/thermal_recovery/water_restore.py": "fde0f81cfb07503e79c932316d4220b841d9ebe16c10d64681dced92f4a620a9",
+        "investigations/thermal_recovery/water_screen.py": "7ada6459614e87f0b7c0f398068bc74b2af9fbf1ec34457a1a11f1e182e32292",
+        "investigations/thermal_recovery/water_screen.json": "785479c980ba37a4bf6f228fbcaaaa54d43178985286dec9e7674f3d6dd6986e",
+        "investigations/propulsion_calibration/coupled_basis.json": "4d53a5a85983fdc18d45f9a87ec3b55ee028fd16c6a0631da9b381ccb91bef65",
+        "results/transient/water_store/restoration.json": "fdd81a9ea4c67af5399955a2c898d3e9dea066784791a8a4c2a332d1a7deb3fb",
+        "results/transient/water_store/smaller_refined/input.json": "7a08c60b2c0afb3d3b72a2ec6e5f831e0bc2153a7b0611b778bbf100bac7fdfc",
+        "results/transient/water_store/smaller_refined/summary.json": "f4a6d35471729480d4a288238d41302306593ad1db0144b90bf0b838ece4d085",
+        "results/transient/water_store/smaller_refined/curves.npz": "9a360d553da7e944da1c85eeede7e927b58d1f1a91b935d40e7c563d5cbc8500",
+        "results/transient/water_store/smaller_refined/warm.npz": "1bdb8057fe4aee538f46c6fae841b796b165f3f9bf2d838a0dcb131c7e364f08"
+      }
+    }
+  },
+  "meaning": "Exact optional warm-inventory equations; qualified false. Default generic model and published source preserved."
+}

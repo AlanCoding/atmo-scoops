@@ -189,3 +189,11 @@ front/bulk temperature separation under that flow hypothesis, but the hot
 entrance lies outside the qualified transport regime. It therefore identifies
 a spatial mixing/heat-placement requirement for #5/#9, rather than establishing
 a reusable perigee limit or changing the published payoff.
+
+The [finite water thermal store](../investigations/thermal_recovery/WATER_STORE.md)
+replaces the generic warm inventory optionally with HEOS water/nitrogen states,
+a rigid-volume expansion solve, pressure-shell/support mass and real module
+packages (#14). Two capacities replay feasibly at **352.927 / 350.699 days**
+versus the 355.878-day source, including tighter checks and retained failed
+closure evidence. Radiator gradients, pumping/heat-exchanger hardware and
+cyclic diaphragm/material qualification remain separate open requirements.

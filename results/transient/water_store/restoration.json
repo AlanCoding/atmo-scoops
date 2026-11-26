@@ -1,0 +1,21 @@
+{
+  "residual_kg": -0.17362995399862058,
+  "derivative_kg_per_kg": -0.4858259471325823,
+  "reserve_delta_kg": -0.3573912736102521,
+  "source_sha256": {
+    "results/transient/water_store/smaller/summary.json": "c3270de3aa005dfeb7ae2f985df62d5f24c3f31f177b3d6aaf9a27ac7e43d755",
+    "results/transient/water_store/smaller_probe/summary.json": "68bc5e706ee94f0bb88952919685994ea4841997e87641b44cbface75f2bb146"
+  },
+  "method": "Measured one-coordinate external Newton correction. All original energy/species/path tolerances remain active; no nested cycle iteration.",
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "investigations.thermal_recovery.water_cycle",
+    "--water-fraction",
+    ".4",
+    "--reserve-delta-kg",
+    "-0.3573912736102521",
+    "--output",
+    "results/transient/water_store/smaller_restored"
+  ]
+}

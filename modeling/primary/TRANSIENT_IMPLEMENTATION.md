@@ -156,6 +156,17 @@ The warm thermal store currently uses a **generic sensible-storage capability**:
 ammonia inventory; ammonia near its critical region must not be represented by
 that constant-cp model without a separate property/tank design.
 
+An optional `capabilities.warm_store_model="water_accumulator"` replaces that
+inventory with HEOS liquid water plus a separated nitrogen cushion and pressure
+shells. `design.warm_store_kg` then denotes water alone; installed mass also
+includes nitrogen, shells and an explicit support allowance. Pressure and
+expansion are solved from a rigid-volume equation; total internal energy stays
+in the existing warm-state coordinate. Pressure rating, bounded properties and
+package displacement are enforced. See [the component model and coupled
+comparison](../../investigations/thermal_recovery/WATER_STORE.md). This is not
+a complete replacement for the finite-flow radiator/transport hardware.
+
+
 ## Objective, closure and numerical domain
 
 ```

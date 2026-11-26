@@ -127,3 +127,7 @@ reject unattainable equilibrium temperatures and conserve pump enthalpy duty.
 Issue #14 remains open for a selected material/loop/pressure-panel design and
 its coupled replay. The present evidence supports a cooldown opportunity and
 identifies a fluid-identity error; it does not qualify the mechanism or lifetime.
+
+The subsequent [water inventory model](WATER_STORE.md) replaces the generic store
+optionally with finite fluid expansion, pressure containment and conserved
+internal energy. Its cycle comparisons are separate from this earlier audit.

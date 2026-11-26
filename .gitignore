@@ -56,3 +56,6 @@ results/transient/compressor_resized/**/cycle.json.gz
 
 # Retain compact propulsion capability evidence, not full exploratory trajectories.
 results/transient/propulsion_coupled/**/cycle.json.gz
+
+# Regenerated full real-fluid warm-store trajectories; keep curated summaries.
+results/transient/water_store/**/cycle.json.gz

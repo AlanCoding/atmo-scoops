@@ -12,8 +12,10 @@ from ..reboost import arc_restore
 from .thermo import properties,Y
 from .drag import skin_impulse,flat_plate_laminar
 from .gas_feed import hardware as gas_hardware
+from .warm_store import model as warm_store_model
 
 def compile_hardware(d,c):
+ warm_hardware=warm_store_model(d,c).hardware()
  o=Orbit(d.perigee_km,d.apogee_km);start=-max(1200.,d.burn_s/2+c.spin_s+10,d.pump_lead_s+10);end=start+o.period
  if end<d.plant_stop_s+300:raise ValueError('Orbit leaves insufficient post-processing recovery window')
  times=np.linspace(start,end,2401);phase=np.where(times>o.period/2,times-o.period,times)
@@ -74,11 +76,11 @@ def compile_hardware(d,c):
   solar=d.solar_area_m2*c.solar_W_m2/c.solar_W_kg,
   battery=max(d.battery_MWh*1e6/c.battery_Wh_kg,d.battery_MW*1e6/c.battery_W_kg),
   bus=d.bus_MW*1000*c.bus_kg_kW,thrusters=power/1000*c.thruster_kg_kW,
-  warm_store=d.warm_store_kg,warm_radiator=d.warm_radiator_m2*2*c.radiator_kg_m2,
+  warm_store=warm_hardware['mass_kg'],warm_radiator=d.warm_radiator_m2*2*c.radiator_kg_m2,
   liquid_tanks=300*d.liquid_tank_m3,auxiliary=5000.)
  if gas_system['enabled']:masses['gas_reserve_system']=gas_system['mass_kg']
  packages=dict(solar=d.solar_area_m2*c.solar_W_m2/40000,warm_radiator=d.warm_radiator_m2*.02,
-  battery=max(d.battery_MWh*1e6/280000,masses['battery']/1800),warm_store=d.warm_store_kg/800,
+  battery=max(d.battery_MWh*1e6/280000,masses['battery']/1800),warm_store=warm_hardware['package_m3'],
   machines=sum(masses[k] for k in ['dive_compressors','coast_compressors','refrigerator','external_exchangers','separator','bus','thrusters','rack_mechanisms','auxiliary'])/c.machinery_kg_m3,
   liquid_tanks=d.liquid_tank_m3*1.2)
  if d.propellant_storage=='valve':packages['machines']-=masses['thrusters']/c.machinery_kg_m3
@@ -148,7 +150,7 @@ def compile_hardware(d,c):
  masses['pressure_vessels']=vessel;masses['hull']=math.pi*outside*length*4
  masses['margin']=sum(masses.values())*c.margin
  prop=J*penalty['impulse_multiplier']/(d.isp_s*9.80665)
- return dict(orbit=o,geometry=geom,stage_packing=packing,gas_system=gas_system,banks=banks,coast_banks=coast,masses_kg=masses,dry_kg=sum(masses.values()),packages_m3=packages,bay_m=bay,length_m=length,outside_m=outside,
+ return dict(orbit=o,warm_store=warm_hardware,geometry=geom,stage_packing=packing,gas_system=gas_system,banks=banks,coast_banks=coast,masses_kg=masses,dry_kg=sum(masses.values()),packages_m3=packages,bay_m=bay,length_m=length,outside_m=outside,
   thrust_W=power,required_impulse_Ns=J*penalty['impulse_multiplier'],geometric_impulse_Ns=inlet_impulse,total_drag_impulse_Ns=J,skin_friction=skin,skin_impulse_fraction=skin['impulse_Ns']/inlet_impulse,unresolved_exospheric_incident_kg=float(np.trapezoid(supply*(1-inlet_window),times)),propellant_reference_kg=prop,arc=penalty,
   start_s=start,end_s=end,forcing=dict(time=times,phase=phase,supply=supply*inlet_window,pressure=state['ram_Pa']*inlet_window,temperature=state['temperature_K'],speed=state['speed_m_s'],density=state['density_kg_m3']),
   array_motion_s=math.sqrt(d.solar_area_m2)/c.deployment_m_s,radiator_motion_s=math.sqrt(d.warm_radiator_m2)/c.deployment_m_s,

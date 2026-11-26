@@ -16,6 +16,7 @@ from .thermo import properties,Y
 from .gas_feed import state as gas_state, valve_flow
 from .porous import pump_flow,suction_pressure,viscosity
 from .loss_power_screen import charge as rack_power_charge
+from .warm_store import model as warm_store_model
 
 LEDGERS=['in_N2','in_O2','in_Ar','lost_N2','lost_O2','lost_Ar','made_N2','made_O2','made_Ar','prop_N2','prop_O2','prop_Ar','mix_kg','solar_MJ','radiated_MJ','boundary_MJ','exhaust_MJ','unmet_MJ','thrust_Ns','shaft_MJ','plant_MJ']+[f'rack_loss_{i}_MJ' for i in range(5)]
 class ConstraintViolation(RuntimeError):
@@ -26,6 +27,7 @@ LI={name:40+i for i,name in enumerate(LEDGERS)}
 
 def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=None):
  d,c=read_config(config);power_only=d.rack_loss_mode=='power_only';hydraulic_loss=c.rack_loss_multiplier if not power_only else 0.;hw=compile_hardware(d,c);th=properties();geom=hw['geometry'];mats=[material(n) for n in d.materials]
+ warm_store=warm_store_model(d,c)
  wall_enabled=c.wall_thermal_model=='lumped';physical_size=41 if wall_enabled else 40
  ledgers=LEDGERS+(['skin_Ns','wall_heat_MJ','wall_emission_MJ','wall_to_buffer_MJ'] if wall_enabled else [])
  LI={name:physical_size+i for i,name in enumerate(ledgers)}
@@ -45,7 +47,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  for i in range(5):
   trace=d.chamber_initial_pressure_Pa*V[i]/(float(Y@th.R)*300.)
   y0[3*i:3*i+3]=trace*Y;y0[15+i]=trace*float(Y@th.at(300.)[0]-float(Y@th.R)*300.)/1e6
- capacity=d.battery_MWh*3600.;y0[25]=capacity*d.battery_initial_soc;y0[26]=d.warm_store_kg*c.buffer_cp_J_kg_K*d.warm_initial_K/1e6;y0[27:30]=d.reserve_kg*Y
+ capacity=d.battery_MWh*3600.;y0[25]=capacity*d.battery_initial_soc;y0[26]=warm_store.energy(d.warm_initial_K)/1e6;y0[27:30]=d.reserve_kg*Y
  gas_mode=d.propellant_storage in ('gas','valve');valve_mode=d.propellant_storage=='valve';boosted=d.propellant_storage=='gas'
  reserve_volume=hw['gas_system'].get('usable_internal_m3',d.gas_volume_m3)
  if gas_mode:
@@ -80,7 +82,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  def rates(t,y,detail=False):
   if not detail:evaluations[0]+=1
   if evaluations[0]>d.max_rhs_evaluations:raise RuntimeError(f"Numerical evaluation budget exceeded at t={t:.6f} s; candidate unresolved, not physically ruled out")
-  dy=np.zeros_like(y);mass,total,yy,T,Tm,p=decode(y);Tw=y[26]*1e6/(d.warm_store_kg*c.buffer_cp_J_kg_K)
+  dy=np.zeros_like(y);mass,total,yy,T,Tm,p=decode(y);Tw=warm_store.temperature(y[26]*1e6)
   state=[th.at(T[i],yy[i]) for i in range(5)];hs=np.array([s[0] for s in state]);cp=np.array([s[1] for s in state]);R=np.array([s[2] for s in state])
   phase=t if t<=o.period/2 else t-o.period
   solar_exposure=float(np.clip((abs(phase)-hw['safe_s'])/hw['array_motion_s'],0,1));rad_exposure=float(np.clip((abs(phase)-hw['safe_s'])/hw['radiator_motion_s'],0,1))
@@ -278,7 +280,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
    wall_diag=dict(wall_K=wallT,wall_heat_MW=boundary['heat_W']/1e6,wall_to_buffer_MW=wr['buffer_W']/1e6,skin_force_N=boundary['force_N'])
   dy[26]=(warm-qr)/1e6;dy[LI['radiated_MJ']]=(rad+qr)/1e6
   if wall_enabled:dy[LI['radiated_MJ']]+=wall_radiated/1e6
-  return dy,dict(**wall_diag,reserve_valve_open=bool(valve_mode and valve_open and t<max(d.pump_stop_s,d.burn_s/2)),valve_transfer_kg_s=valve_transfer,feed_capacity_kg_s=feed_capacity,incident_kg_s=S,admitted_kg_s=admitted,rack_loss_MW=(loss_paid/1e6).tolist(),compression_base_MW=float(flows@work+coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor/1e6,stage_compression_base_MW=(np.r_[flows*work/c.eta_motor,(coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor]/1e6).tolist(),buffer_Pa=gs['p'] if gas_mode else 0.,buffer_K=gs['T'] if gas_mode else 0.,buffer_kg=gs['mass'] if gas_mode else 0.,gas_fill_kg_s=gas_fill,gas_fill_MW=gasP/1e6,liquefaction_kg_s=liquid_flow,compressor_suction_Pa=suction.tolist(),coast_suction_Pa=coast_suction,rack_drop_Pa=[a['drop_Pa'] for a in rack_info],rack_Re=[a['Re'] for a in rack_info],rack_Kn=[a['Kn'] for a in rack_info],rack_pore_Mach=[a['pore_Mach'] for a in rack_info],pressure_Pa=p.tolist(),gas_K=T.tolist(),rack_K=Tm.tolist(),warm_K=float(Tw),SOC=float(y[25]/capacity),solar_MW=solar/1e6,load_MW=load/1e6,thrust_MW=thrust/1e6,coast_kg_s=coast_flow,pump_kg_s=flows.tolist(),heat_MW=(heats/1e6).tolist(),rack_exposure=exposures.tolist(),Bi=biots.tolist(),unmet_MW=max(0,demand-load)/1e6)
+  return dy,dict(**wall_diag,reserve_valve_open=bool(valve_mode and valve_open and t<max(d.pump_stop_s,d.burn_s/2)),valve_transfer_kg_s=valve_transfer,feed_capacity_kg_s=feed_capacity,incident_kg_s=S,admitted_kg_s=admitted,rack_loss_MW=(loss_paid/1e6).tolist(),compression_base_MW=float(flows@work+coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor/1e6,stage_compression_base_MW=(np.r_[flows*work/c.eta_motor,(coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor]/1e6).tolist(),buffer_Pa=gs['p'] if gas_mode else 0.,buffer_K=gs['T'] if gas_mode else 0.,buffer_kg=gs['mass'] if gas_mode else 0.,gas_fill_kg_s=gas_fill,gas_fill_MW=gasP/1e6,liquefaction_kg_s=liquid_flow,compressor_suction_Pa=suction.tolist(),coast_suction_Pa=coast_suction,rack_drop_Pa=[a['drop_Pa'] for a in rack_info],rack_Re=[a['Re'] for a in rack_info],rack_Kn=[a['Kn'] for a in rack_info],rack_pore_Mach=[a['pore_Mach'] for a in rack_info],pressure_Pa=p.tolist(),gas_K=T.tolist(),rack_K=Tm.tolist(),warm_K=float(Tw),warm_store_Pa=warm_store.pressure(Tw),SOC=float(y[25]/capacity),solar_MW=solar/1e6,load_MW=load/1e6,thrust_MW=thrust/1e6,coast_kg_s=coast_flow,pump_kg_s=flows.tolist(),heat_MW=(heats/1e6).tolist(),rack_exposure=exposures.tolist(),Bi=biots.tolist(),unmet_MW=max(0,demand-load)/1e6)
  # Event boundaries guarantee each hardware/control transition is visited once.
  breaks=sorted(set([start,end,-d.pump_lead_s,d.pump_stop_s,*release,d.plant_start_s,d.plant_stop_s,-d.burn_s/2,d.burn_s/2]))
  # Optional numerical restarts carry the entire state/ledger forward unchanged.
@@ -309,7 +311,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
    def hard_path(t,y):
     y=coordinates.expand(y)
     _,mm,_,tg,tm,pp=decode(y)
-    tw=y[26]*1e6/(d.warm_store_kg*c.buffer_cp_J_kg_K)
+    tw=warm_store.temperature(y[26]*1e6)
     return min(min((m.limit_K+100-tm[i])/100 for i,m in enumerate(mats)),
                min((1.5*d.rated_pressure_Pa[i-1]-pp[i])/1000 for i in range(1,5)),
                (d.warm_max_K+100-tw)/100,
@@ -369,6 +371,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
   closure=max(closure,abs(residuals['wall_K'])/.1)
  margins=dict(reserve_kg=float(min(liquid_surplus)),material_K=min(m.limit_K-float(Tm[:,i].max()) for i,m in enumerate(mats)),pressure_Pa=min(d.rated_pressure_Pa[i-1]-float(P[:,i].max()) for i in range(1,5)),warm_K=d.warm_max_K-max(history['warm_K']),SOC=min(history['SOC'])-(1-c.battery_usable),liquid_kg=float(states[:,27:30].min()),tank_m3=d.liquid_tank_m3-float((states[:,27:30]/th.liquid_density).sum(axis=1).max()),Bi=.1-float(np.max(history['Bi'])),gas_K=c.upper_gas_K-float(np.max(np.where(mass>.01,Tgas,0))),unmet_MJ=1.-float(current[LI['unmet_MJ']]),product_kg=net,periodic=1.-closure)
  if gas_mode:margins.update(gas_buffer_Pa=(d.rated_pressure_Pa[-1] if valve_mode else d.gas_rated_Pa)-max(history['buffer_Pa']),gas_buffer_K=500.-max(history['buffer_K']),gas_buffer_inventory_kg=float(states[:,35:38].min()))
+ if c.warm_store_model=='water_accumulator':margins['warm_store_Pa']=d.warm_rated_Pa-max(history['warm_store_Pa'])
  if wall_enabled:margins['wall_K']=c.wall_max_K-max(history['wall_K'])
  if valve_mode:
   # Integral supply is exact for the piecewise-linear forcing used in the RHS.

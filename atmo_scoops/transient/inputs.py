@@ -71,6 +71,10 @@ class Design:
     warm_store_kg: float=600000.
     warm_initial_K: float=340.
     warm_max_K: float=450.
+    warm_initial_Pa: float=1e6
+    warm_gas_fraction: float=.2
+    warm_rated_Pa: float=3e6
+    warm_modules: int=64
     wall_initial_K: float=300.
     battery_initial_soc: float=.8
     isp_s: float=1765.95
@@ -125,6 +129,11 @@ class Capabilities:
     charge_eta: float=.95
     discharge_eta: float=.95
     buffer_cp_J_kg_K: float=2000.
+    warm_store_model: str='generic'
+    warm_shell_density_kg_m3: float=8030.
+    warm_shell_allowable_Pa: float=100e6
+    warm_shell_cp_J_kg_K: float=500.
+    warm_support_fraction: float=.2
     radiator_kg_m2: float=5.
     radiator_emissivity: float=.85
     radiator_view: float=.8
@@ -156,11 +165,16 @@ def read_config(config):
         if set(data)-{f.name for f in fields(cls)}:raise ValueError(f'Unknown {name} inputs')
         obj=cls(**data)
         for k,v in asdict(obj).items():
-            if k in ('materials','propellant_storage','rack_flow_layout','rack_pressure_model','rack_loss_mode','integrator','compression_model','plate_thermal_model','skin_model','state_coordinates','wall_thermal_model'):continue
+            if k in ('materials','propellant_storage','rack_flow_layout','rack_pressure_model','rack_loss_mode','integrator','compression_model','plate_thermal_model','skin_model','state_coordinates','wall_thermal_model','warm_store_model'):continue
             values=v if isinstance(v,(tuple,list)) else (v,)
             if any(not isinstance(z,(int,float)) or isinstance(z,bool) or not math.isfinite(z) or z<0 for z in values):raise ValueError(f'Invalid {name}.{k}')
         return obj
     d,c=make(Design,'design'),make(Capabilities,'capabilities')
+    if c.warm_store_model not in ('generic','water_accumulator'):raise ValueError('Unknown warm-store model')
+    if c.warm_store_model=='water_accumulator':
+        if not 278<=d.warm_initial_K<d.warm_max_K<=480 or not 0<d.warm_gas_fraction<.8:raise ValueError('Invalid water-store temperature or expansion range')
+        if not d.warm_rated_Pa>=d.warm_initial_Pa>0 or not 0<3*d.warm_rated_Pa<2*c.warm_shell_allowable_Pa:raise ValueError('Invalid accumulator pressure/shell rating')
+        if not isinstance(d.warm_modules,int) or d.warm_modules<1 or min(c.warm_shell_density_kg_m3,c.warm_shell_cp_J_kg_K)<=0:raise ValueError('Invalid accumulator hardware')
     if d.state_coordinates not in ('full','fixed_air'):raise ValueError('Invalid state coordinate choice')
     if c.skin_model not in ('constant','flat_plate_laminar') or c.skin_wall_K<=0:raise ValueError('Invalid external skin model/wall temperature')
     if c.wall_thermal_model not in ('none','lumped'):raise ValueError('Unknown wall thermal model')

@@ -11,7 +11,7 @@ from .cycle import simulate
 from .search import summary
 from .io import write_trajectory
 
-SCALES=dict(reserve_kg=100.,material_K=100.,pressure_Pa=1000.,warm_K=100.,SOC=.1,liquid_kg=100.,tank_m3=10.,Bi=.1,gas_K=1000.,unmet_MJ=1.,product_kg=1000.,gas_buffer_Pa=1e6,gas_buffer_K=100.,gas_buffer_inventory_kg=100.,plate_Re=1000.)
+SCALES=dict(reserve_kg=100.,material_K=100.,pressure_Pa=1000.,warm_K=100.,warm_store_Pa=1e6,SOC=.1,liquid_kg=100.,tank_m3=10.,Bi=.1,gas_K=1000.,unmet_MJ=1.,product_kg=1000.,gas_buffer_Pa=1e6,gas_buffer_K=100.,gas_buffer_inventory_kg=100.,plate_Re=1000.)
 
 
 def specs(base,thickness=True):

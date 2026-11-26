@@ -119,6 +119,15 @@ def cycle_audit(config,h,r):
         state_register=['five chamber species inventories and energies','five rack enthalpies','battery energy','waste-heat buffer energy','rotor energies','reserve species and energy','liquid product species'],
         disposition='Observed saved-cycle audit; no state reset, capacity resizing, or new simulation')
 
+def warm_capacity_MWh(d,c):
+    # Historical reproduction loads its archived primary package, which has only
+    # the original constant-cp inventory. Never mix current physics into it.
+    if getattr(c,'warm_store_model','generic')=='generic':
+        return d.warm_store_kg*c.buffer_cp_J_kg_K*(d.warm_max_K-d.warm_initial_K)/3.6e9
+    from atmo_scoops.transient.warm_store import model
+    store=model(d,c)
+    return (store.energy(d.warm_max_K)-store.energy(d.warm_initial_K))/3.6e9
+
 def build(config,batch_kg=None,cycle=None):
     d,c=read_config(config);config=dict(design=asdict(d),capabilities=asdict(c));root=None
     if batch_kg is not None:config,root=perigee_for_batch(config,batch_kg);d,c=read_config(config)
@@ -135,7 +144,7 @@ def build(config,batch_kg=None,cycle=None):
         installed=dict(dive_motor_MW=list(d.motor_MW),coast_motor_MW=d.coast_motor_MW,
             plant_MW=d.plant_electric_MW,bus_MW=d.bus_MW,battery_MW=d.battery_MW,battery_MWh=d.battery_MWh,
             solar_nominal_MW=d.solar_area_m2*c.solar_W_m2/1e6,
-            warm_storage_usable_MWh=d.warm_store_kg*c.buffer_cp_J_kg_K*(d.warm_max_K-d.warm_initial_K)/3.6e9),
+            warm_storage_usable_MWh=warm_capacity_MWh(d,c)),
         forward_integrations=0,cycle=None,
         fixed_scope='31.7 m outside diameter, L/D=10. Reserve partition is an internal provisional input, not a project requirement.',
         unresolved=['pressure target does not size batch or compressors (#22)',

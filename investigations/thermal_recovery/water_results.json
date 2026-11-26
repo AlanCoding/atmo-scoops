@@ -1,0 +1,282 @@
+{
+  "cases": {
+    "nominal": {
+      "feasible": true,
+      "operating_payoff_days": 352.926956519863,
+      "diagnostic_payoff_days": 352.926956519863,
+      "dry_kg": 17392568.452554774,
+      "net_liquid_kg": 3628.5898051892955,
+      "capture_fraction": 0.9998049476432977,
+      "peak_warm_K": 423.35772753780293,
+      "peak_warm_Pa": 1718916.1966932977,
+      "seconds": 116.10444518690929,
+      "closure": {
+        "rack_enthalpy_J_kg": [
+          -8.68749339133501e-09,
+          -4.089088179171085e-09,
+          -4.3655745685100555e-11,
+          -0.00012356812658254057,
+          -3.0144292395561934e-07
+        ],
+        "battery_MJ": -0.022602747660130262,
+        "warm_MJ": 0.7758852315455442,
+        "gas_kg": 0.0,
+        "gas_MJ": 0.0,
+        "rotor_MJ": 1.7987324792352383e-11,
+        "thrust_relative": -3.219646771412954e-15,
+        "reserve_deficit_kg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gas_reserve_species_kg": [
+          0.01492312567143017,
+          0.0045856492129132675,
+          0.00025695448176321634
+        ],
+        "gas_reserve_MJ": -0.005178031181742426,
+        "missed_capture_kg": 1.3877217748049588,
+        "receiver_fill_Pa": -23.90233626454392
+      },
+      "audits": {
+        "species_kg": 2.000888343900442e-11,
+        "energy_MJ": 7.916241884231567e-09,
+        "min_gas_kg": -4.3757030893255357e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 126356
+      }
+    },
+    "tighter": {
+      "feasible": true,
+      "operating_payoff_days": 352.92700755324165,
+      "diagnostic_payoff_days": 352.92700755324165,
+      "dry_kg": 17392568.452554774,
+      "net_liquid_kg": 3628.589280493839,
+      "capture_fraction": 0.9998049307389102,
+      "peak_warm_K": 423.35772818827337,
+      "peak_warm_Pa": 1718916.206076534,
+      "seconds": 155.64362070593052,
+      "closure": {
+        "rack_enthalpy_J_kg": [
+          1.4551915228366852e-11,
+          -6.111804395914078e-10,
+          -1.4551915228366852e-11,
+          -1.550748129375279e-05,
+          -5.093170329928398e-09
+        ],
+        "battery_MJ": -0.022566069150343537,
+        "warm_MJ": 0.7758665407745866,
+        "gas_kg": 0.0,
+        "gas_MJ": 0.0,
+        "rotor_MJ": 1.7980705168355213e-11,
+        "thrust_relative": 4.951594689828198e-14,
+        "reserve_deficit_kg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gas_reserve_species_kg": [
+          0.015228850239054736,
+          0.004679593715877672,
+          0.0002622186133933724
+        ],
+        "gas_reserve_MJ": -0.00541948918299795,
+        "missed_capture_kg": 1.3878420429582548,
+        "receiver_fill_Pa": -23.902417838737165
+      },
+      "audits": {
+        "species_kg": 4.524736141320318e-11,
+        "energy_MJ": 1.3154931366443634e-08,
+        "min_gas_kg": -1.202046242106654e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 164386
+      }
+    },
+    "smaller": {
+      "feasible": false,
+      "operating_payoff_days": null,
+      "diagnostic_payoff_days": 350.682564038405,
+      "dry_kg": 17282796.321488913,
+      "net_liquid_kg": 3628.764834637515,
+      "capture_fraction": 0.9998049962059072,
+      "peak_warm_K": 441.0495880183666,
+      "peak_warm_Pa": 2019100.20324226,
+      "seconds": 121.51135278702714,
+      "closure": {
+        "rack_enthalpy_J_kg": [
+          -9.036739356815815e-09,
+          -1.0913936421275139e-09,
+          -1.4551915228366852e-11,
+          -2.0520834368653595e-05,
+          -3.0551746021956205e-07
+        ],
+        "battery_MJ": -0.02389745367690921,
+        "warm_MJ": 0.6133460345299682,
+        "gas_kg": 0.0,
+        "gas_MJ": 0.0,
+        "rotor_MJ": 1.798904329647352e-11,
+        "thrust_relative": 1.3100631690576847e-14,
+        "reserve_deficit_kg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gas_reserve_species_kg": [
+          -0.1310906152689313,
+          -0.040282149327708794,
+          -0.0022571894019804972
+        ],
+        "gas_reserve_MJ": 0.048003166946699594,
+        "missed_capture_kg": 1.3873762706962225,
+        "receiver_fill_Pa": -22.844949186232952
+      },
+      "audits": {
+        "species_kg": 2.5920599000528455e-11,
+        "energy_MJ": 8.061761036515236e-09,
+        "min_gas_kg": -4.787819681176802e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 126178
+      }
+    },
+    "smaller_probe": {
+      "feasible": false,
+      "operating_payoff_days": null,
+      "diagnostic_payoff_days": 350.63565466119866,
+      "dry_kg": 17282796.321488913,
+      "net_liquid_kg": 3629.2503046579145,
+      "capture_fraction": 0.9998050057512368,
+      "peak_warm_K": 441.04953303952817,
+      "peak_warm_Pa": 2019099.1042889154,
+      "seconds": 113.37467243499123,
+      "closure": {
+        "rack_enthalpy_J_kg": [
+          -8.498318493366241e-09,
+          -1.1496013030409813e-09,
+          -2.9103830456733704e-11,
+          -2.2409920347854495e-05,
+          -3.054010448977351e-07
+        ],
+        "battery_MJ": -0.02390728401951492,
+        "warm_MJ": 0.6133479062846163,
+        "gas_kg": 0.0,
+        "gas_MJ": 0.0,
+        "rotor_MJ": 1.7988614517872235e-11,
+        "thrust_relative": -7.771561172376096e-15,
+        "reserve_deficit_kg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gas_reserve_species_kg": [
+          -0.4978892053541131,
+          -0.15299376906239104,
+          -0.008572926714698781
+        ],
+        "gas_reserve_MJ": 0.047583028590906906,
+        "missed_capture_kg": 1.3873083593834963,
+        "receiver_fill_Pa": -22.29918374470526
+      },
+      "audits": {
+        "species_kg": 4.092726157978177e-11,
+        "energy_MJ": 1.1408701539039612e-08,
+        "min_gas_kg": -3.2422151164663163e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 124652
+      }
+    },
+    "smaller_restored": {
+      "feasible": true,
+      "operating_payoff_days": 350.69931785803874,
+      "diagnostic_payoff_days": 350.69931785803874,
+      "dry_kg": 17282796.321488913,
+      "net_liquid_kg": 3628.5914790920747,
+      "capture_fraction": 0.9998050167681259,
+      "peak_warm_K": 441.04932556072106,
+      "peak_warm_Pa": 2019094.9570764976,
+      "seconds": 113.8742642570287,
+      "closure": {
+        "rack_enthalpy_J_kg": [
+          -8.41100700199604e-09,
+          -1.5497789718210697e-08,
+          -8.731149137020111e-11,
+          -6.527405639644712e-05,
+          -3.055902197957039e-07
+        ],
+        "battery_MJ": -0.02389316470362246,
+        "warm_MJ": 0.613345223289798,
+        "gas_kg": 0.0,
+        "gas_MJ": 0.0,
+        "rotor_MJ": 1.7988986459343036e-11,
+        "thrust_relative": 3.774758283725532e-15,
+        "reserve_deficit_kg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gas_reserve_species_kg": [
+          1.7488943740318064e-05,
+          5.3740859584650025e-06,
+          3.0113412918808535e-07
+        ],
+        "gas_reserve_MJ": 0.04817878358758776,
+        "missed_capture_kg": 1.3872299784952702,
+        "receiver_fill_Pa": -23.039834793604314
+      },
+      "audits": {
+        "species_kg": 3.433342499192804e-11,
+        "energy_MJ": 1.0943040251731873e-08,
+        "min_gas_kg": -2.310500330060183e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 124333
+      }
+    },
+    "smaller_refined": {
+      "feasible": true,
+      "operating_payoff_days": 350.69936777016096,
+      "diagnostic_payoff_days": 350.69936777016096,
+      "dry_kg": 17282796.321488913,
+      "net_liquid_kg": 3628.5909626648495,
+      "capture_fraction": 0.9998049891896653,
+      "peak_warm_K": 441.0494071857097,
+      "peak_warm_Pa": 2019096.5886442643,
+      "seconds": 150.67209280992392,
+      "closure": {
+        "rack_enthalpy_J_kg": [
+          0.0,
+          -2.0372681319713593e-10,
+          -1.4551915228366852e-11,
+          -5.3753756219521165e-06,
+          -5.238689482212067e-09
+        ],
+        "battery_MJ": -0.023856234038248658,
+        "warm_MJ": 0.6133384439890506,
+        "gas_kg": 0.0,
+        "gas_MJ": 0.0,
+        "rotor_MJ": 1.7983117491390777e-11,
+        "thrust_relative": -3.361755318564974e-13,
+        "reserve_deficit_kg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gas_reserve_species_kg": [
+          0.00025960840548577835,
+          7.977370864864497e-05,
+          4.4700785011286825e-06
+        ],
+        "gas_reserve_MJ": 0.047958785659432124,
+        "missed_capture_kg": 1.387426188533027,
+        "receiver_fill_Pa": -23.04005884961589
+      },
+      "audits": {
+        "species_kg": 8.640199666842818e-11,
+        "energy_MJ": 1.7695128917694092e-08,
+        "min_gas_kg": -1.2945054653924653e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 163152
+      }
+    }
+  },
+  "refined_difference_days": 5.103337866785296e-05,
+  "smaller_refined_difference_days": 4.991212222194008e-05
+}

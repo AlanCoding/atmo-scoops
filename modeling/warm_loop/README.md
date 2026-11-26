@@ -1,6 +1,6 @@
 # Warm heat exchangers, fluid loops and radiators
 
-**Status: first reference research and sizing formulation; not integrated or validated.**
+**Status: optional real-fluid thermal inventory integrated; complete transport/radiator hardware remains unvalidated.**
 
 ## Scope and interfaces
 
@@ -33,3 +33,20 @@ and supply validated reduced relations to the primary model.
 [Radiator and fluid-loop package boundaries](PACKAGING.md).
 
 [Saved-cycle phase and heat-path audit](../../investigations/thermal_recovery/README.md): the buffer reaches 429.59 K, above ammonia’s critical temperature; a common-temperature liquid-ammonia interpretation is invalid.
+
+## Finite water accumulator
+
+The [implemented inventory and coupled comparison](../../investigations/thermal_recovery/WATER_STORE.md)
+conserve total water/nitrogen/shell internal energy in a rigid diaphragm vessel.
+Pressure follows finite liquid expansion, and vessel/support mass plus cubical
+module envelopes enter the primary compiler. The generic store remains the
+default. The [equation code](../../atmo_scoops/transient/warm_store.py) has bounded
+real-property tables and a pressure-rating constraint; it does not supply a
+free pump, isothermal radiator surface, or qualified diaphragm.
+
+Independent inputs are water inventory (`warm_store_kg` in this optional mode),
+initial fill pressure, gas void fraction, pressure rating and module count.
+Shell density, allowable stress, heat capacity and support allowance are explicit
+capabilities. Initial temperature is the conserved state's reference condition.
+Pressure, gas charge, shell thickness, containment mass and package volume are
+outputs. Pressure is not an independently imposed temperature history.

@@ -1,0 +1,422 @@
+{
+  "spec": {
+    "initial_K": 340.0,
+    "initial_Pa": 1000000.0,
+    "gas_fraction": 0.2,
+    "rated_Pa": 3000000.0,
+    "modules": 64,
+    "shell_density_kg_m3": 8030.0,
+    "shell_allowable_Pa": 100000000.0,
+    "shell_cp_J_kg_K": 500.0,
+    "support_fraction": 0.2,
+    "minimum_K": 278.0,
+    "maximum_K": 500.0,
+    "table_points": 889
+  },
+  "water_kg": 278217.4945,
+  "base_hardware": {
+    "model": "water_accumulator",
+    "water_kg": 278217.4945,
+    "nitrogen_kg": 702.7373699017637,
+    "shell_kg": 134283.79452199716,
+    "support_and_diaphragm_allowance_kg": 26856.758904399434,
+    "mass_kg": 440060.78529629833,
+    "internal_m3": 354.8942127259092,
+    "shell_m3": 16.72276395043551,
+    "package_m3": 709.73614529887,
+    "module_count": 64,
+    "module_outer_diameter_m": 2.2300040399086822,
+    "shell_thickness_m": 0.0169823722314717,
+    "rated_Pa": 3000000.0,
+    "initial_pressure_Pa": 1000000.0,
+    "initial_gas_fraction": 0.2,
+    "scope": "Equilibrium water/N2 inventory with ideal spherical pressure skins and explicit support allowance; external pumps/HX/panels remain separate"
+  },
+  "table_error": {
+    "temperature_K": 1.1025588264601538e-07,
+    "pressure_Pa": 0.2720478121191263,
+    "refined_temperature_K": 3.008210569532821e-09,
+    "refined_pressure_Pa": 0.0011213012039661407
+  },
+  "cases": {
+    "stress50_void0.15": {
+      "hardware": {
+        "model": "water_accumulator",
+        "water_kg": 278217.4945,
+        "nitrogen_kg": 496.0499081659509,
+        "shell_kg": 265269.08601113345,
+        "support_and_diaphragm_allowance_kg": 53053.817202226695,
+        "mass_kg": 597036.4476215261,
+        "internal_m3": 334.01808256556166,
+        "shell_m3": 33.03475541857203,
+        "package_m3": 701.0192824930018,
+        "module_count": 64,
+        "module_outer_diameter_m": 2.220836892553046,
+        "shell_thickness_m": 0.03436510976891127,
+        "rated_Pa": 3000000.0,
+        "initial_pressure_Pa": 1000000.0,
+        "initial_gas_fraction": 0.15,
+        "scope": "Equilibrium water/N2 inventory with ideal spherical pressure skins and explicit support allowance; external pumps/HX/panels remain separate"
+      },
+      "initial": {
+        "temperature_K": 340.0,
+        "pressure_Pa": 999999.9999999794,
+        "saturation_Pa": 27187.814263541517,
+        "energy_J": 123022710969.23438,
+        "water_m3": 283.9153701807274,
+        "gas_m3": 50.10271238483528,
+        "volume_residual_m3": 1.0231815394945443e-12,
+        "water_density_kg_m3": 979.931077077298
+      },
+      "hot": {
+        "temperature_K": 450.0,
+        "pressure_Pa": 3043761.4346289528,
+        "saturation_Pa": 932203.563628201,
+        "energy_J": 267634920877.65805,
+        "water_m3": 312.00040707390235,
+        "gas_m3": 22.01767549165965,
+        "volume_residual_m3": 3.410605131648481e-13,
+        "water_density_kg_m3": 891.7215753314695
+      },
+      "thermal_capacity_340_450_GJ": 144.61220990842367,
+      "rating_margin_Pa": -43761.43462895276
+    },
+    "stress50_void0.2": {
+      "hardware": {
+        "model": "water_accumulator",
+        "water_kg": 278217.4945,
+        "nitrogen_kg": 702.7373699017637,
+        "shell_kg": 281848.4038868292,
+        "support_and_diaphragm_allowance_kg": 56369.680777365844,
+        "mass_kg": 617138.3165340968,
+        "internal_m3": 354.8942127259092,
+        "shell_m3": 35.099427632232775,
+        "package_m3": 744.8329876488142,
+        "module_count": 64,
+        "module_outer_diameter_m": 2.266172558253852,
+        "shell_thickness_m": 0.035066631404056636,
+        "rated_Pa": 3000000.0,
+        "initial_pressure_Pa": 1000000.0,
+        "initial_gas_fraction": 0.2,
+        "scope": "Equilibrium water/N2 inventory with ideal spherical pressure skins and explicit support allowance; external pumps/HX/panels remain separate"
+      },
+      "initial": {
+        "temperature_K": 340.0,
+        "pressure_Pa": 1000000.0000000119,
+        "saturation_Pa": 27187.814263541517,
+        "energy_J": 125892947105.50671,
+        "water_m3": 283.9153701807274,
+        "gas_m3": 70.97884254518098,
+        "volume_residual_m3": -8.526512829121202e-13,
+        "water_density_kg_m3": 979.931077077298
+      },
+      "hot": {
+        "temperature_K": 450.0,
+        "pressure_Pa": 2215981.876087503,
+        "saturation_Pa": 932203.563628201,
+        "energy_J": 271572216499.83612,
+        "water_m3": 312.1892142910639,
+        "gas_m3": 42.704998434844384,
+        "volume_residual_m3": -9.663381206337363e-13,
+        "water_density_kg_m3": 891.1822758892913
+      },
+      "thermal_capacity_340_450_GJ": 145.6792693943294,
+      "rating_margin_Pa": 784018.123912497
+    },
+    "stress50_void0.3": {
+      "hardware": {
+        "model": "water_accumulator",
+        "water_kg": 278217.4945,
+        "nitrogen_kg": 1204.6926341173094,
+        "shell_kg": 322112.46158494765,
+        "support_and_diaphragm_allowance_kg": 64422.492316989534,
+        "mass_kg": 665957.1410360545,
+        "internal_m3": 405.59338597246773,
+        "shell_m3": 40.113631579694605,
+        "package_m3": 851.2377001700735,
+        "module_count": 64,
+        "module_outer_diameter_m": 2.3693194806616247,
+        "shell_thickness_m": 0.03666272129375292,
+        "rated_Pa": 3000000.0,
+        "initial_pressure_Pa": 1000000.0,
+        "initial_gas_fraction": 0.3,
+        "scope": "Equilibrium water/N2 inventory with ideal spherical pressure skins and explicit support allowance; external pumps/HX/panels remain separate"
+      },
+      "initial": {
+        "temperature_K": 340.0,
+        "pressure_Pa": 1000000.0000000219,
+        "saturation_Pa": 27187.814263541517,
+        "energy_J": 132863520579.31105,
+        "water_m3": 283.9153701807274,
+        "gas_m3": 121.67801579173765,
+        "volume_residual_m3": -2.6716406864579767e-12,
+        "water_density_kg_m3": 979.931077077298
+      },
+      "hot": {
+        "temperature_K": 450.0,
+        "pressure_Pa": 1735705.320172559,
+        "saturation_Pa": 932203.563628201,
+        "energy_J": 280879173353.74084,
+        "water_m3": 312.2992405564969,
+        "gas_m3": 93.29414541586088,
+        "volume_residual_m3": -1.099351720768027e-10,
+        "water_density_kg_m3": 890.86830311926
+      },
+      "thermal_capacity_340_450_GJ": 148.0156527744298,
+      "rating_margin_Pa": 1264294.679827441
+    },
+    "stress100_void0.15": {
+      "hardware": {
+        "model": "water_accumulator",
+        "water_kg": 278217.4945,
+        "nitrogen_kg": 496.0499081659509,
+        "shell_kg": 126384.74778540913,
+        "support_and_diaphragm_allowance_kg": 25276.949557081825,
+        "mass_kg": 430375.24175065686,
+        "internal_m3": 334.01808256556166,
+        "shell_m3": 15.739071953351074,
+        "package_m3": 667.9869602812894,
+        "module_count": 64,
+        "module_outer_diameter_m": 2.1853919395209487,
+        "shell_thickness_m": 0.016642633252862638,
+        "rated_Pa": 3000000.0,
+        "initial_pressure_Pa": 1000000.0,
+        "initial_gas_fraction": 0.15,
+        "scope": "Equilibrium water/N2 inventory with ideal spherical pressure skins and explicit support allowance; external pumps/HX/panels remain separate"
+      },
+      "initial": {
+        "temperature_K": 340.0,
+        "pressure_Pa": 999999.9999999794,
+        "saturation_Pa": 27187.814263541517,
+        "energy_J": 99412373470.86124,
+        "water_m3": 283.9153701807274,
+        "gas_m3": 50.10271238483528,
+        "volume_residual_m3": 1.0231815394945443e-12,
+        "water_density_kg_m3": 979.931077077298
+      },
+      "hot": {
+        "temperature_K": 450.0,
+        "pressure_Pa": 3043761.4346289528,
+        "saturation_Pa": 932203.563628201,
+        "energy_J": 236385944776.87006,
+        "water_m3": 312.00040707390235,
+        "gas_m3": 22.01767549165965,
+        "volume_residual_m3": 3.410605131648481e-13,
+        "water_density_kg_m3": 891.7215753314695
+      },
+      "thermal_capacity_340_450_GJ": 136.9735713060088,
+      "rating_margin_Pa": -43761.43462895276
+    },
+    "stress100_void0.2": {
+      "hardware": {
+        "model": "water_accumulator",
+        "water_kg": 278217.4945,
+        "nitrogen_kg": 702.7373699017637,
+        "shell_kg": 134283.79452199716,
+        "support_and_diaphragm_allowance_kg": 26856.758904399434,
+        "mass_kg": 440060.78529629833,
+        "internal_m3": 354.8942127259092,
+        "shell_m3": 16.72276395043551,
+        "package_m3": 709.73614529887,
+        "module_count": 64,
+        "module_outer_diameter_m": 2.2300040399086822,
+        "shell_thickness_m": 0.0169823722314717,
+        "rated_Pa": 3000000.0,
+        "initial_pressure_Pa": 1000000.0,
+        "initial_gas_fraction": 0.2,
+        "scope": "Equilibrium water/N2 inventory with ideal spherical pressure skins and explicit support allowance; external pumps/HX/panels remain separate"
+      },
+      "initial": {
+        "temperature_K": 340.0,
+        "pressure_Pa": 1000000.0000000119,
+        "saturation_Pa": 27187.814263541517,
+        "energy_J": 100806963513.48528,
+        "water_m3": 283.9153701807274,
+        "gas_m3": 70.97884254518098,
+        "volume_residual_m3": -8.526512829121202e-13,
+        "water_density_kg_m3": 979.931077077298
+      },
+      "hot": {
+        "temperature_K": 450.0,
+        "pressure_Pa": 2215981.876087503,
+        "saturation_Pa": 932203.563628201,
+        "energy_J": 238370179392.74893,
+        "water_m3": 312.1892142910639,
+        "gas_m3": 42.704998434844384,
+        "volume_residual_m3": -9.663381206337363e-13,
+        "water_density_kg_m3": 891.1822758892913
+      },
+      "thermal_capacity_340_450_GJ": 137.56321587926368,
+      "rating_margin_Pa": 784018.123912497
+    },
+    "stress100_void0.3": {
+      "hardware": {
+        "model": "water_accumulator",
+        "water_kg": 278217.4945,
+        "nitrogen_kg": 1204.6926341173094,
+        "shell_kg": 153467.19373942536,
+        "support_and_diaphragm_allowance_kg": 30693.438747885073,
+        "mass_kg": 463582.8196214277,
+        "internal_m3": 405.59338597246773,
+        "shell_m3": 19.11173022906916,
+        "package_m3": 811.127023198709,
+        "module_count": 64,
+        "module_outer_diameter_m": 2.331504719032039,
+        "shell_thickness_m": 0.017755340478960102,
+        "rated_Pa": 3000000.0,
+        "initial_pressure_Pa": 1000000.0,
+        "initial_gas_fraction": 0.3,
+        "scope": "Equilibrium water/N2 inventory with ideal spherical pressure skins and explicit support allowance; external pumps/HX/panels remain separate"
+      },
+      "initial": {
+        "temperature_K": 340.0,
+        "pressure_Pa": 1000000.0000000219,
+        "saturation_Pa": 27187.814263541517,
+        "energy_J": 104193825045.57227,
+        "water_m3": 283.9153701807274,
+        "gas_m3": 121.67801579173765,
+        "volume_residual_m3": -2.6716406864579767e-12,
+        "water_density_kg_m3": 979.931077077298
+      },
+      "hot": {
+        "temperature_K": 450.0,
+        "pressure_Pa": 1735705.320172559,
+        "saturation_Pa": 932203.563628201,
+        "energy_J": 242933988088.49835,
+        "water_m3": 312.2992405564969,
+        "gas_m3": 93.29414541586088,
+        "volume_residual_m3": -1.099351720768027e-10,
+        "water_density_kg_m3": 890.86830311926
+      },
+      "thermal_capacity_340_450_GJ": 138.7401630429261,
+      "rating_margin_Pa": 1264294.679827441
+    },
+    "stress150_void0.15": {
+      "hardware": {
+        "model": "water_accumulator",
+        "water_kg": 278217.4945,
+        "nitrogen_kg": 496.0499081659509,
+        "shell_kg": 82953.5629794266,
+        "support_and_diaphragm_allowance_kg": 16590.71259588532,
+        "mass_kg": 378257.8199834778,
+        "internal_m3": 334.01808256556166,
+        "shell_m3": 10.330456161821495,
+        "package_m3": 657.6572650192077,
+        "module_count": 64,
+        "module_outer_diameter_m": 2.1740684620305615,
+        "shell_thickness_m": 0.010980894507669037,
+        "rated_Pa": 3000000.0,
+        "initial_pressure_Pa": 1000000.0,
+        "initial_gas_fraction": 0.15,
+        "scope": "Equilibrium water/N2 inventory with ideal spherical pressure skins and explicit support allowance; external pumps/HX/panels remain separate"
+      },
+      "initial": {
+        "temperature_K": 340.0,
+        "pressure_Pa": 999999.9999999794,
+        "saturation_Pa": 27187.814263541517,
+        "energy_J": 92029072053.84421,
+        "water_m3": 283.9153701807274,
+        "gas_m3": 50.10271238483528,
+        "volume_residual_m3": 1.0231815394945443e-12,
+        "water_density_kg_m3": 979.931077077298
+      },
+      "hot": {
+        "temperature_K": 450.0,
+        "pressure_Pa": 3043761.4346289528,
+        "saturation_Pa": 932203.563628201,
+        "energy_J": 226613928195.524,
+        "water_m3": 312.00040707390235,
+        "gas_m3": 22.01767549165965,
+        "volume_residual_m3": 3.410605131648481e-13,
+        "water_density_kg_m3": 891.7215753314695
+      },
+      "thermal_capacity_340_450_GJ": 134.58485614167978,
+      "rating_margin_Pa": -43761.43462895276
+    },
+    "stress150_void0.2": {
+      "hardware": {
+        "model": "water_accumulator",
+        "water_kg": 278217.4945,
+        "nitrogen_kg": 702.7373699017637,
+        "shell_kg": 88138.16066564074,
+        "support_and_diaphragm_allowance_kg": 17627.632133128147,
+        "mass_kg": 384686.0246686706,
+        "internal_m3": 354.8942127259092,
+        "shell_m3": 10.976109671935335,
+        "package_m3": 698.7608440829082,
+        "module_count": 64,
+        "module_outer_diameter_m": 2.218449407491161,
+        "shell_thickness_m": 0.011205056022711046,
+        "rated_Pa": 3000000.0,
+        "initial_pressure_Pa": 1000000.0,
+        "initial_gas_fraction": 0.2,
+        "scope": "Equilibrium water/N2 inventory with ideal spherical pressure skins and explicit support allowance; external pumps/HX/panels remain separate"
+      },
+      "initial": {
+        "temperature_K": 340.0,
+        "pressure_Pa": 1000000.0000000119,
+        "saturation_Pa": 27187.814263541517,
+        "energy_J": 92962205757.90468,
+        "water_m3": 283.9153701807274,
+        "gas_m3": 70.97884254518098,
+        "volume_residual_m3": -8.526512829121202e-13,
+        "water_density_kg_m3": 979.931077077298
+      },
+      "hot": {
+        "temperature_K": 450.0,
+        "pressure_Pa": 2215981.876087503,
+        "saturation_Pa": 932203.563628201,
+        "energy_J": 227987411775.06873,
+        "water_m3": 312.1892142910639,
+        "gas_m3": 42.704998434844384,
+        "volume_residual_m3": -9.663381206337363e-13,
+        "water_density_kg_m3": 891.1822758892913
+      },
+      "thermal_capacity_340_450_GJ": 135.02520601716404,
+      "rating_margin_Pa": 784018.123912497
+    },
+    "stress150_void0.3": {
+      "hardware": {
+        "model": "water_accumulator",
+        "water_kg": 278217.4945,
+        "nitrogen_kg": 1204.6926341173094,
+        "shell_kg": 100729.326475018,
+        "support_and_diaphragm_allowance_kg": 20145.8652950036,
+        "mass_kg": 400297.37890413887,
+        "internal_m3": 405.59338597246773,
+        "shell_m3": 12.54412533935467,
+        "package_m3": 798.5838218090381,
+        "module_count": 64,
+        "module_outer_diameter_m": 2.3194241669227096,
+        "shell_thickness_m": 0.011715064424295374,
+        "rated_Pa": 3000000.0,
+        "initial_pressure_Pa": 1000000.0,
+        "initial_gas_fraction": 0.3,
+        "scope": "Equilibrium water/N2 inventory with ideal spherical pressure skins and explicit support allowance; external pumps/HX/panels remain separate"
+      },
+      "initial": {
+        "temperature_K": 340.0,
+        "pressure_Pa": 1000000.0000000219,
+        "saturation_Pa": 27187.814263541517,
+        "energy_J": 95228387610.62302,
+        "water_m3": 283.9153701807274,
+        "gas_m3": 121.67801579173765,
+        "volume_residual_m3": -2.6716406864579767e-12,
+        "water_density_kg_m3": 979.931077077298
+      },
+      "hot": {
+        "temperature_K": 450.0,
+        "pressure_Pa": 1735705.320172559,
+        "saturation_Pa": 932203.563628201,
+        "energy_J": 231067967954.0067,
+        "water_m3": 312.2992405564969,
+        "gas_m3": 93.29414541586088,
+        "volume_residual_m3": -1.099351720768027e-10,
+        "water_density_kg_m3": 890.86830311926
+      },
+      "thermal_capacity_340_450_GJ": 135.8395803433837,
+      "rating_margin_Pa": 1264294.679827441
+    }
+  },
+  "meaning": "Finite expansion/pressure/storage calculation; shell allowable and support fraction are declared design capabilities, not code certification."
+}
