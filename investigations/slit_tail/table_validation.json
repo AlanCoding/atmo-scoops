@@ -1,0 +1,42 @@
+{
+  "seed": 1415,
+  "points": 546,
+  "seconds": 0.16188014892395586,
+  "maximum_relative_work": 6.895276869329881e-08,
+  "maximum_absolute_work_J_kg": 0.0874266610480845,
+  "maximum_relative_log_pressure_slope": 6.017963985114173e-08,
+  "worst_work": {
+    "T_K": 618.1561575167482,
+    "inlet_Pa": 66554.1563935923,
+    "outlet_Pa": 1909186.6708212171,
+    "direct_J_kg": 1267920.9653923742,
+    "table_J_kg": 1267921.0528190352,
+    "relative_work": 6.895276869329881e-08,
+    "absolute_work": 0.0874266610480845,
+    "relative_log_pressure_slope": 2.1111061420955244e-08
+  },
+  "worst_slope": {
+    "T_K": 265.4018677714762,
+    "inlet_Pa": 99077.21531753718,
+    "outlet_Pa": 1034573.2341703301,
+    "direct_J_kg": 339486.5441726888,
+    "table_J_kg": 339486.54099048354,
+    "relative_work": 9.373582870267257e-09,
+    "absolute_work": 0.0031822052551433444,
+    "relative_log_pressure_slope": 6.017963985114173e-08
+  },
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "table_sha256": "baeb16de1eeb00bc43205331a5ff07390eba6a50133deb58575411245812e9bc",
+  "scope": "Sampled-domain numerical comparison, not a uniform certified error bound or new fluid EOS."
+}

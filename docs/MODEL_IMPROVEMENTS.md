@@ -27,7 +27,10 @@ Development tasks are tracked in the [GitHub issue queue](https://github.com/Ala
 The [bounded adaptive-Jacobian investigation](../investigations/slit_tail/README.md)
 separates an inactive-column overflow from the pressure-coupled rack's physical
 capture deficit. The nominal pressure run now completes, but its tighter replay
-still exceeds the resource cap; it is not an accepted pressure-mode checkpoint.
+initially exceeded the resource cap. The [HEOS-table replay](../investigations/slit_tail/TABLE_REPLAY.md)
+now completes the tighter integration with sampled property-error checks. It
+retains the physical capture deficit; a 30% larger first bank still does not
+close. A repeatable numerical trajectory is not an accepted spacecraft.
 The optional [finite side-wall comparison](../investigations/aerothermal_envelope/WALL_CYCLE.md)
 now carries wall heat storage, external radiation and realized shear explicitly.
 Its restored isolated-wall case passes tighter replay at 365.025 days on the
@@ -177,8 +180,8 @@ air-thruster efficiency, lifetime and plume-safe hardware remain unvalidated.
 
 The [pressure-coupled plate trial](../investigations/slit_cycle/README.md) now
 supports an implicit suction/flow/head/motor intersection. The unchanged
-power-only checkpoint reproduces, but the full pressure-coupled trial remains
-unresolved within its original runtime budget. This is not a physical rejection.
+power-only checkpoint reproduces; nominal/tighter table-backed pressure replays
+now complete and identify a physical 89.8% capture deficit on that hardware.
 [Property evaluation improvements](../investigations/property_spline/README.md)
 reduce numerical overhead while preserving HEOS; spatial heat transfer and
 low-inventory integration still gate #5.

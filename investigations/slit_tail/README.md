@@ -75,6 +75,12 @@ continuum screening domain. Completing this integration does not validate the
 tail's rarefied resistance, thermal equivalent spacing or compressor map.
 The physical question remains in issue #5, separately from the Jacobian fix.
 
+The subsequent [HEOS-table replay](TABLE_REPLAY.md) completes both 1e−8 and
+2e−9 pressure integrations within the same budget. It preserves the 89.8%
+capture deficit and tests a separately resized first bank. The earlier direct-
+property timeouts above remain valid historical outcomes; this new result uses
+an explicitly selected, independently checked interpolation mode.
+
 ## Reproduction
 
 ```

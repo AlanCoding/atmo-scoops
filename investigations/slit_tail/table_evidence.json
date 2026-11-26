@@ -1,0 +1,75 @@
+{
+  "canonical_equation_sha256": "ce2a2e38349a3d962c2c9bc196903aaba79e583d2c191a4c13a6ee72da382c22",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/thermal_recovery/water_primary_source.zip": "5565c109bab2215a9b92107fcffdba965079b296b4ac1c65080595cca56c6c22"
+  },
+  "checkpoints": {
+    "results/transient/slit_table/1e-08": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/slit_tail/table_run.py": "61efc1b47326cfe4c77c1f009f24ac1ba788f0817b3da6485f658b035a31dba8",
+        "investigations/slit_tail/table_validate.py": "5c7c2d50ae3a459ef562ca7534ec7e9939bdc83f3bc7a62ed2046218be8e3424",
+        "investigations/slit_tail/table_validation.json": "b8b55ae8f2b3a6307cdb0dafa189c2ca3ee8b3c5d1b0b2de04e32822d0014c57",
+        "results/properties/air_heos.npz": "baeb16de1eeb00bc43205331a5ff07390eba6a50133deb58575411245812e9bc",
+        "results/transient/slit_tail/bounded/fixed_air_pressure_1e-08/input.json": "43b179a30d15ae4290ae50d892c6cb51ee47fb75453aca31d1a4e8d3bb481d65",
+        "results/transient/slit_table/1e-08/input.json": "aa118cc59a3f1ecbf4b01bf23e6a7266de21d511f3d4a18566692ce31b93b254",
+        "results/transient/slit_table/1e-08/summary.json": "ba833f2b088185cb148c6da59bdded4ac09e15c18d2206ef647f17b97dbacb0d",
+        "results/transient/slit_table/1e-08/curves.npz": "897556b6c17b2f205dc7385a7bac2ffc671c0b62f91b4d3ea2220689d3c7260b",
+        "investigations/slit_tail/table_capture.json": "1468cb6fe210f399018c8446012cf2c3601c02feb10f689a844abcb7cafbc0cc"
+      }
+    },
+    "results/transient/slit_table/2e-09": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/slit_tail/table_run.py": "61efc1b47326cfe4c77c1f009f24ac1ba788f0817b3da6485f658b035a31dba8",
+        "investigations/slit_tail/table_validate.py": "5c7c2d50ae3a459ef562ca7534ec7e9939bdc83f3bc7a62ed2046218be8e3424",
+        "investigations/slit_tail/table_validation.json": "b8b55ae8f2b3a6307cdb0dafa189c2ca3ee8b3c5d1b0b2de04e32822d0014c57",
+        "results/properties/air_heos.npz": "baeb16de1eeb00bc43205331a5ff07390eba6a50133deb58575411245812e9bc",
+        "results/transient/slit_tail/bounded/fixed_air_pressure_1e-08/input.json": "43b179a30d15ae4290ae50d892c6cb51ee47fb75453aca31d1a4e8d3bb481d65",
+        "results/transient/slit_table/2e-09/input.json": "7380f5ba8ab04f2f19fd8e9e967191fba8ef32e1e1c80b70761be53663751e63",
+        "results/transient/slit_table/2e-09/summary.json": "7089657fd72b2e63730c975f0afae3f06d5257cd3776adaad027eec2a6ffb904",
+        "results/transient/slit_table/2e-09/curves.npz": "f1c0cc175ffe4aa3cada51134e0bfb0b18fbe5b50216b93648b4b559862b50c4",
+        "investigations/slit_tail/table_capture.json": "1468cb6fe210f399018c8446012cf2c3601c02feb10f689a844abcb7cafbc0cc"
+      }
+    },
+    "results/transient/slit_table/front_1.3_1e-08": {
+      "original_validation": {
+        "feasible": false,
+        "qualified": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "investigations/slit_tail/table_run.py": "61efc1b47326cfe4c77c1f009f24ac1ba788f0817b3da6485f658b035a31dba8",
+        "investigations/slit_tail/table_validate.py": "5c7c2d50ae3a459ef562ca7534ec7e9939bdc83f3bc7a62ed2046218be8e3424",
+        "investigations/slit_tail/table_validation.json": "b8b55ae8f2b3a6307cdb0dafa189c2ca3ee8b3c5d1b0b2de04e32822d0014c57",
+        "results/properties/air_heos.npz": "baeb16de1eeb00bc43205331a5ff07390eba6a50133deb58575411245812e9bc",
+        "results/transient/slit_tail/bounded/fixed_air_pressure_1e-08/input.json": "43b179a30d15ae4290ae50d892c6cb51ee47fb75453aca31d1a4e8d3bb481d65",
+        "results/transient/slit_table/front_1.3_1e-08/input.json": "e4e919c97ccaa6e373759d140aca7368af4314e40a5db371f6b11858d078280f",
+        "results/transient/slit_table/front_1.3_1e-08/summary.json": "2dfe521764bda9758543615b0345fb3beca41b9644c7a3a64edbbdbd7d3bde26",
+        "results/transient/slit_table/front_1.3_1e-08/curves.npz": "f857bf08ac10f438b0bd90289e61ecc160de0be1c32086853e4b2a549fb6a1f3",
+        "investigations/slit_tail/table_capture.json": "1468cb6fe210f399018c8446012cf2c3601c02feb10f689a844abcb7cafbc0cc"
+      }
+    }
+  },
+  "scope": "Uses the already frozen exact primary source; table and requests separately hashed. Plot traces sampled every 0.5 s plus retained extrema."
+}

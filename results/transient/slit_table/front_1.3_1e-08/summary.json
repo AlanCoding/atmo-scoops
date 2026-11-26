@@ -1,0 +1,202 @@
+{
+  "model_sha256": "ce2a2e38349a3d962c2c9bc196903aaba79e583d2c191a4c13a6ee72da382c22",
+  "rtol": 1e-08,
+  "qualified": false,
+  "front_scale": 1.3,
+  "feasible": false,
+  "operating_payoff_days": null,
+  "diagnostic_payoff_days": 418.255497734026,
+  "net_liquid_kg": 3368.4225388110817,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      -5.238689482212067e-10,
+      -7.100315997377038e-07,
+      -2.6193447411060333e-10,
+      -2.078739635180682e-05,
+      -1.294101821258664e-07
+    ],
+    "battery_MJ": -0.040127616841346025,
+    "warm_MJ": 0.7011995451757684,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 1.7992474569010768e-11,
+    "thrust_relative": 5.329070518200751e-15,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      -152.48733620609028,
+      -46.85703576134165,
+      -2.6256097624889705
+    ],
+    "gas_reserve_MJ": -5.18105332750585,
+    "missed_capture_kg": 463.64092530197104,
+    "receiver_fill_Pa": -258.6561351026139
+  },
+  "margins": {
+    "reserve_kg": 43.78949300454406,
+    "material_K": 56.63144065636175,
+    "pressure_Pa": 1267.7759329233972,
+    "warm_K": 17.153907053870967,
+    "SOC": 0.060172285963400074,
+    "liquid_kg": -2.3060133349267133e-19,
+    "tank_m3": 16.47629219994051,
+    "Bi": 0.09945221628634941,
+    "gas_K": 1073.277159857611,
+    "unmet_MJ": 1.0,
+    "product_kg": 3368.4225388110817,
+    "periodic": -1523.8733620609028,
+    "gas_buffer_Pa": 3143.983795695146,
+    "gas_buffer_K": 122.56935551342525,
+    "gas_buffer_inventory_kg": 19.100597654315987,
+    "full_capture": -0.06416742533385252,
+    "receiver_fill_Pa": -208.65613510261392,
+    "rack_Mach": 0.172145477665314,
+    "plate_Re": 887.1834999210841
+  },
+  "audits": {
+    "species_kg": 4.297362465877086e-11,
+    "energy_MJ": 5.820766091346741e-09,
+    "min_gas_kg": -3.935904739746162e-10,
+    "forward_integrations": 1,
+    "rhs_evaluations": 144530
+  },
+  "dry_kg": 19134152.77102129,
+  "loss_power_audit": {
+    "loss_electric_MWh": 0.0,
+    "base_compression_MWh": 2.233428767489631,
+    "energy_ratio": 0.0,
+    "stage_loss_MWh": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "stage_energy_ratios": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "peak_loss_MW": 0.0,
+    "peak_stage_ratio_above_1kW": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "peak_total_ratio_above_1kW": 0.0,
+    "loss_energy_at_base_below_1kW_MWh": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "capture_fraction": 0.9348325746661474,
+  "hardware_unchanged": false,
+  "stage_screens": [
+    {
+      "stage": 1,
+      "peak_flow_kg_s": 41.24923311772714,
+      "peak_time_s": 0.8266493433927821,
+      "pressure_Pa": 421.9208812670237,
+      "peak_drop_fraction": 0.1925186349785555,
+      "peak_Re": 92.79184002223855,
+      "peak_Kn": 0.0024298342352783056,
+      "peak_Mach": 0.07602080803194144,
+      "mass_processed_kg": 6650.929396838477,
+      "outside_continuum_screen_mass_fraction": 0.0810298703340893
+    },
+    {
+      "stage": 2,
+      "peak_flow_kg_s": 41.247356488929114,
+      "peak_time_s": 0.9632235038579072,
+      "pressure_Pa": 867.5361548249446,
+      "peak_drop_fraction": 0.0037104922327969997,
+      "peak_Re": 76.27808506080464,
+      "peak_Kn": 0.000836309438542714,
+      "peak_Mach": 0.02150863392084685,
+      "mass_processed_kg": 6650.92841095368,
+      "outside_continuum_screen_mass_fraction": 0.01820617826428823
+    },
+    {
+      "stage": 3,
+      "peak_flow_kg_s": 41.242123252720035,
+      "peak_time_s": 1.3691191125221636,
+      "pressure_Pa": 2834.0272950454055,
+      "peak_drop_fraction": 0.00015679850873427642,
+      "peak_Re": 90.32956171942743,
+      "peak_Kn": 0.00020614874156799477,
+      "peak_Mach": 0.006278510704212605,
+      "mass_processed_kg": 6650.884508187704,
+      "outside_continuum_screen_mass_fraction": 0.003073939438376008
+    },
+    {
+      "stage": 4,
+      "peak_flow_kg_s": 41.228949347263374,
+      "peak_time_s": 2.7863399173678216,
+      "pressure_Pa": 6610.4094733609445,
+      "peak_drop_fraction": 1.9975654946221478e-05,
+      "peak_Re": 112.3767836857607,
+      "peak_Kn": 6.985244737464695e-05,
+      "peak_Mach": 0.0026466972910609687,
+      "mass_processed_kg": 6649.476592680635,
+      "outside_continuum_screen_mass_fraction": 0.0004628511735896058
+    },
+    {
+      "stage": 5,
+      "peak_flow_kg_s": 1.8267110252964025,
+      "peak_time_s": 2495.781927395179,
+      "pressure_Pa": 357.75456154864594,
+      "peak_drop_fraction": 0.00038616632817269433,
+      "peak_Re": 7.16247456068643,
+      "peak_Kn": 0.001097308296638881,
+      "peak_Mach": 0.0026499507547874217,
+      "mass_processed_kg": 3368.436203388206,
+      "outside_continuum_screen_mass_fraction": 0.010768502956631227
+    }
+  ],
+  "shaft_MJ": 7638.326384814537,
+  "plant_MJ": 35014.70898973031,
+  "masses_kg": {
+    "racks": 454795.6212851,
+    "rack_mechanisms": 106698.86972402572,
+    "dive_compressors": 5155788.921067359,
+    "coast_compressors": 143648.5066117906,
+    "refrigerator": 149827.86321528134,
+    "external_exchangers": 2288.8187919859242,
+    "separator": 2665.806164953017,
+    "solar": 3274878.585421691,
+    "battery": 2369637.8222625214,
+    "bus": 847938.2498726369,
+    "thrusters": 1483913.0627942183,
+    "warm_store": 556434.9889566597,
+    "warm_radiator": 359079.0459910026,
+    "liquid_tanks": 6103.516778629131,
+    "auxiliary": 5000.0,
+    "gas_reserve_system": 2500.0,
+    "pressure_vessels": 259844.336212544,
+    "hull": 126278.20166663387,
+    "margin": 3826830.554204258
+  },
+  "bank_rows": [
+    35,
+    45,
+    34,
+    30
+  ],
+  "failed": {
+    "periodic": -1523.8733620609028,
+    "full_capture": -0.06416742533385252,
+    "receiver_fill_Pa": -208.65613510261392
+  },
+  "scope": "Bounded HEOS interpolation; optional explicit first-bank displacement/motor scaling. No relaxed hydraulic/capture constraints.",
+  "seconds": 210.70084146002773
+}

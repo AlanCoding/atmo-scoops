@@ -14,6 +14,11 @@ AGENTS.md
 /results/**/trajectory_[0-9a-f]*.json
 /results/**/trajectory_[0-9a-f]*.json.gz
 
+# New full-cycle replay histories are opt-in, not implicitly committed when a
+# new investigation directory is added. Named compact evidence remains tracked.
+/results/transient/**/cycle.json
+/results/transient/**/cycle.json.gz
+
 # Local issue drafts for review; not repository deliverables.
 /local-issue-drafts/
 
