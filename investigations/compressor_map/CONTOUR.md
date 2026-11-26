@@ -99,7 +99,9 @@ evidence already identified in issue #6.
 
 The smaller local chords also require another blade Reynolds-number assessment.
 Higher density helps, shorter chord hurts, and neither effect may be inferred
-from the first-bank inlet alone. No reduction in motor rating, solar, batteries,
+from the first-bank inlet alone. The [row-loss follow-up](CONTOUR_AERODYNAMICS.md)
+finds lower chord Re and slightly greater attached-face dissipation in the
+contoured rows; its analogy is not a calibrated efficiency map. No reduction in motor rating, solar, batteries,
 coast machinery or component uncertainty is credited in this screen.
 
 ```sh

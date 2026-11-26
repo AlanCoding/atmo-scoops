@@ -1,0 +1,36 @@
+{
+  "canonical_equation_sha256": "f88c702175ca59ce41a27c398cddc3c89a596c5c1ab16ac61471924ec06fc7d6",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/fixed_stores/coupled_event_source.zip": "d338e94af3b03d25e81fb63bea9f257ea51e45e6792e8e275b460ae1bebc4f5d",
+    "investigations/compressor_map/contour_source.zip": "d5570c26907cec6a73a79fc1bcf79c4200675de8410e1ee08de661eaae778e27",
+    "investigations/compressor_map/contour_aero_source.zip": "3dcfe402412f10f4f60aff94499edbb52a8fe211dc3ab21943d3b2641a2d141e"
+  },
+  "checkpoints": {
+    "investigations/compressor_map/contour_aero": {
+      "original_validation": {
+        "completed": true,
+        "qualified": false,
+        "payoff_days": null,
+        "meaning": "Attached-face diagnostic, not calibrated compressor efficiency"
+      },
+      "artifact_files": {
+        "investigations/compressor_map/contour_input.json": "7982d315e84473ecb51743f03e98eb3b46f53fac41d87b97c115a334cdfebeef",
+        "investigations/compressor_map/contour_input.npz": "20483dc5b58d2f9fed4772ac4db037611570dea1baac1f687c699ba071d6d5e2",
+        "investigations/compressor_map/contour_results.json": "f2d4512b8996d95171de683850d7670c2d64258f573138120518106fd9e18706",
+        "investigations/compressor_map/contour_aero_results.json": "0004ecb9f0e8ce0ef2ba64bd4f82dd76a87a2836505ac1b28a99fc52ad1442ec"
+      }
+    }
+  }
+}
