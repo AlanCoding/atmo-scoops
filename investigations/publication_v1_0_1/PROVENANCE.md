@@ -30,3 +30,7 @@ The main publication document and manually written supporting tables are frozen
 identities too. Editorial changes require a deliberate manifest update. Model
 experiments are free to change their own outputs: this guard does not require
 rerunning the old optimizer or blocking the current 279-day investigation.
+
+Editorial review of `6e535b7` replaced the supporting README's private planning
+link with the implemented worksheet. The manifest retains both hashes and the
+exact review scope. Numerical tables, canonical source and figures are unchanged.

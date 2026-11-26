@@ -293,7 +293,7 @@
     },
     {
       "path": "investigations/publication_v1_0_1/README.md",
-      "sha256": "785858fedd2fe0b28e98ed459a505348edd7f2de47a9b3ac77b5a1660368b2cf",
+      "sha256": "312e7c59397be03219e50300aacf16b8a63cfa2b2482c59a19e80d10a803d6d9",
       "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
       "generator": null,
       "authorship": "manually reviewed narrative/table"
@@ -346,5 +346,14 @@
     }
   ],
   "historical_policy": "Rejected/historical assets remain in their labeled archives; never promote them as current source. The 279-day design is exploratory, not this publication version.",
-  "review_note": "Initial inventory reviewed 2026-11-25 against existing versioned generators and canonical metrics. The scale/deployment illustrations include explicitly illustrative mechanisms, not CAD validation. build.py also reads the rejected trajectory for its labeled comparison; it is not the accepted source."
+  "review_note": "Initial inventory reviewed 2026-11-25 against existing versioned generators and canonical metrics. The scale/deployment illustrations include explicitly illustrative mechanisms, not CAD validation. build.py also reads the rejected trajectory for its labeled comparison; it is not the accepted source.",
+  "editorial_reviews": [
+    {
+      "commit": "6e535b7",
+      "path": "investigations/publication_v1_0_1/README.md",
+      "prior_sha256": "785858fedd2fe0b28e98ed459a505348edd7f2de47a9b3ac77b5a1660368b2cf",
+      "sha256": "312e7c59397be03219e50300aacf16b8a63cfa2b2482c59a19e80d10a803d6d9",
+      "change": "Replace ignored local methodology-plan link and obsolete next-work wording with the implemented public worksheet. Exact two-line replacement reviewed; no numerical table, source trajectory or figure changed."
+    }
+  ]
 }
