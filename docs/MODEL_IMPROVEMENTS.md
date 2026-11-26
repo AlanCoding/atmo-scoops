@@ -107,6 +107,12 @@ replay. This material correction is not folded invisibly into the frozen 306.4-d
 publication or the earlier 278.56-day exploratory result. Low-Re maps and detailed
 blade structure remain capability questions rather than established hardware.
 
+The [row-contour screen](../investigations/compressor_map/CONTOUR.md) retains the
+whole pass's flow envelope while allowing hub radius to grow within each bank.
+It identifies 1,177 t of conditional compressor mass reduction with original
+accessories and motors retained. The new contours have not yet been replayed
+with changed rotor inertia/storage geometry, and do not qualify low-Re maps.
+
 The [fixed-hardware environmental study](../investigations/robustness/README.md)
 separates design sizing from one-cycle disturbances (#19). All ten trials finish
 and conserve; a +2% density change already exceeds the reference's missed-capture

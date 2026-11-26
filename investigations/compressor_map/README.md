@@ -100,3 +100,9 @@ identify the cost of dilute residual pumping. The subsequent
 proposal to periodicity at 355.8784 days with a tighter replay; the aggressive
 240 s resized candidate fails feed and closure. Physical map calibration remains
 open for both.
+
+The [row-area contour study](CONTOUR.md) now separates those banks' many serial
+rows. Accounting for density rise throughout the saved pass suggests a 1,177 t
+mass reduction while retaining original accessory and motor allocations. This
+is a geometric proposal; changed spin energy, storage geometry and gas response
+have not yet been credited in a new coupled payoff.
