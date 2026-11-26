@@ -307,3 +307,10 @@ payoff. Cooling back to the initial temperature does not restore alloy temper.
 Compliant/segmented attachments, aged-material strength and local thermal-shock
 stress remain requirements for #12–14; no unsupported lifetime or support-mass
 credit is applied.
+
+The [finite-rate mixing comparison](../investigations/reacting_inlet/MIXING_KINETICS.md)
+shows that a low initial mixed temperature can coexist with retained atomic
+oxygen and subsequent reheating. Ideal upstream molecular preparation and
+post-dissociation injection have different transient chemistry at equal
+enthalpy. Injector mixing/evaporation, actual residence and gas–surface reactions
+remain unresolved; no new capture, lifetime or payoff credit is applied.

@@ -145,3 +145,4 @@ General component calculations and annotated references live in
 - [Transient warm radiator and expansion inventory](thermal_recovery/TRANSIENT_RADIATOR.md): finite water/fin temperatures, paid pumping, stronger pressure hardware and five explicit carried component cycles.
 - [Warm-loop coupling to the primary cycle](thermal_recovery/WARM_COUPLED.md): finite water and radiator-metal states, live heat-sink temperature, paid pumping and folded-volume replacement.
 - [Rack expansion, support compliance and accumulated heating](rack_supports/README.md): real row dimensions, bounded material properties, plate buckling and the distinction between thermal recurrence and mechanical lifetime.
+- [Finite-rate LN₂ mixing](reacting_inlet/MIXING_KINETICS.md): energy-consistent molecular versus dissociated preparations, recombination reheating, volume and recycled-inventory accounting.

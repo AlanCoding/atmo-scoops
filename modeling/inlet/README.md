@@ -11,6 +11,14 @@ tests. It is a single-temperature closed batch, not a shock or catalytic-wall
 solution. Primary gas-property/capture reduction still needs transport and
 reaction/particle-count closure before incorporating these results.
 
+The [LN₂ mixing histories](../../investigations/reacting_inlet/MIXING_KINETICS.md)
+compare two chemical preparations at identical elemental/enthalpy inventory.
+At 15:1, injection after dissociation initially gives 375 K but reheats toward
+1,640 K, with significant atomic oxygen during the minute-long comparison.
+An ideal molecular preparation has much less atomic oxygen over that interval.
+This motivates resolving injector/reaction timing; neither is a demonstrated
+upstream mixing mechanism or surface-protection result.
+
 ## Scope and interfaces
 
 Freestream state and geometry to compressor-face total/static states, admission and reverse leakage.

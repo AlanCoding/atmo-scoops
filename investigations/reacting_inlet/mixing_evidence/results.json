@@ -1,0 +1,2079 @@
+{
+  "cases": [
+    {
+      "label": "after_dissociation_r2_p1_tol1e-09",
+      "preparation": {
+        "history": "after_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 2.0,
+        "total_gas_kg": 3.0,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 10113865.432691595,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 1.1102230246251565e-16,
+        "equilibrium": {
+          "T_K": 4625.180246754549,
+          "Y": [
+            0.8235793697193509,
+            4.1842173714934485e-06,
+            0.0007759274556220027,
+            0.09770651405409582,
+            0.07793400455355998
+          ],
+          "volume_m3_per_new_kg": 11516.123987429526,
+          "atomic_O_element_fraction": 0.9946663253581498,
+          "enthalpy_error_J_per_new_kg": 0.0023376457393169403
+        },
+        "initial": {
+          "T_K": 2135.138646577417,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.7262653415450997,
+            7.037802094241395e-07,
+            0.0001302611173082592,
+            0.19532194356143756,
+            0.07828174999594495
+          ],
+          "rho_kg_m3": 0.0005202485523490506,
+          "h_J_kg": 10113865.432691604,
+          "u_J_kg": 9319138.632661307,
+          "element_N": 0.9216480918608577,
+          "element_O": 0.07835190813914229
+        },
+        "frozen_200K_enthalpy_J_kg": 7697640.317190108,
+        "frozen_20000K_enthalpy_J_kg": 43098508.45981522,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561902,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": 2.7939677238464355e-08,
+        "initial_volume_m3_per_new_kg": 5766.474479273916
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 2135.138646577417,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.7262653415450997,
+            7.037802094241395e-07,
+            0.0001302611173082592,
+            0.19532194356143756,
+            0.07828174999594495
+          ],
+          "rho_kg_m3": 0.0005202485523490506,
+          "h_J_kg": 10113865.432691604,
+          "u_J_kg": 9319138.632661307,
+          "element_N": 0.9216480918608577,
+          "element_O": 0.07835190813914229
+        },
+        "quench_K": 2135.138646577417,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 413.4554672287548,
+        "rho_kg_m3": 0.0005202485523490506,
+        "initial_post_quench_Pa": 413.45546722875486,
+        "instantaneous_quench_MJ_kg": 0.0,
+        "initial_specific_volume_m3_kg": 1922.158159757972,
+        "final_specific_volume_m3_kg": 3838.7079952509193,
+        "final_T_K": 4625.180246426811,
+        "final_P_Pa": 413.4554672287548,
+        "final_Y": [
+          0.8235793698054852,
+          4.184217375760103e-06,
+          0.0007759274559315696,
+          0.0977065139678146,
+          0.07793400455339196
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 0.0026755481958389282,
+        "max_element_error": 3.3306690738754696e-16,
+        "max_mass_fraction_sum_error": 1.2212453270876722e-15,
+        "min_mass_fraction": 1.1429930665865726e-07,
+        "oxygen_half_time_s": null,
+        "oxygen_tenth_time_s": null,
+        "nitrogen_half_time_s": null,
+        "final_atomic_O_fraction": 0.9946663253560057,
+        "final_atomic_N_fraction": 0.10601282076170726,
+        "equilibrium": {
+          "T_K": 4625.180246680951,
+          "P_Pa": 413.4554672291934,
+          "Y": [
+            0.8235793697386885,
+            4.184217372462178e-06,
+            0.0007759274556924903,
+            0.09770651403466735,
+            0.07793400455357935
+          ]
+        },
+        "rhs": 2454,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 94,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 188,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 0.9999910689716294,
+        "final_atomic_O_kg_per_new_kg": 0.2338020136601759,
+        "peak_T_K": 4625.180246466871,
+        "max_enthalpy_error_J_per_new_kg": 0.008026644587516785,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/after_dissociation_r2_p1_tol1e-09.npz",
+        "curve_sha256": "ae5ed87b2702753e63e4aacb765c6bf0327330f7d5d3238c9d2b13abe9642adf"
+      }
+    },
+    {
+      "label": "after_dissociation_r5_p1_tol1e-09",
+      "preparation": {
+        "history": "after_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 5.0,
+        "total_gas_kg": 6.0,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 4841174.342942451,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 6.938893903907228e-18,
+        "equilibrium": {
+          "T_K": 3617.2478324092554,
+          "Y": [
+            0.9571859022257538,
+            4.73026969887972e-05,
+            0.0014708654831661022,
+            0.0029515339325392183,
+            0.038344395661552046
+          ],
+          "volume_m3_per_new_kg": 16072.732316786087,
+          "atomic_O_element_fraction": 0.9787737547746159,
+          "enthalpy_error_J_per_new_kg": 1.7199665307998657e-05
+        },
+        "initial": {
+          "T_K": 1112.4005470230372,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.8631326707725498,
+            3.518901047120698e-07,
+            6.513055865412961e-05,
+            0.09766097178071881,
+            0.03914087499797248
+          ],
+          "rho_kg_m3": 0.0011111303134325606,
+          "h_J_kg": 4841174.342942637,
+          "u_J_kg": 4469070.853162498,
+          "element_N": 0.9608240459304289,
+          "element_O": 0.039175954069571146
+        },
+        "frozen_200K_enthalpy_J_kg": 3797822.9892240064,
+        "frozen_20000K_enthalpy_J_kg": 39078291.75356135,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561906,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": 1.1175870895385742e-06,
+        "initial_volume_m3_per_new_kg": 5399.906678330549
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 1112.4005470230372,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.8631326707725498,
+            3.518901047120698e-07,
+            6.513055865412961e-05,
+            0.09766097178071881,
+            0.03914087499797248
+          ],
+          "rho_kg_m3": 0.0011111303134325606,
+          "h_J_kg": 4841174.342942637,
+          "u_J_kg": 4469070.853162498,
+          "element_N": 0.9608240459304289,
+          "element_O": 0.039175954069571146
+        },
+        "quench_K": 1112.4005470230372,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 413.4554672287548,
+        "rho_kg_m3": 0.0011111303134325606,
+        "initial_post_quench_Pa": 413.45546722875474,
+        "instantaneous_quench_MJ_kg": 0.0,
+        "initial_specific_volume_m3_kg": 899.9844463884248,
+        "final_specific_volume_m3_kg": 2678.788717669837,
+        "final_T_K": 3617.2478301022866,
+        "final_P_Pa": 413.45546722875474,
+        "final_Y": [
+          0.9571859022536637,
+          4.730269749820416e-05,
+          0.0014708654882949908,
+          0.0029515339022350333,
+          0.038344395658307905
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 0.004159404896199703,
+        "max_element_error": 4.440892098500626e-16,
+        "max_mass_fraction_sum_error": 4.440892098500626e-16,
+        "min_mass_fraction": 1.203881477253724e-07,
+        "oxygen_half_time_s": null,
+        "oxygen_tenth_time_s": null,
+        "nitrogen_half_time_s": 0.6794483777728371,
+        "final_atomic_O_fraction": 0.9787737546918066,
+        "final_atomic_N_fraction": 0.0030718776395493616,
+        "equilibrium": {
+          "T_K": 3617.24783240779,
+          "P_Pa": 413.45546722885183,
+          "Y": [
+            0.9571859022257573,
+            4.730269698916557e-05,
+            0.001470865483170058,
+            0.00295153393251962,
+            0.038344395661563835
+          ]
+        },
+        "rhs": 3503,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 102,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 204,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 0.9999917881750098,
+        "final_atomic_O_kg_per_new_kg": 0.2300663739498474,
+        "peak_T_K": 3617.2478301032297,
+        "max_enthalpy_error_J_per_new_kg": 0.02495642937719822,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/after_dissociation_r5_p1_tol1e-09.npz",
+        "curve_sha256": "c834b585a053eba673083ee26449bae3e264b77ec61d2998bca09666d1425c45"
+      }
+    },
+    {
+      "label": "after_dissociation_r10_p1_tol1e-09",
+      "preparation": {
+        "history": "after_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 10.0,
+        "total_gas_kg": 11.0,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 2444496.5748746586,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 0.0,
+        "equilibrium": {
+          "T_K": 2278.9147722021016,
+          "Y": [
+            0.9765704745787862,
+            0.01458206628928635,
+            0.004414212779877154,
+            2.3937128852395935e-07,
+            0.004433006980761772
+          ],
+          "volume_m3_per_new_kg": 18016.93553175108,
+          "atomic_O_element_fraction": 0.20745326202642453,
+          "enthalpy_error_J_per_new_kg": 0.00023771962150931358
+        },
+        "initial": {
+          "T_K": 589.0814803310012,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9253450931486635,
+            1.9194005711567445e-07,
+            3.552575926588888e-05,
+            0.05326962097130117,
+            0.021349568180712264
+          ],
+          "rho_kg_m3": 0.0022115388170299366,
+          "h_J_kg": 2444496.5748746586,
+          "u_J_kg": 2257542.8284403007,
+          "element_N": 0.9786312977802339,
+          "element_O": 0.02136870221976608
+        },
+        "frozen_200K_enthalpy_J_kg": 2025178.749239414,
+        "frozen_20000K_enthalpy_J_kg": 37250920.52344597,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561902,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": 0.0,
+        "initial_volume_m3_per_new_kg": 4973.912243951853
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 589.0814803310012,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9253450931486635,
+            1.9194005711567445e-07,
+            3.552575926588888e-05,
+            0.05326962097130117,
+            0.021349568180712264
+          ],
+          "rho_kg_m3": 0.0022115388170299366,
+          "h_J_kg": 2444496.5748746586,
+          "u_J_kg": 2257542.8284403007,
+          "element_N": 0.9786312977802339,
+          "element_O": 0.02136870221976608
+        },
+        "quench_K": 589.0814803310012,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 413.4554672287548,
+        "rho_kg_m3": 0.0022115388170299366,
+        "initial_post_quench_Pa": 413.45546722875474,
+        "instantaneous_quench_MJ_kg": 0.0,
+        "initial_specific_volume_m3_kg": 452.17384035925943,
+        "final_specific_volume_m3_kg": 1637.9020849820788,
+        "final_T_K": 2278.9128538502264,
+        "final_P_Pa": 413.45546722875486,
+        "final_Y": [
+          0.9765704933799029,
+          0.014581924690830299,
+          0.004414172487585957,
+          2.393788837057307e-07,
+          0.004433170062799418
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 0.002427223138511181,
+        "max_element_error": 3.3306690738754696e-16,
+        "max_mass_fraction_sum_error": 2.6645352591003757e-15,
+        "min_mass_fraction": 8.020198281199243e-08,
+        "oxygen_half_time_s": 35.017398871274715,
+        "oxygen_tenth_time_s": null,
+        "nitrogen_half_time_s": 0.23126395344197778,
+        "final_atomic_O_fraction": 0.20746089384402244,
+        "final_atomic_N_fraction": 2.4460579203699935e-07,
+        "equilibrium": {
+          "T_K": 2278.91477218918,
+          "P_Pa": 413.45546722876014,
+          "Y": [
+            0.97657047457882,
+            0.014582066289613848,
+            0.004414212779806061,
+            2.3937128848949676e-07,
+            0.00443300698047166
+          ]
+        },
+        "rhs": 4179,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 83,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 166,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 0.9999745294910077,
+        "final_atomic_O_kg_per_new_kg": 0.0487648706907936,
+        "peak_T_K": 2278.9128538502264,
+        "max_enthalpy_error_J_per_new_kg": 0.02669945452362299,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/after_dissociation_r10_p1_tol1e-09.npz",
+        "curve_sha256": "19539a46837797684773679b25ccc6fb9fe6f1a43b24d22cb9cb96aad9b3353a"
+      }
+    },
+    {
+      "label": "after_dissociation_r15_p1_tol1e-09",
+      "preparation": {
+        "history": "after_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 15.0,
+        "total_gas_kg": 16.0,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 1545742.4118492363,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 1.1102230246251565e-16,
+        "equilibrium": {
+          "T_K": 1639.2246599870791,
+          "Y": [
+            0.9849974426190351,
+            0.014312182810520803,
+            0.0006674596434257362,
+            1.2278316805802552e-11,
+            2.2914914739797476e-05
+          ],
+          "volume_m3_per_new_kg": 18793.27194641564,
+          "atomic_O_element_fraction": 0.0015597945412537985,
+          "enthalpy_error_J_per_new_kg": 0.0028710216283798218
+        },
+        "initial": {
+          "T_K": 374.64308777956927,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9486747515397064,
+            1.319587892670262e-07,
+            2.4423959495298613e-05,
+            0.03662286441776956,
+            0.014677828124239685
+          ],
+          "rho_kg_m3": 0.0035492631867167198,
+          "h_J_kg": 1545742.4118491646,
+          "u_J_kg": 1429251.90509381,
+          "element_N": 0.9853090172239108,
+          "element_O": 0.014690982776089179
+        },
+        "frozen_200K_enthalpy_J_kg": 1360437.159245192,
+        "frozen_20000K_enthalpy_J_kg": 36565656.3121527,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561902,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": -1.1473894119262695e-06,
+        "initial_volume_m3_per_new_kg": 4507.977898027042
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 374.64308777956927,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9486747515397064,
+            1.319587892670262e-07,
+            2.4423959495298613e-05,
+            0.03662286441776956,
+            0.014677828124239685
+          ],
+          "rho_kg_m3": 0.0035492631867167198,
+          "h_J_kg": 1545742.4118491646,
+          "u_J_kg": 1429251.90509381,
+          "element_N": 0.9853090172239108,
+          "element_O": 0.014690982776089179
+        },
+        "quench_K": 374.64308777956927,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 413.4554672287548,
+        "rho_kg_m3": 0.0035492631867167206,
+        "initial_post_quench_Pa": 413.45546722875486,
+        "instantaneous_quench_MJ_kg": 2.328306436538696e-16,
+        "initial_specific_volume_m3_kg": 281.74861862669013,
+        "final_specific_volume_m3_kg": 1171.9754106038959,
+        "final_T_K": 1635.0992182231853,
+        "final_P_Pa": 413.45546722875486,
+        "final_Y": [
+          0.9850384350140181,
+          0.014016479366061358,
+          0.000579644763819837,
+          1.8606916414649257e-10,
+          0.0003654406700307209
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 0.0012262496165931225,
+        "max_element_error": 4.440892098500626e-16,
+        "max_mass_fraction_sum_error": 1.5543122344752192e-15,
+        "min_mass_fraction": 1.8606916414649257e-10,
+        "oxygen_half_time_s": 15.200465238279754,
+        "oxygen_tenth_time_s": 130.55563341103948,
+        "nitrogen_half_time_s": 0.08675485558971334,
+        "final_atomic_O_fraction": 0.024875168366918693,
+        "final_atomic_N_fraction": 1.888434601671858e-10,
+        "equilibrium": {
+          "T_K": 1639.2246598455488,
+          "P_Pa": 413.4554672287675,
+          "Y": [
+            0.9849974426192127,
+            0.014312182810761347,
+            0.000667459643044477,
+            1.2278316768552664e-11,
+            2.291491470304396e-05
+          ]
+        },
+        "rhs": 4016,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 55,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 110,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 0.9998704024534183,
+        "final_atomic_O_kg_per_new_kg": 0.005847050720491535,
+        "peak_T_K": 1635.0992182231853,
+        "max_enthalpy_error_J_per_new_kg": 0.01961999386548996,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/after_dissociation_r15_p1_tol1e-09.npz",
+        "curve_sha256": "115e6fe7b15c23e747d63254ee61444f24a0863d537a32a1e340b536abce4142"
+      }
+    },
+    {
+      "label": "after_dissociation_r20_p1_tol1e-09",
+      "preparation": {
+        "history": "after_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 20.0,
+        "total_gas_kg": 21.0,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 1074966.4216930629,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 2.220446049250313e-16,
+        "equilibrium": {
+          "T_K": 1259.7704683047389,
+          "Y": [
+            0.9887703879116302,
+            0.01115138520875221,
+            7.815303207784103e-05,
+            3.163371448709473e-16,
+            7.384753941518902e-08
+          ],
+          "volume_m3_per_new_kg": 18964.238091203315,
+          "atomic_O_element_fraction": 6.597577368356124e-06,
+          "enthalpy_error_J_per_new_kg": 0.0
+        },
+        "initial": {
+          "T_K": 259.4289336415905,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9608950487921569,
+            1.005400299177342e-07,
+            1.860873104403703e-05,
+            0.02790313479449108,
+            0.01118310714227785
+          ],
+          "rho_kg_m3": 0.0051816213658078675,
+          "h_J_kg": 1074966.421693062,
+          "u_J_kg": 995173.7394339844,
+          "element_N": 0.9888068702658368,
+          "element_O": 0.011193129734163185
+        },
+        "frozen_200K_enthalpy_J_kg": 1012239.1835339324,
+        "frozen_20000K_enthalpy_J_kg": 36206708.39195145,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561906,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": -1.955777406692505e-08,
+        "initial_volume_m3_per_new_kg": 4052.785511996955
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 259.4289336415905,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9608950487921569,
+            1.005400299177342e-07,
+            1.860873104403703e-05,
+            0.02790313479449108,
+            0.01118310714227785
+          ],
+          "rho_kg_m3": 0.0051816213658078675,
+          "h_J_kg": 1074966.421693062,
+          "u_J_kg": 995173.7394339844,
+          "element_N": 0.9888068702658368,
+          "element_O": 0.011193129734163185
+        },
+        "quench_K": 259.4289336415905,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 413.4554672287548,
+        "rho_kg_m3": 0.0051816213658078675,
+        "initial_post_quench_Pa": 413.4554672287548,
+        "instantaneous_quench_MJ_kg": 0.0,
+        "initial_specific_volume_m3_kg": 192.9897862855693,
+        "final_specific_volume_m3_kg": 901.9466121405814,
+        "final_T_K": 1258.0592075590034,
+        "final_P_Pa": 413.4554672287548,
+        "final_Y": [
+          0.9888037547635143,
+          0.011044853486324098,
+          6.6740741689522e-06,
+          1.9355098974705896e-13,
+          0.0001447176757991646
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 0.0005156549159437418,
+        "max_element_error": 5.551115123125783e-16,
+        "max_mass_fraction_sum_error": 1.5543122344752192e-15,
+        "min_mass_fraction": 1.9355098974705896e-13,
+        "oxygen_half_time_s": 7.675230565872664,
+        "oxygen_tenth_time_s": 66.01521768524971,
+        "nitrogen_half_time_s": 0.035684680290980854,
+        "final_atomic_O_fraction": 0.012929152009867592,
+        "final_atomic_N_fraction": 1.957419548420245e-13,
+        "equilibrium": {
+          "T_K": 1259.7704683047389,
+          "P_Pa": 413.4554672288014,
+          "Y": [
+            0.9887703879116277,
+            0.011151385208754834,
+            7.815303207785056e-05,
+            3.1633714487092954e-16,
+            7.384753941519356e-08
+          ]
+        },
+        "rhs": 4204,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 41,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 82,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 0.9996818077680191,
+        "final_atomic_O_kg_per_new_kg": 0.003039071191782457,
+        "peak_T_K": 1258.0592075590034,
+        "max_enthalpy_error_J_per_new_kg": 0.010828753234818578,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/after_dissociation_r20_p1_tol1e-09.npz",
+        "curve_sha256": "0331591c1247f1c1089f1a3b913a0b7a83e51e23d00105d1cccd8b3c27de9354"
+      }
+    },
+    {
+      "label": "after_dissociation_r25.2_p1_tol1e-09",
+      "preparation": {
+        "history": "after_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 25.2,
+        "total_gas_kg": 26.2,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 775969.7622961648,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 1.1102230246251565e-16,
+        "equilibrium": {
+          "T_K": 1008.8488292284983,
+          "Y": [
+            0.9910246730570719,
+            0.00896732687717912,
+            7.999903177869432e-06,
+            3.810073401373205e-21,
+            1.6257114663721441e-10
+          ],
+          "volume_m3_per_new_kg": 18952.753531377013,
+          "atomic_O_element_fraction": 1.812065650582059e-08,
+          "enthalpy_error_J_per_new_kg": 0.0001277892617508769
+        },
+        "initial": null,
+        "frozen_200K_enthalpy_J_kg": 791093.5989600641,
+        "frozen_20000K_enthalpy_J_kg": 35978735.361716785,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561902,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "frozen_gas_outside_200_to_20000K_thermo_domain"
+      },
+      "rtol": 1e-09
+    },
+    {
+      "label": "after_dissociation_r30_p1_tol1e-09",
+      "preparation": {
+        "history": "after_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 30.0,
+        "total_gas_kg": 31.0,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 589004.109273787,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 2.220446049250313e-16,
+        "equilibrium": {
+          "T_K": 846.3460796622287,
+          "Y": [
+            0.9924171332197509,
+            0.007581958358458788,
+            9.084213275308125e-07,
+            7.038727330109846e-26,
+            4.629023234029988e-13
+          ],
+          "volume_m3_per_new_kg": 18816.108251044057,
+          "atomic_O_element_fraction": 6.10492344360411e-11,
+          "enthalpy_error_J_per_new_kg": 0.0
+        },
+        "initial": null,
+        "frozen_200K_enthalpy_J_kg": 652809.015057794,
+        "frozen_20000K_enthalpy_J_kg": 35836181.50658244,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561906,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "frozen_gas_outside_200_to_20000K_thermo_domain"
+      },
+      "rtol": 1e-09
+    },
+    {
+      "label": "before_dissociation_r2_p1_tol1e-09",
+      "preparation": {
+        "history": "before_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 2.0,
+        "total_gas_kg": 3.0,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 10113865.432691595,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 0.0,
+        "equilibrium": {
+          "T_K": 4625.180246754549,
+          "Y": [
+            0.8235793697193509,
+            4.1842173714934485e-06,
+            0.0007759274556220027,
+            0.09770651405409582,
+            0.07793400455355998
+          ],
+          "volume_m3_per_new_kg": 11516.123987429526,
+          "atomic_O_element_fraction": 0.9946663253581498,
+          "enthalpy_error_J_per_new_kg": 0.0023376457393169403
+        },
+        "initial": {
+          "T_K": 7987.246637969164,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9216480918608577,
+            0.07835190813914229,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.00017612869210040612,
+          "h_J_kg": 10113865.432691794,
+          "u_J_kg": 7766403.118073258,
+          "element_N": 0.9216480918608577,
+          "element_O": 0.07835190813914229
+        },
+        "frozen_200K_enthalpy_J_kg": -101026.15650422139,
+        "frozen_20000K_enthalpy_J_kg": 34111099.815267675,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561902,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": 5.979090929031372e-07,
+        "initial_volume_m3_per_new_kg": 17032.99992876676
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 7987.246637969164,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9216480918608577,
+            0.07835190813914229,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.00017612869210040612,
+          "h_J_kg": 10113865.432691794,
+          "u_J_kg": 7766403.118073258,
+          "element_N": 0.9216480918608577,
+          "element_O": 0.07835190813914229
+        },
+        "quench_K": 7987.246637969164,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 413.4554672287548,
+        "rho_kg_m3": 0.00017612869210040612,
+        "initial_post_quench_Pa": 413.45546722875486,
+        "instantaneous_quench_MJ_kg": 0.0,
+        "initial_specific_volume_m3_kg": 5677.666642922253,
+        "final_specific_volume_m3_kg": 3838.7080370686385,
+        "final_T_K": 4625.180270945832,
+        "final_P_Pa": 413.45546722875486,
+        "final_Y": [
+          0.8235793633612207,
+          4.184217056551307e-06,
+          0.0007759274327705233,
+          0.09770652042273949,
+          0.07793400456588966
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 0.25578916631639004,
+        "max_element_error": 1.4577228313328305e-13,
+        "max_mass_fraction_sum_error": 3.232969447708456e-13,
+        "min_mass_fraction": 0.0,
+        "oxygen_half_time_s": null,
+        "oxygen_tenth_time_s": null,
+        "nitrogen_half_time_s": null,
+        "final_atomic_O_fraction": 0.9946663255155127,
+        "final_atomic_N_fraction": 0.10601282776538352,
+        "equilibrium": {
+          "T_K": 4625.1802466806475,
+          "P_Pa": 413.45546722876094,
+          "Y": [
+            0.8235793697387739,
+            4.184217372455565e-06,
+            0.0007759274556918043,
+            0.09770651403463979,
+            0.07793400455352209
+          ]
+        },
+        "rhs": 3883,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 50,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 100,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 0.9946663255157621,
+        "final_atomic_O_kg_per_new_kg": 0.23380201369766895,
+        "peak_T_K": 7987.246637969164,
+        "max_enthalpy_error_J_per_new_kg": 0.7673674989491701,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/before_dissociation_r2_p1_tol1e-09.npz",
+        "curve_sha256": "e4ecd43f6e2f6621c527ef25815947fd1307082dfeefecbb6b72493f92ac3eac"
+      }
+    },
+    {
+      "label": "before_dissociation_r5_p1_tol1e-09",
+      "preparation": {
+        "history": "before_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 5.0,
+        "total_gas_kg": 6.0,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 4841174.342942451,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 0.0,
+        "equilibrium": {
+          "T_K": 3617.2478324092554,
+          "Y": [
+            0.9571859022257538,
+            4.73026969887972e-05,
+            0.0014708654831661022,
+            0.0029515339325392183,
+            0.038344395661552046
+          ],
+          "volume_m3_per_new_kg": 16072.732316786087,
+          "atomic_O_element_fraction": 0.9787737547746159,
+          "enthalpy_error_J_per_new_kg": 1.7199665307998657e-05
+        },
+        "initial": {
+          "T_K": 4157.830762826103,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9608240459304289,
+            0.039175954069571146,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.00033668705311779717,
+          "h_J_kg": 4841174.342942453,
+          "u_J_kg": 3613163.1574808643,
+          "element_N": 0.9608240459304289,
+          "element_O": 0.039175954069571146
+        },
+        "frozen_200K_enthalpy_J_kg": -101510.24762315916,
+        "frozen_20000K_enthalpy_J_kg": 34584587.431287594,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561906,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": 1.1175870895385742e-08,
+        "initial_volume_m3_per_new_kg": 17820.703066656893
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 4157.830762826103,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9608240459304289,
+            0.039175954069571146,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.00033668705311779717,
+          "h_J_kg": 4841174.342942453,
+          "u_J_kg": 3613163.1574808643,
+          "element_N": 0.9608240459304289,
+          "element_O": 0.039175954069571146
+        },
+        "quench_K": 4157.830762826103,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 413.4554672287548,
+        "rho_kg_m3": 0.00033668705311779717,
+        "initial_post_quench_Pa": 413.45546722875486,
+        "instantaneous_quench_MJ_kg": 0.0,
+        "initial_specific_volume_m3_kg": 2970.1171777761488,
+        "final_specific_volume_m3_kg": 2678.788719459571,
+        "final_T_K": 3617.247832403097,
+        "final_P_Pa": 413.45546722875486,
+        "final_Y": [
+          0.9571859022258292,
+          4.730269699017418e-05,
+          0.0014708654831800446,
+          0.0029515339324583546,
+          0.03834439566155074
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 8.990056812763214e-06,
+        "max_element_error": 8.104628079763643e-15,
+        "max_mass_fraction_sum_error": 8.659739592076221e-15,
+        "min_mass_fraction": 0.0,
+        "oxygen_half_time_s": null,
+        "oxygen_tenth_time_s": null,
+        "nitrogen_half_time_s": null,
+        "final_atomic_O_fraction": 0.9787737547745826,
+        "final_atomic_N_fraction": 0.003071877671004987,
+        "equilibrium": {
+          "T_K": 3617.2478324076683,
+          "P_Pa": 413.45546722875,
+          "Y": [
+            0.9571859022257719,
+            4.7302696989149497e-05,
+            0.001470865483169652,
+            0.002951533932518407,
+            0.038344395661550866
+          ]
+        },
+        "rhs": 4437,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 50,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 100,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 0.9787737547746475,
+        "final_atomic_O_kg_per_new_kg": 0.23006637396930446,
+        "peak_T_K": 4157.830762826103,
+        "max_enthalpy_error_J_per_new_kg": 5.3940340876579285e-05,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/before_dissociation_r5_p1_tol1e-09.npz",
+        "curve_sha256": "8932fa3a460dd61caa76c7391b4bb91b59250915169355b84ebe83c40822d696"
+      }
+    },
+    {
+      "label": "before_dissociation_r10_p1_tol1e-09",
+      "preparation": {
+        "history": "before_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 10.0,
+        "total_gas_kg": 11.0,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 2444496.5748746586,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 0.0,
+        "equilibrium": {
+          "T_K": 2278.9147722021016,
+          "Y": [
+            0.9765704745787862,
+            0.01458206628928635,
+            0.004414212779877154,
+            2.3937128852395935e-07,
+            0.004433006980761772
+          ],
+          "volume_m3_per_new_kg": 18016.93553175108,
+          "atomic_O_element_fraction": 0.20745326202642453,
+          "enthalpy_error_J_per_new_kg": 0.00023771962150931358
+        },
+        "initial": {
+          "T_K": 2343.901116538817,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9786312977802339,
+            0.02136870221976608,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.0005959192339931196,
+          "h_J_kg": 2444496.574874368,
+          "u_J_kg": 1750685.3272355173,
+          "element_N": 0.9786312977802339,
+          "element_O": 0.02136870221976608
+        },
+        "frozen_200K_enthalpy_J_kg": -101730.28904085814,
+        "frozen_20000K_enthalpy_J_kg": 34799809.074933,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561902,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": -3.1962990760803223e-06,
+        "initial_volume_m3_per_new_kg": 18458.877264778814
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 2343.901116538817,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9786312977802339,
+            0.02136870221976608,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.0005959192339931196,
+          "h_J_kg": 2444496.574874368,
+          "u_J_kg": 1750685.3272355173,
+          "element_N": 0.9786312977802339,
+          "element_O": 0.02136870221976608
+        },
+        "quench_K": 2343.901116538817,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 413.4554672287548,
+        "rho_kg_m3": 0.0005959192339931196,
+        "initial_post_quench_Pa": 413.45546722875474,
+        "instantaneous_quench_MJ_kg": 0.0,
+        "initial_specific_volume_m3_kg": 1678.0797513435284,
+        "final_specific_volume_m3_kg": 1637.904129172633,
+        "final_T_K": 2278.916278491462,
+        "final_P_Pa": 413.4554672287548,
+        "final_Y": [
+          0.9765704598076979,
+          0.014582177587673996,
+          0.004414244435511764,
+          2.39365317029001e-07,
+          0.004432878803799488
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 1.5837140381336212e-06,
+        "max_element_error": 3.3306690738754696e-16,
+        "max_mass_fraction_sum_error": 6.661338147750939e-16,
+        "min_mass_fraction": 0.0,
+        "oxygen_half_time_s": null,
+        "oxygen_tenth_time_s": null,
+        "nitrogen_half_time_s": null,
+        "final_atomic_O_fraction": 0.2074472636760818,
+        "final_atomic_N_fraction": 2.445919291278931e-07,
+        "equilibrium": {
+          "T_K": 2278.914772189004,
+          "P_Pa": 413.45546722876026,
+          "Y": [
+            0.9765704745788198,
+            0.014582066289618613,
+            0.004414212779805198,
+            2.3937128848902814e-07,
+            0.0044330069804677215
+          ]
+        },
+        "rhs": 1241,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 7,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 14,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 0.2074472636760818,
+        "final_atomic_O_kg_per_new_kg": 0.04876166684179437,
+        "peak_T_K": 2343.901116538817,
+        "max_enthalpy_error_J_per_new_kg": 1.7420854419469833e-05,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/before_dissociation_r10_p1_tol1e-09.npz",
+        "curve_sha256": "d0452290c670c5a72fcf34ce12e8a9717c0ed77a0ef6f524b0bab35570ff28af"
+      }
+    },
+    {
+      "label": "before_dissociation_r15_p1_tol1e-09",
+      "preparation": {
+        "history": "before_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 15.0,
+        "total_gas_kg": 16.0,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 1545742.4118492363,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 0.0,
+        "equilibrium": {
+          "T_K": 1639.2246599870791,
+          "Y": [
+            0.9849974426190351,
+            0.014312182810520803,
+            0.0006674596434257362,
+            1.2278316805802552e-11,
+            2.2914914739797476e-05
+          ],
+          "volume_m3_per_new_kg": 18793.27194641564,
+          "atomic_O_element_fraction": 0.0015597945412537985,
+          "enthalpy_error_J_per_new_kg": 0.0028710216283798218
+        },
+        "initial": {
+          "T_K": 1641.1353926082716,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9853090172239108,
+            0.014690982776089179,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.0008503943779269265,
+          "h_J_kg": 1545742.4118492373,
+          "u_J_kg": 1059549.7958577396,
+          "element_N": 0.9853090172239108,
+          "element_O": 0.014690982776089179
+        },
+        "frozen_200K_enthalpy_J_kg": -101812.80457249524,
+        "frozen_20000K_enthalpy_J_kg": 34880517.191300035,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561902,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": 1.4901161193847656e-08,
+        "initial_volume_m3_per_new_kg": 18814.799833230863
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 1641.1353926082716,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9853090172239108,
+            0.014690982776089179,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.0008503943779269265,
+          "h_J_kg": 1545742.4118492373,
+          "u_J_kg": 1059549.7958577396,
+          "element_N": 0.9853090172239108,
+          "element_O": 0.014690982776089179
+        },
+        "quench_K": 1641.1353926082716,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 413.4554672287548,
+        "rho_kg_m3": 0.0008503943779269265,
+        "initial_post_quench_Pa": 413.4554672287548,
+        "instantaneous_quench_MJ_kg": 0.0,
+        "initial_specific_volume_m3_kg": 1175.924989576929,
+        "final_specific_volume_m3_kg": 1175.9111292968012,
+        "final_T_K": 1641.1139741911138,
+        "final_P_Pa": 413.45546722875486,
+        "final_Y": [
+          0.9853084088286815,
+          0.01468884641341344,
+          1.3033119879664452e-06,
+          5.40701266349087e-13,
+          1.4414453760216077e-06
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 2.561137080192566e-09,
+        "max_element_error": 2.220446049250313e-16,
+        "max_mass_fraction_sum_error": 4.440892098500626e-16,
+        "min_mass_fraction": 0.0,
+        "oxygen_half_time_s": null,
+        "oxygen_tenth_time_s": null,
+        "nitrogen_half_time_s": null,
+        "final_atomic_O_fraction": 9.811769559540172e-05,
+        "final_atomic_N_fraction": 5.487631361301274e-13,
+        "equilibrium": {
+          "T_K": 1639.2246598456056,
+          "P_Pa": 413.4554672287554,
+          "Y": [
+            0.9849974426192134,
+            0.014312182810760493,
+            0.0006674596430446124,
+            1.2278316768567763e-11,
+            2.291491470305838e-05
+          ]
+        },
+        "rhs": 620,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 1,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 2,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 9.811769559540172e-05,
+        "final_atomic_O_kg_per_new_kg": 2.3063126016345724e-05,
+        "peak_T_K": 1641.1353926082716,
+        "max_enthalpy_error_J_per_new_kg": 4.0978193283081055e-08,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/before_dissociation_r15_p1_tol1e-09.npz",
+        "curve_sha256": "5fd27910296c97efb5f35422ec8c4b4ec4d7b83947b56e5583006cc466caf454"
+      }
+    },
+    {
+      "label": "before_dissociation_r20_p1_tol1e-09",
+      "preparation": {
+        "history": "before_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 20.0,
+        "total_gas_kg": 21.0,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 1074966.4216930629,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 0.0,
+        "equilibrium": {
+          "T_K": 1259.7704683047389,
+          "Y": [
+            0.9887703879116302,
+            0.01115138520875221,
+            7.815303207784103e-05,
+            3.163371448709473e-16,
+            7.384753941518902e-08
+          ],
+          "volume_m3_per_new_kg": 18964.238091203315,
+          "atomic_O_element_fraction": 6.597577368356124e-06,
+          "enthalpy_error_J_per_new_kg": 0.0
+        },
+        "initial": {
+          "T_K": 1259.9679829460279,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9888068702658368,
+            0.011193129734163185,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.0011071738956280074,
+          "h_J_kg": 1074966.421693063,
+          "u_J_kg": 701533.2429833754,
+          "element_N": 0.9888068702658368,
+          "element_O": 0.011193129734163185
+        },
+        "frozen_200K_enthalpy_J_kg": -101856.02699382897,
+        "frozen_20000K_enthalpy_J_kg": 34922792.87130181,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561906,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": 4.889443516731262e-09,
+        "initial_volume_m3_per_new_kg": 18967.210194283394
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 1259.9679829460279,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9888068702658368,
+            0.011193129734163185,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.0011071738956280074,
+          "h_J_kg": 1074966.421693063,
+          "u_J_kg": 701533.2429833754,
+          "element_N": 0.9888068702658368,
+          "element_O": 0.011193129734163185
+        },
+        "quench_K": 1259.9679829460279,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 413.4554672287548,
+        "rho_kg_m3": 0.0011071738956280074,
+        "initial_post_quench_Pa": 413.4554672287548,
+        "instantaneous_quench_MJ_kg": 0.0,
+        "initial_specific_volume_m3_kg": 903.2004854420663,
+        "final_specific_volume_m3_kg": 903.2004851269202,
+        "final_T_K": 1259.9679824658306,
+        "final_P_Pa": 413.4554672287548,
+        "final_Y": [
+          0.9888068702658159,
+          0.011193129697413158,
+          4.771557613939935e-14,
+          3.7820937415915476e-20,
+          3.672458117437173e-11
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 3.725290298461914e-09,
+        "max_element_error": 2.220446049250313e-16,
+        "max_mass_fraction_sum_error": 3.1086244689504383e-15,
+        "min_mass_fraction": 0.0,
+        "oxygen_half_time_s": null,
+        "oxygen_tenth_time_s": null,
+        "nitrogen_half_time_s": null,
+        "final_atomic_O_fraction": 3.2809930775913873e-09,
+        "final_atomic_N_fraction": 3.8249064153192493e-20,
+        "equilibrium": {
+          "T_K": 1259.7704683047389,
+          "P_Pa": 413.45546722875787,
+          "Y": [
+            0.9887703879116302,
+            0.01115138520875221,
+            7.815303207784104e-05,
+            3.1633714487094724e-16,
+            7.384753941518876e-08
+          ]
+        },
+        "rhs": 606,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 1,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 2,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 3.2809930775913873e-09,
+        "final_atomic_O_kg_per_new_kg": 7.712162046618064e-10,
+        "peak_T_K": 1259.9679829460279,
+        "max_enthalpy_error_J_per_new_kg": 7.82310962677002e-08,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/before_dissociation_r20_p1_tol1e-09.npz",
+        "curve_sha256": "7785fe0e9357098ac466470ae926a6193cffbbb10b0ac4dc1e3571dd713be08e"
+      }
+    },
+    {
+      "label": "before_dissociation_r25.2_p1_tol1e-09",
+      "preparation": {
+        "history": "before_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 25.2,
+        "total_gas_kg": 26.2,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 775969.7622961648,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 0.0,
+        "equilibrium": {
+          "T_K": 1008.8488292284983,
+          "Y": [
+            0.9910246730570719,
+            0.00896732687717912,
+            7.999903177869432e-06,
+            3.810073401373205e-21,
+            1.6257114663721441e-10
+          ],
+          "volume_m3_per_new_kg": 18952.753531377013,
+          "atomic_O_element_fraction": 1.812065650582059e-08,
+          "enthalpy_error_J_per_new_kg": 0.0001277892617508769
+        },
+        "initial": {
+          "T_K": 1008.8696947067199,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9910284074649837,
+            0.008971592535016292,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.0013823562940891313,
+          "h_J_kg": 775969.7622961648,
+          "u_J_kg": 476875.04337553313,
+          "element_N": 0.9910284074649837,
+          "element_O": 0.008971592535016292
+        },
+        "frozen_200K_enthalpy_J_kg": -101883.4781805081,
+        "frozen_20000K_enthalpy_J_kg": 34949642.76882965,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561902,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": 0.0,
+        "initial_volume_m3_per_new_kg": 18953.145518293335
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 1008.8696947067199,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9910284074649837,
+            0.008971592535016292,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.0013823562940891313,
+          "h_J_kg": 775969.7622961648,
+          "u_J_kg": 476875.04337553313,
+          "element_N": 0.9910284074649837,
+          "element_O": 0.008971592535016292
+        },
+        "quench_K": 1008.8696947067199,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 413.4554672287548,
+        "rho_kg_m3": 0.0013823562940891313,
+        "initial_post_quench_Pa": 413.4554672287548,
+        "instantaneous_quench_MJ_kg": 0.0,
+        "initial_specific_volume_m3_kg": 723.4025006982189,
+        "final_specific_volume_m3_kg": 723.4025006982193,
+        "final_T_K": 1008.8696947067199,
+        "final_P_Pa": 413.4554672287548,
+        "final_Y": [
+          0.9910284074649837,
+          0.008971592535015773,
+          4.1600696025754387e-22,
+          6.590470944735556e-28,
+          4.033838208826674e-16
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 6.51925802230835e-09,
+        "max_element_error": 2.220446049250313e-16,
+        "max_mass_fraction_sum_error": 2.220446049250313e-16,
+        "min_mass_fraction": 0.0,
+        "oxygen_half_time_s": null,
+        "oxygen_tenth_time_s": null,
+        "nitrogen_half_time_s": null,
+        "final_atomic_O_fraction": 4.4962343007470847e-14,
+        "final_atomic_N_fraction": 6.650133230382117e-28,
+        "equilibrium": {
+          "T_K": 1008.8488292243246,
+          "P_Pa": 413.45546722875036,
+          "Y": [
+            0.9910246730570715,
+            0.008967326877179693,
+            7.999903177508933e-06,
+            3.810073400477656e-21,
+            1.6257114661695673e-10
+          ]
+        },
+        "rhs": 620,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 1,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 2,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 4.4962343007470847e-14,
+        "final_atomic_O_kg_per_new_kg": 1.0568656107125886e-14,
+        "peak_T_K": 1008.8696947067199,
+        "max_enthalpy_error_J_per_new_kg": 1.7080456018447877e-07,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/before_dissociation_r25.2_p1_tol1e-09.npz",
+        "curve_sha256": "f288d436f6b93d325608b6f40cc8a20a62c0fe3b2a766f865bcf062f989e83e0"
+      }
+    },
+    {
+      "label": "before_dissociation_r30_p1_tol1e-09",
+      "preparation": {
+        "history": "before_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 30.0,
+        "total_gas_kg": 31.0,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 589004.109273787,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 2.220446049250313e-16,
+        "equilibrium": {
+          "T_K": 846.3460796622287,
+          "Y": [
+            0.9924171332197509,
+            0.007581958358458788,
+            9.084213275308125e-07,
+            7.038727330109846e-26,
+            4.629023234029988e-13
+          ],
+          "volume_m3_per_new_kg": 18816.108251044057,
+          "atomic_O_element_fraction": 6.10492344360411e-11,
+          "enthalpy_error_J_per_new_kg": 0.0
+        },
+        "initial": {
+          "T_K": 846.348522507163,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9924175572768573,
+            0.0075824427231428035,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.0016475197798632673,
+          "h_J_kg": 589004.1092738507,
+          "u_J_kg": 338047.8098216713,
+          "element_N": 0.9924175572768571,
+          "element_O": 0.007582442723142802
+        },
+        "frozen_200K_enthalpy_J_kg": -101900.64368681863,
+        "frozen_20000K_enthalpy_J_kg": 34966432.282916546,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561906,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": 1.9740546122193336e-06,
+        "initial_volume_m3_per_new_kg": 18816.162560775316
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 846.348522507163,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9924175572768573,
+            0.0075824427231428035,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rho_kg_m3": 0.0016475197798632673,
+          "h_J_kg": 589004.1092738507,
+          "u_J_kg": 338047.8098216713,
+          "element_N": 0.9924175572768571,
+          "element_O": 0.007582442723142802
+        },
+        "quench_K": 846.348522507163,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 413.4554672287548,
+        "rho_kg_m3": 0.0016475197798632676,
+        "initial_post_quench_Pa": 413.45546722875474,
+        "instantaneous_quench_MJ_kg": 1.164153218269348e-16,
+        "initial_specific_volume_m3_kg": 606.9729858314618,
+        "final_specific_volume_m3_kg": 606.9729858314618,
+        "final_T_K": 846.348522507163,
+        "final_P_Pa": 413.4554672287548,
+        "final_Y": [
+          0.9924175572768571,
+          0.007582442723142802,
+          6.270747174697066e-30,
+          1.9299327524939038e-35,
+          6.381723803669572e-21
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 1.1641532182693481e-10,
+        "max_element_error": 2.220446049250313e-16,
+        "max_mass_fraction_sum_error": 1.1102230246251565e-16,
+        "min_mass_fraction": 0.0,
+        "oxygen_half_time_s": null,
+        "oxygen_tenth_time_s": null,
+        "nitrogen_half_time_s": null,
+        "final_atomic_O_fraction": 8.416448414693001e-19,
+        "final_atomic_N_fraction": 1.9446781632819357e-35,
+        "equilibrium": {
+          "T_K": 846.3460796622851,
+          "P_Pa": 413.4554672287588,
+          "Y": [
+            0.9924171332197509,
+            0.007581958358458762,
+            9.084213275315968e-07,
+            7.03872733014153e-26,
+            4.629023234040958e-13
+          ]
+        },
+        "rhs": 620,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 1,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 2,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 8.416448414693001e-19,
+        "final_atomic_O_kg_per_new_kg": 1.9783343791375672e-19,
+        "peak_T_K": 846.348522507163,
+        "max_enthalpy_error_J_per_new_kg": 3.6088749766349792e-09,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/before_dissociation_r30_p1_tol1e-09.npz",
+        "curve_sha256": "7479efdaa5de2c51e0b1ab27943ef4ba15feb5d722d887685ebf8f62e3244702"
+      }
+    },
+    {
+      "label": "after_dissociation_r15_p1_tol1e-11",
+      "preparation": {
+        "history": "after_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 15.0,
+        "total_gas_kg": 16.0,
+        "pressure_Pa": 413.4554672287548,
+        "target_h_J_kg": 1545742.4118492363,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 1.1102230246251565e-16,
+        "equilibrium": {
+          "T_K": 1639.2246599870791,
+          "Y": [
+            0.9849974426190351,
+            0.014312182810520803,
+            0.0006674596434257362,
+            1.2278316805802552e-11,
+            2.2914914739797476e-05
+          ],
+          "volume_m3_per_new_kg": 18793.27194641564,
+          "atomic_O_element_fraction": 0.0015597945412537985,
+          "enthalpy_error_J_per_new_kg": 0.0028710216283798218
+        },
+        "initial": {
+          "T_K": 374.64308777956927,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9486747515397064,
+            1.319587892670262e-07,
+            2.4423959495298613e-05,
+            0.03662286441776956,
+            0.014677828124239685
+          ],
+          "rho_kg_m3": 0.0035492631867167198,
+          "h_J_kg": 1545742.4118491646,
+          "u_J_kg": 1429251.90509381,
+          "element_N": 0.9853090172239108,
+          "element_O": 0.014690982776089179
+        },
+        "frozen_200K_enthalpy_J_kg": 1360437.159245192,
+        "frozen_20000K_enthalpy_J_kg": 36565656.3121527,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561902,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": -1.1473894119262695e-06,
+        "initial_volume_m3_per_new_kg": 4507.977898027042
+      },
+      "rtol": 1e-11,
+      "reaction": {
+        "initial": {
+          "T_K": 374.64308777956927,
+          "P_Pa": 413.4554672287548,
+          "Y": [
+            0.9486747515397064,
+            1.319587892670262e-07,
+            2.4423959495298613e-05,
+            0.03662286441776956,
+            0.014677828124239685
+          ],
+          "rho_kg_m3": 0.0035492631867167198,
+          "h_J_kg": 1545742.4118491646,
+          "u_J_kg": 1429251.90509381,
+          "element_N": 0.9853090172239108,
+          "element_O": 0.014690982776089179
+        },
+        "quench_K": 374.64308777956927,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 413.4554672287548,
+        "rho_kg_m3": 0.0035492631867167206,
+        "initial_post_quench_Pa": 413.45546722875486,
+        "instantaneous_quench_MJ_kg": 2.328306436538696e-16,
+        "initial_specific_volume_m3_kg": 281.74861862669013,
+        "final_specific_volume_m3_kg": 1171.9754112693772,
+        "final_T_K": 1635.0992191560515,
+        "final_P_Pa": 413.45546722875486,
+        "final_Y": [
+          0.9850384350131792,
+          0.014016479368177957,
+          0.0005796447656196808,
+          1.8606916431353378e-10,
+          0.0003654406669544901
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 9.831180796027184e-05,
+        "max_element_error": 4.440892098500626e-16,
+        "max_mass_fraction_sum_error": 8.881784197001252e-16,
+        "min_mass_fraction": 1.8606916431353378e-10,
+        "oxygen_half_time_s": 15.20046493151474,
+        "oxygen_tenth_time_s": 130.55562848042996,
+        "nitrogen_half_time_s": 0.08675485418352213,
+        "final_atomic_O_fraction": 0.02487516815752284,
+        "final_atomic_N_fraction": 1.888434603367176e-10,
+        "equilibrium": {
+          "T_K": 1639.2246598455488,
+          "P_Pa": 413.4554672287675,
+          "Y": [
+            0.9849974426192127,
+            0.014312182810761347,
+            0.000667459643044477,
+            1.2278316768552664e-11,
+            2.291491470304396e-05
+          ]
+        },
+        "rhs": 4431,
+        "rtol": 1e-11,
+        "jacobian": {
+          "calls": 35,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 70,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 0.9998704024529825,
+        "final_atomic_O_kg_per_new_kg": 0.005847050671271841,
+        "peak_T_K": 1635.0992191560515,
+        "max_enthalpy_error_J_per_new_kg": 0.0015729889273643494,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/after_dissociation_r15_p1_tol1e-11.npz",
+        "curve_sha256": "0405edffb6bc657886d380b3ca08f2b75fe2ca7242b43f9282f6821fc0b08eda"
+      }
+    },
+    {
+      "label": "after_dissociation_r15_p0.1_tol1e-09",
+      "preparation": {
+        "history": "after_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 15.0,
+        "total_gas_kg": 16.0,
+        "pressure_Pa": 41.34554672287548,
+        "target_h_J_kg": 1545742.4118492363,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 1.1102230246251565e-16,
+        "equilibrium": {
+          "T_K": 1638.611727468318,
+          "Y": [
+            0.9849987394751197,
+            0.01426473793984489,
+            0.0006646814435889481,
+            3.8321296954913444e-11,
+            7.184110312516926e-05
+          ],
+          "volume_m3_per_new_kg": 187870.50997400994,
+          "atomic_O_element_fraction": 0.004890149571347722,
+          "enthalpy_error_J_per_new_kg": 0.0028710104525089264
+        },
+        "initial": {
+          "T_K": 374.64308777956927,
+          "P_Pa": 41.34554672287548,
+          "Y": [
+            0.9486747515397064,
+            1.319587892670262e-07,
+            2.4423959495298613e-05,
+            0.03662286441776956,
+            0.014677828124239685
+          ],
+          "rho_kg_m3": 0.00035492631867167204,
+          "h_J_kg": 1545742.4118491646,
+          "u_J_kg": 1429251.90509381,
+          "element_N": 0.9853090172239108,
+          "element_O": 0.014690982776089179
+        },
+        "frozen_200K_enthalpy_J_kg": 1360437.159245192,
+        "frozen_20000K_enthalpy_J_kg": 36565656.3121527,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561902,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": -1.1473894119262695e-06,
+        "initial_volume_m3_per_new_kg": 45079.778980270414
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 374.64308777956927,
+          "P_Pa": 41.34554672287548,
+          "Y": [
+            0.9486747515397064,
+            1.319587892670262e-07,
+            2.4423959495298613e-05,
+            0.03662286441776956,
+            0.014677828124239685
+          ],
+          "rho_kg_m3": 0.00035492631867167204,
+          "h_J_kg": 1545742.4118491646,
+          "u_J_kg": 1429251.90509381,
+          "element_N": 0.9853090172239108,
+          "element_O": 0.014690982776089179
+        },
+        "quench_K": 374.64308777956927,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 41.34554672287548,
+        "rho_kg_m3": 0.00035492631867167204,
+        "initial_post_quench_Pa": 41.345546722875476,
+        "instantaneous_quench_MJ_kg": 2.328306436538696e-16,
+        "initial_specific_volume_m3_kg": 2817.486186266901,
+        "final_specific_volume_m3_kg": 10760.397094278205,
+        "final_T_K": 1485.835686605528,
+        "final_P_Pa": 41.345546722875476,
+        "final_Y": [
+          0.9852866420273445,
+          0.0024659859177490586,
+          4.792592910971813e-05,
+          3.0546929021815685e-09,
+          0.012199443071103348
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 0.0028344173915684223,
+        "max_element_error": 4.440892098500626e-16,
+        "max_mass_fraction_sum_error": 1.9984014443252818e-15,
+        "min_mass_fraction": 3.0546929021815685e-09,
+        "oxygen_half_time_s": null,
+        "oxygen_tenth_time_s": null,
+        "nitrogen_half_time_s": 8.689148496062984,
+        "final_atomic_O_fraction": 0.8304034697364819,
+        "final_atomic_N_fraction": 3.100238451879906e-09,
+        "equilibrium": {
+          "T_K": 1638.61172732775,
+          "P_Pa": 41.345546722877,
+          "Y": [
+            0.9849987394752945,
+            0.014264737940159908,
+            0.0006646814432133732,
+            3.832129683935717e-11,
+            7.184110301083167e-05
+          ]
+        },
+        "rhs": 3343,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 61,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 122,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 0.99998628813896,
+        "final_atomic_O_kg_per_new_kg": 0.19519108913765357,
+        "peak_T_K": 1485.835686605528,
+        "max_enthalpy_error_J_per_new_kg": 0.04535067826509476,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/after_dissociation_r15_p0.1_tol1e-09.npz",
+        "curve_sha256": "4f2d507b6f1aca5a57a128b89023b69f398c39b7dba8524b69f996c5d21af4d1"
+      }
+    },
+    {
+      "label": "after_dissociation_r15_p10_tol1e-09",
+      "preparation": {
+        "history": "after_dissociation",
+        "new_air_kg": 1.0,
+        "recycled_N2_kg": 15.0,
+        "total_gas_kg": 16.0,
+        "pressure_Pa": 4134.554672287548,
+        "target_h_J_kg": 1545742.4118492363,
+        "liquid_N2": {
+          "h_J_kg": -431516.7468066925,
+          "T_K": 77.2434997306941,
+          "pressure_Pa": 100000.0,
+          "rho_kg_m3": 806.5904694438415
+        },
+        "hot_enthalpy_J_per_new_kg": 31204629.79168817,
+        "element_error": 1.1102230246251565e-16,
+        "equilibrium": {
+          "T_K": 1639.4206932059312,
+          "Y": [
+            0.9849970271923955,
+            0.014327356879569573,
+            0.000668349594392012,
+            3.8990654386606e-12,
+            7.266329743836855e-06
+          ],
+          "volume_m3_per_new_kg": 1879.5261445306019,
+          "atomic_O_element_fraction": 0.0004946115487701356,
+          "enthalpy_error_J_per_new_kg": 0.0028710104525089264
+        },
+        "initial": {
+          "T_K": 374.64308777956927,
+          "P_Pa": 4134.554672287548,
+          "Y": [
+            0.9486747515397064,
+            1.319587892670262e-07,
+            2.4423959495298613e-05,
+            0.03662286441776956,
+            0.014677828124239685
+          ],
+          "rho_kg_m3": 0.035492631867167196,
+          "h_J_kg": 1545742.4118491646,
+          "u_J_kg": 1429251.90509381,
+          "element_N": 0.9853090172239108,
+          "element_O": 0.014690982776089179
+        },
+        "frozen_200K_enthalpy_J_kg": 1360437.159245192,
+        "frozen_20000K_enthalpy_J_kg": 36565656.3121527,
+        "gas_enthalpy_drop_to_recover_all_liquids_J_per_new_kg": 31629818.488561902,
+        "new_product_kg_if_lossless": 1.0,
+        "status": "prepared",
+        "mixing_enthalpy_error_J_per_new_kg": -1.1473894119262695e-06,
+        "initial_volume_m3_per_new_kg": 450.79778980270424
+      },
+      "rtol": 1e-09,
+      "reaction": {
+        "initial": {
+          "T_K": 374.64308777956927,
+          "P_Pa": 4134.554672287548,
+          "Y": [
+            0.9486747515397064,
+            1.319587892670262e-07,
+            2.4423959495298613e-05,
+            0.03662286441776956,
+            0.014677828124239685
+          ],
+          "rho_kg_m3": 0.035492631867167196,
+          "h_J_kg": 1545742.4118491646,
+          "u_J_kg": 1429251.90509381,
+          "element_N": 0.9853090172239108,
+          "element_O": 0.014690982776089179
+        },
+        "quench_K": 374.64308777956927,
+        "density_factor": 1.0,
+        "adiabatic": true,
+        "mechanical_boundary": "constant_pressure",
+        "constant_pressure_Pa": 4134.554672287548,
+        "rho_kg_m3": 0.0354926318671672,
+        "initial_post_quench_Pa": 4134.554672287548,
+        "instantaneous_quench_MJ_kg": 2.328306436538696e-16,
+        "initial_specific_volume_m3_kg": 28.174861862669015,
+        "final_specific_volume_m3_kg": 117.52040949346238,
+        "final_T_K": 1640.1182145996447,
+        "final_P_Pa": 4134.554672287548,
+        "final_Y": [
+          0.9851322103056432,
+          0.01448132313930314,
+          0.0003787583548914379,
+          3.749818179952246e-12,
+          7.708196410451083e-06
+        ],
+        "finite_reaction_heat_removed_MJ_kg": 0.0,
+        "max_energy_residual_J_kg": 0.0013770461082458496,
+        "max_element_error": 4.440892098500626e-16,
+        "max_mass_fraction_sum_error": 1.9984014443252818e-15,
+        "min_mass_fraction": 3.749818179952246e-12,
+        "oxygen_half_time_s": 0.1520123103210806,
+        "oxygen_tenth_time_s": 1.3067648997306924,
+        "nitrogen_half_time_s": 0.000862584023657373,
+        "final_atomic_O_fraction": 0.0005246889556631178,
+        "final_atomic_N_fraction": 3.805728065411689e-12,
+        "equilibrium": {
+          "T_K": 1639.4206930640898,
+          "P_Pa": 4134.554672287676,
+          "Y": [
+            0.9849970271925736,
+            0.014327356879786103,
+            0.0006683495940089246,
+            3.899065426808492e-12,
+            7.266329732153207e-06
+          ]
+        },
+        "rhs": 4884,
+        "rtol": 1e-09,
+        "jacobian": {
+          "calls": 34,
+          "physical_coordinates": 6,
+          "ledger_evaluations_skipped": 68,
+          "physical_factor_caps": 0,
+          "factor_cap_between_calls": 0.0001,
+          "maximum_internal_retry_factor": 0.001,
+          "dependency": "scipy.integrate._ivp.common.num_jac; validated against installed version in evidence manifest"
+        },
+        "peak_atomic_O_element_fraction": 0.9993850249925738,
+        "final_atomic_O_kg_per_new_kg": 0.00012333114256721732,
+        "peak_T_K": 1640.1921317485646,
+        "max_enthalpy_error_J_per_new_kg": 0.022032737731933594,
+        "curve": "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_evidence/after_dissociation_r15_p10_tol1e-09.npz",
+        "curve_sha256": "56e947de9a4e84c40cafbc04f4ac2c6481127b222e3ea59371c7b3132c44f06b"
+      }
+    }
+  ],
+  "hot": {
+    "T_K": 5669.2802045547905,
+    "P_Pa": 413.4554672287548,
+    "rho_kg_m3": 0.00013943144985299006,
+    "Y": [
+      0.17879602463529928,
+      2.1113406282724194e-06,
+      0.0003907833519247778,
+      0.585965830684313,
+      0.23484524998783496
+    ],
+    "u_J_kg": 28239334.17391555,
+    "h_J_kg": 31204629.791688174,
+    "element_O": 0.23505572441742692,
+    "element_N": 0.7649442755825733
+  },
+  "seconds": 2.5049279138911515,
+  "versions": {
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0"
+  },
+  "source_sha256": {
+    "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing.py": "dbf6521039178209afd10a8dff96cdf063d587020a48b829513333d0964cc966",
+    "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/mixing_run.py": "b4f8e09b4f15bb5b506eb593c5b5554497a63288855a67d29de654b4c7479d37",
+    "/home/arominge/repos/atmo-scoops/investigations/reacting_inlet/kinetics.py": "645d2112711af4e53208e093ba6bfc135b2e0f2c778961dbb387bdba1330c7d6",
+    "atmo_scoops/transient/jacobian.py": "cd0e8c72fa3b8ce2e7bb7ff52919148accfc44e3680fa0f173d47e371d8d0f7e"
+  },
+  "thermo_sha256": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+  "qualified": false,
+  "primary_model_changed": false,
+  "payoff_days": null,
+  "scope": "Homogeneous ideal adiabatic LN2 mixing then single-temperature Air-5 reaction at prescribed pressure. No injector, finite evaporation, shock, wall lifetime or cycle performance is inferred."
+}

@@ -6,6 +6,12 @@ instantaneous temperature reduction from the continuing heat removal needed
 to prevent recombination from reheating the parcel. It remains outside the
 capture and primary-cycle model.
 
+The [finite-rate LN₂ mixing comparison](MIXING_KINETICS.md) now distinguishes
+ideal mixing before dissociation from injection into already dissociated gas.
+Equal total enthalpy and similar eventual temperatures can hide very different
+atomic-oxygen histories; initial cooling also does not preserve its density
+after recombination reheating.
+
 At the pressure-family reference speed, fully stagnating one kilogram of new air
 adds about **31 MJ**. A frozen-molecular temperature is a poor description of the
 uncooled state. An independent element- and enthalpy-conserving equilibrium
