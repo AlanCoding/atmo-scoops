@@ -298,3 +298,12 @@ conditional **349.481-day** diagnostic. This is compared with the separate
 350.699-day water-store case, not with the published reference. Pump/support
 capabilities, distributed heat pickup and repeated-life hardware remain
 unqualified; failed bounded numerical attempts are retained with the result.
+
+The [rack-support calculation](../investigations/rack_supports/README.md) now
+quantifies thermal movement and ideal elastic mounting limits. It finds 69 mm
+front-sheet and 150 mm hottest-aluminum-sheet full-bore expansion, and roughly
+988/859 hours above 160 °C for the two hottest Al racks over the conditional
+payoff. Cooling back to the initial temperature does not restore alloy temper.
+Compliant/segmented attachments, aged-material strength and local thermal-shock
+stress remain requirements for #12–14; no unsupported lifetime or support-mass
+credit is applied.

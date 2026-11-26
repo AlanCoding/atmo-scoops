@@ -127,3 +127,11 @@ compares one-through gas enthalpy transport with the existing blended-volume
 assumption. Its finite-solid thermal wave demonstrates why local temperature,
 flow topology and hot-gas Knudsen conditions must be checked together; it does
 not supply a validated multiplier for the optimizer.
+
+The [thermal expansion and support screen](../../investigations/rack_supports/README.md)
+connects saved rack temperatures to free movement, finite mounting stiffness
+and supported-edge plate buckling. It distinguishes cycle heat recovery from
+retained alloy temper and mechanical life. Front SiC requires nearly free
+expansion under the stated cold-frame comparison; the hottest aluminum racks
+cannot be assigned fresh T6 strength on every orbit. These are engineering
+requirements for supports, not new qualified optimizer constraints.

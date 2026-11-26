@@ -1,0 +1,416 @@
+{
+  "source": {
+    "source": "results/transient/warm_coupled/refined15/cycle.json.gz",
+    "source_sha256": "97fba991abdbe6738d0d63eceb1721ad31710cf50a53f335e2a5b71c4eb08517",
+    "curves_sha256": "30236e2487fa1aec418548ff53767b2d908bda540586197e69f31c89cffa377e",
+    "geometry": [
+      {
+        "lattice": "parallel_plates",
+        "frontal_m2": 706.8583470577034,
+        "rack_depth_m": 3.5790839375255326,
+        "thickness_m": 0.0014318142281229283,
+        "gap_m": 0.028955835213208308,
+        "pitch_m": 0.030387649441331235,
+        "porosity": 0.9528817050859001,
+        "solid_m3": 119.20482667159952,
+        "envelope_m3": 2529.9053560600746,
+        "gas_m3": 9489.886875171374,
+        "gross_m3": 9609.091701842974,
+        "depth_m": 13.594083937525532,
+        "mass_kg": 382647.49361583445,
+        "wetted_m2": 166508.7891016057,
+        "deployed_physical_m2": 83254.39455080286,
+        "hydraulic_diameter_m": 0.057911670426416616,
+        "row_count": 4,
+        "offset_fraction": 0.5,
+        "thermal_model": "offset_equivalent",
+        "row_clearance_m": 0.005,
+        "restart_loss_K": 0.674,
+        "entrance_credit": 1.0,
+        "installed_rack_depth_m": 3.5940839375255327,
+        "thermal_gap_m": 0.00616509813220988,
+        "row_offsets_m": [
+          0.0,
+          0.007596912360332809,
+          0.015193824720665617,
+          0.022790737080998425
+        ],
+        "equipment_displacement_m3": 0.0
+      },
+      {
+        "lattice": "parallel_plates",
+        "frontal_m2": 706.8583470577034,
+        "rack_depth_m": 0.22441721038682017,
+        "thickness_m": 0.0009893192614688086,
+        "gap_m": 0.014865212746724756,
+        "pitch_m": 0.015854532008193565,
+        "porosity": 0.9376002230177761,
+        "solid_m3": 9.898550153671877,
+        "envelope_m3": 158.63117838532858,
+        "gas_m3": 1223.157315759366,
+        "gross_m3": 1233.055865913038,
+        "depth_m": 3.2394172103868204,
+        "mass_kg": 26726.08541491407,
+        "wetted_m2": 20010.830758466862,
+        "deployed_physical_m2": 10005.415379233431,
+        "hydraulic_diameter_m": 0.02973042549344951,
+        "row_count": 4,
+        "offset_fraction": 0.5,
+        "thermal_model": "offset_equivalent",
+        "row_clearance_m": 0.005,
+        "restart_loss_K": 0.674,
+        "entrance_credit": 1.0,
+        "installed_rack_depth_m": 0.23941721038682018,
+        "thermal_gap_m": 0.0029743137405795826,
+        "row_offsets_m": [
+          0.0,
+          0.003963633002048391,
+          0.007927266004096782,
+          0.011890899006145175
+        ],
+        "equipment_displacement_m3": 0.0
+      },
+      {
+        "lattice": "parallel_plates",
+        "frontal_m2": 706.8583470577034,
+        "rack_depth_m": 0.11499456745907675,
+        "thickness_m": 0.001047308918593281,
+        "gap_m": 0.016687965278585275,
+        "pitch_m": 0.017735274197178557,
+        "porosity": 0.9409476895057031,
+        "solid_m3": 4.8000593743315845,
+        "envelope_m3": 81.28486987473856,
+        "gas_m3": 1150.909498028116,
+        "gross_m3": 1155.7095574024477,
+        "depth_m": 3.1299945674590766,
+        "mass_kg": 12960.160310695279,
+        "wetted_m2": 9166.463283400477,
+        "deployed_physical_m2": 4583.2316417002385,
+        "hydraulic_diameter_m": 0.03337593055717055,
+        "row_count": 4,
+        "offset_fraction": 0.5,
+        "thermal_model": "offset_equivalent",
+        "row_clearance_m": 0.005,
+        "restart_loss_K": 0.674,
+        "entrance_credit": 1.0,
+        "installed_rack_depth_m": 0.12999456745907675,
+        "thermal_gap_m": 0.0033865096307013585,
+        "row_offsets_m": [
+          0.0,
+          0.004433818549294639,
+          0.008867637098589278,
+          0.013301455647883917
+        ],
+        "equipment_displacement_m3": 0.0
+      },
+      {
+        "lattice": "parallel_plates",
+        "frontal_m2": 706.8583470577034,
+        "rack_depth_m": 0.09605673812896075,
+        "thickness_m": 0.0013794060086907342,
+        "gap_m": 0.019995950790533384,
+        "pitch_m": 0.02137535679922412,
+        "porosity": 0.9354674627587595,
+        "solid_m3": 4.381662940481283,
+        "envelope_m3": 67.89850713759188,
+        "gas_m3": 1137.9415317248197,
+        "gross_m3": 1142.323194665301,
+        "depth_m": 3.1110567381289607,
+        "mass_kg": 11830.489939299463,
+        "wetted_m2": 6352.970645154933,
+        "deployed_physical_m2": 3176.4853225774664,
+        "hydraulic_diameter_m": 0.03999190158106677,
+        "row_count": 4,
+        "offset_fraction": 0.5,
+        "thermal_model": "offset_equivalent",
+        "row_clearance_m": 0.005,
+        "restart_loss_K": 0.674,
+        "entrance_credit": 1.0,
+        "installed_rack_depth_m": 0.11105673812896075,
+        "thermal_gap_m": 0.003964433191115295,
+        "row_offsets_m": [
+          0.0,
+          0.00534383919980603,
+          0.01068767839961206,
+          0.01603151759941809
+        ],
+        "equipment_displacement_m3": 0.0
+      },
+      {
+        "lattice": "parallel_plates",
+        "frontal_m2": 532.216272709628,
+        "rack_depth_m": 0.21795239158119226,
+        "thickness_m": 0.0013454472686407204,
+        "gap_m": 0.019079065382478683,
+        "pitch_m": 0.020424512651119404,
+        "porosity": 0.934125856923838,
+        "solid_m3": 7.641256297909905,
+        "envelope_m3": 115.99780947549147,
+        "gas_m3": 86333.1812348294,
+        "gross_m3": 86340.82249112731,
+        "depth_m": 163.72218790836712,
+        "mass_kg": 20631.392004356745,
+        "wetted_m2": 11358.685659423456,
+        "deployed_physical_m2": 5679.342829711728,
+        "hydraulic_diameter_m": 0.03815813076495737,
+        "row_count": 4,
+        "offset_fraction": 0.5,
+        "thermal_model": "offset_equivalent",
+        "row_clearance_m": 0.005,
+        "restart_loss_K": 0.674,
+        "entrance_credit": 1.0,
+        "installed_rack_depth_m": 0.23295239158119224,
+        "thermal_gap_m": 0.0037606808941391305,
+        "row_offsets_m": [
+          0.0,
+          0.005106128162779851,
+          0.010212256325559702,
+          0.015318384488339554
+        ],
+        "equipment_displacement_m3": 28330.81940160051
+      }
+    ],
+    "materials": [
+      "sic",
+      "aluminum",
+      "aluminum",
+      "aluminum",
+      "aluminum"
+    ],
+    "period_s": 6361.693306838341,
+    "conditional_days": 349.48099155200237,
+    "scope": "Thermal history from the conditional finite-warm-loop development case, not published v1.0.1."
+  },
+  "cycles_at_conditional_payoff": 4746.402602847183,
+  "racks": [
+    {
+      "rack": 1,
+      "material": "sic",
+      "start_K": 300.03113992771216,
+      "peak_K": 866.1088344581223,
+      "thickness_m": 0.0014318142281229283,
+      "supported_row_width_m": 0.8947709843813831,
+      "loaded_span_m": 30.0,
+      "free_strain": 0.002294066307548581,
+      "free_extension_m": 0.06882198922645744,
+      "expansion_per_m_mm": 2.294066307548581,
+      "fully_restrained": {
+        "restraint_fraction": 1.0,
+        "stress_Pa": -921684698.726762,
+        "force_N": -1180812.5049833634,
+        "relative_extension_m": 0.0,
+        "sheet_stiffness_N_m": 17157488.736600198
+      },
+      "elastic_plate_buckling": {
+        "stress_Pa": 3474177.573752505,
+        "k": 4.000781327842602,
+        "longitudinal_half_waves": 34,
+        "aspect": 33.52813236421727
+      },
+      "elastic_properties": {
+        "E_Pa": 401768987973.00507,
+        "nu": 0.16,
+        "tensile_comparator_Pa": 250000000.0,
+        "yield_comparator_Pa": null
+      },
+      "thickness_width_ratio": 0.0016002018987158375,
+      "maximum_restraint_fraction_screen": 0.003769377508980912,
+      "effective_mount_stiffness_ceiling_N_m": 64917.75166740282,
+      "exposure_per_cycle_s": {
+        "160": 1061.2967189893552,
+        "200": 980.0326881105782,
+        "250": 904.366156880547
+      },
+      "exposure_through_conditional_payoff_h": {
+        "160": 1399.2615303900695,
+        "200": 1292.1193615898248,
+        "250": 1192.3571891513143
+      }
+    },
+    {
+      "rack": 2,
+      "material": "aluminum",
+      "start_K": 300.097268165596,
+      "peak_K": 499.14112769091304,
+      "thickness_m": 0.0009893192614688086,
+      "supported_row_width_m": 0.05610430259670504,
+      "loaded_span_m": 30.0,
+      "free_strain": 0.005013136648543523,
+      "free_extension_m": 0.1503940994563057,
+      "expansion_per_m_mm": 5.013136648543523,
+      "fully_restrained": {
+        "restraint_fraction": 1.0,
+        "stress_Pa": -286508123.9159507,
+        "force_N": -15902.652674221663,
+        "relative_extension_m": -2.6020852139652106e-17,
+        "sheet_stiffness_N_m": 105739.87099036349
+      },
+      "elastic_plate_buckling": {
+        "stress_Pa": 65608507.48961303,
+        "k": 4.000001109192293,
+        "longitudinal_half_waves": 535,
+        "aspect": 534.7183479963954
+      },
+      "elastic_properties": {
+        "E_Pa": 57151469030.70964,
+        "nu": 0.33,
+        "tensile_comparator_Pa": null,
+        "yield_comparator_Pa": 192625378.3490037
+      },
+      "thickness_width_ratio": 0.01763357203778718,
+      "maximum_restraint_fraction_screen": 0.22899353286352106,
+      "effective_mount_stiffness_ceiling_N_m": 31405.374215013046,
+      "exposure_per_cycle_s": {
+        "160": 749.5567796517685,
+        "200": 663.6300531264984,
+        "250": 0.0
+      },
+      "exposure_through_conditional_payoff_h": {
+        "160": 988.2495138669184,
+        "200": 874.9598365242294,
+        "250": 0.0
+      }
+    },
+    {
+      "rack": 3,
+      "material": "aluminum",
+      "start_K": 300.05113089654174,
+      "peak_K": 449.9777618719745,
+      "thickness_m": 0.001047308918593281,
+      "supported_row_width_m": 0.02874864186476919,
+      "loaded_span_m": 30.0,
+      "free_strain": 0.003708701632759329,
+      "free_extension_m": 0.11126104898277987,
+      "expansion_per_m_mm": 3.708701632759329,
+      "fully_restrained": {
+        "restraint_fraction": 1.0,
+        "stress_Pa": -226641083.97079802,
+        "force_N": -6823.8704498019215,
+        "relative_extension_m": 0.0,
+        "sheet_stiffness_N_m": 61332.07004778526
+      },
+      "elastic_plate_buckling": {
+        "stress_Pa": 299422076.2482174,
+        "k": 4.0000008195118,
+        "longitudinal_half_waves": 1044,
+        "aspect": 1043.5275565752663
+      },
+      "elastic_properties": {
+        "E_Pa": 61110627495.30856,
+        "nu": 0.33,
+        "tensile_comparator_Pa": null,
+        "yield_comparator_Pa": 233301565.2384899
+      },
+      "thickness_width_ratio": 0.0364298572266377,
+      "maximum_restraint_fraction_screen": 1.0,
+      "effective_mount_stiffness_ceiling_N_m": null,
+      "exposure_per_cycle_s": {
+        "160": 651.2679335491441,
+        "200": 0.0,
+        "250": 0.0
+      },
+      "exposure_through_conditional_payoff_h": {
+        "160": 858.6610597079343,
+        "200": 0.0,
+        "250": 0.0
+      }
+    },
+    {
+      "rack": 4,
+      "material": "aluminum",
+      "start_K": 300.02240722579995,
+      "peak_K": 406.3148303479078,
+      "thickness_m": 0.0013794060086907342,
+      "supported_row_width_m": 0.024014184532240187,
+      "loaded_span_m": 30.0,
+      "free_strain": 0.0025844142436563054,
+      "free_extension_m": 0.07753242730968916,
+      "expansion_per_m_mm": 2.5844142436563056,
+      "fully_restrained": {
+        "restraint_fraction": 1.0,
+        "stress_Pa": -165312520.0355169,
+        "force_N": -5476.028545395194,
+        "relative_extension_m": 0.0,
+        "sheet_stiffness_N_m": 70628.88052662397
+      },
+      "elastic_plate_buckling": {
+        "stress_Pa": 779191535.7986275,
+        "k": 4.000000175515048,
+        "longitudinal_half_waves": 1249,
+        "aspect": 1249.2616586552656
+      },
+      "elastic_properties": {
+        "E_Pa": 63965179127.6466,
+        "nu": 0.33,
+        "tensile_comparator_Pa": null,
+        "yield_comparator_Pa": 252855699.7773355
+      },
+      "thickness_width_ratio": 0.05744130127920088,
+      "maximum_restraint_fraction_screen": 1.0,
+      "effective_mount_stiffness_ceiling_N_m": null,
+      "exposure_per_cycle_s": {
+        "160": 0.0,
+        "200": 0.0,
+        "250": 0.0
+      },
+      "exposure_through_conditional_payoff_h": {
+        "160": 0.0,
+        "200": 0.0,
+        "250": 0.0
+      }
+    },
+    {
+      "rack": 5,
+      "material": "aluminum",
+      "start_K": 302.48895395565984,
+      "peak_K": 346.6988899161302,
+      "thickness_m": 0.0013454472686407204,
+      "supported_row_width_m": 0.054488097895298064,
+      "loaded_span_m": 26.031496398890557,
+      "free_strain": 0.001049197368643638,
+      "free_extension_m": 0.02731217752357231,
+      "expansion_per_m_mm": 1.049197368643638,
+      "fully_restrained": {
+        "restraint_fraction": 1.0,
+        "stress_Pa": -70321921.3754413,
+        "force_N": -5155.36070775248,
+        "relative_extension_m": 0.0,
+        "sheet_stiffness_N_m": 188756.8540920271
+      },
+      "elastic_plate_buckling": {
+        "stress_Pa": 150874475.1942891,
+        "k": 4.000001125887732,
+        "longitudinal_half_waves": 478,
+        "aspect": 477.74646949342105
+      },
+      "elastic_properties": {
+        "E_Pa": 67024492699.93002,
+        "nu": 0.33,
+        "tensile_comparator_Pa": null,
+        "yield_comparator_Pa": 268107397.30424213
+      },
+      "thickness_width_ratio": 0.024692498373242406,
+      "maximum_restraint_fraction_screen": 1.0,
+      "effective_mount_stiffness_ceiling_N_m": null,
+      "exposure_per_cycle_s": {
+        "160": 0.0,
+        "200": 0.0,
+        "250": 0.0
+      },
+      "exposure_through_conditional_payoff_h": {
+        "160": 0.0,
+        "200": 0.0,
+        "250": 0.0
+      }
+    }
+  ],
+  "code_sha256": {
+    "investigations/rack_supports/materials.py": "063ea04d017df8fc7a579c12a3c7dba3facc387b2daa25ba4221b988f87d91dd",
+    "investigations/rack_supports/model.py": "a3faa90022f76c4b6d099c6d69404ece25f63cd5bbd2dd640d60684036d8f512",
+    "investigations/rack_supports/run.py": "b15916cedf0f5c0f2fd2393bb2836d5a5712c1224ac2ebeda7861bcb549fe1ea",
+    "investigations/rack_supports/report.py": "8ecc3fdb526cc3dab543e644734f9f31bac3793c367dbc9131d4c60a4baa7d60"
+  },
+  "qualified": false,
+  "payoff_days": null,
+  "scope": "Cold-frame, elastic compatibility and favorable supported-edge buckling demands only. No support mass credit, aging/fatigue law, local shock stress or hardware qualification."
+}
