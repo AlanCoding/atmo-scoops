@@ -15,6 +15,13 @@ and separate condensation levels, its example needs 57.19 GJ refrigeration and
 effectiveness trades work for much larger conductance. These prescribed-flow
 comparisons do not provide a new receiver history, separator or accepted payoff.
 
+The [same-product pressure comparison](../../investigations/cryogenic_process/PROCESS_PRESSURE.md)
+adds real product-boost compression, pressure-dependent melting limits, finite
+liquid subcooling and a 1-bar delivery valve. A 5-bar example reduces the imposed
+coast plant load from 61.16 to 51.07 GJ while retaining all liquid, but still
+exceeds the saved refrigerator rating. Circuit count, recuperator size and
+hardware remain explicit costs; this is not a new coupled payoff.
+
 The [current optimized receiver/plant readout](../../investigations/staggered_stage_a/RECEIVER_COAST.md) records actual draw-down, processing limits, energy use, and the distinction between withdrawal and final venting. This is an audit of existing equations, not a new plant model.
 
 ## Scope and interfaces

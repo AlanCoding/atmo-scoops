@@ -190,6 +190,12 @@ now complete and identify a physical 89.8% capture deficit on that hardware.
 reduce numerical overhead while preserving HEOS; spatial heat transfer and
 low-inventory integration still gate #5.
 
+The [cryogenic pressure trade](../investigations/cryogenic_process/PROCESS_PRESSURE.md)
+compares identical final liquid states, charging product compression, subcooling
+and finite exchangers. Higher condensation pressure helps the example but still
+exceeds installed refrigeration power on the saved coast. Pure-product
+separation, cold-box mass and the coupled drawdown/recovery remain open in #7.
+
 The [one-through thermal-wave screen](../investigations/thermal_wave/README.md)
 separates gas enthalpy transport from local SiC heat storage. It finds a large
 front/bulk temperature separation under that flow hypothesis, but the hot
