@@ -64,3 +64,6 @@ results/transient/propulsion_coupled/**/cycle.json.gz
 
 # Regenerated full real-fluid warm-store trajectories; keep curated summaries.
 results/transient/water_store/**/cycle.json.gz
+
+# Counted coolant-routing runs: curated final evidence lives in investigations.
+results/transient/fixed_stores/routed/

@@ -1,5 +1,11 @@
 # Fixed aluminum stores with finite coast coolant recovery
 
+**Geometry qualification:** the original 10 mm / 2 m coolant paths below are
+homogenized thermal assumptions. The [counted routing and recovery study](ROUTING.md)
+now fits 2 mm serpentine tubes to the actual short sheet rows, charges manifolds
+and repeats the thermal calculation. Use that study for the current plumbing
+comparison; neither is yet coupled to new gas states or a spacecraft payoff.
+
 The v1.1 concept has a useful physical window: retain thin gas-contact material
 for fast heat absorption, then conduct sideways to coolant channels over the much
 longer coast. In this screen **0.5 m channel spacing recovers the four downstream

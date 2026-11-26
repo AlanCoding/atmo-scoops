@@ -120,6 +120,7 @@ General component calculations and annotated references live in
 - [Five-pass actual-state propagation and fixed-hardware controls](multi_pass/README.md): conserved handoff, density-driven burn commands and sunlight recovery without inventory resets.
 
 - [Fixed downstream solid stores and coast coolant channels](fixed_stores/README.md): spatial conduction, finite water inventories, radiator and hydraulic burdens; a component milestone for v1.1, not a coupled payoff claim.
+- [Counted coolant routes through the short sheet rows](fixed_stores/ROUTING.md): serpentine tubes, manifolds, containment and their effect on repeated thermal recovery.
 
 - [First-return clearance after apogee product pickup](apogee_departure/README.md): finite-thrust departure and power-specific-mass acceleration limits; no instantaneous circularization or delivered-payoff credit.
 

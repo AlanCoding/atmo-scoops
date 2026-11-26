@@ -91,8 +91,17 @@ def geometry(mass,thickness,area,rad_area,channel,water):
         pressure_Pa=c.pressure_Pa)
 
 def simulate(times,gas_W,*,mass,thickness,area,initial_K,rad_area,channel=Channel(),nodes=30,
-             coast_start_s=650.,water=None,rtol=2e-7,initial_state_MJ=None):
-    c=channel;w=water or Water(c.pressure_Pa);g=geometry(mass,thickness,area,rad_area,c,w);al=material('aluminum')
+             coast_start_s=650.,water=None,rtol=2e-7,initial_state_MJ=None,routed_geometry=None):
+    c=channel;w=water or Water(c.pressure_Pa)
+    g=geometry(mass,thickness,area,rad_area,c,w) if routed_geometry is None else routed_geometry
+    al=material('aluminum')
+    route=g.get('routing')
+    if route:
+        rc=route['assumptions']
+        for name,value in (('outer_m',c.outer_m),('wall_m',c.wall_m),('pressure_Pa',c.pressure_Pa),('spine_pitch_m',c.pitch_m)):
+            if rc[name]!=value:raise ValueError('Thermal and routed geometry disagree')
+        hydraulic_T=np.array([h['temperature_K'] for h in route['hydraulics']])
+        hydraulic_head=np.array([h['total_screen_drop_Pa'] for h in route['hydraulics']])
     dx=c.pitch_m/(2*nodes);node_m=mass/nodes
     # Exact total lateral cross section follows from mass/rho = A_lateral*(pitch/2).
     cross=mass/al.density/(c.pitch_m/2);conduct=al.conductivity*cross/dx
@@ -126,8 +135,13 @@ def simulate(times,gas_W,*,mass,thickness,area,initial_K,rad_area,channel=Channe
         dy[:nodes-1]-=internal/1e6;dy[1:nodes]+=internal/1e6
         heat=float(np.interp(t,times,gas_W));dy[:nodes]+=heat/nodes/1e6;dy[0]-=q/1e6
         remote=pipe(g['flow_kg_s']/g['radiator_paths'],w.value('D',Tr),w.value('V',Tr),w.value('L',Tr),w.value('C',Tr),g['rad_inner_m'],c.radiator_branch_m)
-        header=pipe(g['flow_kg_s'],rho,mu,k,cp,g['header_diameter_m'],c.header_length_m)
-        head=one['drop']+remote['drop']+header['drop']+c.header_K*rho*c.header_speed_m_s**2/2
+        if route:
+            # The counted network includes both grids/trunks, channel bends and
+            # balancing to the longest path. No fictitious 80 m shared header.
+            head=float(np.interp(Tl,hydraulic_T,hydraulic_head))+remote['drop']
+        else:
+            header=pipe(g['flow_kg_s'],rho,mu,k,cp,g['header_diameter_m'],c.header_length_m)
+            head=one['drop']+remote['drop']+header['drop']+c.header_K*rho*c.header_speed_m_s**2/2
         pump=g['flow_kg_s']*head/(rho*c.pump_eta) if active else 0.
         exchange=g['flow_kg_s']*(w.value('H',Tl)-w.value('H',Tr)) if active else 0.
         exposure=max(0,min(1,(t-coast_start_s)/motion,(end-t)/motion))

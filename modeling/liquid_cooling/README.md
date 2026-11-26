@@ -152,3 +152,9 @@ It resolves lateral conduction, local and remote fluid inventories, finite panel
 rejection, pipe/head losses and expansion containment. It is distinct from the
 once-through ammonia architecture described here and does not replace its
 recorded results or the active coupled gas model.
+
+Its [counted routing extension](../../investigations/fixed_stores/ROUTING.md)
+replaces the homogenized 2 m paths with discrete short axial legs, return bends,
+face grids and perimeter trunks. It couples those masses and fluid inventories
+back into the component's recovery calculation; the wider spacecraft gas cycle
+and joint/manifold qualification remain separate.

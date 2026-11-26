@@ -133,6 +133,14 @@ radiation, with 80 J net stored-energy drift. A doubled spatial grid and tighter
 tolerance change peak solid temperature by 0.0148 K. This resolves component
 thermal recurrence, not coupled gas response or a v1.1 spacecraft payoff.
 
+The [counted coolant-route comparison](../investigations/fixed_stores/ROUTING.md)
+corrects the earlier homogenized plumbing: actual sheet rows are only 24–56 mm
+deep, so 2 m paths require explicit serpentine connections. Two-millimetre tubes
+and their manifolds add about 67 t dry hardware plus 5 t water in the slow-flow
+case. Eight carried component cycles recover to about 306/294/294/293 K;
+faster flow improves this at higher hardware and inventory mass. No gas-response
+or extraction-hardware saving is inferred from this component milestone.
+
 The [structural screen](../investigations/structural_screen/README.md) converts
 the hull allowance into an explicit uncut-shell comparison: radius/thickness
 10,699 lies outside NASA's empirical buckling-knockdown data range. Its ideal
