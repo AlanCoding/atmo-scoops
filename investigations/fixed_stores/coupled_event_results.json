@@ -1,0 +1,47 @@
+{
+  "completed": true,
+  "qualified": false,
+  "operating_payoff_days": null,
+  "seconds": 216.40964757511392,
+  "product_difference_kg": -1.7679667507763952e-08,
+  "explicit_event_times_s": [
+    650.0,
+    655.0,
+    5156.693306838341
+  ],
+  "audits": {
+    "species_kg": 6.548361852765083e-11,
+    "energy_MJ": 5.820766091346741e-09,
+    "min_gas_kg": -9.033834818621529e-11,
+    "forward_integrations": 1,
+    "rhs_evaluations": 177310
+  },
+  "margins": {
+    "reserve_kg": 47.04056214901203,
+    "material_K": 53.608025282984045,
+    "pressure_Pa": 1284.3850511310761,
+    "warm_K": 19.12422304999751,
+    "SOC": 0.06570453250113628,
+    "liquid_kg": 0.0,
+    "tank_m3": 16.18906306064198,
+    "Bi": 0.09945756628815429,
+    "gas_K": 1057.2652074452783,
+    "unmet_MJ": 1.0,
+    "product_kg": 3618.504780693234,
+    "periodic": -104.29846069771736,
+    "gas_buffer_Pa": 2896.5521307261206,
+    "gas_buffer_K": 118.28818466129275,
+    "gas_buffer_inventory_kg": 18.670321504066752,
+    "full_capture": 0.0008064843589270895,
+    "receiver_fill_Pa": 38.11211073155846,
+    "plate_Re": 887.04377030203,
+    "cooling_material_K": 52.819822585570364,
+    "cooling_local_K": 3.6474311523240317,
+    "cooling_remote_K": 61.25485926168744,
+    "cooling_freezing_K": 16.850000000000023,
+    "cooling_boiling_K": 28.893343460178755,
+    "cooling_property_MJ": 2.898452838445948
+  },
+  "diagnostic_payoff_days": 358.78982351798726,
+  "scope": "Explicit pump/deployment boundaries and solid enthalpy-domain guards; no closure or qualification credit."
+}

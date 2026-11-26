@@ -10,6 +10,8 @@ including stated allowances—not a new spacecraft payoff or a qualified assembl
 
 The front SiC rack remains outside this comparison. Original aluminum mass is
 retained, and no extraction mechanism or pressure hatch is removed for credit.
+The separate [coupled first-pass calculation](COUPLED.md) now tests live gas
+feedback; it is conserved but not yet periodic.
 
 ## The geometry correction
 

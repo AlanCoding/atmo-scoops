@@ -4,7 +4,12 @@
 homogenized thermal assumptions. The [counted routing and recovery study](ROUTING.md)
 now fits 2 mm serpentine tubes to the actual short sheet rows, charges manifolds
 and repeats the thermal calculation. Use that study for the current plumbing
-comparison; neither is yet coupled to new gas states or a spacecraft payoff.
+comparison; neither prescribed-load calculation itself changes the gas states
+or establishes a spacecraft payoff.
+
+The subsequent [coupled first-pass study](COUPLED.md) now connects those stores
+to the live gas, valve, battery and plant equations. It conserves and completes
+under bounded runtime; its thermal and reserve states are not yet periodic.
 
 The v1.1 concept has a useful physical window: retain thin gas-contact material
 for fast heat absorption, then conduct sideways to coolant channels over the much

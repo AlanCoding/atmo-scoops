@@ -141,6 +141,14 @@ case. Eight carried component cycles recover to about 306/294/294/293 K;
 faster flow improves this at higher hardware and inventory mass. No gas-response
 or extraction-hardware saving is inferred from this component milestone.
 
+The [coupled fixed-store experiment](../investigations/fixed_stores/COUPLED.md)
+now replaces prescribed gas heat with the live five-volume cycle. Both tested
+solid grids and a tighter integration finish within existing runtime limits.
+Capture remains about 99.9806%; all thermal energy ports balance. The first pass
+adds 94 t after inventory, margin and vessel changes, but leaves coolant and
+reserve states unclosed. Its 358.79-day one-pass diagnostic is not a periodic
+payoff or a v1.1 release. The published reference is unchanged.
+
 The [structural screen](../investigations/structural_screen/README.md) converts
 the hull allowance into an explicit uncut-shell comparison: radius/thickness
 10,699 lies outside NASA's empirical buckling-knockdown data range. Its ideal

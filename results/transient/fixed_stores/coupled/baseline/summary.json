@@ -1,0 +1,75 @@
+{
+  "dry_kg": 17538060.50471346,
+  "net_liquid_kg": 3628.599421931699,
+  "diagnostic_payoff_days": 355.8783126174435,
+  "feasible": true,
+  "closure": {
+    "rack_enthalpy_J_kg": [
+      -8.774804882705212e-09,
+      -4.150206223130226e-08,
+      -4.3655745685100555e-11,
+      -0.00030261249048635364,
+      -2.9744114726781845e-07
+    ],
+    "battery_MJ": -0.023221178213134408,
+    "warm_MJ": 0.6955284182331525,
+    "gas_kg": 0.0,
+    "gas_MJ": 0.0,
+    "rotor_MJ": 1.796971625247868e-11,
+    "thrust_relative": -7.993605777301127e-15,
+    "reserve_deficit_kg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gas_reserve_species_kg": [
+      0.00027405651371736894,
+      8.421339225606062e-05,
+      4.718853880092411e-06
+    ],
+    "gas_reserve_MJ": 0.0001587987713946859,
+    "missed_capture_kg": 1.3877268848027597,
+    "receiver_fill_Pa": -23.796275066845737
+  },
+  "margins": {
+    "reserve_kg": 47.171792485112086,
+    "material_K": 50.85888930923551,
+    "pressure_Pa": 1281.6572934393225,
+    "warm_K": 19.127720385296072,
+    "SOC": 0.065698156565006,
+    "liquid_kg": -1.5913209878045048e-18,
+    "tank_m3": 16.17746897426212,
+    "Bi": 0.09945744262797357,
+    "gas_K": 1057.3222269529917,
+    "unmet_MJ": 1.0,
+    "product_kg": 3628.599421931699,
+    "periodic": 0.9930447158176685,
+    "gas_buffer_Pa": 2908.475392973576,
+    "gas_buffer_K": 117.98156260969034,
+    "gas_buffer_inventory_kg": 18.66652742492569,
+    "full_capture": 0.0008049469250578705,
+    "receiver_fill_Pa": 26.203724933154263,
+    "plate_Re": 887.2279868675946
+  },
+  "audits": {
+    "species_kg": 2.8194335754960775e-11,
+    "energy_MJ": 6.868503987789154e-09,
+    "min_gas_kg": -7.602096568139765e-10,
+    "forward_integrations": 1,
+    "rhs_evaluations": 131116
+  },
+  "coordinates": {
+    "mode": "fixed_air",
+    "integrated_physical_coordinates": 26,
+    "exported_physical_coordinates": 40,
+    "initial_roundoff": 0.0,
+    "maximum_invariant_rate_residual_kg_s": 3.774758283725532e-15
+  },
+  "operating_payoff_days": null,
+  "qualified": false,
+  "source_operating_equation_payoff_days": 355.8783126174435,
+  "cooling_assessment": null,
+  "description": null,
+  "scope": "One coupled forward trajectory; hardware/control qualification and periodic state restoration are separate.",
+  "seconds": 104.07442434993573
+}

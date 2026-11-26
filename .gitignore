@@ -67,3 +67,5 @@ results/transient/water_store/**/cycle.json.gz
 
 # Counted coolant-routing runs: curated final evidence lives in investigations.
 results/transient/fixed_stores/routed/
+# The coupled-store report retains profiles.npz; the generic compact copy is redundant.
+results/transient/fixed_stores/coupled/**/curves.npz

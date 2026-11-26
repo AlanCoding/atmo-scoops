@@ -11,7 +11,7 @@ SPECIES_INDICES=np.array([[i,i+1,i+2] for i in GROUPS])
 class Coordinates:
     def __init__(self,mode,initial,inlet_fractions,mixing_ratio,physical_size=40):
         self.mode=mode;self.size=len(initial);self.max_rate_residual=0.;self.exported_physical_size=physical_size
-        if physical_size not in (40,41):raise ValueError('Unsupported physical state layout')
+        if not isinstance(physical_size,int) or not 40<=physical_size<=len(initial):raise ValueError('Unsupported physical state layout')
         if mode=='full':
             self.physical_size=physical_size;self.initial_roundoff=0.;return
         if mode!='fixed_air':raise ValueError('Unknown state coordinates')

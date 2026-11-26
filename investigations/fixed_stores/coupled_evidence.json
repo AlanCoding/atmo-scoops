@@ -1,0 +1,69 @@
+{
+  "canonical_equation_sha256": "dd99bcadf6a1d647cdba6a2230a8aabcfad2c2f4abae0877ca1fb51feb9e0823",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/fixed_stores/coupled_primary_source.zip": "2f159a9d1ef0d618644219b5096485cb665baca4094f6544d318c1261a5fc6c8"
+  },
+  "checkpoints": {
+    "results/transient/fixed_stores/coupled/baseline": {
+      "original_validation": {
+        "completed": true,
+        "feasible": true,
+        "qualified": false
+      },
+      "artifact_files": {
+        "results/transient/fixed_stores/coupled/baseline/input.json": "b3f0fe124221b92568d33869a5d9f147fb0d2303cbd5dee53bd276b923131363",
+        "results/transient/fixed_stores/coupled/baseline/summary.json": "c82e400744f723b327ab687ebd02f258e18fd94940d84365186bc6ccba0b5f03",
+        "results/transient/fixed_stores/coupled/baseline/profiles.npz": "b3d13e24c0ca775b7001bd916ae1dc28e08186a8faeffcb66a5832b6172f3ff2"
+      }
+    },
+    "results/transient/fixed_stores/coupled/routed_n4": {
+      "original_validation": {
+        "completed": true,
+        "feasible": false,
+        "qualified": false
+      },
+      "artifact_files": {
+        "results/transient/fixed_stores/coupled/routed_n4/input.json": "6abde69cceafbaa94b9c800b9e7c4b67677e9a4004696390b986c5d42c38c604",
+        "results/transient/fixed_stores/coupled/routed_n4/summary.json": "60d7614bce6feba84bf72a66bf998b811eefe7f8c805fecf70b27c458ebda95f",
+        "results/transient/fixed_stores/coupled/routed_n4/profiles.npz": "e6bea6e000906633a47712b18c71e7f1684fcee681843c30116572d2434c0e9c"
+      }
+    },
+    "results/transient/fixed_stores/coupled/routed_n8": {
+      "original_validation": {
+        "completed": true,
+        "feasible": false,
+        "qualified": false
+      },
+      "artifact_files": {
+        "results/transient/fixed_stores/coupled/routed_n8/input.json": "fa541c210674eacebdb2259e9e8f530f285dc81462aa8ad48bad21c41dada9b0",
+        "results/transient/fixed_stores/coupled/routed_n8/summary.json": "3b3d115ecb03ad4aff78e11fce6a22027618f8fdd28cd5443b06455099d1bf4f",
+        "results/transient/fixed_stores/coupled/routed_n8/profiles.npz": "d4e159f0b34afea1f3a0a915c4d94ea94b0c7aa677a2d8b2c44da9f1b9d01248"
+      }
+    },
+    "results/transient/fixed_stores/coupled/routed_n4_tight": {
+      "original_validation": {
+        "completed": true,
+        "feasible": false,
+        "qualified": false
+      },
+      "artifact_files": {
+        "results/transient/fixed_stores/coupled/routed_n4_tight/input.json": "4fd61ae903905fa969aae59571ea626d067d6861d51294af7e1ef74ba9a22a9d",
+        "results/transient/fixed_stores/coupled/routed_n4_tight/summary.json": "0a5cdcfb2710b9c8cccc6c57ddd545d5345584e9e5b28e9d0579f5d6e037051f",
+        "results/transient/fixed_stores/coupled/routed_n4_tight/profiles.npz": "8b7df45576156336dfa10c49ec276d2374f56e5c118fefa989ebd20073f9ad99"
+      }
+    }
+  },
+  "meaning": "Initial coupled thermal-port comparison; archived equations and component source. Unclosed or unqualified cases are not accepted designs."
+}
