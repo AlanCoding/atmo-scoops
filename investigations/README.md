@@ -127,6 +127,7 @@ General component calculations and annotated references live in
 - [Package-derived structural screen](structural_screen/README.md): explicit ideal shell, inertially relieved axial load and flexible-body timescale; no extrapolated buckling qualification.
 - [Finite-rate neutral-air quench](reacting_inlet/KINETICS.md): reaction heat, density-dependent recombination and reheating without a continuing sink; isolated from inlet/capture predictions.
 - [Finite cryogenic product train](cryogenic_process/PRODUCT_TRAIN.md): sensible/latent temperature levels, freezing margins, saved-coast load reconstruction and recuperator conductance/work trade.
+- [Physical recuperator cores](cryogenic_process/RECUPERATOR.md): straight-fin geometry, finite transverse/axial conduction, real-Neon momentum and energy, core mass and pressure loss; higher effectiveness carries an explicit metal cost.
 - [Two-sided tether support and actuator work](tether_hardware/README.md): self-mass, finite counterweight and the distinction between mechanical and orbital work; no closed v2.0 sortie yet.
 - [Coupled propulsion efficiency sensitivity](propulsion_calibration/COUPLED.md): explicit power/thermal resizing and reserve/perigee correction, with a 460.73-day 40% case; no measured air-thruster map claimed.
 

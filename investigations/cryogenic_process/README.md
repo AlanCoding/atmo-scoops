@@ -5,6 +5,8 @@ The [subsequent product-train reconstruction](PRODUCT_TRAIN.md) adds warmer
 precooling levels, phase-safe cold-fluid paths and finite product exchangers
 along the saved coast history. It exposes refrigeration power and recuperator
 conductance separately from the existing condenser allowance.
+The [finite-core sizing](RECUPERATOR.md) gives that recuperator conductance
+physical passage dimensions, metal mass, conduction and pressure loss.
 It separates the air-feed compressor from the refrigerator's closed refrigerant
 circuit. The latter now has six HEOS neon states, isentropic compressor/expander
 efficiencies, finite recuperation, explicit pressure losses, warm rejection and

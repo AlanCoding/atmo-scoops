@@ -29,6 +29,14 @@ with 25.17/2.96 kg vented at shutdown. Existing numerical closure passes; cold-b
 hardware, separator recovery and multi-pass storage remain unqualified. The
 primary defaults and published payoff are unchanged.
 
+The [finite recuperator-core sizing](../../investigations/cryogenic_process/RECUPERATOR.md)
+adds straight rectangular passages, fin and axial conduction, real-Neon states,
+pressure loss and physical metal/fluid volume. At a 400 K, 1 kg/s air design
+point the 5-bar example requires 90.0 t of core metal at 98% effectiveness,
+or 355.5 t at 99.5%. These are core-only screens with explicitly unqualified
+dense-Neon transport and separate hardware costs; the 149.83 t whole-plant
+allowance is not validated by them.
+
 The [current optimized receiver/plant readout](../../investigations/staggered_stage_a/RECEIVER_COAST.md) records actual draw-down, processing limits, energy use, and the distinction between withdrawal and final venting. This is an audit of existing equations, not a new plant model.
 
 ## Scope and interfaces

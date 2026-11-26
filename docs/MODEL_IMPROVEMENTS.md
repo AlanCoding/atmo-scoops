@@ -201,7 +201,15 @@ The [cryogenic pressure trade](../investigations/cryogenic_process/PROCESS_PRESS
 compares identical final liquid states, charging product compression, subcooling
 and finite exchangers. Higher condensation pressure helps the example but still
 exceeds installed refrigeration power on the saved coast. Pure-product
-separation, cold-box mass and the coupled drawdown/recovery remain open in #7.
+separation, cold-box hardware and multi-pass storage remain open in #7;
+the capacity-limited drawdown comparison above is now implemented.
+
+The [finite recuperator cores](../investigations/cryogenic_process/RECUPERATOR.md)
+now charge passage geometry, metal and circulating inventory against finite
+effectiveness. The 400 K, 1 kg/s air screen needs 90.0 t core metal at 5 bar/98%,
+or 355.5 t at 99.5%. This is not a replacement whole-plant mass: product
+exchangers, machinery, containment, dense-Neon transport and coast off-design
+qualification remain separate.
 
 The [one-through thermal-wave screen](../investigations/thermal_wave/README.md)
 separates gas enthalpy transport from local SiC heat storage. It finds a large
