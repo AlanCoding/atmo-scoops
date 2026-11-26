@@ -1,5 +1,9 @@
 # Fixed coolers over consecutive collection passes
 
+**Follow-up:** [one external reserve correction now closes the faster case](CLOSURE.md)
+at a conditional 358.2593 days; the unsuccessful intermediate states below remain
+part of the evidence.
+
 The first live-gas cooler case does not sustain its declared thermal sizing
 envelope on its second pass. This is a completed calculation with conserved
 states, not a numerical timeout. It establishes why a single successful pass

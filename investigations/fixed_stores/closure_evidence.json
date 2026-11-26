@@ -1,0 +1,52 @@
+{
+  "canonical_equation_sha256": "f88c702175ca59ce41a27c398cddc3c89a596c5c1ab16ac61471924ec06fc7d6",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/fixed_stores/closure_source.zip": "fe6d95c9e79d9ab4040c1bd010c59150f2b245498fd2e9e21a7d15ef9ed790e9"
+  },
+  "checkpoints": {
+    "results/transient/fixed_stores/closure": {
+      "original_validation": {
+        "hardware_unchanged": true,
+        "unperturbed_states_unchanged": true,
+        "forward_probes": 3,
+        "external_corrections": 1,
+        "refined_replays": 1,
+        "equation_constraints_passed": true,
+        "scaled_condition": 8.07921061615159,
+        "reserve_residual": [
+          0.00028395608740794387,
+          1.3011745437552236e-05
+        ],
+        "diagnostic_payoff_days": 358.2593302988641,
+        "refined_payoff_days": 358.25938369709655,
+        "qualified": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "results/transient/fixed_stores/closure/correction.json": "7373c073b4fbbd15b171e00cb2bd730f72bd93b7363e5f360dbf5745bde4e2ca",
+        "results/transient/fixed_stores/closure/base/input.json": "51bab829b13a2ee8bff9d1aeb042a1a94ba8313a0806dd46e7f37abe27183215",
+        "results/transient/fixed_stores/closure/base/summary.json": "4f9c2bba1e2090be5c98ce29a84389749570dc7c6e3640c2f995f8d209ad41cd",
+        "results/transient/fixed_stores/closure/mass/input.json": "f28f2f41d194248d712efaf7a2466f61f8abf68d5529146b147132226d03f720",
+        "results/transient/fixed_stores/closure/mass/summary.json": "c7c83ea37012a427a5f7fb7de59d8ffaf879dcca40bf6a529de9ebb13af7c1cb",
+        "results/transient/fixed_stores/closure/temperature/input.json": "9446409ce4bf45d6ae43cedea9db1c62fe3b609fc80e08303a8d55329043d6f6",
+        "results/transient/fixed_stores/closure/temperature/summary.json": "1c26c2ce0a90f16f01eb68c57f5fcd45a293cd4e250c9582b48549b215ba2ba7",
+        "results/transient/fixed_stores/closure/restored/input.json": "b041be06d544f05a559008caa86163dc48b879bb491a0d3aed185ad980e14004",
+        "results/transient/fixed_stores/closure/restored/summary.json": "a3529bc8119c8ccd0cc2db50b2a7b2648bd6f98843d20387d7846994de3061d9",
+        "results/transient/fixed_stores/closure/restored_tight/input.json": "a76f575c6fbef148d3f932679ff16ad9195f7f9b3b65696a595cca0391a7de02",
+        "results/transient/fixed_stores/closure/restored_tight/summary.json": "b91edafb1c582bfdc1fdbb043a4892e6b5376457a3de688b0507574d25100689"
+      }
+    }
+  }
+}

@@ -153,7 +153,14 @@ solid grids and a tighter integration finish within existing runtime limits.
 Capture remains about 99.9806%; all thermal energy ports balance. The first pass
 adds 94 t after inventory, margin and vessel changes, but leaves coolant and
 reserve states unclosed. Its 358.79-day one-pass diagnostic is not a periodic
-payoff or a v1.1 release. The [carried-state test](../investigations/fixed_stores/CARRIED.md) completes two passes, then stops at a 501.3 K local coolant temperature and a 135 Pa receiver-target miss. Capture and reserve supply remain intact; the thermal sizing/target match needs revision. The published reference is unchanged.
+payoff or a v1.1 release. The [carried-state test](../investigations/fixed_stores/CARRIED.md)
+rejects the slow loop's second pass at 501.3 K, while faster paid circulation
+recovers thermally over five passes. A [two-coordinate external reserve
+correction](../investigations/fixed_stores/CLOSURE.md) then closes the faster
+cycle at a resolution-checked conditional 358.26 days. The receiver matching
+target is re-based to the colder achieved pressure at the same orbit and capture
+requirement. Gas-side manifold loss and mechanical qualification remain open.
+The published reference is unchanged.
 
 The [structural screen](../investigations/structural_screen/README.md) converts
 the hull allowance into an explicit uncut-shell comparison: radius/thickness

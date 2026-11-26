@@ -9,7 +9,7 @@ identify architecture snapshots, not flight readiness.
 | v1.0.0-alpha | Historical concept | Direct LN₂ mixing; closure to retain gas | Elliptical scoop concept without a closed numerical cycle |
 | v1.0.0 | Historical 278-day snapshot | Front SiC and downstream Al plates, directly deployed in coast | Integrated finite-duration electric reboost |
 | v1.0.1 | Published 306.4-day reference | Staggered SiC/Al plates with corrected packing | Valve-only reserve and finite-duration onboard reboost |
-| v1.1 | Concept, no numerical release | Fixed solid heat stores with embedded coast-recovery channels; front SiC deployment remains an option | Onboard propulsion retained |
+| v1.1 | Coupled prototype, no accepted release | Fixed solid heat stores with embedded coast-recovery channels; front SiC deployment remains an option | Onboard propulsion retained |
 | v2.0 | Concept, no numerical release | Diver retains cooling, processing, solar panels and batteries | Mothership/tether release, capture and retrieval; external reboost on mothership |
 
 The [version register](DESIGN_VERSIONS.md), [publication document](publication/V1_0_1.md)
@@ -27,6 +27,12 @@ can remain inside pressurized tanks, eliminating their extraction hatches while
 adding coolant plumbing, supports and regeneration hardware. Hot-pass thermal
 access and coast conduction are distinct limits. No mass or payoff improvement
 is yet credited.
+
+The [coupled carried-state study](../investigations/fixed_stores/CARRIED.md) now
+checks gas response, paid pumps, occupied volume and finite thermal recovery.
+An [external reserve correction](../investigations/fixed_stores/CLOSURE.md)
+now closes the faster-loop cycle at a conditional 358.26 days. Gas-side manifold
+loss and mechanical qualification remain unresolved; no v1.1 release is declared.
 
 ## v2.0 concept boundary
 

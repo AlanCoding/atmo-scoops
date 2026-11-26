@@ -1,0 +1,49 @@
+{
+  "method": "One external Newton correction from base, +2kg and +1K full-cycle probes",
+  "source_sha256": {
+    "results/transient/fixed_stores/closure/base/summary.json": "4f9c2bba1e2090be5c98ce29a84389749570dc7c6e3640c2f995f8d209ad41cd",
+    "results/transient/fixed_stores/closure/mass/summary.json": "c7c83ea37012a427a5f7fb7de59d8ffaf879dcca40bf6a529de9ebb13af7c1cb",
+    "results/transient/fixed_stores/closure/temperature/summary.json": "1c26c2ce0a90f16f01eb68c57f5fcd45a293cd4e250c9582b48549b215ba2ba7"
+  },
+  "jacobian": [
+    [
+      -0.48356710700258887,
+      -0.6978473507380301
+    ],
+    [
+      0.004761397587742522,
+      -1.8281080369784775
+    ]
+  ],
+  "scaled_jacobian": [
+    [
+      -9.671342140051777,
+      -6.978473507380301
+    ],
+    [
+      0.009522795175485044,
+      -1.8281080369784775
+    ]
+  ],
+  "scaled_condition": 8.07921061615159,
+  "residual_mass_kg_energy_MJ": [
+    1.2719806504310682,
+    -0.1487568453748338
+  ],
+  "delta_mass_kg": 2.7375521747491733,
+  "delta_temperature_K": -0.07424193117053818,
+  "receiver_target_policy": "Same orbit and capture objective; matching target derived from fifth cooled pass, not forced to old warm-state pressure",
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "investigations.fixed_stores.closure_probe",
+    "--mass",
+    "2.7375521747491733",
+    "--temperature",
+    "-0.07424193117053818",
+    "--output",
+    "results/transient/fixed_stores/closure/restored"
+  ],
+  "qualified": false,
+  "operating_payoff_days": null
+}
