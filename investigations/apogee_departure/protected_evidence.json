@@ -1,0 +1,33 @@
+{
+  "canonical_equation_sha256": "f88c702175ca59ce41a27c398cddc3c89a596c5c1ab16ac61471924ec06fc7d6",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/fixed_stores/coupled_event_source.zip": "d338e94af3b03d25e81fb63bea9f257ea51e45e6792e8e275b460ae1bebc4f5d",
+    "investigations/apogee_departure/protected_source.zip": "71b298918a45258100c51c5f1a89860f374f9f33d9c06324527d6c5d9d3f7e50"
+  },
+  "checkpoints": {
+    "investigations/apogee_departure/protected": {
+      "original_validation": {
+        "completed": true,
+        "qualified": false,
+        "delivered_payoff_days": null,
+        "meaning": "Protected-carrier first-clearance sensitivity, not full delivery or flight qualification"
+      },
+      "artifact_files": {
+        "investigations/apogee_departure/protected_results.json": "1724bca59442d16f9c40b72fdc2e60f1fe91b9fe353ebb3957f427ab494e3a09",
+        "investigations/apogee_departure/protected_curves.npz": "1c21654f15eed28bfef22fc4dad0db157fd0abbcc96e1e04e9e53c2f41984971"
+      }
+    }
+  }
+}

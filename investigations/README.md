@@ -125,6 +125,7 @@ General component calculations and annotated references live in
 - [Carried fixed-store passes](fixed_stores/CARRIED.md): exact thermal/reserve handoff exposes the second-pass recovery and receiver-target mismatch without a numerical failure.
 
 - [First-return clearance after apogee product pickup](apogee_departure/README.md): finite-thrust departure and power-specific-mass acceleration limits; no instantaneous circularization or delivered-payoff credit.
+- [Protected carrier over multiple returns](apogee_departure/PROTECTED.md): finite fuel, corotating-atmosphere drag and stow timing allow a different first-clearance path; protection and the full delivery/return mission remain unsized.
 
 - [Compressor angular momentum](attitude_flux/ROTORS.md): motor reaction, counter-rotating module pairs and gyroscopic attitude requirements.
 - [Package-derived structural screen](structural_screen/README.md): explicit ideal shell, inertially relieved axial load and flexible-body timescale; no extrapolated buckling qualification.

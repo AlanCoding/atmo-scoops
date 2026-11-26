@@ -1,0 +1,423 @@
+{
+  "cases": [
+    {
+      "inputs": {
+        "power_mass_fraction": 0.5,
+        "propellant_mass_fraction": 0.05,
+        "ballistic_kg_m2": 100.0,
+        "isp_s": 1811.98,
+        "efficiency": 0.6,
+        "power_kg_W": 0.009666666666666667,
+        "inclination_deg": 99.3513,
+        "power_gate_km": 400.0,
+        "stowed_below_km": 200.0,
+        "deployment_s": 100.0,
+        "target_perigee_km": 250.0,
+        "max_hours": 72.0,
+        "step_s": 30.0
+      },
+      "drag": true,
+      "reached_target": true,
+      "termination": "target",
+      "elapsed_s": 24303.711598153892,
+      "initial_acceleration_m_s2": 0.003493014848988344,
+      "propellant_fraction_consumed": 0.003756248867152867,
+      "unspecified_payload_structure_thermal_fraction": 0.45,
+      "perigees": [
+        {
+          "time_s": 3176.4920375825013,
+          "altitude_km": 106.83444684801623
+        },
+        {
+          "time_s": 9541.899594085844,
+          "altitude_km": 150.91378226461356
+        },
+        {
+          "time_s": 15946.656535785942,
+          "altitude_km": 196.0118173115505
+        },
+        {
+          "time_s": 22392.048633992825,
+          "altitude_km": 242.1397141222656
+        }
+      ],
+      "final_perigee_km": 250.0,
+      "final_apogee_km": 2013.9413604666515,
+      "incident_kinetic_column_J_m2": 9815119.30068602,
+      "thrust_on_s": 19108.561827563804,
+      "peak_density_kg_m3": 1.829516468410544e-07,
+      "peak_ram_Pa": 6.47066222731706,
+      "peak_incident_kinetic_flux_W_m2": 54421.42773344709,
+      "work_residual_J_kg": -3.6654819268733263e-07,
+      "torque_residual_m2_s": 0.00030481693113853554,
+      "deployment_transit_times_s": [
+        328.59883230290006,
+        333.04547394873543,
+        389.63687427575496,
+        389.7328071631364,
+        540.9921161150905,
+        541.0162014389916
+      ],
+      "deployment_time_screen_passes": true,
+      "qualified": false,
+      "delivered_payoff_days": null,
+      "name": "f0.5_b100"
+    },
+    {
+      "inputs": {
+        "power_mass_fraction": 0.5,
+        "propellant_mass_fraction": 0.05,
+        "ballistic_kg_m2": 1000.0,
+        "isp_s": 1811.98,
+        "efficiency": 0.6,
+        "power_kg_W": 0.009666666666666667,
+        "inclination_deg": 99.3513,
+        "power_gate_km": 400.0,
+        "stowed_below_km": 200.0,
+        "deployment_s": 100.0,
+        "target_perigee_km": 250.0,
+        "max_hours": 72.0,
+        "step_s": 30.0
+      },
+      "drag": true,
+      "reached_target": true,
+      "termination": "target",
+      "elapsed_s": 24242.983077884695,
+      "initial_acceleration_m_s2": 0.003493014848988344,
+      "propellant_fraction_consumed": 0.0037565396438536958,
+      "unspecified_payload_structure_thermal_fraction": 0.45,
+      "perigees": [
+        {
+          "time_s": 3175.8786347228024,
+          "altitude_km": 106.87194550207072
+        },
+        {
+          "time_s": 9572.426514610841,
+          "altitude_km": 151.41583187464065
+        },
+        {
+          "time_s": 16008.907012324691,
+          "altitude_km": 196.95661101270375
+        },
+        {
+          "time_s": 22486.72915230512,
+          "altitude_km": 243.53387169169355
+        }
+      ],
+      "final_perigee_km": 250.00000000000094,
+      "final_apogee_km": 2062.715708834542,
+      "incident_kinetic_column_J_m2": 9709405.079311144,
+      "thrust_on_s": 19110.04104919776,
+      "peak_density_kg_m3": 1.817933070168509e-07,
+      "peak_ram_Pa": 6.436967197725934,
+      "peak_incident_kinetic_flux_W_m2": 54168.648088435024,
+      "work_residual_J_kg": -1.0547410056460649e-07,
+      "torque_residual_m2_s": 0.0001155089119825008,
+      "deployment_transit_times_s": [
+        328.59900057360073,
+        329.0310600667858,
+        385.7478614206266,
+        385.75684880720655,
+        543.6731054824286,
+        543.6753571949794
+      ],
+      "deployment_time_screen_passes": true,
+      "qualified": false,
+      "delivered_payoff_days": null,
+      "name": "f0.5_b1000"
+    },
+    {
+      "inputs": {
+        "power_mass_fraction": 0.5,
+        "propellant_mass_fraction": 0.05,
+        "ballistic_kg_m2": 10000.0,
+        "isp_s": 1811.98,
+        "efficiency": 0.6,
+        "power_kg_W": 0.009666666666666667,
+        "inclination_deg": 99.3513,
+        "power_gate_km": 400.0,
+        "stowed_below_km": 200.0,
+        "deployment_s": 100.0,
+        "target_perigee_km": 250.0,
+        "max_hours": 72.0,
+        "step_s": 30.0
+      },
+      "drag": true,
+      "reached_target": true,
+      "termination": "target",
+      "elapsed_s": 24236.21548692891,
+      "initial_acceleration_m_s2": 0.003493014848988344,
+      "propellant_fraction_consumed": 0.0037563962012477914,
+      "unspecified_payload_structure_thermal_fraction": 0.45,
+      "perigees": [
+        {
+          "time_s": 3175.818068153816,
+          "altitude_km": 106.87566931332368
+        },
+        {
+          "time_s": 9575.456013739367,
+          "altitude_km": 151.4654580118023
+        },
+        {
+          "time_s": 16015.085557499197,
+          "altitude_km": 197.05008648648484
+        },
+        {
+          "time_s": 22496.12662313064,
+          "altitude_km": 243.6718820810169
+        }
+      ],
+      "final_perigee_km": 249.99999999999628,
+      "final_apogee_km": 2067.5423387092073,
+      "incident_kinetic_column_J_m2": 9699031.479519997,
+      "thrust_on_s": 19109.311336647166,
+      "peak_density_kg_m3": 1.8179821214503086e-07,
+      "peak_ram_Pa": 6.437869875737339,
+      "peak_incident_kinetic_flux_W_m2": 54179.3119457964,
+      "work_residual_J_kg": 1.529883775219787e-07,
+      "torque_residual_m2_s": 0.00012784117309518647,
+      "deployment_transit_times_s": [
+        328.5990174559852,
+        328.64210172076037,
+        385.3720351187894,
+        385.37292814467764,
+        544.0252447471921,
+        544.0254684415286
+      ],
+      "deployment_time_screen_passes": true,
+      "qualified": false,
+      "delivered_payoff_days": null,
+      "name": "f0.5_b10000"
+    },
+    {
+      "inputs": {
+        "power_mass_fraction": 0.8,
+        "propellant_mass_fraction": 0.05,
+        "ballistic_kg_m2": 100.0,
+        "isp_s": 1811.98,
+        "efficiency": 0.6,
+        "power_kg_W": 0.009666666666666667,
+        "inclination_deg": 99.3513,
+        "power_gate_km": 400.0,
+        "stowed_below_km": 200.0,
+        "deployment_s": 100.0,
+        "target_perigee_km": 250.0,
+        "max_hours": 72.0,
+        "step_s": 30.0
+      },
+      "drag": true,
+      "reached_target": true,
+      "termination": "target",
+      "elapsed_s": 13903.399407406134,
+      "initial_acceleration_m_s2": 0.0055888237583813505,
+      "propellant_fraction_consumed": 0.003532467468384426,
+      "unspecified_payload_structure_thermal_fraction": 0.14999999999999997,
+      "perigees": [
+        {
+          "time_s": 3172.7381595944025,
+          "altitude_km": 120.04136806571017
+        },
+        {
+          "time_s": 9590.666642238099,
+          "altitude_km": 192.2121738728918
+        }
+      ],
+      "final_perigee_km": 250.00000000000279,
+      "final_apogee_km": 2048.0829003371446,
+      "incident_kinetic_column_J_m2": 1450012.1816899888,
+      "thrust_on_s": 11231.346652402071,
+      "peak_density_kg_m3": 2.007504640804437e-08,
+      "peak_ram_Pa": 0.7089372663254365,
+      "peak_incident_kinetic_flux_W_m2": 5957.971594023695,
+      "work_residual_J_kg": -1.2581767805386335e-07,
+      "torque_residual_m2_s": 9.661201977315604e-05,
+      "deployment_transit_times_s": [
+        342.24741456804395,
+        342.8962076754083,
+        506.61004306193536,
+        506.635353604448
+      ],
+      "deployment_time_screen_passes": true,
+      "qualified": false,
+      "delivered_payoff_days": null,
+      "name": "f0.8_b100"
+    },
+    {
+      "inputs": {
+        "power_mass_fraction": 0.8,
+        "propellant_mass_fraction": 0.05,
+        "ballistic_kg_m2": 1000.0,
+        "isp_s": 1811.98,
+        "efficiency": 0.6,
+        "power_kg_W": 0.009666666666666667,
+        "inclination_deg": 99.3513,
+        "power_gate_km": 400.0,
+        "stowed_below_km": 200.0,
+        "deployment_s": 100.0,
+        "target_perigee_km": 250.0,
+        "max_hours": 72.0,
+        "step_s": 30.0
+      },
+      "drag": true,
+      "reached_target": true,
+      "termination": "target",
+      "elapsed_s": 13899.330829602408,
+      "initial_acceleration_m_s2": 0.0055888237583813505,
+      "propellant_fraction_consumed": 0.0035323711168955274,
+      "unspecified_payload_structure_thermal_fraction": 0.14999999999999997,
+      "perigees": [
+        {
+          "time_s": 3172.6094934033054,
+          "altitude_km": 120.0528427591119
+        },
+        {
+          "time_s": 9595.186709455778,
+          "altitude_km": 192.33621857291274
+        }
+      ],
+      "final_perigee_km": 250.00000000000745,
+      "final_apogee_km": 2055.3091289253457,
+      "incident_kinetic_column_J_m2": 1447335.4233451206,
+      "thrust_on_s": 11231.040306484663,
+      "peak_density_kg_m3": 2.003086960724556e-08,
+      "peak_ram_Pa": 0.707505028290504,
+      "peak_incident_kinetic_flux_W_m2": 5946.4721885824165,
+      "work_residual_J_kg": -1.2069881449860986e-07,
+      "torque_residual_m2_s": 7.931973512998427e-05,
+      "deployment_transit_times_s": [
+        342.2476300906046,
+        342.31222382639,
+        506.48731258107,
+        506.48981971100693
+      ],
+      "deployment_time_screen_passes": true,
+      "qualified": false,
+      "delivered_payoff_days": null,
+      "name": "f0.8_b1000"
+    },
+    {
+      "inputs": {
+        "power_mass_fraction": 0.8,
+        "propellant_mass_fraction": 0.05,
+        "ballistic_kg_m2": 10000.0,
+        "isp_s": 1811.98,
+        "efficiency": 0.6,
+        "power_kg_W": 0.009666666666666667,
+        "inclination_deg": 99.3513,
+        "power_gate_km": 400.0,
+        "stowed_below_km": 200.0,
+        "deployment_s": 100.0,
+        "target_perigee_km": 250.0,
+        "max_hours": 72.0,
+        "step_s": 30.0
+      },
+      "drag": true,
+      "reached_target": true,
+      "termination": "target",
+      "elapsed_s": 13898.928434379672,
+      "initial_acceleration_m_s2": 0.0055888237583813505,
+      "propellant_fraction_consumed": 0.003532362346806095,
+      "unspecified_payload_structure_thermal_fraction": 0.14999999999999997,
+      "perigees": [
+        {
+          "time_s": 3172.5966515501987,
+          "altitude_km": 120.0539890623251
+        },
+        {
+          "time_s": 9595.638076299489,
+          "altitude_km": 192.348598835106
+        }
+      ],
+      "final_perigee_km": 250.00000000000188,
+      "final_apogee_km": 2056.0307294085396,
+      "incident_kinetic_column_J_m2": 1447068.7460081677,
+      "thrust_on_s": 11231.01242231872,
+      "peak_density_kg_m3": 1.985058981280243e-08,
+      "peak_ram_Pa": 0.7011377001490485,
+      "peak_incident_kinetic_flux_W_m2": 5892.95696820246,
+      "work_residual_J_kg": -7.035595217530499e-09,
+      "torque_residual_m2_s": 1.619269108738515e-05,
+      "deployment_transit_times_s": [
+        342.2476516461211,
+        342.2541081800132,
+        506.4755905649454,
+        506.47584104084126
+      ],
+      "deployment_time_screen_passes": true,
+      "qualified": false,
+      "delivered_payoff_days": null,
+      "name": "f0.8_b10000"
+    }
+  ],
+  "fine": {
+    "inputs": {
+      "power_mass_fraction": 0.8,
+      "propellant_mass_fraction": 0.05,
+      "ballistic_kg_m2": 1000.0,
+      "isp_s": 1811.98,
+      "efficiency": 0.6,
+      "power_kg_W": 0.009666666666666667,
+      "inclination_deg": 99.3513,
+      "power_gate_km": 400.0,
+      "stowed_below_km": 200.0,
+      "deployment_s": 100.0,
+      "target_perigee_km": 250.0,
+      "max_hours": 72.0,
+      "step_s": 10.0
+    },
+    "drag": true,
+    "reached_target": true,
+    "termination": "target",
+    "elapsed_s": 13899.330843635324,
+    "initial_acceleration_m_s2": 0.0055888237583813505,
+    "propellant_fraction_consumed": 0.0035323711037924532,
+    "unspecified_payload_structure_thermal_fraction": 0.14999999999999997,
+    "perigees": [
+      {
+        "time_s": 3172.609493510551,
+        "altitude_km": 120.05284268545732
+      },
+      {
+        "time_s": 9595.186709808057,
+        "altitude_km": 192.3362183180526
+      }
+    ],
+    "final_perigee_km": 250.00000000000094,
+    "final_apogee_km": 2055.3091282578725,
+    "incident_kinetic_column_J_m2": 1447335.6639252868,
+    "thrust_on_s": 11231.040264949197,
+    "peak_density_kg_m3": 2.004094391463019e-08,
+    "peak_ram_Pa": 0.7078616216434748,
+    "peak_incident_kinetic_flux_W_m2": 5949.472501290613,
+    "work_residual_J_kg": -1.1725910553650465e-07,
+    "torque_residual_m2_s": 7.902502773023888e-05,
+    "deployment_transit_times_s": [
+      342.24763002132977,
+      342.3122237661373,
+      506.48731108761604,
+      506.4898182192828
+    ],
+    "deployment_time_screen_passes": true,
+    "qualified": false,
+    "delivered_payoff_days": null
+  },
+  "refinement": {
+    "elapsed_difference_s": 1.4032915714778937e-05,
+    "first_perigee_difference_km": -7.365457577179768e-08
+  },
+  "qualified": false,
+  "delivered_payoff_days": null,
+  "assumptions": [
+    "Protected stowed carrier explicitly replaces unprotected 250 km first-return requirement",
+    "Inherited favorable electric-propulsion mass/efficiency; explicit normalized power, propellant and remaining mass allocations",
+    "Full sunlight available above 400 km; no eclipse, Sun pointing, deployment energy, thermal system or validated shield",
+    "Reference atmosphere, Earth corotation, 99.3513 deg inclination; no J2 or density weather",
+    "Beta is initial mass/(Cd projected area), a declared sensitivity independent of an engineered geometry",
+    "Stop at osculating 250 km perigee, not 2000 km circularization or return to pickup"
+  ],
+  "source_files": {
+    "investigations/apogee_departure/protected.py": "eb29a82101124619e8d92ee7d6ff7bfa94864b7e9858a3c0dfc4c0ee21765968",
+    "investigations/apogee_departure/model.py": "d9977b4a26730354eb25034c48d62658caead158c66cdf92247080048b6ec53e",
+    "investigations/apogee_departure/protected_run.py": "4d9d346cb1f0570b60f4a8e023c9106d46cc48fd4258b6f4ee12f8ae7ae80198"
+  }
+}

@@ -68,6 +68,12 @@ needs atmospheric drag, heating and deployment accounting of its own. It is not
 acceptable to select a favorable altitude while leaving a large unfolded array
 unprotected in that encounter.
 
+The [protected-carrier follow-up](PROTECTED.md) now integrates that alternative:
+under the inherited favorable propulsion assumptions, two to four further
+returns can raise perigee above 250 km in 3.86–6.75 hours. It charges finite
+propellant and drag and checks stow timing, but does not yet size protection,
+complete circularization/return or assign a delivered payoff.
+
 A pickup on an already higher-perigee ellipse would initially encounter a
 **45.71 m/s relative tangential speed** for the 250 km example. Absorbing that
 speed with a tether or other capture hardware can be investigated; ordinary
