@@ -1,0 +1,82 @@
+{
+  "source": "results/transient/fixed_stores/closure/restored/cycle.json.gz",
+  "source_sha256": "9551bdc233e5c8c55f4b41180a35c2110dac86d1a13da8e0857bbfd2ec9afe5d",
+  "curves_sha256": "27d1a08579c1348c4ad77f6d125b87eba7e2d47fc49088ad458af92ed44d5c64",
+  "geometries": [
+    {
+      "area_m2": 706.8583470577034,
+      "faces": 8,
+      "face_blockage": 0.02216366370425065,
+      "objects": [
+        {
+          "name": "face_grid",
+          "diameter_m": 0.01097268266397098,
+          "projected_m2": 113.18641307317351
+        },
+        {
+          "name": "return_bends",
+          "diameter_m": 0.002,
+          "projected_m2": 12.14615245266195
+        }
+      ],
+      "unmodeled": "Plate interaction, perimeter-trunk intrusion, joints and axial tube skin friction; this is not total gas-side loss"
+    },
+    {
+      "area_m2": 706.8583470577034,
+      "faces": 8,
+      "face_blockage": 0.017592490408800704,
+      "objects": [
+        {
+          "name": "face_grid",
+          "diameter_m": 0.008465608465608466,
+          "projected_m2": 87.29610512351165
+        },
+        {
+          "name": "return_bends",
+          "diameter_m": 0.002,
+          "projected_m2": 12.187084404435279
+        }
+      ],
+      "unmodeled": "Plate interaction, perimeter-trunk intrusion, joints and axial tube skin friction; this is not total gas-side loss"
+    },
+    {
+      "area_m2": 706.8583470577034,
+      "faces": 8,
+      "face_blockage": 0.016241037589396233,
+      "objects": [
+        {
+          "name": "face_grid",
+          "diameter_m": 0.007758858319501951,
+          "projected_m2": 79.8652410841627
+        },
+        {
+          "name": "return_bends",
+          "diameter_m": 0.002,
+          "projected_m2": 11.9756627953785
+        }
+      ],
+      "unmodeled": "Plate interaction, perimeter-trunk intrusion, joints and axial tube skin friction; this is not total gas-side loss"
+    },
+    {
+      "area_m2": 530.7647451560244,
+      "faces": 8,
+      "face_blockage": 0.01859961277941109,
+      "objects": [
+        {
+          "name": "face_grid",
+          "diameter_m": 0.00903879640383603,
+          "projected_m2": 70.0933519435575
+        },
+        {
+          "name": "return_bends",
+          "diameter_m": 0.002,
+          "projected_m2": 8.882797951361418
+        }
+      ],
+      "unmodeled": "Plate interaction, perimeter-trunk intrusion, joints and axial tube skin friction; this is not total gas-side loss"
+    }
+  ],
+  "eta": 0.7124999999999999,
+  "flow_rule": "Racks 2\u20134: their outlet pumps. Rack 5: coast withdrawal, not incoming collection flow.",
+  "source_evidence": "closure_evidence.json"
+}

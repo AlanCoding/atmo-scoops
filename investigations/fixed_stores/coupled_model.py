@@ -21,7 +21,7 @@ from .coupled_hardware import compile_routed
 class RoutedCooling:
     fixed_racks=(1,2,3,4)
 
-    def __init__(self,nodes=8,speed=.3,cache_hydraulics=True):
+    def __init__(self,nodes=8,speed=.3,cache_hydraulics=True,manifold_loss_multiplier=0.):
         if not isinstance(nodes,int) or not 2<=nodes<=60:raise ValueError('2–60 solid cells per rack required')
         self.nodes=nodes;self.state_size=4*(nodes+1)
         self.routing=replace(Routing(),liquid_speed_m_s=speed)
@@ -30,11 +30,22 @@ class RoutedCooling:
         self.water=Water(self.channel.pressure_Pa);self.al=material('aluminum')
         self.cache_hydraulics=cache_hydraulics
         self._hydraulic_cache=OrderedDict();self._cache_hits=0;self._cache_misses=0
+        if not math.isfinite(manifold_loss_multiplier) or manifold_loss_multiplier<0:
+            raise ValueError('Finite nonnegative manifold loss multiplier required')
+        self.manifold_loss_multiplier=manifold_loss_multiplier
 
     def prepare(self,d,c,hw):
         # Exact temperature keys are reusable only within this compiled network.
         self._hydraulic_cache.clear();self._cache_hits=0;self._cache_misses=0
         hw,shapes=compile_routed(d,c,hw,self.channel,self.routing,self.water)
+        if self.manifold_loss_multiplier:
+            if d.rack_loss_mode!='power_only' or c.rack_loss_multiplier!=1:
+                raise ValueError('Manifold experiment requires unit-multiplier power-only rack losses')
+            from .manifold_gas import obstruction
+            for g,shape in zip(hw['geometry'][1:],shapes):
+                g['crossflow_obstruction']=dict(obstruction(g,shape['routing']),multiplier=self.manifold_loss_multiplier)
+            hw['fixed_cooling']['gas_side_manifold_power_screen_implemented']=True
+            hw['fixed_cooling']['gas_side_manifold_flow_solution_implemented']=False
         self.hw=hw;self.shapes=shapes;self.end=hw['end_s'];self.coast_start=max(650.,hw['safe_s'])
         self.masses=np.array([g['mass_kg'] for g in hw['geometry'][1:]])
         self.conduct=[];self.local_curves=[];self.remote_curves=[]
@@ -191,6 +202,7 @@ class RoutedCooling:
 
     def describe(self):
         return dict(model='routed_fixed_stores_development',nodes=self.nodes,channel=asdict(self.channel),routing=asdict(self.routing),
+            manifold_power_screen_multiplier=self.manifold_loss_multiplier,
             state_layout='Four blocks: first n-1 solid-cell MJ, local coolant/tube MJ, remote manifold/panel MJ. Final solid cell is base rack MJ minus the other cells.',
             energy_accounting='Only coolant/tube and manifold/panel energies augment base total rack energy; no duplicate solid inventory.',
             coast_start_s=self.coast_start,permanent_coolant_counted_in_craft_mass=True,

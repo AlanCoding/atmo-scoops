@@ -1,0 +1,224 @@
+{
+  "source_sha256": "9551bdc233e5c8c55f4b41180a35c2110dac86d1a13da8e0857bbfd2ec9afe5d",
+  "banks": [
+    {
+      "rack": 2,
+      "geometry": {
+        "area_m2": 706.8583470577034,
+        "faces": 8,
+        "face_blockage": 0.02216366370425065,
+        "objects": [
+          {
+            "name": "face_grid",
+            "diameter_m": 0.01097268266397098,
+            "projected_m2": 113.18641307317351
+          },
+          {
+            "name": "return_bends",
+            "diameter_m": 0.002,
+            "projected_m2": 12.14615245266195
+          }
+        ],
+        "unmodeled": "Plate interaction, perimeter-trunk intrusion, joints and axial tube skin friction; this is not total gas-side loss"
+      },
+      "transported_kg": 7113.251975238851,
+      "electric_MJ": 0.21297470712884847,
+      "peak_electric_W": 890.1077984530303,
+      "peak_flow_time_s": 0.9917410535238246,
+      "peak_flow_kg_s": 41.23885169503808,
+      "pressure_at_peak_flow_Pa": 849.2654965509811,
+      "drop_at_peak_flow_Pa": 0.10626651422321154,
+      "drop_over_pressure_at_peak_flow": 0.00012512755393310907,
+      "Mach_at_peak_flow": 0.020811388220388506,
+      "total_transported_fraction_outside_screen": 0.3311206466864602,
+      "objects": [
+        {
+          "name": "face_grid",
+          "Re_at_peak_flow": 27.309920589138933,
+          "Kn_at_peak_flow": 0.0011297896315924432,
+          "drop_at_peak_flow_Pa": 0.08667095571251374,
+          "transported_fraction_outside_screen": 0.035871376437563524
+        },
+        {
+          "name": "return_bends",
+          "Re_at_peak_flow": 4.977801951533985,
+          "Kn_at_peak_flow": 0.006198411552254281,
+          "drop_at_peak_flow_Pa": 0.019595558510697796,
+          "transported_fraction_outside_screen": 0.3311206466864602
+        }
+      ]
+    },
+    {
+      "rack": 3,
+      "geometry": {
+        "area_m2": 706.8583470577034,
+        "faces": 8,
+        "face_blockage": 0.017592490408800704,
+        "objects": [
+          {
+            "name": "face_grid",
+            "diameter_m": 0.008465608465608466,
+            "projected_m2": 87.29610512351165
+          },
+          {
+            "name": "return_bends",
+            "diameter_m": 0.002,
+            "projected_m2": 12.187084404435279
+          }
+        ],
+        "unmodeled": "Plate interaction, perimeter-trunk intrusion, joints and axial tube skin friction; this is not total gas-side loss"
+      },
+      "transported_kg": 7113.204156033533,
+      "electric_MJ": 0.01433417909171104,
+      "peak_electric_W": 59.883576680722385,
+      "peak_flow_time_s": 1.4033100979766266,
+      "peak_flow_kg_s": 41.233036107195765,
+      "pressure_at_peak_flow_Pa": 2765.2190961195597,
+      "drop_at_peak_flow_Pa": 0.025383908678277403,
+      "drop_over_pressure_at_peak_flow": 9.179709743035812e-06,
+      "Mach_at_peak_flow": 0.006091200657991133,
+      "total_transported_fraction_outside_screen": 0.06883644065708085,
+      "objects": [
+        {
+          "name": "face_grid",
+          "Re_at_peak_flow": 22.304746364480188,
+          "Kn_at_peak_flow": 0.0004048765173916483,
+          "drop_at_peak_flow_Pa": 0.020057951640776298,
+          "transported_fraction_outside_screen": 0.011945132943241872
+        },
+        {
+          "name": "return_bends",
+          "Re_at_peak_flow": 5.269496328608444,
+          "Kn_at_peak_flow": 0.0017137630365784055,
+          "drop_at_peak_flow_Pa": 0.005325957037501106,
+          "transported_fraction_outside_screen": 0.06883644065708085
+        }
+      ]
+    },
+    {
+      "rack": 4,
+      "geometry": {
+        "area_m2": 706.8583470577034,
+        "faces": 8,
+        "face_blockage": 0.016241037589396233,
+        "objects": [
+          {
+            "name": "face_grid",
+            "diameter_m": 0.007758858319501951,
+            "projected_m2": 79.8652410841627
+          },
+          {
+            "name": "return_bends",
+            "diameter_m": 0.002,
+            "projected_m2": 11.9756627953785
+          }
+        ],
+        "unmodeled": "Plate interaction, perimeter-trunk intrusion, joints and axial tube skin friction; this is not total gas-side loss"
+      },
+      "transported_kg": 7111.6226327105205,
+      "electric_MJ": 0.002143291246254428,
+      "peak_electric_W": 9.413108126007387,
+      "peak_flow_time_s": 3.086485093556486,
+      "peak_flow_kg_s": 41.21735492246604,
+      "pressure_at_peak_flow_Pa": 6443.163983604852,
+      "drop_at_peak_flow_Pa": 0.009745589065793455,
+      "drop_over_pressure_at_peak_flow": 1.512547110486694e-06,
+      "Mach_at_peak_flow": 0.002549133835916619,
+      "total_transported_fraction_outside_screen": 0.06397794466467803,
+      "objects": [
+        {
+          "name": "face_grid",
+          "Re_at_peak_flow": 21.110860904179695,
+          "Kn_at_peak_flow": 0.00017902087055534808,
+          "drop_at_peak_flow_Pa": 0.007644636389226434,
+          "transported_fraction_outside_screen": 0.01232390800457426
+        },
+        {
+          "name": "return_bends",
+          "Re_at_peak_flow": 5.4417441419486625,
+          "Kn_at_peak_flow": 0.0006944987854364222,
+          "drop_at_peak_flow_Pa": 0.0021009526765670204,
+          "transported_fraction_outside_screen": 0.06397794466467803
+        }
+      ]
+    },
+    {
+      "rack": 5,
+      "geometry": {
+        "area_m2": 530.7647451560244,
+        "faces": 8,
+        "face_blockage": 0.01859961277941109,
+        "objects": [
+          {
+            "name": "face_grid",
+            "diameter_m": 0.00903879640383603,
+            "projected_m2": 70.0933519435575
+          },
+          {
+            "name": "return_bends",
+            "diameter_m": 0.002,
+            "projected_m2": 8.882797951361418
+          }
+        ],
+        "unmodeled": "Plate interaction, perimeter-trunk intrusion, joints and axial tube skin friction; this is not total gas-side loss"
+      },
+      "transported_kg": 3628.6179135530506,
+      "electric_MJ": 0.0008375505122684516,
+      "peak_electric_W": 1.4876138149492848,
+      "peak_flow_time_s": 2603.780887988374,
+      "peak_flow_kg_s": 1.879751707788165,
+      "pressure_at_peak_flow_Pa": 327.8304589596659,
+      "drop_at_peak_flow_Pa": 0.0022205611242734364,
+      "drop_over_pressure_at_peak_flow": 6.773504607595475e-06,
+      "Mach_at_peak_flow": 0.002683719685550771,
+      "total_transported_fraction_outside_screen": 1.0,
+      "objects": [
+        {
+          "name": "face_grid",
+          "Re_at_peak_flow": 1.8149015016935905,
+          "Kn_at_peak_flow": 0.0021923054484461195,
+          "drop_at_peak_flow_Pa": 0.0016848479296515898,
+          "transported_fraction_outside_screen": 0.05319378954011893
+        },
+        {
+          "name": "return_bends",
+          "Re_at_peak_flow": 0.40158034778244445,
+          "Kn_at_peak_flow": 0.00990790130176246,
+          "drop_at_peak_flow_Pa": 0.0005357131946218466,
+          "transported_fraction_outside_screen": 1.0
+        }
+      ]
+    }
+  ],
+  "isolated_cylinder_benchmarks": [
+    {
+      "Re": 20,
+      "published_Cd": 2.0057,
+      "screen_Cd": 2.3572088082974534,
+      "relative_error": 0.17525492760505235
+    },
+    {
+      "Re": 40,
+      "published_Cd": 1.5016,
+      "screen_Cd": 1.8549879733383485,
+      "relative_error": 0.23534095187689696
+    },
+    {
+      "Re": 100,
+      "published_Cd": 1.3389,
+      "screen_Cd": 1.464158883361278,
+      "relative_error": 0.09355357633974015
+    }
+  ],
+  "electric_MJ": 0.2302897279790824,
+  "three_times_screen_MJ": 0.6908691839372472,
+  "peak_total_electric_W": 959.3932167082462,
+  "base_compression_MJ": 8171.143183386475,
+  "existing_plate_surcharge_MJ": 1494.7407583178558,
+  "fraction_of_compression": 2.8183293672702524e-05,
+  "model": "Independent no-slip face obstacles, homogeneous velocity, mild blockage correction, no wake shielding credit",
+  "uncertainty": "1x and 3x are sensitivity assumptions, not statistical or rigorous physical bounds",
+  "integrated": false,
+  "qualified": false,
+  "operating_payoff_days": null
+}

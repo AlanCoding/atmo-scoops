@@ -1,0 +1,310 @@
+{
+  "source_sha256": "aab11614d80fe7e8c49251a36fcd20c41243ae0e10e5746faf83dbc9941cdc07",
+  "racks": [
+    {
+      "rack": 2,
+      "bore_radius_m": 15.0,
+      "outer_radius_m": 15.85,
+      "clearance_m": 0.004,
+      "ring_count": 8,
+      "rings": [
+        {
+          "row": 1,
+          "service": "supply",
+          "center_x_m": 0.010949974334033882,
+          "center_radius_m": 15.041521845861892,
+          "tube_outer_radius_m": 0.03752184586189259
+        },
+        {
+          "row": 1,
+          "service": "return",
+          "center_x_m": 0.08895422559880668,
+          "center_radius_m": 15.120565537585676,
+          "tube_outer_radius_m": 0.03752184586189259
+        },
+        {
+          "row": 2,
+          "service": "supply",
+          "center_x_m": 0.11085417426687445,
+          "center_radius_m": 15.041521845861892,
+          "tube_outer_radius_m": 0.03752184586189259
+        },
+        {
+          "row": 2,
+          "service": "return",
+          "center_x_m": 0.18885842553164725,
+          "center_radius_m": 15.120565537585676,
+          "tube_outer_radius_m": 0.03752184586189259
+        },
+        {
+          "row": 3,
+          "service": "supply",
+          "center_x_m": 0.21075837419971502,
+          "center_radius_m": 15.041521845861892,
+          "tube_outer_radius_m": 0.03752184586189259
+        },
+        {
+          "row": 3,
+          "service": "return",
+          "center_x_m": 0.28876262546448783,
+          "center_radius_m": 15.120565537585676,
+          "tube_outer_radius_m": 0.03752184586189259
+        },
+        {
+          "row": 4,
+          "service": "supply",
+          "center_x_m": 0.3106625741325556,
+          "center_radius_m": 15.041521845861892,
+          "tube_outer_radius_m": 0.03752184586189259
+        },
+        {
+          "row": 4,
+          "service": "return",
+          "center_x_m": 0.3886668253973284,
+          "center_radius_m": 15.120565537585676,
+          "tube_outer_radius_m": 0.03752184586189259
+        }
+      ],
+      "minimum_ring_surface_clearance_m": 0.006977725924221079,
+      "required_outer_radius_m": 15.162087383447568,
+      "outside_bore_margin_m": 0.0039999999999995595,
+      "outer_shell_margin_m": 0.6879126165524312,
+      "axial_overhang_each_end_m": 0.02657187152785871,
+      "extra_circumference_m": 4.073700264627828,
+      "added_max_diameter_metal_kg": 15.419831081460902,
+      "added_max_diameter_liquid_m3": 0.016090552292032746,
+      "annular_rings_fit": true,
+      "full_package_validated": false,
+      "limitation": "Two radial tracks only. Stems, pressure-wall penetrations, axial end overlap and other equipment collisions unresolved; quantities are uncredited proposals."
+    },
+    {
+      "rack": 3,
+      "bore_radius_m": 15.0,
+      "outer_radius_m": 15.85,
+      "clearance_m": 0.004,
+      "ring_count": 8,
+      "rings": [
+        {
+          "row": 1,
+          "service": "supply",
+          "center_x_m": 0.010166622782098872,
+          "center_radius_m": 15.032919688215937,
+          "tube_outer_radius_m": 0.02891968821593858
+        },
+        {
+          "row": 1,
+          "service": "return",
+          "center_x_m": 0.05924851021106581,
+          "center_radius_m": 15.094759064647814,
+          "tube_outer_radius_m": 0.02891968821593858
+        },
+        {
+          "row": 2,
+          "service": "supply",
+          "center_x_m": 0.07958175577526355,
+          "center_radius_m": 15.032919688215937,
+          "tube_outer_radius_m": 0.02891968821593858
+        },
+        {
+          "row": 2,
+          "service": "return",
+          "center_x_m": 0.1286636432042305,
+          "center_radius_m": 15.094759064647814,
+          "tube_outer_radius_m": 0.02891968821593858
+        },
+        {
+          "row": 3,
+          "service": "supply",
+          "center_x_m": 0.14899688876842823,
+          "center_radius_m": 15.032919688215937,
+          "tube_outer_radius_m": 0.02891968821593858
+        },
+        {
+          "row": 3,
+          "service": "return",
+          "center_x_m": 0.19807877619739517,
+          "center_radius_m": 15.094759064647814,
+          "tube_outer_radius_m": 0.02891968821593858
+        },
+        {
+          "row": 4,
+          "service": "supply",
+          "center_x_m": 0.2184120217615929,
+          "center_radius_m": 15.032919688215937,
+          "tube_outer_radius_m": 0.02891968821593858
+        },
+        {
+          "row": 4,
+          "service": "return",
+          "center_x_m": 0.2674939091905598,
+          "center_radius_m": 15.094759064647814,
+          "tube_outer_radius_m": 0.02891968821593858
+        }
+      ],
+      "minimum_ring_surface_clearance_m": 0.007257085473953956,
+      "required_outer_radius_m": 15.127678752863751,
+      "outside_bore_margin_m": 0.0039999999999995595,
+      "outer_shell_margin_m": 0.7223212471362483,
+      "axial_overhang_each_end_m": 0.018753065433839707,
+      "extra_circumference_m": 3.2089170561301428,
+      "added_max_diameter_metal_kg": 7.215523732818204,
+      "added_max_diameter_liquid_m3": 0.007529379623159588,
+      "annular_rings_fit": true,
+      "full_package_validated": false,
+      "limitation": "Two radial tracks only. Stems, pressure-wall penetrations, axial end overlap and other equipment collisions unresolved; quantities are uncredited proposals."
+    },
+    {
+      "rack": 4,
+      "bore_radius_m": 15.0,
+      "outer_radius_m": 15.85,
+      "clearance_m": 0.004,
+      "ring_count": 8,
+      "rings": [
+        {
+          "row": 1,
+          "service": "supply",
+          "center_x_m": 0.010723268359557007,
+          "center_radius_m": 15.030413512400969,
+          "tube_outer_radius_m": 0.02641351240096964
+        },
+        {
+          "row": 1,
+          "service": "return",
+          "center_x_m": 0.056183989610911214,
+          "center_radius_m": 15.087240537202907,
+          "tube_outer_radius_m": 0.02641351240096964
+        },
+        {
+          "row": 2,
+          "service": "supply",
+          "center_x_m": 0.07763052633002522,
+          "center_radius_m": 15.030413512400969,
+          "tube_outer_radius_m": 0.02641351240096964
+        },
+        {
+          "row": 2,
+          "service": "return",
+          "center_x_m": 0.12309124758137943,
+          "center_radius_m": 15.087240537202907,
+          "tube_outer_radius_m": 0.02641351240096964
+        },
+        {
+          "row": 3,
+          "service": "supply",
+          "center_x_m": 0.14453778430049344,
+          "center_radius_m": 15.030413512400969,
+          "tube_outer_radius_m": 0.02641351240096964
+        },
+        {
+          "row": 3,
+          "service": "return",
+          "center_x_m": 0.18999850555184766,
+          "center_radius_m": 15.087240537202907,
+          "tube_outer_radius_m": 0.02641351240096964
+        },
+        {
+          "row": 4,
+          "service": "supply",
+          "center_x_m": 0.21144504227096167,
+          "center_radius_m": 15.030413512400969,
+          "tube_outer_radius_m": 0.02641351240096964
+        },
+        {
+          "row": 4,
+          "service": "return",
+          "center_x_m": 0.25690576352231587,
+          "center_radius_m": 15.087240537202907,
+          "tube_outer_radius_m": 0.02641351240096964
+        }
+      ],
+      "minimum_ring_surface_clearance_m": 0.007912292654584999,
+      "required_outer_radius_m": 15.117654049603876,
+      "outside_bore_margin_m": 0.0039999999999995595,
+      "outer_shell_margin_m": 0.7323459503961232,
+      "axial_overhang_each_end_m": 0.015690244041412633,
+      "extra_circumference_m": 2.9569687832050646,
+      "added_max_diameter_metal_kg": 5.546527969585909,
+      "added_max_diameter_liquid_m3": 0.005787787029725938,
+      "annular_rings_fit": true,
+      "full_package_validated": false,
+      "limitation": "Two radial tracks only. Stems, pressure-wall penetrations, axial end overlap and other equipment collisions unresolved; quantities are uncredited proposals."
+    },
+    {
+      "rack": 5,
+      "bore_radius_m": 12.997986983413346,
+      "outer_radius_m": 15.85,
+      "clearance_m": 0.004,
+      "ring_count": 8,
+      "rings": [
+        {
+          "row": 1,
+          "service": "supply",
+          "center_x_m": 0.011125526364697866,
+          "center_radius_m": 13.030788720278876,
+          "tube_outer_radius_m": 0.028801736865530583
+        },
+        {
+          "row": 1,
+          "service": "return",
+          "center_x_m": 0.08801369023143589,
+          "center_radius_m": 13.092392194009937,
+          "tube_outer_radius_m": 0.028801736865530583
+        },
+        {
+          "row": 2,
+          "service": "supply",
+          "center_x_m": 0.11026474296083162,
+          "center_radius_m": 13.030788720278876,
+          "tube_outer_radius_m": 0.028801736865530583
+        },
+        {
+          "row": 2,
+          "service": "return",
+          "center_x_m": 0.18715290682756963,
+          "center_radius_m": 13.092392194009937,
+          "tube_outer_radius_m": 0.028801736865530583
+        },
+        {
+          "row": 3,
+          "service": "supply",
+          "center_x_m": 0.2094039595569654,
+          "center_radius_m": 13.030788720278876,
+          "tube_outer_radius_m": 0.028801736865530583
+        },
+        {
+          "row": 3,
+          "service": "return",
+          "center_x_m": 0.28629212342370336,
+          "center_radius_m": 13.092392194009937,
+          "tube_outer_radius_m": 0.028801736865530583
+        },
+        {
+          "row": 4,
+          "service": "supply",
+          "center_x_m": 0.3085431761530991,
+          "center_radius_m": 13.030788720278876,
+          "tube_outer_radius_m": 0.028801736865530583
+        },
+        {
+          "row": 4,
+          "service": "return",
+          "center_x_m": 0.38543134001983714,
+          "center_radius_m": 13.092392194009937,
+          "tube_outer_radius_m": 0.028801736865530583
+        }
+      ],
+      "minimum_ring_surface_clearance_m": 0.007895360787576751,
+      "required_outer_radius_m": 13.125193930875467,
+      "outside_bore_margin_m": 0.0039999999999995595,
+      "outer_shell_margin_m": 2.724806069124533,
+      "axial_overhang_each_end_m": 0.017676210500832717,
+      "extra_circumference_m": 3.1970592930606436,
+      "added_max_diameter_metal_kg": 7.130339396968006,
+      "added_max_diameter_liquid_m3": 0.0074404899976365565,
+      "annular_rings_fit": true,
+      "full_package_validated": false,
+      "limitation": "Two radial tracks only. Stems, pressure-wall penetrations, axial end overlap and other equipment collisions unresolved; quantities are uncredited proposals."
+    }
+  ],
+  "credited": false
+}

@@ -25,6 +25,8 @@ def viscosity(T):
 
 def suction_pressure(mdot,p,T,R,geom,multiplier=1.):
     if mdot<=0 or multiplier==0:return max(p,0.),dict(drop_Pa=0.,Re=0.,Kn=0.,pore_Mach=0.)
+    if 'crossflow_obstruction' in geom:
+        raise ValueError('Crossflow obstruction is supported only as an explicit power surcharge')
     if geom.get('lattice')=='parallel_plates':
         from .slit import suction
         return suction(mdot,p,T,R,geom,multiplier,viscosity(T))
@@ -49,6 +51,8 @@ def suction_pressure(mdot,p,T,R,geom,multiplier=1.):
 
 def pump_flow(p,T,pout,R,y,geom,S,head,motor_W,eta_motor,eta_comp,thermo,cutoff,multiplier):
     """Solve rack suction pressure, finite pump map and motor limit together."""
+    if multiplier>0 and 'crossflow_obstruction' in geom:
+        raise ValueError('Crossflow obstruction is supported only as an explicit power surcharge')
     if geom.get('lattice')=='parallel_plates' and multiplier>0:
         from .slit import pump
         return pump(p,T,pout,R,y,geom,S,head,motor_W,eta_motor,eta_comp,thermo,cutoff,multiplier,viscosity(T))

@@ -162,6 +162,14 @@ target is re-based to the colder achieved pressure at the same orbit and capture
 requirement. Gas-side manifold loss and mechanical qualification remain open.
 The published reference is unchanged.
 
+The [fixed-cooler manifold study](../investigations/fixed_stores/MANIFOLD_GAS.md)
+now charges a geometry-counted gas-drag power surcharge. Its 1×/3× cases remain
+closed at about 358.26 days; the additional 0.23–0.69 MJ/orbit is negligible
+beside 8,171 MJ of compression. This does not validate the rarefied low-Re tail
+or the full hydraulic operating point. Perimeter trunks also require separate
+radial tracks: a local ring-clearance screen fits, but pressure penetrations,
+axial-end conflicts and other equipment collisions remain unresolved.
+
 The [structural screen](../investigations/structural_screen/README.md) converts
 the hull allowance into an explicit uncut-shell comparison: radius/thickness
 10,699 lies outside NASA's empirical buckling-knockdown data range. Its ideal

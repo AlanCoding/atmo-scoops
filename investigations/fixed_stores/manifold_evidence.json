@@ -1,0 +1,76 @@
+{
+  "canonical_equation_sha256": "d2715cfbfb2313bbf34974c69183200658960936696c0b30ce50a0c69ce134cd",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/fixed_stores/manifold_source.zip": "d00fe18ec16b0f4cbb5db3b2e0ba35bd20967310f73b31fbb7de3ccba44cae29"
+  },
+  "checkpoints": {
+    "results/transient/fixed_stores/manifold": {
+      "original_validation": {
+        "default_disabled_exact": true,
+        "states_and_hardware_fixed": true,
+        "cases": {
+          "m0": {
+            "equation_constraints_passed": true,
+            "diagnostic_payoff_days": 358.2593302988641,
+            "added_obstacle_electric_MJ": 0.0,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "m1": {
+            "equation_constraints_passed": true,
+            "diagnostic_payoff_days": 358.2593290328788,
+            "added_obstacle_electric_MJ": 0.2302897827422303,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "m3": {
+            "equation_constraints_passed": true,
+            "diagnostic_payoff_days": 358.2593227567691,
+            "added_obstacle_electric_MJ": 0.6908692339829694,
+            "qualified": false,
+            "operating_payoff_days": null
+          },
+          "m3_tight": {
+            "equation_constraints_passed": true,
+            "diagnostic_payoff_days": 358.2593820220235,
+            "added_obstacle_electric_MJ": 0.6908692145074476,
+            "qualified": false,
+            "operating_payoff_days": null
+          }
+        },
+        "three_times_refinement_difference_days": 5.9265254378715326e-05,
+        "qualified": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "results/transient/fixed_stores/manifold/m0/input.json": "10301463b781e8ec9cb172b13b6f1606599dfa01701d3b5e13dc1226a7df8513",
+        "results/transient/fixed_stores/manifold/m0/summary.json": "2d4180256a585f10812abb2e00899419115a76d0c1b09fafaab51fbd23f81342",
+        "results/transient/fixed_stores/manifold/m1/input.json": "64c4bed391727cde2a3efebc595170a003d710218a17a9bd40d6f528c57f8376",
+        "results/transient/fixed_stores/manifold/m1/summary.json": "45860490326a718c752fe1e6e22927e8c0eb6477e4e91d8b1360b650df1b2cce",
+        "results/transient/fixed_stores/manifold/m3/input.json": "0cbf1d18aa9302d50fb1e489e69aa9e42be8f83a417071ec967691c6d1a3880b",
+        "results/transient/fixed_stores/manifold/m3/summary.json": "afba0025480bb1b584784a3bd1396294469a82131ea0e215eb4df5a39c07c7fc",
+        "results/transient/fixed_stores/manifold/m3_tight/input.json": "70a4acb679052b19e26eb7d0779fc11e7cd1d8deb2f6846a0196a40dd30aa5b7",
+        "results/transient/fixed_stores/manifold/m3_tight/summary.json": "2012801111a82233e2f1f3bd5ee055776fd53ccbdad28b2beb1aac56c2927e9e",
+        "investigations/fixed_stores/manifold_gas_input.json": "60eecdb067e32de21cb6f71369694df4c542d8617bc5a3f8c4f4c83492938393",
+        "investigations/fixed_stores/manifold_gas_input.npz": "27d1a08579c1348c4ad77f6d125b87eba7e2d47fc49088ad458af92ed44d5c64",
+        "investigations/fixed_stores/manifold_gas_results.json": "247b211b8aa7592dae1885b3f0d5ad06dc3de7e593667b087fc53b479f7c9580",
+        "investigations/fixed_stores/trunk_packing_input.json": "aab11614d80fe7e8c49251a36fcd20c41243ae0e10e5746faf83dbc9941cdc07",
+        "investigations/fixed_stores/trunk_packing_results.json": "46b4c8c4f40594694764937a846ab3037986b8df3b0e0cbdf46d9e008c765bc3",
+        "investigations/fixed_stores/trunk_packing.png": "48f82010a24d3b0126cbcfec89162a0b5a3c2234129ae63290dc718be3b1423b",
+        "investigations/fixed_stores/trunk_packing.svg": "e6c472f0f5bcb3eaf20849ebbc9180efe5b264cc43836e06e23506a3dd0287da"
+      }
+    }
+  }
+}

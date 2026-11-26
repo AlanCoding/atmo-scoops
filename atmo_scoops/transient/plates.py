@@ -27,9 +27,14 @@ def diagnostics(mdot,p,T,rho,g,R=287.):
     # Repeated entrances are an explicit reduced-model assumption, not a CFD map.
     restarts=(g.get('row_count',1)-1) if g.get('thermal_model')=='offset_equivalent' else (g.get('row_count',1)-1)*4*g.get('offset_fraction',.5)**2
     dp+=restarts*g.get('restart_loss_K',.674)*rho*u*u/2
-    return dict(drop_Pa=dp,Re=rho*u*dh/mu,
+    result=dict(drop_Pa=dp,Re=rho*u*dh/mu,
                 Kn=mu/max(p,1e-30)*math.sqrt(math.pi*R*T/2)/gap,
                 pore_Mach=u/math.sqrt(1.4*R*T))
+    if 'crossflow_obstruction' in g:
+        from .obstacles import screen
+        extra=screen(mdot,p,T,rho,g['crossflow_obstruction'],mu,R)
+        result['drop_Pa']+=extra['drop_Pa'];result['obstacle']=extra
+    return result
 
 
 def charge(mdot,p,T,rho,g,eta):
