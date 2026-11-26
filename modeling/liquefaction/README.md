@@ -22,6 +22,13 @@ coast plant load from 61.16 to 51.07 GJ while retaining all liquid, but still
 exceeds the saved refrigerator rating. Circuit count, recuperator size and
 hardware remain explicit costs; this is not a new coupled payoff.
 
+The [capacity-limited forward-cycle comparison](../../investigations/cryogenic_process/DRAWDOWN.md)
+now lets the receiver respond to that work at unchanged installed power.
+The finite 1/5-bar examples recover 99.3065%/99.9184% of their processing batch,
+with 25.17/2.96 kg vented at shutdown. Existing numerical closure passes; cold-box
+hardware, separator recovery and multi-pass storage remain unqualified. The
+primary defaults and published payoff are unchanged.
+
 The [current optimized receiver/plant readout](../../investigations/staggered_stage_a/RECEIVER_COAST.md) records actual draw-down, processing limits, energy use, and the distinction between withdrawal and final venting. This is an audit of existing equations, not a new plant model.
 
 ## Scope and interfaces

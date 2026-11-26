@@ -190,6 +190,13 @@ now complete and identify a physical 89.8% capture deficit on that hardware.
 reduce numerical overhead while preserving HEOS; spatial heat transfer and
 low-inventory integration still gate #5.
 
+The [capacity-limited cryogenic cycle](../investigations/cryogenic_process/DRAWDOWN.md)
+uses the finite plant work to solve receiver drawdown with unchanged hardware.
+It distinguishes atmospheric admission, liquid recovery and final venting:
+1/5-bar examples leave 25.17/2.96 kg unprocessed, although periodic checks pass.
+Cold-box mass, packaging, separation and storage remain separate qualification
+gates; no replacement optimized payoff is claimed.
+
 The [cryogenic pressure trade](../investigations/cryogenic_process/PROCESS_PRESSURE.md)
 compares identical final liquid states, charging product compression, subcooling
 and finite exchangers. Higher condensation pressure helps the example but still

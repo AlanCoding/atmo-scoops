@@ -6,6 +6,9 @@ and warm sink, processing electricity falls from **13.17 MJ/kg at 1 bar** to
 **11.44 at 3 bar** and **10.82 at 5 bar**. These are component calculations,
 not new spacecraft payoffs or an optimized liquefier.
 
+The subsequent [capacity-limited cycle comparison](DRAWDOWN.md) solves the changed
+receiver drawdown at the existing power rating, instead of imposing the old flow.
+
 This pressure belongs to the **coast product plant**. It does not change the
 large aft receiver's rating or add a compressor to the valve-fed propulsion
 reserve. The incoming air-to-1-bar coast train and the unresolved separation

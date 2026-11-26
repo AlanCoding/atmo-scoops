@@ -1,0 +1,483 @@
+{
+  "scope": "One forward cycle with installed hardware fixed. Finite product electricity replaces the reduced duty. Pure-product separation, hardware UA/package and zero-boiloff remain conditional.",
+  "qualified": false,
+  "new_payoff_days": null,
+  "primary_model_changed": false,
+  "cases": [
+    {
+      "case": "baseline",
+      "dry_kg": 17538060.50471346,
+      "product_kg": 3628.599421931699,
+      "receiver_start_kg": 3628.8620743120705,
+      "receiver_at_processing_stop_kg": 0.26265238037741256,
+      "product_fraction_of_processing_inventory": 0.9999276212832031,
+      "residual_fraction_of_processing_inventory": 7.237871679848952e-05,
+      "processing_stop_Pa": 0.2845121031157607,
+      "receiver_release": {
+        "time_s": 4320.0,
+        "chamber": 4,
+        "pressure_before_Pa": 1.7431768006162237e-06,
+        "final_purge_kg": 1.6141265065596164e-06,
+        "hatch_allowed": true
+      },
+      "plant_MJ": 36917.14384359363,
+      "refrigerator_MJ": 32980.59326464722,
+      "product_booster_MJ": 0.0,
+      "diagnostic_days": 355.8783126174435,
+      "max_processing_MW": 15.635514552447914,
+      "peak_warm_K": 430.8722796147039,
+      "closure": {
+        "rack_enthalpy_J_kg": [
+          -8.774804882705212e-09,
+          -4.150206223130226e-08,
+          -4.3655745685100555e-11,
+          -0.00030261249048635364,
+          -2.9744114726781845e-07
+        ],
+        "battery_MJ": -0.023221178213134408,
+        "warm_MJ": 0.6955284182331525,
+        "gas_kg": 0.0,
+        "gas_MJ": 0.0,
+        "rotor_MJ": 1.796971625247868e-11,
+        "thrust_relative": -7.993605777301127e-15,
+        "reserve_deficit_kg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gas_reserve_species_kg": [
+          0.00027405651371736894,
+          8.421339225606062e-05,
+          4.718853880092411e-06
+        ],
+        "gas_reserve_MJ": 0.0001587987713946859,
+        "missed_capture_kg": 1.3877268848027597,
+        "receiver_fill_Pa": -23.796275066845737
+      },
+      "audits": {
+        "species_kg": 2.8194335754960775e-11,
+        "energy_MJ": 6.868503987789154e-09,
+        "min_gas_kg": -7.602096568139765e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 131116
+      },
+      "seconds": 104.54681202198844,
+      "atmospheric_admission_fraction": 0.9998049469250578,
+      "stations": [
+        {
+          "time_s": 650.0,
+          "pressure_Pa": 4137.08149101678,
+          "receiver_kg": 3628.8620743120705,
+          "liquid_kg_s": 0.0,
+          "cumulative_liquid_kg": 0.0
+        },
+        {
+          "time_s": 1200.0,
+          "pressure_Pa": 3114.7801788196707,
+          "receiver_kg": 2767.007669120516,
+          "liquid_kg_s": 1.631277471994193,
+          "cumulative_liquid_kg": 861.8544051915566
+        },
+        {
+          "time_s": 1800.0,
+          "pressure_Pa": 1969.8135353271684,
+          "receiver_kg": 1774.3178169669518,
+          "liquid_kg_s": 1.7013576880093269,
+          "cumulative_liquid_kg": 1854.5442573451242
+        },
+        {
+          "time_s": 2400.0,
+          "pressure_Pa": 783.3847329824649,
+          "receiver_kg": 716.6332831687445,
+          "liquid_kg_s": 1.834107195039461,
+          "cumulative_liquid_kg": 2912.2287911433327
+        },
+        {
+          "time_s": 3000.0,
+          "pressure_Pa": 44.01155613606541,
+          "receiver_kg": 40.61572051737076,
+          "liquid_kg_s": 0.20967652682778826,
+          "cumulative_liquid_kg": 3588.246353794705
+        },
+        {
+          "time_s": 3600.0,
+          "pressure_Pa": 2.5253314162172122,
+          "receiver_kg": 2.331351892246579,
+          "liquid_kg_s": 0.009994541834608954,
+          "cumulative_liquid_kg": 3626.5307224198295
+        },
+        {
+          "time_s": 4200.0,
+          "pressure_Pa": 0.2845121031157607,
+          "receiver_kg": 0.26265238037741256,
+          "liquid_kg_s": 0.0,
+          "cumulative_liquid_kg": 3628.599421931699
+        }
+      ]
+    },
+    {
+      "case": "one_bar",
+      "dry_kg": 17538060.50471346,
+      "product_kg": 3603.694875098799,
+      "receiver_start_kg": 3628.8620743120705,
+      "receiver_at_processing_stop_kg": 25.167199213270887,
+      "product_fraction_of_processing_inventory": 0.9930647132081915,
+      "residual_fraction_of_processing_inventory": 0.006935286791808387,
+      "processing_stop_Pa": 27.264954003916973,
+      "receiver_release": {
+        "time_s": 4320.0,
+        "chamber": 4,
+        "pressure_before_Pa": 0.00016698533017116564,
+        "final_purge_kg": 0.00015463423211891397,
+        "hatch_allowed": true
+      },
+      "plant_MJ": 54786.11630455887,
+      "refrigerator_MJ": 51016.35971628477,
+      "product_booster_MJ": 0.0,
+      "diagnostic_days": 358.3377295244178,
+      "max_processing_MW": 15.635514552447914,
+      "peak_warm_K": 430.8722796147039,
+      "closure": {
+        "rack_enthalpy_J_kg": [
+          -8.658389560878277e-09,
+          -2.606248017400503e-08,
+          -1.4551915228366852e-10,
+          -0.0004182690172456205,
+          -1.4260876923799515e-09
+        ],
+        "battery_MJ": -0.17609291383996606,
+        "warm_MJ": 0.7449407384265214,
+        "gas_kg": 0.0,
+        "gas_MJ": 0.0,
+        "rotor_MJ": 1.7979098258360647e-11,
+        "thrust_relative": -7.993605777301127e-15,
+        "reserve_deficit_kg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gas_reserve_species_kg": [
+          0.00027405651371736894,
+          8.421339225606062e-05,
+          4.718853880092411e-06
+        ],
+        "gas_reserve_MJ": 0.0001587987713946859,
+        "missed_capture_kg": 1.3877268848027597,
+        "receiver_fill_Pa": -23.796275066845737
+      },
+      "audits": {
+        "species_kg": 2.8194335754960775e-11,
+        "energy_MJ": 6.868503987789154e-09,
+        "min_gas_kg": -7.602096568139765e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 131223
+      },
+      "seconds": 104.29607453208882,
+      "atmospheric_admission_fraction": 0.9998049469250578,
+      "stations": [
+        {
+          "time_s": 650.0,
+          "pressure_Pa": 4137.08149101678,
+          "receiver_kg": 3628.8620743120705,
+          "liquid_kg_s": 0.0,
+          "cumulative_liquid_kg": 0.0
+        },
+        {
+          "time_s": 1200.0,
+          "pressure_Pa": 3557.5561851768384,
+          "receiver_kg": 3142.743132449948,
+          "liquid_kg_s": 0.9202700140283511,
+          "cumulative_liquid_kg": 486.11894186212515
+        },
+        {
+          "time_s": 1800.0,
+          "pressure_Pa": 2895.1662514645477,
+          "receiver_kg": 2577.436513857742,
+          "liquid_kg_s": 0.9857913222085252,
+          "cumulative_liquid_kg": 1051.4255604543298
+        },
+        {
+          "time_s": 2400.0,
+          "pressure_Pa": 2172.549042482107,
+          "receiver_kg": 1951.2203931605452,
+          "liquid_kg_s": 1.1114553914901801,
+          "cumulative_liquid_kg": 1677.6416811515237
+        },
+        {
+          "time_s": 3000.0,
+          "pressure_Pa": 1374.2084276297142,
+          "receiver_kg": 1246.803360188083,
+          "liquid_kg_s": 1.2325608157401222,
+          "cumulative_liquid_kg": 2382.0587141239866
+        },
+        {
+          "time_s": 3600.0,
+          "pressure_Pa": 519.2597328563742,
+          "receiver_kg": 476.54166682740413,
+          "liquid_kg_s": 1.3316104731164118,
+          "cumulative_liquid_kg": 3152.3204074846653
+        },
+        {
+          "time_s": 4200.0,
+          "pressure_Pa": 27.264954003916973,
+          "receiver_kg": 25.167199213270887,
+          "liquid_kg_s": 0.0,
+          "cumulative_liquid_kg": 3603.694875098799
+        }
+      ]
+    },
+    {
+      "case": "five_bar",
+      "dry_kg": 17538060.50471346,
+      "product_kg": 3625.8994675140566,
+      "receiver_start_kg": 3628.8620743120705,
+      "receiver_at_processing_stop_kg": 2.9626067980090762,
+      "product_fraction_of_processing_inventory": 0.9991835989526895,
+      "residual_fraction_of_processing_inventory": 0.0008164010473092182,
+      "processing_stop_Pa": 3.2089465235024064,
+      "receiver_release": {
+        "time_s": 4320.0,
+        "chamber": 4,
+        "pressure_before_Pa": 1.9658150878930227e-05,
+        "final_purge_kg": 1.8203780396037934e-05,
+        "hatch_allowed": true
+      },
+      "plant_MJ": 47696.044881336034,
+      "refrigerator_MJ": 42592.25055996483,
+      "product_booster_MJ": 1246.1830760752146,
+      "diagnostic_days": 356.1433103734219,
+      "max_processing_MW": 15.635514552447912,
+      "peak_warm_K": 430.8722796147039,
+      "closure": {
+        "rack_enthalpy_J_kg": [
+          -7.552444003522396e-09,
+          -9.444192983210087e-09,
+          -8.731149137020111e-11,
+          -0.00016031353152357042,
+          -3.0916999094188213e-07
+        ],
+        "battery_MJ": -0.07911599054932594,
+        "warm_MJ": 0.7140024379477836,
+        "gas_kg": 0.0,
+        "gas_MJ": 0.0,
+        "rotor_MJ": 1.79864797537707e-11,
+        "thrust_relative": -7.993605777301127e-15,
+        "reserve_deficit_kg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gas_reserve_species_kg": [
+          0.00027405651371736894,
+          8.421339225606062e-05,
+          4.718853880092411e-06
+        ],
+        "gas_reserve_MJ": 0.0001587987713946859,
+        "missed_capture_kg": 1.3877268848027597,
+        "receiver_fill_Pa": -23.796275066845737
+      },
+      "audits": {
+        "species_kg": 2.8194335754960775e-11,
+        "energy_MJ": 6.868503987789154e-09,
+        "min_gas_kg": -7.602096568139765e-10,
+        "forward_integrations": 1,
+        "rhs_evaluations": 131459
+      },
+      "seconds": 103.35060337895993,
+      "atmospheric_admission_fraction": 0.9998049469250578,
+      "stations": [
+        {
+          "time_s": 650.0,
+          "pressure_Pa": 4137.08149101678,
+          "receiver_kg": 3628.8620743120705,
+          "liquid_kg_s": 0.0,
+          "cumulative_liquid_kg": 0.0
+        },
+        {
+          "time_s": 1200.0,
+          "pressure_Pa": 3436.0040493128167,
+          "receiver_kg": 3039.980912214341,
+          "liquid_kg_s": 1.1154363738576756,
+          "cumulative_liquid_kg": 588.8811620977323
+        },
+        {
+          "time_s": 1800.0,
+          "pressure_Pa": 2636.43594145255,
+          "receiver_kg": 2354.676376276952,
+          "liquid_kg_s": 1.1956564094676707,
+          "cumulative_liquid_kg": 1274.1856980351192
+        },
+        {
+          "time_s": 2400.0,
+          "pressure_Pa": 1766.301138593582,
+          "receiver_kg": 1594.6791774650076,
+          "liquid_kg_s": 1.3497288987009484,
+          "cumulative_liquid_kg": 2034.1828968470643
+        },
+        {
+          "time_s": 3000.0,
+          "pressure_Pa": 808.268319778351,
+          "receiver_kg": 738.9645060349525,
+          "liquid_kg_s": 1.4975336773511674,
+          "cumulative_liquid_kg": 2889.8975682771174
+        },
+        {
+          "time_s": 3600.0,
+          "pressure_Pa": 60.29472159501404,
+          "receiver_kg": 55.637097094334564,
+          "liquid_kg_s": 0.29244414439397065,
+          "cumulative_liquid_kg": 3573.224977217733
+        },
+        {
+          "time_s": 4200.0,
+          "pressure_Pa": 3.2089465235024064,
+          "receiver_kg": 2.9626067980090762,
+          "liquid_kg_s": 0.0,
+          "cumulative_liquid_kg": 3625.8994675140566
+        }
+      ]
+    },
+    {
+      "case": "one_bar_refined",
+      "dry_kg": 17538060.50471346,
+      "product_kg": 3603.6945237722216,
+      "receiver_start_kg": 3628.861591039334,
+      "receiver_at_processing_stop_kg": 25.16706726711342,
+      "product_fraction_of_processing_inventory": 0.9930647486447934,
+      "residual_fraction_of_processing_inventory": 0.006935251355206793,
+      "processing_stop_Pa": 27.26481070798272,
+      "receiver_release": {
+        "time_s": 4320.0,
+        "chamber": 4,
+        "pressure_before_Pa": 0.00016698417911713284,
+        "final_purge_kg": 0.00015463316856391445,
+        "hatch_allowed": true
+      },
+      "plant_MJ": 54786.1005455003,
+      "refrigerator_MJ": 51016.07304918478,
+      "product_booster_MJ": 0.0,
+      "diagnostic_days": 358.3377644590015,
+      "max_processing_MW": 15.635514552447914,
+      "peak_warm_K": 430.8722554055468,
+      "closure": {
+        "rack_enthalpy_J_kg": [
+          1.4551915228366852e-11,
+          -7.275957614183426e-11,
+          -1.4551915228366852e-11,
+          -2.6219640858471394e-06,
+          -1.0186340659856796e-10
+        ],
+        "battery_MJ": -0.17638600850477815,
+        "warm_MJ": 0.745009854552336,
+        "gas_kg": 0.0,
+        "gas_MJ": 0.0,
+        "rotor_MJ": 1.7982483868610462e-11,
+        "thrust_relative": -9.052758542793526e-13,
+        "reserve_deficit_kg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gas_reserve_species_kg": [
+          0.0005904936419938167,
+          0.00018144970181310782,
+          1.0167440194663868e-05
+        ],
+        "gas_reserve_MJ": -8.328988675998517e-05,
+        "missed_capture_kg": 1.3877912888538049,
+        "receiver_fill_Pa": -23.79639826181119
+      },
+      "audits": {
+        "species_kg": 2.4556356947869062e-11,
+        "energy_MJ": 1.280568540096283e-08,
+        "min_gas_kg": -9.501102984356231e-11,
+        "forward_integrations": 1,
+        "rhs_evaluations": 175482
+      },
+      "seconds": 138.30747956002597,
+      "atmospheric_admission_fraction": 0.9998049378726944,
+      "stations": [
+        {
+          "time_s": 650.0,
+          "pressure_Pa": 4137.080866598682,
+          "receiver_kg": 3628.861591039334,
+          "liquid_kg_s": 0.0,
+          "cumulative_liquid_kg": 0.0
+        },
+        {
+          "time_s": 1200.0,
+          "pressure_Pa": 3557.555588203,
+          "receiver_kg": 3142.7426595687703,
+          "liquid_kg_s": 0.9202699966388245,
+          "cumulative_liquid_kg": 486.11893147056344
+        },
+        {
+          "time_s": 1800.0,
+          "pressure_Pa": 2895.1656102768943,
+          "receiver_kg": 2577.4359802684085,
+          "liquid_kg_s": 0.9857912793850759,
+          "cumulative_liquid_kg": 1051.4256107709266
+        },
+        {
+          "time_s": 2400.0,
+          "pressure_Pa": 2172.548199057125,
+          "receiver_kg": 1951.2196751301715,
+          "liquid_kg_s": 1.11145603587463,
+          "cumulative_liquid_kg": 1677.6419159091615
+        },
+        {
+          "time_s": 3000.0,
+          "pressure_Pa": 1374.2072505742374,
+          "receiver_kg": 1246.8023281529597,
+          "liquid_kg_s": 1.2325613694698618,
+          "cumulative_liquid_kg": 2382.0592628863737
+        },
+        {
+          "time_s": 3600.0,
+          "pressure_Pa": 519.2580313545827,
+          "receiver_kg": 476.54001358981117,
+          "liquid_kg_s": 1.3316108245119744,
+          "cumulative_liquid_kg": 3152.3215774495225
+        },
+        {
+          "time_s": 4200.0,
+          "pressure_Pa": 27.26481070798272,
+          "receiver_kg": 25.16706726711342,
+          "liquid_kg_s": 0.0,
+          "cumulative_liquid_kg": 3603.6945237722216
+        }
+      ]
+    }
+  ],
+  "tighter_replay_deltas": {
+    "product_kg": -0.0003513265774017782,
+    "plant_MJ": -0.015759058565890882,
+    "processing_stop_Pa": -0.00014329593425443932,
+    "diagnostic_days": 3.493458370940061e-05
+  },
+  "source_files": {
+    "results/transient/cryogenic_drawdown/baseline/summary.json": "faca034230a9e056b3f535c7264cdd97910fb5c69ec9e14f395bcbb36e880e2b",
+    "results/transient/cryogenic_drawdown/baseline/input.json": "1e432caa5289ff872c9e69c76ff763f84f12c7566303478a857d2b7e57d617bd",
+    "results/transient/cryogenic_drawdown/baseline/processing.npz": "4c6eb0c94d02fb8d975f139c675c55d17188c9a037f1bc6790ab8f3a09d02d25",
+    "results/transient/cryogenic_drawdown/one_bar/summary.json": "f2aedf46691371c8bf996e8acff2c3aa1aa1ef5b15f8ecac995872e3f8bcbcc3",
+    "results/transient/cryogenic_drawdown/one_bar/input.json": "2f4260d9aeba93361eaecc28a0fa4d9ae45e445e603a599607d1aa7f35f4f047",
+    "results/transient/cryogenic_drawdown/one_bar/processing.npz": "71fad418e9c77beb5e174106069d9a832dabd2e528b7306325cca37d4aa29570",
+    "results/transient/cryogenic_drawdown/five_bar/summary.json": "6ef7c3f585a2e912b89e700b30745fbdb80fea00955398c8113cc340ec656d48",
+    "results/transient/cryogenic_drawdown/five_bar/input.json": "142951bb999baa74858593249dc135125d67f9d5378ad1acc9903da163617f2a",
+    "results/transient/cryogenic_drawdown/five_bar/processing.npz": "ea0c737fcf9694a46d184316020808b6078f5877a83661d98942c6b12436b7f3",
+    "results/transient/cryogenic_drawdown/one_bar_refined/summary.json": "e3e3e6f005fd6c774948da5845cd4e6b06e7d5f706e2bff81eab8664edc88161",
+    "results/transient/cryogenic_drawdown/one_bar_refined/input.json": "df743041e28140931e9026962fa81a18e58005e014342675f8e403cd7124bb49",
+    "results/transient/cryogenic_drawdown/one_bar_refined/processing.npz": "60b9d543936c08e7e4da7b7eeafce91a65fde764edc06d7b40b920f41ac25c05",
+    "investigations/cryogenic_process/drawdown_run.py": "a5eb4a4ebe3de1ef31b62c06c9f9bc93c4e861072fb518fdca2b10536217e1e1",
+    "investigations/cryogenic_process/drawdown_report.py": "afef7afe94dbf5b7ebec6c39aff5e1ab7a2da7816f12642f772f225c01af2a90",
+    "investigations/cryogenic_process/duty_map.py": "8a4ccb75e992f0f4fef8fce6cdc6624127e4723722b6d709344ebadb27148909",
+    "investigations/cryogenic_process/duty_1bar.npz": "81634577f5ca725863aed08aa906e5b293dec17a0618b2fcf6e7c8d70f18abc9",
+    "investigations/cryogenic_process/duty_1bar.json": "6bdf28943ebec91f494f4efbb4430d88e6bd246a136df806a47e67ff56ecfd79",
+    "investigations/cryogenic_process/duty_5bar.npz": "dce68ba40e7fd772a172bd30b230cfff8400954322568741f292a43cab75f3a2",
+    "investigations/cryogenic_process/duty_5bar.json": "3dbfefde8692954b57c251505b79ddeeffef7fed8a768caf7e5fc34319659d8d"
+  },
+  "primary_model_sha256": "ce2a2e38349a3d962c2c9bc196903aaba79e583d2c191a4c13a6ee72da382c22",
+  "primary_source_archive": "investigations/thermal_recovery/water_primary_source.zip",
+  "model_equation_feasible_all": true,
+  "distinction": "Atmospheric admission is unchanged; incomplete product recovery is an explicit vent loss, not a periodic-inventory failure. Equations passing does not qualify the replacement plant hardware."
+}
