@@ -127,9 +127,11 @@ implementation without rewriting the first comparison's archive.
 These checks establish the implemented coupling and conservation. They do not
 validate the inherited effective thermal-gap approximation, gas distribution,
 compressor map, coolant-film scenario, material life or the mechanical packages.
-The next numerical operation is an explicit sequence carrying both base and
-coolant states, with no internal candidate-to-closure loop and no temperature
-reset. Only a periodic, constrained comparison can justify a payoff claim.
+The [carried-state sequence](CARRIED.md) now completes two passes before stopping:
+the second exceeds its declared local-fluid sizing temperature and misses the
+fixed receiver fill target. It preserves all base and coolant states without
+an internal candidate-to-closure loop or temperature reset. Only a periodic,
+constrained comparison can justify a payoff claim.
 
 ## Reproduction and frozen evidence
 

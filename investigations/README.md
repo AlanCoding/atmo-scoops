@@ -122,6 +122,7 @@ General component calculations and annotated references live in
 - [Fixed downstream solid stores and coast coolant channels](fixed_stores/README.md): spatial conduction, finite water inventories, radiator and hydraulic burdens; a component milestone for v1.1, not a coupled payoff claim.
 - [Counted coolant routes through the short sheet rows](fixed_stores/ROUTING.md): serpentine tubes, manifolds, containment and their effect on repeated thermal recovery.
 - [First coupled fixed-store cycle](fixed_stores/COUPLED.md): live gas/valve response, paid pumps, package debits and conserved extra thermal states; the first pass is not yet periodic.
+- [Carried fixed-store passes](fixed_stores/CARRIED.md): exact thermal/reserve handoff exposes the second-pass recovery and receiver-target mismatch without a numerical failure.
 
 - [First-return clearance after apogee product pickup](apogee_departure/README.md): finite-thrust departure and power-specific-mass acceleration limits; no instantaneous circularization or delivered-payoff credit.
 

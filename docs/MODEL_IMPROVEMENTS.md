@@ -147,7 +147,7 @@ solid grids and a tighter integration finish within existing runtime limits.
 Capture remains about 99.9806%; all thermal energy ports balance. The first pass
 adds 94 t after inventory, margin and vessel changes, but leaves coolant and
 reserve states unclosed. Its 358.79-day one-pass diagnostic is not a periodic
-payoff or a v1.1 release. The published reference is unchanged.
+payoff or a v1.1 release. The [carried-state test](../investigations/fixed_stores/CARRIED.md) completes two passes, then stops at a 501.3 K local coolant temperature and a 135 Pa receiver-target miss. Capture and reserve supply remain intact; the thermal sizing/target match needs revision. The published reference is unchanged.
 
 The [structural screen](../investigations/structural_screen/README.md) converts
 the hull allowance into an explicit uncut-shell comparison: radius/thickness

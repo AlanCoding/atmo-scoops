@@ -1,0 +1,45 @@
+{
+  "canonical_equation_sha256": "f88c702175ca59ce41a27c398cddc3c89a596c5c1ab16ac61471924ec06fc7d6",
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "cantera": "3.2.0",
+    "CoolProp": "8.0.0",
+    "pymsis": "0.13.0",
+    "data_sha256": {
+      "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+      "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+    }
+  },
+  "source_files": {
+    "investigations/fixed_stores/carried_slow_source.zip": "f1791f0309469ca1bb7e03c532cab1e6b1ee2b358948b906d4ae3e8341b5156e"
+  },
+  "checkpoints": {
+    "results/transient/fixed_stores/coupled_sequence/slow_n8": {
+      "original_validation": {
+        "completed_passes": 2,
+        "requested_passes": 5,
+        "stop": {
+          "reason": "physical path or fixed-target failure",
+          "failed": {
+            "receiver_fill_Pa": -85.04400508602066,
+            "cooling_local_K": -1.3261053948137373
+          }
+        },
+        "exact_handoffs": true,
+        "hardware_unchanged": true,
+        "qualified": false,
+        "operating_payoff_days": null
+      },
+      "artifact_files": {
+        "results/transient/fixed_stores/coupled_sequence/slow_n8/input.json": "b4372202a4c41a29a42df92dab3c10194c8ae105b01c73a7c73b3fc613acf5c5",
+        "results/transient/fixed_stores/coupled_sequence/slow_n8/summary.json": "3653da11cf276a35d6d50e77b9c1cbfd2bc036adb904b473298622e1e2e3717b",
+        "results/transient/fixed_stores/coupled_sequence/slow_n8/pass_1/summary.json": "826fc6b67d8d1d5529779ce6f4228317c1127b117c045033ccc9da2f19c6c01e",
+        "results/transient/fixed_stores/coupled_sequence/slow_n8/pass_2/summary.json": "2831a6ab40fd4f0d56a64c46285c8136f2a0d9a1c9d0bca2e91b36a87854f4e2",
+        "results/transient/fixed_stores/coupled_sequence/slow_n8/pass_1/profiles.npz": "c86436afaf3c7be9f308fd26aed1eb4cff93ad78d2367105a515ba5f92c8d785",
+        "results/transient/fixed_stores/coupled_sequence/slow_n8/pass_2/profiles.npz": "895d58e8ddae275635dbc8e8443babafae4c82b5900ec3ca1a654b71371bd536"
+      }
+    }
+  }
+}
