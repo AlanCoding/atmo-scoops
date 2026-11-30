@@ -17,7 +17,7 @@ Only unpublished history is eligible for removal of these blobs. The remote
 boundary is checked before rewriting, and a local bundle preserves the original
 unpublished commits. Published history is not rewritten. Original commit IDs
 mentioned in prior research records can be located through the cleanup commit
-mapping; source/evidence hashes retain their original meaning.
+[mapping](history_cleanup.json); source/evidence hashes retain their original meaning.
 
 Large retained data are mostly independent regression trajectories (roughly
 17–23 MB each), the historical mouth-closure reproduction archive (22 MB), and
@@ -30,3 +30,8 @@ The local `.git` directory is about 2.2 GB before cleanup, including older histo
 and unreachable/local objects. Removing current files does not make that number
 an estimate of the next push. Backup refs/bundles and old published history are
 retained locally; only the intended development branch should be pushed.
+
+The rewrite reduced unpublished unique blob content from **512.7 MB to 350.8 MB**,
+a **161.9 MB** reduction. These are uncompressed Git object sizes, not an exact
+network-pack estimate. All 76 original unpublished commits are mapped; the
+remote boundary is unchanged. The backup bundle was verified locally.
