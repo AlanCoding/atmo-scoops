@@ -1,0 +1,9 @@
+{
+  "original_remote_tip": "5a5a91216418d5afb6f8ce5ddfdd9bcb57f0d9db",
+  "rewritten_cleanup_tip": "763c2626401c8fd3ef8e29a7cc0c90d109328f1c",
+  "original_packed_history_bytes": 1456251579,
+  "rewritten_packed_history_bytes": 201864488,
+  "retired_paths": 398,
+  "retired_paths_absent_from_history": true,
+  "source_subtrees_present": true
+}

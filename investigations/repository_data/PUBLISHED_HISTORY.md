@@ -39,3 +39,11 @@ Git bundle is `.local-artifacts/before-published-history-cleanup.bundle`. Neithe
 is uploaded. A force-with-lease update is used so a concurrent remote change
 cannot be overwritten unnoticed. Collaborators must re-clone or deliberately
 reset to the rewritten history; merging old branches would restore the data.
+
+The complete rewritten branch packs to **201,864,488 bytes (201.9 MB)**, down
+from **1,456,251,579 bytes (1.46 GB)**: an **86.1% reduction**. This measures all
+reachable history, not merely new commits. All 398 retired paths are absent
+from that history, and every retained source subtree is still accessible.
+The suite passed **493 tests** with retired originals absent (including three
+new deployment tests); the ordinary publication/reference inputs remain.
+The [machine-readable audit](published_cleanup.json) records the measured tips.
