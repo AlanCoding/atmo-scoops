@@ -140,6 +140,7 @@ class Capabilities:
     rack_view: float=.7
     environment_W_m2: float=80.
     deployment_m_s: float=10.
+    solar_clearance_lengths: float=1.
     machinery_kg_m3: float=250.
     fill_fraction: float=.7
     margin: float=.25
@@ -176,12 +177,13 @@ def read_config(config):
         if not d.warm_rated_Pa>=d.warm_initial_Pa>0 or not 0<3*d.warm_rated_Pa<2*c.warm_shell_allowable_Pa:raise ValueError('Invalid accumulator pressure/shell rating')
         if not isinstance(d.warm_modules,int) or d.warm_modules<1 or min(c.warm_shell_density_kg_m3,c.warm_shell_cp_J_kg_K)<=0:raise ValueError('Invalid accumulator hardware')
     if d.state_coordinates not in ('full','fixed_air'):raise ValueError('Invalid state coordinate choice')
+    if not math.isfinite(c.solar_clearance_lengths) or c.solar_clearance_lengths<0:raise ValueError('Invalid solar clearance distance')
     if c.skin_model not in ('constant','flat_plate_laminar') or c.skin_wall_K<=0:raise ValueError('Invalid external skin model/wall temperature')
     if c.wall_thermal_model not in ('none','lumped'):raise ValueError('Unknown wall thermal model')
     if not 0<c.wall_active_mass_fraction<=1 or c.wall_cp_J_kg_K<=0 or not 0<=c.wall_emissivity<=1:raise ValueError('Invalid wall thermal properties')
     if c.wall_thermal_model=='lumped' and (c.skin_model!='flat_plate_laminar' or c.skin_area_multiplier!=1 or not 200<=d.wall_initial_K<c.wall_max_K):raise ValueError('Lumped wall requires the unit-area laminar cylinder and a valid initial temperature')
     if any(len(getattr(d,k))!=n for k,n in [('rack_depth_m',5),('clear_depth_m',4),('rack_initial_K',5),('materials',5),('suction_m3_s',4),('head_J_kg',4),('motor_MW',4),('rated_pressure_Pa',4)]):raise ValueError('Invalid stage count')
-    if (d.bore_m,d.clearance_m)!=(30.,.85) or not 8<=d.length_diameter<=15:raise ValueError('Study fixes 30 m bore / 31.7 m outside; L/D 8–15 is a search scope, not a structural qualification')
+    if not (d.bore_m>0 and d.clearance_m>0 and 9-1e-8<=d.bore_m+2*d.clearance_m<=31.7+1e-8 and 8<=d.length_diameter<=15):raise ValueError('Study permits 9–31.7 m outside diameter and L/D 8–15; these are study bounds, not structural qualification')
     if d.rod_pitch_m<=0 or not 0<d.rod_radius_m/d.rod_pitch_m<(.5 if d.rack_flow_layout=='inline_bank' else .25):raise ValueError('Invalid lattice')
     if not .2<d.battery_initial_soc<1 or min(d.max_step_s,d.rtol,d.warm_store_kg,d.battery_MWh,d.isp_s,d.burn_s)<=0:raise ValueError('Invalid integration/capacity')
     if any(v<=0 for v in (*d.rack_depth_m,*d.suction_m3_s,*d.head_J_kg,*d.motor_MW)):raise ValueError('Positive installed bank/rack required')

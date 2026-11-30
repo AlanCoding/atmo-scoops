@@ -13,11 +13,13 @@ from atmo_scoops.transient.hardware import compile_hardware
 from atmo_scoops.transient.inputs import read_config
 from investigations.pressure_coordinates.column import incident_batch,perigee_for_batch
 from investigations.coupled_sizing.compiler import grouped_inputs
+from atmo_scoops.transient.deployment import solar_fraction
 
 def availability(cfg,area_m2,radiator=False,samples=24001):
     d,c=read_config(cfg);o=Orbit(d.perigee_km,d.apogee_km);start=-max(1200.,d.burn_s/2+c.spin_s+10);t=np.linspace(start,start+o.period,samples)
     phase=np.where(t>o.period/2,t-o.period,t);motion=math.sqrt(area_m2)/c.deployment_m_s
-    exposed=np.clip((abs(phase)-o.time_at_altitude(200.))/motion,0,1)
+    elapsed=abs(phase)-o.time_at_altitude(200.)
+    exposed=np.clip(elapsed/motion,0,1) if radiator else solar_fraction(elapsed,area_m2,c.deployment_m_s,c.solar_clearance_lengths)
     if not radiator:
         r,vr,vt=state_at(o,t);f=np.arctan2(vr*o.h/(MU*o.e),(o.h**2/(MU*r)-1)/o.e)
         exposed*=~((r*np.cos(f)<0)&(abs(r*np.sin(f))<R_EARTH))

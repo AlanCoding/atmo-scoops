@@ -1,0 +1,8 @@
+{
+  "original_path": "results/transient/compressor_resized/full_restored/cycle.json.gz",
+  "original_sha256": "0517c428cb7a5255a7aad6d6b6375df20aefa5185c83a521846826f6de54b015",
+  "fixture_sha256": "886a831738e6e846cb4253433fa234feedd277e75ba58b6994b03a854993d267",
+  "scope": "Explicit sampled historical reference; exact integral statistics retained, not a live acceptance replay.",
+  "historical_manifest": "investigations/compressor_map/resized_evidence.json",
+  "historical_manifest_sha256": "6828014713b31a23d60b7e7b8ca248c8f715954225c143991ba7b4ff70b78c65"
+}

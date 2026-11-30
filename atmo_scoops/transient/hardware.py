@@ -13,6 +13,7 @@ from .thermo import properties,Y
 from .drag import skin_impulse,flat_plate_laminar
 from .gas_feed import hardware as gas_hardware
 from .warm_store import model as warm_store_model
+from .deployment import solar_timing
 
 def compile_hardware(d,c):
  warm_hardware=warm_store_model(d,c).hardware()
@@ -153,5 +154,5 @@ def compile_hardware(d,c):
  return dict(orbit=o,warm_store=warm_hardware,geometry=geom,stage_packing=packing,gas_system=gas_system,banks=banks,coast_banks=coast,masses_kg=masses,dry_kg=sum(masses.values()),packages_m3=packages,bay_m=bay,length_m=length,outside_m=outside,
   thrust_W=power,required_impulse_Ns=J*penalty['impulse_multiplier'],geometric_impulse_Ns=inlet_impulse,total_drag_impulse_Ns=J,skin_friction=skin,skin_impulse_fraction=skin['impulse_Ns']/inlet_impulse,unresolved_exospheric_incident_kg=float(np.trapezoid(supply*(1-inlet_window),times)),propellant_reference_kg=prop,arc=penalty,
   start_s=start,end_s=end,forcing=dict(time=times,phase=phase,supply=supply*inlet_window,pressure=state['ram_Pa']*inlet_window,temperature=state['temperature_K'],speed=state['speed_m_s'],density=state['density_kg_m3']),
-  array_motion_s=math.sqrt(d.solar_area_m2)/c.deployment_m_s,radiator_motion_s=math.sqrt(d.warm_radiator_m2)/c.deployment_m_s,
+  array_motion_s=solar_timing(d.solar_area_m2,c.deployment_m_s,c.solar_clearance_lengths)['total_s'],array_clearance_s=solar_timing(d.solar_area_m2,c.deployment_m_s,c.solar_clearance_lengths)['clearance_s'],radiator_motion_s=math.sqrt(d.warm_radiator_m2)/c.deployment_m_s,
   rack_motion_s=np.sqrt(footprint)/c.deployment_m_s,safe_s=o.time_at_altitude(200.))

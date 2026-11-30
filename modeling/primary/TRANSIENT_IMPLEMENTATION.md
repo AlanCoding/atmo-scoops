@@ -1,5 +1,26 @@
 # Coupled forward-cycle model
 
+## Current development changes (2026-11-30)
+
+The active solar schedule now travels `2 sqrt(A)` at the retained 10 m/s:
+the first `sqrt(A)` is clearance travel with zero electrical collection,
+then the exposed fraction grows linearly over the second `sqrt(A)`.
+Retraction reverses this schedule. The 200 km safe-altitude gate remains;
+rack and warm-radiator travel rules are unchanged. Both the integrated cycle
+and the apogee energy worksheet use the same solar helper. Explicit
+`solar_clearance_lengths=0` reproduces the earlier timing rule; default is 1.
+This does not model deployment acceleration, settling or motor hardware.
+Frozen publication results and archived source packages are not retroactively
+relabelled as results of these changed equations.
+
+Geometry validation admits 9–31.7 m outside diameter and L/D 8–15 for the
+[diameter/length study](../../investigations/diameter_length/README.md).
+These are exploratory input ranges, not structural qualification. Its small-
+diameter worksheet preserves the 10 m mouth clearance, 1 m hatch zones and
+1.5 m head depths; it charges actual compressor envelopes and annular packages.
+No resulting geometry is a frozen Blender reference until a complete cycle
+passes collection, reserve, electrical and thermal constraints.
+
 **Active reference:** [parallel plates](../../investigations/plates/README.md)
 with gaseous propellant bypass, independently optimized plate thicknesses, gaps
 and inventories, and full plane-Poiseuille resistance charged as compressor

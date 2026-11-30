@@ -1,5 +1,24 @@
 # Development handoff — 2026-11-29
 
+## Owner-requested follow-up — 2026-11-30
+
+The [published-history cleanup](../investigations/repository_data/PUBLISHED_HISTORY.md)
+was authorized and pushed with force-with-lease. Whole-branch packed history
+fell from 1.46 GB to about 202 MB. Original full trials remain only in ignored
+local backups; exact inputs, scalar evidence, source trees, publication assets
+and compact regression fixtures remain available.
+
+The active solar model now pays two square-side lengths at 10 m/s, with no
+generation during the first length. [The diameter/length investigation](../investigations/diameter_length/README.md)
+records the new schedule and 9 m geometry proposals. The corrected 90 m and
+135 m forward cycles complete within bounded runtime but miss full collection,
+warm-temperature and periodic closure requirements. No 9 m payoff or Blender
+length is accepted. The geometric worksheet values are explicitly proxies.
+The existing fixed downstream coolant-store implementation uses water; ammonia
+requires a colder or otherwise revised loop. Issues #14 and #15 remain open.
+The original broader issue-completion run remains stopped; this follow-up does
+not claim that the outstanding physical qualification work is complete.
+
 Further issue work is stopped at the owner's request after finishing the current
 bounded delivery investigation and generated-data cleanup. The GitHub queue has
 **24 closed issues and 12 open issues**. Open means that remaining physical or

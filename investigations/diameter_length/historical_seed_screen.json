@@ -1,0 +1,732 @@
+[
+  {
+    "diameter_m": 9.0,
+    "length_diameter": 10.0,
+    "length_m": 90.0,
+    "batch_ratio": 0.00642052441698163,
+    "receiver_gas_m3": 552.60725688839,
+    "receiver_depth_m": 18.273745682060245,
+    "reserve_depth_m": 30.273581821871325,
+    "perigee_km": 100.31042504501373,
+    "dry_kg": 505800.1672540397,
+    "masses_kg": {
+      "racks": 2920.0263911973157,
+      "rack_mechanisms": 685.0626983274493,
+      "dive_compressors": 273605.5171337392,
+      "coast_compressors": 558.9381772123385,
+      "refrigerator": 961.9734541178975,
+      "external_exchangers": 14.695416939992024,
+      "separator": 17.115873573021002,
+      "solar": 29991.14782132366,
+      "battery": 22927.57737521422,
+      "bus": 29143.713811530768,
+      "thrusters": 10775.713609677478,
+      "warm_store": 5383.821166138914,
+      "warm_radiator": 3474.291528194869,
+      "liquid_tanks": 39.1877785066454,
+      "auxiliary": 5000.0,
+      "gas_reserve_system": 661.2116749096916,
+      "pressure_vessels": 8301.379694997382,
+      "hull": 10178.760197630929,
+      "margin": 101160.03345080794
+    },
+    "net_liquid_proxy_kg": 20.36370718415266,
+    "payoff_proxy_days": 1831.6936188568322,
+    "skin_incident_fraction": 0.15709966510929146,
+    "solar_area_m2": 17994.688692794196,
+    "solar_motion_s": 26.828856623266073,
+    "stage_packing": {
+      "stages": [
+        {
+          "stage": 1,
+          "gas_start_m": 0.0,
+          "gas_end_m": 10.30008600042996,
+          "rack_start_m": 10.0,
+          "rack_end_m": 10.30008600042996,
+          "compressor_start_m": 10.30008600042996,
+          "compressor_end_m": 15.414005438243603,
+          "hatch_start_m": 15.414005438243603,
+          "hatch_end_m": 16.414005438243603
+        },
+        {
+          "stage": 2,
+          "gas_start_m": 16.414005438243603,
+          "gas_end_m": 19.44688101927316,
+          "rack_start_m": 17.914005438243603,
+          "rack_end_m": 17.94688101927316,
+          "compressor_start_m": 19.44688101927316,
+          "compressor_end_m": 25.697705841379523,
+          "hatch_start_m": 25.697705841379523,
+          "hatch_end_m": 26.697705841379523
+        },
+        {
+          "stage": 3,
+          "gas_start_m": 26.697705841379523,
+          "gas_end_m": 29.72186554310218,
+          "rack_start_m": 28.197705841379523,
+          "rack_end_m": 28.22186554310218,
+          "compressor_start_m": 29.72186554310218,
+          "compressor_end_m": 34.0278543879868,
+          "hatch_start_m": 34.0278543879868,
+          "hatch_end_m": 35.0278543879868
+        },
+        {
+          "stage": 4,
+          "gas_start_m": 35.0278543879868,
+          "gas_end_m": 38.05050562829452,
+          "rack_start_m": 36.5278543879868,
+          "rack_end_m": 36.55050562829452,
+          "compressor_start_m": 38.05050562829452,
+          "compressor_end_m": 40.45267249606842,
+          "hatch_start_m": 40.45267249606842,
+          "hatch_end_m": 41.45267249606842
+        }
+      ],
+      "receiver_start_m": 41.45267249606842,
+      "receiver_end_m": 59.726418178128675,
+      "front_mechanisms_m3": [
+        2.1381474921378087,
+        0.25696005497764707,
+        0.11770700265687677,
+        0.08157880629516957
+      ],
+      "aft_packages_m3": {
+        "solar": 112.46680432996372,
+        "warm_radiator": 6.9485830563897375,
+        "battery": 12.737542986230123,
+        "warm_store": 6.729776457673642,
+        "machines": 142.9316043707381,
+        "liquid_tanks": 0.1567511140265816,
+        "gas_reserve_system": 2.6448466996387663
+      },
+      "aft_displacement_m3": 406.5941557352296,
+      "note": "All aft packages ahead of reserve; annular displacement charged once",
+      "receiver_radius_m": 3.2280813349455704,
+      "reserve_start_m": 59.726418178128675,
+      "reserve_end_m": 90.0
+    },
+    "banks": [
+      {
+        "modules": 150,
+        "rows": 35,
+        "bank_length_m": 5.113919437813643,
+        "total_kg": 266067.2731866489,
+        "spin_energy_J": 2447406183.7147994
+      },
+      {
+        "modules": 3,
+        "rows": 45,
+        "bank_length_m": 6.250824822106365,
+        "total_kg": 5979.0286334141,
+        "spin_energy_J": 54075114.51222411
+      },
+      {
+        "modules": 1,
+        "rows": 34,
+        "bank_length_m": 4.305988844884622,
+        "total_kg": 1195.904056635281,
+        "spin_energy_J": 10321673.176537162
+      },
+      {
+        "modules": 1,
+        "rows": 30,
+        "bank_length_m": 2.4021668677738997,
+        "total_kg": 363.3112570408972,
+        "spin_energy_J": 2301739.892801565
+      }
+    ],
+    "startup_motor_sizing": true,
+    "motor_MW": [
+      21.68007863430483,
+      0.54379457123328,
+      0.14513000945609245,
+      0.10942047033626284
+    ],
+    "volume_residual_m3": -1.0390817806182895e-07,
+    "qualification": "Packing/column worksheet with scaled product proxy. NOT a closed cycle, optimized design or validated payoff."
+  },
+  {
+    "diameter_m": 9.0,
+    "length_diameter": 12.0,
+    "length_m": 108.0,
+    "batch_ratio": 0.011745879336101788,
+    "receiver_gas_m3": 1010.954517016021,
+    "receiver_depth_m": 28.996492280211868,
+    "reserve_depth_m": 36.32829818624559,
+    "perigee_km": 96.66818854377297,
+    "dry_kg": 586155.4858993458,
+    "masses_kg": {
+      "racks": 5341.974490202231,
+      "rack_mechanisms": 1253.2720490768506,
+      "dive_compressors": 280549.64258948783,
+      "coast_compressors": 1219.6225299185578,
+      "refrigerator": 1759.8600025126582,
+      "external_exchangers": 26.884189352868926,
+      "separator": 31.31223754697439,
+      "solar": 47214.08937675503,
+      "battery": 35783.09014950844,
+      "bus": 34444.82308131868,
+      "thrusters": 19111.79850816452,
+      "warm_store": 8402.534423241934,
+      "warm_radiator": 5422.329839936212,
+      "liquid_tanks": 71.69117160765046,
+      "auxiliary": 5000.0,
+      "gas_reserve_system": 661.2116749096916,
+      "pressure_vessels": 10415.740168779434,
+      "hull": 12214.512237157116,
+      "margin": 117231.09717986918
+    },
+    "net_liquid_proxy_kg": 38.665833130203225,
+    "payoff_proxy_days": 1117.522927788495,
+    "skin_incident_fraction": 0.12113632632940649,
+    "solar_area_m2": 28328.453626053015,
+    "solar_motion_s": 33.662117358272646,
+    "stage_packing": {
+      "stages": [
+        {
+          "stage": 1,
+          "gas_start_m": 0.0,
+          "gas_end_m": 10.536543964945528,
+          "rack_start_m": 10.0,
+          "rack_end_m": 10.536543964945528,
+          "compressor_start_m": 10.536543964945528,
+          "compressor_end_m": 15.650463402759172,
+          "hatch_start_m": 15.650463402759172,
+          "hatch_end_m": 16.650463402759172
+        },
+        {
+          "stage": 2,
+          "gas_start_m": 16.650463402759172,
+          "gas_end_m": 19.69816546947518,
+          "rack_start_m": 18.150463402759172,
+          "rack_end_m": 18.19816546947518,
+          "compressor_start_m": 19.69816546947518,
+          "compressor_end_m": 26.24709730111362,
+          "hatch_start_m": 26.24709730111362,
+          "hatch_end_m": 27.24709730111362
+        },
+        {
+          "stage": 3,
+          "gas_start_m": 27.24709730111362,
+          "gas_end_m": 30.278854304778996,
+          "rack_start_m": 28.74709730111362,
+          "rack_end_m": 28.778854304778996,
+          "compressor_start_m": 30.278854304778996,
+          "compressor_end_m": 34.39713002221897,
+          "hatch_start_m": 34.39713002221897,
+          "hatch_end_m": 35.39713002221897
+        },
+        {
+          "stage": 4,
+          "gas_start_m": 35.39713002221897,
+          "gas_end_m": 38.42612740616916,
+          "rack_start_m": 36.89713002221897,
+          "rack_end_m": 36.92612740616916,
+          "compressor_start_m": 38.42612740616916,
+          "compressor_end_m": 41.67520953354254,
+          "hatch_start_m": 41.67520953354254,
+          "hatch_end_m": 42.67520953354254
+        }
+      ],
+      "receiver_start_m": 42.67520953354254,
+      "receiver_end_m": 71.67170181375441,
+      "front_mechanisms_m3": [
+        3.9115842903757625,
+        0.47008960700821195,
+        0.21533634333125887,
+        0.14924245324757313
+      ],
+      "aft_packages_m3": {
+        "solar": 177.05283516283134,
+        "warm_radiator": 10.844659679872425,
+        "battery": 19.87949452750469,
+        "warm_store": 10.503168029052418,
+        "machines": 170.1968436649438,
+        "liquid_tanks": 0.2867646864306018,
+        "gas_reserve_system": 2.6448466996387663
+      },
+      "aft_displacement_m3": 559.1551606432487,
+      "note": "All aft packages ahead of reserve; annular displacement charged once",
+      "receiver_radius_m": 3.4151603090874425,
+      "reserve_start_m": 71.67170181375441,
+      "reserve_end_m": 108.0
+    },
+    "banks": [
+      {
+        "modules": 150,
+        "rows": 35,
+        "bank_length_m": 5.113919437813643,
+        "total_kg": 266242.78266324673,
+        "spin_energy_J": 2447406183.7147994
+      },
+      {
+        "modules": 5,
+        "rows": 45,
+        "bank_length_m": 6.548931831638439,
+        "total_kg": 11390.919378912817,
+        "spin_energy_J": 103644347.73305935
+      },
+      {
+        "modules": 2,
+        "rows": 34,
+        "bank_length_m": 4.1182757174399685,
+        "total_kg": 2108.8286960801743,
+        "spin_energy_J": 18059580.393331967
+      },
+      {
+        "modules": 1,
+        "rows": 30,
+        "bank_length_m": 3.249082127373386,
+        "total_kg": 807.1118512481341,
+        "spin_energy_J": 5695459.848393795
+      }
+    ],
+    "startup_motor_sizing": true,
+    "motor_MW": [
+      21.855588110902644,
+      1.0362173088444546,
+      0.25828398109991535,
+      0.21319950440766144
+    ],
+    "volume_residual_m3": 1.1449060366430786e-08,
+    "qualification": "Packing/column worksheet with scaled product proxy. NOT a closed cycle, optimized design or validated payoff."
+  },
+  {
+    "diameter_m": 9.0,
+    "length_diameter": 15.0,
+    "length_m": 135.0,
+    "batch_ratio": 0.01990883504718825,
+    "receiver_gas_m3": 1713.5308598768727,
+    "receiver_depth_m": 45.46142636299076,
+    "reserve_depth_m": 45.410372732806984,
+    "perigee_km": 93.36243308863244,
+    "dry_kg": 708774.810027883,
+    "masses_kg": {
+      "racks": 9054.451004348553,
+      "rack_mechanisms": 2124.2501970570565,
+      "dive_compressors": 290726.9087598674,
+      "coast_compressors": 2456.3581151510534,
+      "refrigerator": 2982.89821422572,
+      "external_exchangers": 45.56771578255244,
+      "separator": 53.07309520582712,
+      "solar": 73755.70902066006,
+      "battery": 55405.272901363394,
+      "bus": 42523.16001085912,
+      "thrusters": 31839.28487866509,
+      "warm_store": 13010.187516999973,
+      "warm_radiator": 8395.744003316575,
+      "liquid_tanks": 121.51390875347316,
+      "auxiliary": 5000.0,
+      "gas_reserve_system": 661.2116749096916,
+      "pressure_vessels": 13596.116708694452,
+      "hull": 15268.140296446394,
+      "margin": 141754.9620055766
+    },
+    "net_liquid_proxy_kg": 66.83862402166032,
+    "payoff_proxy_days": 781.459993452143,
+    "skin_incident_fraction": 0.10137454457571977,
+    "solar_area_m2": 44253.425412396035,
+    "solar_motion_s": 42.072996286167225,
+    "stage_packing": {
+      "stages": [
+        {
+          "stage": 1,
+          "gas_start_m": 0.0,
+          "gas_end_m": 10.898997908614907,
+          "rack_start_m": 10.0,
+          "rack_end_m": 10.898997908614907,
+          "compressor_start_m": 10.898997908614907,
+          "compressor_end_m": 16.01291734642855,
+          "hatch_start_m": 16.01291734642855,
+          "hatch_end_m": 17.01291734642855
+        },
+        {
+          "stage": 2,
+          "gas_start_m": 17.01291734642855,
+          "gas_end_m": 20.083346151145633,
+          "rack_start_m": 18.51291734642855,
+          "rack_end_m": 18.58334615114563,
+          "compressor_start_m": 20.083346151145633,
+          "compressor_end_m": 26.43832886993905,
+          "hatch_start_m": 26.43832886993905,
+          "hatch_end_m": 27.43832886993905
+        },
+        {
+          "stage": 3,
+          "gas_start_m": 27.43832886993905,
+          "gas_end_m": 30.48173137709181,
+          "rack_start_m": 28.93832886993905,
+          "rack_end_m": 28.98173137709181,
+          "compressor_start_m": 30.48173137709181,
+          "compressor_end_m": 34.85947119148928,
+          "hatch_start_m": 34.85947119148928,
+          "hatch_end_m": 35.85947119148928
+        },
+        {
+          "stage": 4,
+          "gas_start_m": 35.85947119148928,
+          "gas_end_m": 38.89819624435101,
+          "rack_start_m": 37.35947119148928,
+          "rack_end_m": 37.39819624435101,
+          "compressor_start_m": 38.89819624435101,
+          "compressor_end_m": 43.128200904202274,
+          "hatch_start_m": 43.128200904202274,
+          "hatch_end_m": 44.128200904202274
+        }
+      ],
+      "receiver_start_m": 44.128200904202274,
+      "receiver_end_m": 89.58962726719301,
+      "front_mechanisms_m3": [
+        6.62999203226185,
+        0.7967846574550352,
+        0.36498721095065545,
+        0.2529604892680373
+      ],
+      "aft_packages_m3": {
+        "solar": 276.5839088274752,
+        "warm_radiator": 16.791488006633152,
+        "battery": 30.780707167424108,
+        "warm_store": 16.262734396249968,
+        "machines": 212.69650500318994,
+        "liquid_tanks": 0.48605563501389265,
+        "gas_reserve_system": 2.6448466996387663
+      },
+      "aft_displacement_m3": 794.6374939080358,
+      "note": "All aft packages ahead of reserve; annular displacement charged once",
+      "receiver_radius_m": 3.5188934189301153,
+      "reserve_start_m": 89.58962726719301,
+      "reserve_end_m": 135.0
+    },
+    "banks": [
+      {
+        "modules": 150,
+        "rows": 35,
+        "bank_length_m": 5.113919437813643,
+        "total_kg": 266511.811884041,
+        "spin_energy_J": 2447406183.7147994
+      },
+      {
+        "modules": 9,
+        "rows": 45,
+        "bank_length_m": 6.354982718793414,
+        "total_kg": 18807.95057058917,
+        "spin_energy_J": 170470737.4976566
+      },
+      {
+        "modules": 3,
+        "rows": 34,
+        "bank_length_m": 4.377739814397465,
+        "total_kg": 3759.448931820228,
+        "spin_energy_J": 32538872.168570492
+      },
+      {
+        "modules": 1,
+        "rows": 30,
+        "bank_length_m": 4.230004659851262,
+        "total_kg": 1647.6973734170172,
+        "spin_energy_J": 12568089.48932445
+      }
+    ],
+    "startup_motor_sizing": true,
+    "motor_MW": [
+      22.124617331696932,
+      1.7107132271637222,
+      0.4546989462657008,
+      0.3869310819840039
+    ],
+    "volume_residual_m3": -3.860122887999751e-08,
+    "qualification": "Packing/column worksheet with scaled product proxy. NOT a closed cycle, optimized design or validated payoff."
+  },
+  {
+    "diameter_m": 31.7,
+    "length_diameter": 10.0,
+    "length_m": 317.0,
+    "batch_ratio": 0.9606570602834122,
+    "receiver_gas_m3": 82682.66398579463,
+    "receiver_depth_m": 162.41943793293083,
+    "reserve_depth_m": 106.6302826392579,
+    "perigee_km": 85.23131086181017,
+    "dry_kg": 18815656.185564045,
+    "masses_kg": {
+      "racks": 436902.6245735123,
+      "rack_mechanisms": 102501.02252464532,
+      "dive_compressors": 4550563.940097837,
+      "coast_compressors": 148427.5472684729,
+      "refrigerator": 143933.19462493734,
+      "external_exchangers": 2198.769932230629,
+      "separator": 2560.9255137091623,
+      "solar": 3493813.7450406644,
+      "battery": 2280359.831075315,
+      "bus": 1187419.452108256,
+      "thrusters": 1426083.9883417224,
+      "warm_store": 535470.8578250532,
+      "warm_radiator": 345550.45710610435,
+      "liquid_tanks": 5863.386485948344,
+      "auxiliary": 5000.0,
+      "gas_reserve_system": 2500.0,
+      "pressure_vessels": 257097.0042661932,
+      "hull": 126278.20166663387,
+      "margin": 3763131.237112809
+    },
+    "net_liquid_proxy_kg": 3483.9114499676043,
+    "payoff_proxy_days": 397.66872134287917,
+    "skin_incident_fraction": 0.021013195159954177,
+    "solar_area_m2": 2096288.2470243985,
+    "solar_motion_s": 289.5712863544587,
+    "stage_packing": {
+      "stages": [
+        {
+          "stage": 1,
+          "gas_start_m": 0.0,
+          "gas_end_m": 13.453272253930859,
+          "rack_start_m": 10.0,
+          "rack_end_m": 13.453272253930859,
+          "compressor_start_m": 13.453272253930859,
+          "compressor_end_m": 18.57119127068003,
+          "hatch_start_m": 18.57119127068003,
+          "hatch_end_m": 19.57119127068003
+        },
+        {
+          "stage": 2,
+          "gas_start_m": 19.57119127068003,
+          "gas_end_m": 22.801779248287236,
+          "rack_start_m": 21.07119127068003,
+          "rack_end_m": 21.301779248287236,
+          "compressor_start_m": 22.801779248287236,
+          "compressor_end_m": 29.38243817920227,
+          "hatch_start_m": 29.38243817920227,
+          "hatch_end_m": 30.38243817920227
+        },
+        {
+          "stage": 3,
+          "gas_start_m": 30.38243817920227,
+          "gas_end_m": 33.50790852232607,
+          "rack_start_m": 31.88243817920227,
+          "rack_end_m": 32.00790852232607,
+          "compressor_start_m": 33.50790852232607,
+          "compressor_end_m": 38.46278254624263,
+          "hatch_start_m": 38.46278254624263,
+          "hatch_end_m": 39.46278254624263
+        },
+        {
+          "stage": 4,
+          "gas_start_m": 39.46278254624263,
+          "gas_end_m": 42.57006012991401,
+          "rack_start_m": 40.96278254624263,
+          "rack_end_m": 41.07006012991401,
+          "compressor_start_m": 42.57006012991401,
+          "compressor_end_m": 46.95027942781126,
+          "hatch_start_m": 46.95027942781126,
+          "hatch_end_m": 47.95027942781126
+        }
+      ],
+      "receiver_start_m": 47.95027942781126,
+      "receiver_end_m": 210.3697173607421,
+      "front_mechanisms_m3": [
+        319.91568769939846,
+        38.447091700515315,
+        17.61165534205468,
+        12.206052208082701
+      ],
+      "aft_packages_m3": {
+        "solar": 13101.801543902491,
+        "warm_radiator": 691.1009142122087,
+        "battery": 1266.8665728196195,
+        "warm_store": 669.3385722813165,
+        "machines": 5979.983160938955,
+        "liquid_tanks": 23.453545943793372,
+        "gas_reserve_system": 10.0
+      },
+      "aft_displacement_m3": 31060.777585854834,
+      "note": "All aft packages ahead of reserve; annular displacement charged once",
+      "receiver_radius_m": 12.789042684191687,
+      "reserve_start_m": 210.3697173607421,
+      "reserve_end_m": 317.0
+    },
+    "banks": [
+      {
+        "modules": 1858,
+        "rows": 35,
+        "bank_length_m": 5.117919016749171,
+        "total_kg": 3332157.9559470336,
+        "spin_energy_J": 30386388493.373478
+      },
+      {
+        "modules": 405,
+        "rows": 45,
+        "bank_length_m": 6.580658930915035,
+        "total_kg": 935566.7589610126,
+        "spin_energy_J": 8517798833.738034
+      },
+      {
+        "modules": 113,
+        "rows": 34,
+        "bank_length_m": 4.9548740239165605,
+        "total_kg": 201266.6436932523,
+        "spin_energy_J": 1777082938.4954228
+      },
+      {
+        "modules": 45,
+        "rows": 30,
+        "bank_length_m": 4.380219297897247,
+        "total_kg": 81572.58149653817,
+        "spin_energy_J": 627981432.8600218
+      }
+    ],
+    "startup_motor_sizing": true,
+    "motor_MW": [
+      298.2079587262314,
+      85.10905813440512,
+      23.756210220374328,
+      18.85942007060618
+    ],
+    "volume_residual_m3": -1.80969072971493e-06,
+    "qualification": "Packing/column worksheet with scaled product proxy. NOT a closed cycle, optimized design or validated payoff."
+  },
+  {
+    "diameter_m": 31.7,
+    "length_diameter": 10.4,
+    "length_m": 329.68,
+    "batch_ratio": 1.0099739689837912,
+    "receiver_gas_m3": 86927.31440628845,
+    "receiver_depth_m": 170.65265350414515,
+    "reserve_depth_m": 110.89549394482819,
+    "perigee_km": 84.94202006019637,
+    "dry_kg": 19550239.49142638,
+    "masses_kg": {
+      "racks": 459331.7387057617,
+      "rack_mechanisms": 107763.08094125873,
+      "dive_compressors": 4614678.27722258,
+      "coast_compressors": 156319.02353337198,
+      "refrigerator": 151322.24167589826,
+      "external_exchangers": 2311.64739962671,
+      "separator": 2692.3948329590576,
+      "solar": 3685384.538508674,
+      "battery": 2393908.360983376,
+      "bus": 1234580.4952447903,
+      "thrusters": 1499131.4139817166,
+      "warm_store": 562134.1623992141,
+      "warm_radiator": 362756.84088762995,
+      "liquid_tanks": 6164.393065671227,
+      "auxiliary": 5000.0,
+      "gas_reserve_system": 2500.0,
+      "pressure_vessels": 262883.65402527555,
+      "hull": 131329.32973329924,
+      "margin": 3910047.898285276
+    },
+    "net_liquid_proxy_kg": 3663.1461904167895,
+    "payoff_proxy_days": 392.965392756537,
+    "skin_incident_fraction": 0.020854861283225893,
+    "solar_area_m2": 2211230.7231052048,
+    "solar_motion_s": 297.4041508187271,
+    "stage_packing": {
+      "stages": [
+        {
+          "stage": 1,
+          "gas_start_m": 0.0,
+          "gas_end_m": 13.629781609708797,
+          "rack_start_m": 10.0,
+          "rack_end_m": 13.629781609708797,
+          "compressor_start_m": 13.629781609708797,
+          "compressor_end_m": 18.747700626457966,
+          "hatch_start_m": 18.747700626457966,
+          "hatch_end_m": 19.747700626457966
+        },
+        {
+          "stage": 2,
+          "gas_start_m": 19.747700626457966,
+          "gas_end_m": 22.989356167140613,
+          "rack_start_m": 21.247700626457966,
+          "rack_end_m": 21.489356167140613,
+          "compressor_start_m": 22.989356167140613,
+          "compressor_end_m": 29.56840326081936,
+          "hatch_start_m": 29.56840326081936,
+          "hatch_end_m": 30.56840326081936
+        },
+        {
+          "stage": 3,
+          "gas_start_m": 30.56840326081936,
+          "gas_end_m": 33.699544780527575,
+          "rack_start_m": 32.06840326081936,
+          "rack_end_m": 32.199544780527575,
+          "compressor_start_m": 33.699544780527575,
+          "compressor_end_m": 38.67120839107297,
+          "hatch_start_m": 38.67120839107297,
+          "hatch_end_m": 39.67120839107297
+        },
+        {
+          "stage": 4,
+          "gas_start_m": 39.67120839107297,
+          "gas_end_m": 42.783223196128716,
+          "rack_start_m": 41.17120839107297,
+          "rack_end_m": 41.283223196128716,
+          "compressor_start_m": 42.783223196128716,
+          "compressor_end_m": 47.131852551026654,
+          "hatch_start_m": 47.131852551026654,
+          "hatch_end_m": 48.131852551026654
+        }
+      ],
+      "receiver_start_m": 48.131852551026654,
+      "receiver_end_m": 218.78450605517182,
+      "front_mechanisms_m3": [
+        336.3390851992676,
+        40.420836327583416,
+        18.51577860776035,
+        12.832669954649287
+      ],
+      "aft_packages_m3": {
+        "solar": 13820.192019407528,
+        "warm_radiator": 725.5136817752599,
+        "battery": 1329.9490894352089,
+        "warm_store": 702.6677029990176,
+        "machines": 6231.847164422361,
+        "liquid_tanks": 24.65757226268491,
+        "gas_reserve_system": 10.0
+      },
+      "aft_displacement_m3": 32635.467471860087,
+      "note": "All aft packages ahead of reserve; annular displacement charged once",
+      "receiver_radius_m": 12.790108740927078,
+      "reserve_start_m": 218.78450605517182,
+      "reserve_end_m": 329.68
+    },
+    "banks": [
+      {
+        "modules": 1858,
+        "rows": 35,
+        "bank_length_m": 5.117919016749171,
+        "total_kg": 3333783.309555363,
+        "spin_energy_J": 30386388493.373478
+      },
+      {
+        "modules": 426,
+        "rows": 45,
+        "bank_length_m": 6.579047093678744,
+        "total_kg": 983385.1374785333,
+        "spin_energy_J": 8952880617.074942
+      },
+      {
+        "modules": 118,
+        "rows": 34,
+        "bank_length_m": 4.971663610545398,
+        "total_kg": 212206.49339755,
+        "spin_energy_J": 1874643186.2665482
+      },
+      {
+        "modules": 48,
+        "rows": 30,
+        "bank_length_m": 4.348629354897934,
+        "total_kg": 85303.33679113445,
+        "spin_energy_J": 655458415.6611283
+      }
+    ],
+    "startup_motor_sizing": true,
+    "motor_MW": [
+      299.8333123345606,
+      89.45903099116217,
+      25.03130742211105,
+      19.785832056232145
+    ],
+    "volume_residual_m3": 2.2516469471156597e-06,
+    "qualification": "Packing/column worksheet with scaled product proxy. NOT a closed cycle, optimized design or validated payoff."
+  }
+]
