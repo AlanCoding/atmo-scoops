@@ -84,6 +84,7 @@ def reproduce(path,output,timeout=300,allow_environment_drift=False):
  if sha(archive)!=e['source_archive_sha256']:raise ValueError('Archived source changed')
  output=Path(output).resolve()
  if output.exists():raise FileExistsError(output)
+ output.parent.mkdir(parents=True,exist_ok=True)
  with tempfile.TemporaryDirectory(prefix='atmo-fixture-replay-') as temp:
   with zipfile.ZipFile(archive) as z:
    for name in z.namelist():

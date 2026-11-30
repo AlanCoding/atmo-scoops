@@ -75,3 +75,22 @@ A [fresh archived-source replay](compact_replay_validation.json) of the pressure
 checkpoint reproduced **278.55807845 days**, liquid production and all saved
 conservation diagnostics exactly. This is the historical checkpoint, not a new
 reference design. The full replay remains outside source control.
+
+## Final cleanup verification
+
+- **490 tests passed** with original full trajectories absent; all eight
+  cycle/conservation and Kepler audits passed.
+- All thirteen compact fixtures re-extracted byte-for-byte from retained originals.
+- Unpublished unique blob content fell **350.8 → 99.1 MB**, including new fixtures
+  and code. A local thin-pack preview against `origin/devel` was **70.5 MB**;
+  actual push negotiation can differ slightly.
+- The retired paths are absent from the unpublished object history. Published
+  history is unchanged. Nothing was pushed.
+- [Commit mapping and byte counts](compact_history_cleanup.json) preserve this
+  second rewrite; the preceding cleanup has its own mapping.
+
+Sparse histories can have large interpolation error across short transients
+(up to approximately one channel range in this collection). This is deliberately
+reported rather than hidden. Exact aggregate statistics and integrated audit
+results provide the regression evidence; these samples are not a replacement
+for full-resolution transport, control or heat-transfer calculations.
