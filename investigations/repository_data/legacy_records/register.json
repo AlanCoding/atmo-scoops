@@ -1,0 +1,2788 @@
+{
+  "results/transient/feed_pitch/cycle_gas_smaller_plant.json.gz": {
+    "record": "investigations/repository_data/legacy_records/fd5a36da6d00185b6f36f7352da1c6f7d40e8775149cdf365818b0f38ac271b6.json.gz",
+    "original_sha256": "fd5a36da6d00185b6f36f7352da1c6f7d40e8775149cdf365818b0f38ac271b6",
+    "original_bytes": 2179135,
+    "record_bytes": 7034,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/feed_pitch/gas_resolution.json.gz": {
+    "record": "investigations/repository_data/legacy_records/73aa5bacdf177e31553d8d7b7c7e3f493d8a2993611f426ac4234a4b06888cb8.json.gz",
+    "original_sha256": "73aa5bacdf177e31553d8d7b7c7e3f493d8a2993611f426ac4234a4b06888cb8",
+    "original_bytes": 2272261,
+    "record_bytes": 7017,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/global_racks/best.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b96f25b6e456b65700d4b5cf8fb6149993a1b2eed2aa99a8409cf9aab38348a9.json.gz",
+    "original_sha256": "b96f25b6e456b65700d4b5cf8fb6149993a1b2eed2aa99a8409cf9aab38348a9",
+    "original_bytes": 3257950,
+    "record_bytes": 7817,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/high_isp_rack.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0ad1a73d210864b23b87d13c95af8695800c51f6a370aacc27bf2ccea611e352.json.gz",
+    "original_sha256": "0ad1a73d210864b23b87d13c95af8695800c51f6a370aacc27bf2ccea611e352",
+    "original_bytes": 3134686,
+    "record_bytes": 7242,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/refined_best/loss_0.01.json.gz": {
+    "record": "investigations/repository_data/legacy_records/34db73471ff9878724fc289e6a02d67cf6d819c43a94beb1880a1c76a2b4f0db.json.gz",
+    "original_sha256": "34db73471ff9878724fc289e6a02d67cf6d819c43a94beb1880a1c76a2b4f0db",
+    "original_bytes": 4031413,
+    "record_bytes": 7234,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/scan/loss_0.01.json.gz": {
+    "record": "investigations/repository_data/legacy_records/9f1dc2de2ee44d695fcb04f3a47ac66cdff76036aa330563a64b72ca25f1585e.json.gz",
+    "original_sha256": "9f1dc2de2ee44d695fcb04f3a47ac66cdff76036aa330563a64b72ca25f1585e",
+    "original_bytes": 3302564,
+    "record_bytes": 7226,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_battery_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/7d0b208e1c0eb1a96e4257c1ca2f3cbebd15e7812b89a2537386d25cae762ae6.json.gz",
+    "original_sha256": "7d0b208e1c0eb1a96e4257c1ca2f3cbebd15e7812b89a2537386d25cae762ae6",
+    "original_bytes": 3302570,
+    "record_bytes": 7236,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_battery_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/c225de50195820c5555c7b4f5136cb2e7e77592349fdd94656ae7ea3b8a39eda.json.gz",
+    "original_sha256": "c225de50195820c5555c7b4f5136cb2e7e77592349fdd94656ae7ea3b8a39eda",
+    "original_bytes": 3302571,
+    "record_bytes": 7232,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_battery_MWh_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/c246c3bbba6996ff1b75d23060fb548337c93881f8fb075c400bf792a5d3bc04.json.gz",
+    "original_sha256": "c246c3bbba6996ff1b75d23060fb548337c93881f8fb075c400bf792a5d3bc04",
+    "original_bytes": 3361803,
+    "record_bytes": 7262,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_battery_MWh_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/2102ffd93531f64e85ac7184e879d5c7a23ae5e2ef0bf85c744879325eaad0b3.json.gz",
+    "original_sha256": "2102ffd93531f64e85ac7184e879d5c7a23ae5e2ef0bf85c744879325eaad0b3",
+    "original_bytes": 3306376,
+    "record_bytes": 7246,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_burn_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/061afad9e2122acfe47bbfc1c3936629b0e305a132bbd87e214c6df219284887.json.gz",
+    "original_sha256": "061afad9e2122acfe47bbfc1c3936629b0e305a132bbd87e214c6df219284887",
+    "original_bytes": 3342259,
+    "record_bytes": 7225,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_bus_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/723be726519308d008863278336be070e8dbfe63f6827f6467774a30107d6d72.json.gz",
+    "original_sha256": "723be726519308d008863278336be070e8dbfe63f6827f6467774a30107d6d72",
+    "original_bytes": 3366681,
+    "record_bytes": 7226,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_bus_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3838c8322c978aab740fedc7a9ee2ad1ec9d7e301a70913e55947a7584b6609a.json.gz",
+    "original_sha256": "3838c8322c978aab740fedc7a9ee2ad1ec9d7e301a70913e55947a7584b6609a",
+    "original_bytes": 3311783,
+    "record_bytes": 7244,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_combined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/1f7b84feda31fad046c039656bd6c223f3826aba876176349284caf25438de56.json.gz",
+    "original_sha256": "1f7b84feda31fad046c039656bd6c223f3826aba876176349284caf25438de56",
+    "original_bytes": 3283396,
+    "record_bytes": 7247,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_isp_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/80eb595fb6f2f9e4c945ea93d4013e2b1fcf8410ac8f2eee42aa4007f76548e5.json.gz",
+    "original_sha256": "80eb595fb6f2f9e4c945ea93d4013e2b1fcf8410ac8f2eee42aa4007f76548e5",
+    "original_bytes": 3263565,
+    "record_bytes": 7230,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_isp_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/cbfc840ed81cabaf6f3452561d1b1c1ccdc14054e96daf6198b48aae281f0238.json.gz",
+    "original_sha256": "cbfc840ed81cabaf6f3452561d1b1c1ccdc14054e96daf6198b48aae281f0238",
+    "original_bytes": 3415871,
+    "record_bytes": 7230,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_plant_electric_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/18cb0e27b0f73a5f3acaff3a46fed577644385376edcc1cf629469e0b45af016.json.gz",
+    "original_sha256": "18cb0e27b0f73a5f3acaff3a46fed577644385376edcc1cf629469e0b45af016",
+    "original_bytes": 3343307,
+    "record_bytes": 7241,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_plant_electric_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/39f5b589006ff3aa7ce23a5b3b19d2f4df0aa0429289828a1cb875dd855d229a.json.gz",
+    "original_sha256": "39f5b589006ff3aa7ce23a5b3b19d2f4df0aa0429289828a1cb875dd855d229a",
+    "original_bytes": 3306536,
+    "record_bytes": 7237,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_plant_flow_kg_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f113e211a86c9d35d399007b5669afec9843162c760477bd9e30a55841bbde59.json.gz",
+    "original_sha256": "f113e211a86c9d35d399007b5669afec9843162c760477bd9e30a55841bbde59",
+    "original_bytes": 3368733,
+    "record_bytes": 7235,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_plant_flow_kg_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8eced6d82d628503801efd4ef4e80e2b6e4680d5524154348bc1df9fa3ec4eb5.json.gz",
+    "original_sha256": "8eced6d82d628503801efd4ef4e80e2b6e4680d5524154348bc1df9fa3ec4eb5",
+    "original_bytes": 3329424,
+    "record_bytes": 7243,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_solar_area_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/c3a045d100b2586f3c9388e26a55ceb0f0e86d3298f7ad62aa74965c198deb01.json.gz",
+    "original_sha256": "c3a045d100b2586f3c9388e26a55ceb0f0e86d3298f7ad62aa74965c198deb01",
+    "original_bytes": 3328646,
+    "record_bytes": 7242,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_solar_area_m2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d19a2f8195f41902e6f9d7d1a173a3a30ecc99db7bc880bd6c29f18cea5544ab.json.gz",
+    "original_sha256": "d19a2f8195f41902e6f9d7d1a173a3a30ecc99db7bc880bd6c29f18cea5544ab",
+    "original_bytes": 3299677,
+    "record_bytes": 7232,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_warm_radiator_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0cf537a4a12395305e70135105c0041744612ffce8daf547261dc17fdb4e3a43.json.gz",
+    "original_sha256": "0cf537a4a12395305e70135105c0041744612ffce8daf547261dc17fdb4e3a43",
+    "original_bytes": 3305685,
+    "record_bytes": 7217,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_warm_store_kg_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0e9e833c85cb5283e790a578897d8cb14b6062405c6bdb3255fc831e08a71dfc.json.gz",
+    "original_sha256": "0e9e833c85cb5283e790a578897d8cb14b6062405c6bdb3255fc831e08a71dfc",
+    "original_bytes": 3312017,
+    "record_bytes": 7244,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/r0_warm_store_kg_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e2d2d6840f5411145b0f360d22b2a47724878275785c7bf24ebb6d126be19fd0.json.gz",
+    "original_sha256": "e2d2d6840f5411145b0f360d22b2a47724878275785c7bf24ebb6d126be19fd0",
+    "original_bytes": 3264247,
+    "record_bytes": 7236,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/search/seed.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ae9517656743bc87e41b741275146ce612130b86dba423ce59f5d78860730907.json.gz",
+    "original_sha256": "ae9517656743bc87e41b741275146ce612130b86dba423ce59f5d78860730907",
+    "original_bytes": 3302559,
+    "record_bytes": 7226,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/verify_seed/check.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8508d27f90fb516ef039f394a0100888a8e78b4148fe52ea2ba5a32df46a8fe8.json.gz",
+    "original_sha256": "8508d27f90fb516ef039f394a0100888a8e78b4148fe52ea2ba5a32df46a8fe8",
+    "original_bytes": 3302560,
+    "record_bytes": 7228,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/loss_continuation/verify_seed/check_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/1d44cf36f75721397700e455bd20f4ed9e73c87d5834bb9ec17d83fa8660158a.json.gz",
+    "original_sha256": "1d44cf36f75721397700e455bd20f4ed9e73c87d5834bb9ec17d83fa8660158a",
+    "original_bytes": 4047513,
+    "record_bytes": 7242,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/low_re_trial.json.gz": {
+    "record": "investigations/repository_data/legacy_records/785b722c10b285548d8c83615a78198f77a3d346bc5bdadc96523efa6190c47c.json.gz",
+    "original_sha256": "785b722c10b285548d8c83615a78198f77a3d346bc5bdadc96523efa6190c47c",
+    "original_bytes": 2648357,
+    "record_bytes": 7076,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla/best.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ef9ce3b668448460f02f20877895a5823fb15829f4bcef6ab2b019ba19b56baf.json.gz",
+    "original_sha256": "ef9ce3b668448460f02f20877895a5823fb15829f4bcef6ab2b019ba19b56baf",
+    "original_bytes": 2933580,
+    "record_bytes": 7981,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla_density/best.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b2bb4d550507e219d1100e44ee588b3aa86be54ebc60fb7392f0c6690dec09a7.json.gz",
+    "original_sha256": "b2bb4d550507e219d1100e44ee588b3aa86be54ebc60fb7392f0c6690dec09a7",
+    "original_bytes": 2964032,
+    "record_bytes": 7999,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla_stable/best.json.gz": {
+    "record": "investigations/repository_data/legacy_records/92eef47043f692cc6cb6e083396c2db49407956b56d465a611149b93d5db689c.json.gz",
+    "original_sha256": "92eef47043f692cc6cb6e083396c2db49407956b56d465a611149b93d5db689c",
+    "original_bytes": 2979604,
+    "record_bytes": 8474,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla_stable/revalidated/vertex_0.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3dbe337b44a9133ece2dfeabc4a527df4e5684ccbe73bd18302a042128823164.json.gz",
+    "original_sha256": "3dbe337b44a9133ece2dfeabc4a527df4e5684ccbe73bd18302a042128823164",
+    "original_bytes": 2964036,
+    "record_bytes": 8005,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla_stable/revalidated/vertex_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/003ee80f1886c431e82cbc0b1cd0541ea5ac69b92f4c3e57ed572a184563861f.json.gz",
+    "original_sha256": "003ee80f1886c431e82cbc0b1cd0541ea5ac69b92f4c3e57ed572a184563861f",
+    "original_bytes": 3086352,
+    "record_bytes": 8012,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla_stable/revalidated/vertex_10.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f41c31888be454f31af21590d3c0e5bb44614e80cafed697485b162cc2822189.json.gz",
+    "original_sha256": "f41c31888be454f31af21590d3c0e5bb44614e80cafed697485b162cc2822189",
+    "original_bytes": 3051618,
+    "record_bytes": 8023,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla_stable/revalidated/vertex_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/1ba1bd2ae0b4cc9dca8872052ce552acc6745eade2cf71973c2abc4eb309b92d.json.gz",
+    "original_sha256": "1ba1bd2ae0b4cc9dca8872052ce552acc6745eade2cf71973c2abc4eb309b92d",
+    "original_bytes": 3140435,
+    "record_bytes": 8011,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla_stable/revalidated/vertex_3.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3bb31b2fded8338e3e84cb16485b0869c9054da50e53329775e944e62687cb03.json.gz",
+    "original_sha256": "3bb31b2fded8338e3e84cb16485b0869c9054da50e53329775e944e62687cb03",
+    "original_bytes": 3092006,
+    "record_bytes": 8000,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla_stable/revalidated/vertex_4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/9fd8a8c7ce6108bd5d5107238eec102dd3ae5775985c4998390133075c0dfa28.json.gz",
+    "original_sha256": "9fd8a8c7ce6108bd5d5107238eec102dd3ae5775985c4998390133075c0dfa28",
+    "original_bytes": 3161288,
+    "record_bytes": 8079,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla_stable/revalidated/vertex_5.json.gz": {
+    "record": "investigations/repository_data/legacy_records/67e1ddc7ed694f0d7f1e69a4169c823cea91910551533dba1cf39f21fb8bbdf9.json.gz",
+    "original_sha256": "67e1ddc7ed694f0d7f1e69a4169c823cea91910551533dba1cf39f21fb8bbdf9",
+    "original_bytes": 2985333,
+    "record_bytes": 8036,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla_stable/revalidated/vertex_6.json.gz": {
+    "record": "investigations/repository_data/legacy_records/db41748868c32ded04df2d1bacb2183665a8017b514f6303f60969692630ff54.json.gz",
+    "original_sha256": "db41748868c32ded04df2d1bacb2183665a8017b514f6303f60969692630ff54",
+    "original_bytes": 3125792,
+    "record_bytes": 8052,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla_stable/revalidated/vertex_7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f7b0945e14bcb390e752ca5e0299f409be99f18efcb11c86cff1fedd0e8e013f.json.gz",
+    "original_sha256": "f7b0945e14bcb390e752ca5e0299f409be99f18efcb11c86cff1fedd0e8e013f",
+    "original_bytes": 3168533,
+    "record_bytes": 8078,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla_stable/revalidated/vertex_8.json.gz": {
+    "record": "investigations/repository_data/legacy_records/fed450448edf82da8c9d2a5ae209024bbc3cb4b4a933c3611760ed356504b4ea.json.gz",
+    "original_sha256": "fed450448edf82da8c9d2a5ae209024bbc3cb4b4a933c3611760ed356504b4ea",
+    "original_bytes": 3173316,
+    "record_bytes": 8030,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/cobyla_stable/revalidated/vertex_9.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e5ae089403f0e9f54748d48afba45f2bd5b4b24e8aff0bbe8128a73fafc60e27.json.gz",
+    "original_sha256": "e5ae089403f0e9f54748d48afba45f2bd5b4b24e8aff0bbe8128a73fafc60e27",
+    "original_bytes": 3203725,
+    "record_bytes": 8076,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/density_probe/baseline.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f1556785458e682b62fa0c35617f1b4bef731e1af132fd2eec6ac2ab4f3b7db7.json.gz",
+    "original_sha256": "f1556785458e682b62fa0c35617f1b4bef731e1af132fd2eec6ac2ab4f3b7db7",
+    "original_bytes": 2964036,
+    "record_bytes": 7999,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/density_probe/baseline_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/fa360e28772584f36f842c7aaf6f17d81b4ca5c80c10dc9053b60703ef614027.json.gz",
+    "original_sha256": "fa360e28772584f36f842c7aaf6f17d81b4ca5c80c10dc9053b60703ef614027",
+    "original_bytes": 3896522,
+    "record_bytes": 7989,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/reference_validation/case_72.json.gz": {
+    "record": "investigations/repository_data/legacy_records/35a57331e5e9d6e36bc220f5701dd597f488b82c40485da4291bcd5143ef9932.json.gz",
+    "original_sha256": "35a57331e5e9d6e36bc220f5701dd597f488b82c40485da4291bcd5143ef9932",
+    "original_bytes": 2654754,
+    "record_bytes": 8462,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/reference_validation/case_72_finer.json.gz": {
+    "record": "investigations/repository_data/legacy_records/28d7621a78284b078a73462ce3697b51de751b55612a6de08537ffc122b2c9e8.json.gz",
+    "original_sha256": "28d7621a78284b078a73462ce3697b51de751b55612a6de08537ffc122b2c9e8",
+    "original_bytes": 4925021,
+    "record_bytes": 8438,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/reference_validation/case_72_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/396621b262b920193aa5410d120f06ae9f9e3fad24244aa36e5d1ad8472593fd.json.gz",
+    "original_sha256": "396621b262b920193aa5410d120f06ae9f9e3fad24244aa36e5d1ad8472593fd",
+    "original_bytes": 3870620,
+    "record_bytes": 8486,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/reference_validation/case_97.json.gz": {
+    "record": "investigations/repository_data/legacy_records/32ec9251ae714932ff2e4cf89e9ec7dc6fd88b07bfb89b4b59cbfd95ce64e192.json.gz",
+    "original_sha256": "32ec9251ae714932ff2e4cf89e9ec7dc6fd88b07bfb89b4b59cbfd95ce64e192",
+    "original_bytes": 2948835,
+    "record_bytes": 8459,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/reference_validation/case_97_finer.json.gz": {
+    "record": "investigations/repository_data/legacy_records/eb332d8c83f70fbefc2b00cf3d71430385867c4b8d40953ec8879090c885e6ae.json.gz",
+    "original_sha256": "eb332d8c83f70fbefc2b00cf3d71430385867c4b8d40953ec8879090c885e6ae",
+    "original_bytes": 4872774,
+    "record_bytes": 8465,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/reference_validation/case_97_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/69c0458969fa4e9ba81cbd99d7d8dc452b31bebe8064f6d12a513e5e96490f08.json.gz",
+    "original_sha256": "69c0458969fa4e9ba81cbd99d7d8dc452b31bebe8064f6d12a513e5e96490f08",
+    "original_bytes": 3891839,
+    "record_bytes": 8449,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/seed/baseline.json.gz": {
+    "record": "investigations/repository_data/legacy_records/daa8345050a22e6a9127b39e25b7c16fb2ed068b597bedb51ec71a2e1249e608.json.gz",
+    "original_sha256": "daa8345050a22e6a9127b39e25b7c16fb2ed068b597bedb51ec71a2e1249e608",
+    "original_bytes": 3180993,
+    "record_bytes": 7732,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/seed/baseline_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/fcbc91064d56180ccfbcb6663539a0635d141c5c9a635a9c99931e2e5fc86e57.json.gz",
+    "original_sha256": "fcbc91064d56180ccfbcb6663539a0635d141c5c9a635a9c99931e2e5fc86e57",
+    "original_bytes": 4155207,
+    "record_bytes": 7701,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/verify_final/check.json.gz": {
+    "record": "investigations/repository_data/legacy_records/92eef47043f692cc6cb6e083396c2db49407956b56d465a611149b93d5db689c.json.gz",
+    "original_sha256": "92eef47043f692cc6cb6e083396c2db49407956b56d465a611149b93d5db689c",
+    "original_bytes": 2979604,
+    "record_bytes": 8472,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/verify_final/check_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/eec1bde4efb1562c4131f0a0e82249eea9acd525b9c98d980bf5aa8d99db877f.json.gz",
+    "original_sha256": "eec1bde4efb1562c4131f0a0e82249eea9acd525b9c98d980bf5aa8d99db877f",
+    "original_bytes": 3900476,
+    "record_bytes": 8476,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/verify_initialization/check.json.gz": {
+    "record": "investigations/repository_data/legacy_records/21e18f15b443a58cabc0cd543d0c2044477fe4238e5232244d35b08ea94afc22.json.gz",
+    "original_sha256": "21e18f15b443a58cabc0cd543d0c2044477fe4238e5232244d35b08ea94afc22",
+    "original_bytes": 3079111,
+    "record_bytes": 8033,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/verify_initialization/check_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/698887c77caf00a1dc695848f5b86d55c33c29bcfa5a5663859e50f174cf8a68.json.gz",
+    "original_sha256": "698887c77caf00a1dc695848f5b86d55c33c29bcfa5a5663859e50f174cf8a68",
+    "original_bytes": 4016346,
+    "record_bytes": 8049,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/zero_species_probe/baseline.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f9be93133ce0c77c1d96858896a2a4bde97fd23cca5177ee83a54113280a96d0.json.gz",
+    "original_sha256": "f9be93133ce0c77c1d96858896a2a4bde97fd23cca5177ee83a54113280a96d0",
+    "original_bytes": 3051617,
+    "record_bytes": 8018,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/plates/zero_species_probe/baseline_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/9235f179a9ec49875369164bb837d8f16a08999b4da4f2fccfc1d5c48a0e6ad4.json.gz",
+    "original_sha256": "9235f179a9ec49875369164bb837d8f16a08999b4da4f2fccfc1d5c48a0e6ad4",
+    "original_bytes": 3944648,
+    "record_bytes": 8055,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_all_pitch_ratio_16.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d7a3373fa2a7d4137332b9331c4560d610fb44b0ef4a86807088ffd9e341f978.json.gz",
+    "original_sha256": "d7a3373fa2a7d4137332b9331c4560d610fb44b0ef4a86807088ffd9e341f978",
+    "original_bytes": 2669449,
+    "record_bytes": 7841,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_all_pitch_ratio_4.01.json.gz": {
+    "record": "investigations/repository_data/legacy_records/41e4a24a132c07d5c73b02538f11adc2ef318a9d810bb31e1fa88e6189e31ec1.json.gz",
+    "original_sha256": "41e4a24a132c07d5c73b02538f11adc2ef318a9d810bb31e1fa88e6189e31ec1",
+    "original_bytes": 2936503,
+    "record_bytes": 7807,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_all_pitch_ratio_6.json.gz": {
+    "record": "investigations/repository_data/legacy_records/96ae5fd98773dbd411013f3b3ac054d710e868d57dec44c5d0adff61be0fcf75.json.gz",
+    "original_sha256": "96ae5fd98773dbd411013f3b3ac054d710e868d57dec44c5d0adff61be0fcf75",
+    "original_bytes": 2879260,
+    "record_bytes": 7780,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_all_pitch_ratio_8.json.gz": {
+    "record": "investigations/repository_data/legacy_records/09d3f2be6743733b79b6fd77091cc4038a34d7cea1f12bd3f1ea7b25a6048f88.json.gz",
+    "original_sha256": "09d3f2be6743733b79b6fd77091cc4038a34d7cea1f12bd3f1ea7b25a6048f88",
+    "original_bytes": 2864814,
+    "record_bytes": 7793,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_combined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/441d65ac13a91716e0377fae62fceee951eb757c475946ab09e7ff1141a0bd84.json.gz",
+    "original_sha256": "441d65ac13a91716e0377fae62fceee951eb757c475946ab09e7ff1141a0bd84",
+    "original_bytes": 2831603,
+    "record_bytes": 7836,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_battery_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d98653fbbf1c6b796412eabc607842e1c06eccdac8ce8fd5930e17bb184550de.json.gz",
+    "original_sha256": "d98653fbbf1c6b796412eabc607842e1c06eccdac8ce8fd5930e17bb184550de",
+    "original_bytes": 2879268,
+    "record_bytes": 7781,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_battery_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0f66506fdc7c30e0be4386ee5c51a0bdfc5a88b2b3970ece4c89bbba436df7f1.json.gz",
+    "original_sha256": "0f66506fdc7c30e0be4386ee5c51a0bdfc5a88b2b3970ece4c89bbba436df7f1",
+    "original_bytes": 2879265,
+    "record_bytes": 7783,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_battery_MWh_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e5406fd1aff18f0c4b7d6868f0918fcd73a8d755acec7c3dfb72d966cd38020d.json.gz",
+    "original_sha256": "e5406fd1aff18f0c4b7d6868f0918fcd73a8d755acec7c3dfb72d966cd38020d",
+    "original_bytes": 2676168,
+    "record_bytes": 7814,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_battery_MWh_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0dd96dcb8718416e7c9268d321308c6b5ac4e2890174ecbbd9d301d6def687f0.json.gz",
+    "original_sha256": "0dd96dcb8718416e7c9268d321308c6b5ac4e2890174ecbbd9d301d6def687f0",
+    "original_bytes": 2787575,
+    "record_bytes": 7787,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_burn_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/a5594c1ac700254d40e93b01e78b4a4369ec5e625ed4dbadb3c7916ec86d8e64.json.gz",
+    "original_sha256": "a5594c1ac700254d40e93b01e78b4a4369ec5e625ed4dbadb3c7916ec86d8e64",
+    "original_bytes": 2904414,
+    "record_bytes": 7795,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_bus_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/a1295f7bcf38a54d883a76771599ba7634555bf508c8847929449fe823ee8a8f.json.gz",
+    "original_sha256": "a1295f7bcf38a54d883a76771599ba7634555bf508c8847929449fe823ee8a8f",
+    "original_bytes": 2943662,
+    "record_bytes": 7807,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_coast_motor_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/077c22741929b31b0343be7a89bb0d9baf1b21951be8eec9a5103067cc8954ce.json.gz",
+    "original_sha256": "077c22741929b31b0343be7a89bb0d9baf1b21951be8eec9a5103067cc8954ce",
+    "original_bytes": 2837736,
+    "record_bytes": 7800,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_coast_motor_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/301154f247d34c4d4b5bd416743e7772cd802dff87b5327d7b66d8946bcbc8b0.json.gz",
+    "original_sha256": "301154f247d34c4d4b5bd416743e7772cd802dff87b5327d7b66d8946bcbc8b0",
+    "original_bytes": 2668159,
+    "record_bytes": 7800,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_isp_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/72923a5bee2d6c039fe51362d27f3fb2960f70d441aa5e25c440f9c1bb9083f4.json.gz",
+    "original_sha256": "72923a5bee2d6c039fe51362d27f3fb2960f70d441aa5e25c440f9c1bb9083f4",
+    "original_bytes": 2853121,
+    "record_bytes": 7799,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_motor_0_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/55908e8a725095105dd8a4731753bc43d99e48b62412c7befbeae3a77e54e12a.json.gz",
+    "original_sha256": "55908e8a725095105dd8a4731753bc43d99e48b62412c7befbeae3a77e54e12a",
+    "original_bytes": 2806128,
+    "record_bytes": 7777,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_motor_0_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/9c52f02a0216278307c73a453ad6facadeed33da8d4f99f3c8bb524bd2dccf60.json.gz",
+    "original_sha256": "9c52f02a0216278307c73a453ad6facadeed33da8d4f99f3c8bb524bd2dccf60",
+    "original_bytes": 2921191,
+    "record_bytes": 7797,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_motor_1_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/4db19402c421076bcd9a7bf7dd7549be4df94902403a9496f6f01fd62da7f185.json.gz",
+    "original_sha256": "4db19402c421076bcd9a7bf7dd7549be4df94902403a9496f6f01fd62da7f185",
+    "original_bytes": 2836517,
+    "record_bytes": 7794,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_motor_1_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/34f15eb99bf9e7f9ea00d888ae6fe481563c8d14e78a7703b5b57f3642d36012.json.gz",
+    "original_sha256": "34f15eb99bf9e7f9ea00d888ae6fe481563c8d14e78a7703b5b57f3642d36012",
+    "original_bytes": 2865151,
+    "record_bytes": 7811,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_motor_2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/663d5702a8a09329a222c0697201a45d3fbab41f1bcb02536da226a32112fad9.json.gz",
+    "original_sha256": "663d5702a8a09329a222c0697201a45d3fbab41f1bcb02536da226a32112fad9",
+    "original_bytes": 2880735,
+    "record_bytes": 7790,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_motor_2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/5e225907c5fe09995acae3d2d4fb889c1c50da018ae9a0a391112e09e78ec1de.json.gz",
+    "original_sha256": "5e225907c5fe09995acae3d2d4fb889c1c50da018ae9a0a391112e09e78ec1de",
+    "original_bytes": 2951126,
+    "record_bytes": 7798,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_motor_3_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/29be48e0f49c252192dd2cf723011e14eec5288a2b3cab0fed48e0eb4ba00a17.json.gz",
+    "original_sha256": "29be48e0f49c252192dd2cf723011e14eec5288a2b3cab0fed48e0eb4ba00a17",
+    "original_bytes": 2832301,
+    "record_bytes": 7802,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_motor_3_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/1aa303101738ed4fed7c195c10b6942882e7f1d6c46816ccec4e4c979dfc91e9.json.gz",
+    "original_sha256": "1aa303101738ed4fed7c195c10b6942882e7f1d6c46816ccec4e4c979dfc91e9",
+    "original_bytes": 2890356,
+    "record_bytes": 7776,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_plant_electric_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3925f83cd8f8368298dc06b219cba6d3d5424214ca1105f5bb7a052485d84ddd.json.gz",
+    "original_sha256": "3925f83cd8f8368298dc06b219cba6d3d5424214ca1105f5bb7a052485d84ddd",
+    "original_bytes": 2921712,
+    "record_bytes": 7798,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_plant_electric_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/292a99e891d41f1d6b84e8c834cbecb154d44c7ae9b231ae8f0484a8c933cef9.json.gz",
+    "original_sha256": "292a99e891d41f1d6b84e8c834cbecb154d44c7ae9b231ae8f0484a8c933cef9",
+    "original_bytes": 2827479,
+    "record_bytes": 7804,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_plant_flow_kg_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/7d776174be867a6c04669ee0f7cf110c177b36009ef1900d51c7a7617cd0504f.json.gz",
+    "original_sha256": "7d776174be867a6c04669ee0f7cf110c177b36009ef1900d51c7a7617cd0504f",
+    "original_bytes": 2882695,
+    "record_bytes": 7793,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_plant_flow_kg_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/2de8c80afbd31d054420ff726e69d1f159d8aac09dd1bf7be434ee7397ab7d76.json.gz",
+    "original_sha256": "2de8c80afbd31d054420ff726e69d1f159d8aac09dd1bf7be434ee7397ab7d76",
+    "original_bytes": 2868814,
+    "record_bytes": 7808,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_solar_area_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/60f9c3ce6f6b53018326dd14b44373d6499c207fae241100a00cb829ebcd85d4.json.gz",
+    "original_sha256": "60f9c3ce6f6b53018326dd14b44373d6499c207fae241100a00cb829ebcd85d4",
+    "original_bytes": 2859955,
+    "record_bytes": 7807,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_solar_area_m2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/82f4ee0abb420ca9330b5366ac8ced0138253ae4e9d161f27393bbdae7c71cfb.json.gz",
+    "original_sha256": "82f4ee0abb420ca9330b5366ac8ced0138253ae4e9d161f27393bbdae7c71cfb",
+    "original_bytes": 2854765,
+    "record_bytes": 7793,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_warm_radiator_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ee814a7f95f3278cacec2db65c068bb7f692d8b745235dcc1a854311ab166d75.json.gz",
+    "original_sha256": "ee814a7f95f3278cacec2db65c068bb7f692d8b745235dcc1a854311ab166d75",
+    "original_bytes": 2891401,
+    "record_bytes": 7791,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_warm_radiator_m2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f5389129464f35d71aa005d6924edb9c5845f4da36043064480fc7e6f5983c31.json.gz",
+    "original_sha256": "f5389129464f35d71aa005d6924edb9c5845f4da36043064480fc7e6f5983c31",
+    "original_bytes": 2711190,
+    "record_bytes": 7799,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_warm_store_kg_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b7872fbdeaaaefd96fd9bf982dfe99bebf2ce6767b27e738c323250fe4d4712b.json.gz",
+    "original_sha256": "b7872fbdeaaaefd96fd9bf982dfe99bebf2ce6767b27e738c323250fe4d4712b",
+    "original_bytes": 2900440,
+    "record_bytes": 7797,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_hw_warm_store_kg_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/56992fec4f4bb2eed11f09b4706cce38cc14c54daac5693307801952a150a10b.json.gz",
+    "original_sha256": "56992fec4f4bb2eed11f09b4706cce38cc14c54daac5693307801952a150a10b",
+    "original_bytes": 2900524,
+    "record_bytes": 7790,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_pitch_0_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3ec684c09397945dcb5b6693b6950e9127499b6c0f5ed5c081317d0bee751594.json.gz",
+    "original_sha256": "3ec684c09397945dcb5b6693b6950e9127499b6c0f5ed5c081317d0bee751594",
+    "original_bytes": 2841569,
+    "record_bytes": 7771,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_pitch_0_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/1af3b115f0d49fa552012a9bf99c7e9577d1eee9986173d9b87931dec78a27cc.json.gz",
+    "original_sha256": "1af3b115f0d49fa552012a9bf99c7e9577d1eee9986173d9b87931dec78a27cc",
+    "original_bytes": 2618495,
+    "record_bytes": 7778,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_pitch_1_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/6ec89ab0441b1ee278aabe1edf0ca2d786e66f06470fd3d65e4b8e74e1955e5d.json.gz",
+    "original_sha256": "6ec89ab0441b1ee278aabe1edf0ca2d786e66f06470fd3d65e4b8e74e1955e5d",
+    "original_bytes": 2750594,
+    "record_bytes": 7764,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_pitch_1_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e6e4f91cf24d26ccdae3c1ef5e5fb27b0f63c9fb536cef0f0ddad5c3470815c9.json.gz",
+    "original_sha256": "e6e4f91cf24d26ccdae3c1ef5e5fb27b0f63c9fb536cef0f0ddad5c3470815c9",
+    "original_bytes": 2842816,
+    "record_bytes": 7798,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_pitch_2_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/257aa4ef8a409af56b0bea72dbaeab0d43da1c6a5f93cdf1caa1aee3ffefce9d.json.gz",
+    "original_sha256": "257aa4ef8a409af56b0bea72dbaeab0d43da1c6a5f93cdf1caa1aee3ffefce9d",
+    "original_bytes": 2649320,
+    "record_bytes": 7786,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_pitch_2_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/07b3cebc7f8f352f8e975dfdea7c697817f640f4f508cd339032d89881685909.json.gz",
+    "original_sha256": "07b3cebc7f8f352f8e975dfdea7c697817f640f4f508cd339032d89881685909",
+    "original_bytes": 2723066,
+    "record_bytes": 7771,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_pitch_3_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b1085696bebbc9a4e7d18dab50d540e81b97de98fa2a314b1c8f429a8f331ca7.json.gz",
+    "original_sha256": "b1085696bebbc9a4e7d18dab50d540e81b97de98fa2a314b1c8f429a8f331ca7",
+    "original_bytes": 2689621,
+    "record_bytes": 7766,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_pitch_4_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/9fb081c1428b34bbaa297dd4a7c1a4e8734b578f869d2f81ddb27d77f8914802.json.gz",
+    "original_sha256": "9fb081c1428b34bbaa297dd4a7c1a4e8734b578f869d2f81ddb27d77f8914802",
+    "original_bytes": 2685921,
+    "record_bytes": 7755,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/r0_pitch_4_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f9d7049187c72aabd73eb0f38ee3fa08756ee193acbaf916f94c0fa13fc12dea.json.gz",
+    "original_sha256": "f9d7049187c72aabd73eb0f38ee3fa08756ee193acbaf916f94c0fa13fc12dea",
+    "original_bytes": 2734093,
+    "record_bytes": 7755,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_0.1/seed.json.gz": {
+    "record": "investigations/repository_data/legacy_records/81aafc18b0446d284b5d3842c54603da4440dd6f5e956bfa14743bb0a4bf8077.json.gz",
+    "original_sha256": "81aafc18b0446d284b5d3842c54603da4440dd6f5e956bfa14743bb0a4bf8077",
+    "original_bytes": 2824259,
+    "record_bytes": 7731,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_all_pitch_ratio_16.json.gz": {
+    "record": "investigations/repository_data/legacy_records/983ba62b95cec7a28d9aed7d90ba3a20772a0c9925d5ea6751bc4ab2bc18d277.json.gz",
+    "original_sha256": "983ba62b95cec7a28d9aed7d90ba3a20772a0c9925d5ea6751bc4ab2bc18d277",
+    "original_bytes": 2672004,
+    "record_bytes": 7856,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_all_pitch_ratio_6.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f4cb5ab49234b5dcb58cb2d28d44fafd63458fac02e9ef439a4eda012ea6d514.json.gz",
+    "original_sha256": "f4cb5ab49234b5dcb58cb2d28d44fafd63458fac02e9ef439a4eda012ea6d514",
+    "original_bytes": 3649468,
+    "record_bytes": 7786,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_all_pitch_ratio_8.json.gz": {
+    "record": "investigations/repository_data/legacy_records/552ef3586ec058b5690b045b096070145f0fa17d07a38baad2d80ba591c68c08.json.gz",
+    "original_sha256": "552ef3586ec058b5690b045b096070145f0fa17d07a38baad2d80ba591c68c08",
+    "original_bytes": 3118796,
+    "record_bytes": 7797,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_combined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b5778d8079ee4b028bfd355d5a1c50cd59fa91064c48ee0f62b9638e0ecd9d8d.json.gz",
+    "original_sha256": "b5778d8079ee4b028bfd355d5a1c50cd59fa91064c48ee0f62b9638e0ecd9d8d",
+    "original_bytes": 2757851,
+    "record_bytes": 7802,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_battery_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/80f558d183939ae59ae1fcbbae0c54f5bc79755c9d8c8afab9ee97eb5b18bcba.json.gz",
+    "original_sha256": "80f558d183939ae59ae1fcbbae0c54f5bc79755c9d8c8afab9ee97eb5b18bcba",
+    "original_bytes": 2755141,
+    "record_bytes": 7779,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_battery_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/30b4661069ecf4e2c1f83d068a850629275f7f25db99189c3e4bbd30e3e71d02.json.gz",
+    "original_sha256": "30b4661069ecf4e2c1f83d068a850629275f7f25db99189c3e4bbd30e3e71d02",
+    "original_bytes": 2755142,
+    "record_bytes": 7778,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_battery_MWh_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/77e500fff4d0ffd4c2e1ccceed74976f3ea0ddd6b528c1d92f3644fd93541007.json.gz",
+    "original_sha256": "77e500fff4d0ffd4c2e1ccceed74976f3ea0ddd6b528c1d92f3644fd93541007",
+    "original_bytes": 2671140,
+    "record_bytes": 7790,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_battery_MWh_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b2a864c5c70841c1a0e465646c37cdbb5e871b4040ed5de7ad95fd0be210ff86.json.gz",
+    "original_sha256": "b2a864c5c70841c1a0e465646c37cdbb5e871b4040ed5de7ad95fd0be210ff86",
+    "original_bytes": 2713021,
+    "record_bytes": 7778,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_burn_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/2eeeebff5d1705c5e23a7759db933d9aa8f21ede4f3cad1610d3b79271770a2a.json.gz",
+    "original_sha256": "2eeeebff5d1705c5e23a7759db933d9aa8f21ede4f3cad1610d3b79271770a2a",
+    "original_bytes": 3869210,
+    "record_bytes": 7799,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_burn_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/54464a7bc4212818ce893be112cdf3523286ad29b0a1c774724f3522580e87cf.json.gz",
+    "original_sha256": "54464a7bc4212818ce893be112cdf3523286ad29b0a1c774724f3522580e87cf",
+    "original_bytes": 2826085,
+    "record_bytes": 7762,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_bus_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/bc9ad8aed041f4236e4ea0aa17eea94f1ea3600a6f4b64eb22df3fbc91a26339.json.gz",
+    "original_sha256": "bc9ad8aed041f4236e4ea0aa17eea94f1ea3600a6f4b64eb22df3fbc91a26339",
+    "original_bytes": 3911312,
+    "record_bytes": 7833,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_bus_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e67b889b91eafdac44dddfa698672b9c5d9977c58c6cdf244d7dc103478bf680.json.gz",
+    "original_sha256": "e67b889b91eafdac44dddfa698672b9c5d9977c58c6cdf244d7dc103478bf680",
+    "original_bytes": 2744618,
+    "record_bytes": 7772,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_coast_motor_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e859574f7208dec1059ca94df7157f8e984cf82bd6d21ff5f12e8bb1cc4072e7.json.gz",
+    "original_sha256": "e859574f7208dec1059ca94df7157f8e984cf82bd6d21ff5f12e8bb1cc4072e7",
+    "original_bytes": 2695419,
+    "record_bytes": 7772,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_coast_motor_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/a68b216491d7e4f4bd82966936332540f90e396e3696a821e05a052c0a4b3fe2.json.gz",
+    "original_sha256": "a68b216491d7e4f4bd82966936332540f90e396e3696a821e05a052c0a4b3fe2",
+    "original_bytes": 2730030,
+    "record_bytes": 7776,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_isp_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/58ace0b2d9f5b18f9522cbbcf9d4f555b339742194cd95ede374afab151a8a04.json.gz",
+    "original_sha256": "58ace0b2d9f5b18f9522cbbcf9d4f555b339742194cd95ede374afab151a8a04",
+    "original_bytes": 2608191,
+    "record_bytes": 7789,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_isp_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f0f1763143591bff5dd314c4be7a787dc68212e452253d34b65985454f638665.json.gz",
+    "original_sha256": "f0f1763143591bff5dd314c4be7a787dc68212e452253d34b65985454f638665",
+    "original_bytes": 4013069,
+    "record_bytes": 7811,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_motor_0_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/de1cd25fe0dcf38ea53e4937f1ab4908241a8ec210699fa72b77233347900a24.json.gz",
+    "original_sha256": "de1cd25fe0dcf38ea53e4937f1ab4908241a8ec210699fa72b77233347900a24",
+    "original_bytes": 2719712,
+    "record_bytes": 7776,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_motor_0_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/20918aae3f30a5c8ef5ad0dab86fdab62a2bc95a35139ae41c8dd675607fe8ed.json.gz",
+    "original_sha256": "20918aae3f30a5c8ef5ad0dab86fdab62a2bc95a35139ae41c8dd675607fe8ed",
+    "original_bytes": 2678330,
+    "record_bytes": 7784,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_motor_1_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b8f7f28560e695e62ae3e8fb58f206d2c56085bee2b438e5039597e302abf87f.json.gz",
+    "original_sha256": "b8f7f28560e695e62ae3e8fb58f206d2c56085bee2b438e5039597e302abf87f",
+    "original_bytes": 2754582,
+    "record_bytes": 7786,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_motor_1_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/78aa47e5fecf99d0040e70c2dc730b3e22bc4ac3af7913c3a9d0cb88cb3298c6.json.gz",
+    "original_sha256": "78aa47e5fecf99d0040e70c2dc730b3e22bc4ac3af7913c3a9d0cb88cb3298c6",
+    "original_bytes": 2782158,
+    "record_bytes": 7787,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_motor_2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/96ff102ba1d1c3363959b9f5289814cdc21a372a352ef2af5378848ad96985d3.json.gz",
+    "original_sha256": "96ff102ba1d1c3363959b9f5289814cdc21a372a352ef2af5378848ad96985d3",
+    "original_bytes": 2738683,
+    "record_bytes": 7788,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_motor_2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8b8f5d1266f19008150c9849246c6f9eaf6730dca9db299f42092f77bc87cd35.json.gz",
+    "original_sha256": "8b8f5d1266f19008150c9849246c6f9eaf6730dca9db299f42092f77bc87cd35",
+    "original_bytes": 2788245,
+    "record_bytes": 7806,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_motor_3_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/bb2abe436b4f6e9b6827e8ebe70d9342fac42c178e6582ba099fca85695cf61e.json.gz",
+    "original_sha256": "bb2abe436b4f6e9b6827e8ebe70d9342fac42c178e6582ba099fca85695cf61e",
+    "original_bytes": 2799587,
+    "record_bytes": 7791,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_motor_3_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8f5fa7f6712e5d3bc0f22f15877f1660dfec4bb09719ced48b3a945be6d4d104.json.gz",
+    "original_sha256": "8f5fa7f6712e5d3bc0f22f15877f1660dfec4bb09719ced48b3a945be6d4d104",
+    "original_bytes": 2760431,
+    "record_bytes": 7766,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_plant_electric_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/157d47005b3c4459bea1abc6bbf02b61ec9a1945979a21ca1fffbebd198460f4.json.gz",
+    "original_sha256": "157d47005b3c4459bea1abc6bbf02b61ec9a1945979a21ca1fffbebd198460f4",
+    "original_bytes": 2828271,
+    "record_bytes": 7776,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_plant_electric_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ed79fdd4e20a80c7698a5b0e4e6094cd7371cfa374134c6b49702854b5746330.json.gz",
+    "original_sha256": "ed79fdd4e20a80c7698a5b0e4e6094cd7371cfa374134c6b49702854b5746330",
+    "original_bytes": 2763347,
+    "record_bytes": 7785,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_plant_flow_kg_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/06d8be69ea8ab99a147f8c42cd2c257319f9c47f8aacbca00a5175f4147f4c04.json.gz",
+    "original_sha256": "06d8be69ea8ab99a147f8c42cd2c257319f9c47f8aacbca00a5175f4147f4c04",
+    "original_bytes": 2802021,
+    "record_bytes": 7804,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_plant_flow_kg_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/74889e9e8a05f3b95f829cd9743c625a273f9cc2d57a4e2eeef87ccaf92ffa0c.json.gz",
+    "original_sha256": "74889e9e8a05f3b95f829cd9743c625a273f9cc2d57a4e2eeef87ccaf92ffa0c",
+    "original_bytes": 2780119,
+    "record_bytes": 7790,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_solar_area_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d3d86154e6060efe7a4efb3b44311a01d8a720c616a9c6fa989c1aa5a78fb5c9.json.gz",
+    "original_sha256": "d3d86154e6060efe7a4efb3b44311a01d8a720c616a9c6fa989c1aa5a78fb5c9",
+    "original_bytes": 2622909,
+    "record_bytes": 7776,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_solar_area_m2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/192ea1635b15cfa1101fae9f088456753346b44fe47c0fb3c2a949038ef80c3f.json.gz",
+    "original_sha256": "192ea1635b15cfa1101fae9f088456753346b44fe47c0fb3c2a949038ef80c3f",
+    "original_bytes": 2731289,
+    "record_bytes": 7767,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_warm_radiator_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/9038960fe1ab83e3fcaaa5629fde60a33352b09e6f9a87f37dc277c2b9c0f9eb.json.gz",
+    "original_sha256": "9038960fe1ab83e3fcaaa5629fde60a33352b09e6f9a87f37dc277c2b9c0f9eb",
+    "original_bytes": 2730406,
+    "record_bytes": 7797,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_warm_radiator_m2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/46e270a23b314d9c0294f300e6348b54ad1734aecf1f8cfb75be5df766d4787e.json.gz",
+    "original_sha256": "46e270a23b314d9c0294f300e6348b54ad1734aecf1f8cfb75be5df766d4787e",
+    "original_bytes": 2770979,
+    "record_bytes": 7767,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_warm_store_kg_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d01e88d9c3e442e98e7b52d9b5cc91c6e8bd8de65c110097d8590e64e2b8a612.json.gz",
+    "original_sha256": "d01e88d9c3e442e98e7b52d9b5cc91c6e8bd8de65c110097d8590e64e2b8a612",
+    "original_bytes": 2766718,
+    "record_bytes": 7778,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_hw_warm_store_kg_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/7f5338148cc4c937a309506999043ba867adfe4b187f645e150cd1c5b9bb5e84.json.gz",
+    "original_sha256": "7f5338148cc4c937a309506999043ba867adfe4b187f645e150cd1c5b9bb5e84",
+    "original_bytes": 2787105,
+    "record_bytes": 7763,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_pitch_0_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/c7c4a246f98f6b4875a2241ce75aa96808777d10ad264f681b3f8de7c748730d.json.gz",
+    "original_sha256": "c7c4a246f98f6b4875a2241ce75aa96808777d10ad264f681b3f8de7c748730d",
+    "original_bytes": 3495348,
+    "record_bytes": 7786,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_pitch_1_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ef169a2c4ca3401053479238cb39f77c0cd5183ffe09fca16aa7040c60ab2ce8.json.gz",
+    "original_sha256": "ef169a2c4ca3401053479238cb39f77c0cd5183ffe09fca16aa7040c60ab2ce8",
+    "original_bytes": 2755137,
+    "record_bytes": 7770,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_pitch_1_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3fe22ca092e9143a859107c369973be5839d01e2a2b2675e6af99a1b9f814849.json.gz",
+    "original_sha256": "3fe22ca092e9143a859107c369973be5839d01e2a2b2675e6af99a1b9f814849",
+    "original_bytes": 2716219,
+    "record_bytes": 7782,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_pitch_2_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/5b96d1f04e2bcbdc91832d40f41f3db566aedf7ce971dbf1f1a6d3b13fdd28c4.json.gz",
+    "original_sha256": "5b96d1f04e2bcbdc91832d40f41f3db566aedf7ce971dbf1f1a6d3b13fdd28c4",
+    "original_bytes": 2788367,
+    "record_bytes": 7770,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_pitch_2_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/03645251a4fdb63f8abcc55a6a1b6732d5b30100a05987a174a2c8215ca60324.json.gz",
+    "original_sha256": "03645251a4fdb63f8abcc55a6a1b6732d5b30100a05987a174a2c8215ca60324",
+    "original_bytes": 2744379,
+    "record_bytes": 7773,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_pitch_3_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/369599a6b5787f4faa28b40baf7460a6fe556e52091538ad34a5a43ef9d7e045.json.gz",
+    "original_sha256": "369599a6b5787f4faa28b40baf7460a6fe556e52091538ad34a5a43ef9d7e045",
+    "original_bytes": 2823096,
+    "record_bytes": 7776,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_pitch_3_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e6470e31e73c7132f77f210b1d4aae0cb5f14e8f8509c815b051264411add443.json.gz",
+    "original_sha256": "e6470e31e73c7132f77f210b1d4aae0cb5f14e8f8509c815b051264411add443",
+    "original_bytes": 2634869,
+    "record_bytes": 7774,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_pitch_4_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8ed94a93a9af5dc48c44651ca0817cb8664b59f872212eeafef2d8a7c124aa23.json.gz",
+    "original_sha256": "8ed94a93a9af5dc48c44651ca0817cb8664b59f872212eeafef2d8a7c124aa23",
+    "original_bytes": 2762042,
+    "record_bytes": 7764,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/r0_pitch_4_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/2e7c5a5a8b74fe77b7d44f3f7e8b9ebe91234ee9ece1f100ea2214dc986b2d51.json.gz",
+    "original_sha256": "2e7c5a5a8b74fe77b7d44f3f7e8b9ebe91234ee9ece1f100ea2214dc986b2d51",
+    "original_bytes": 2784429,
+    "record_bytes": 7783,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/pitch_1/seed.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b3db71a384473579c37d8202e17936b707e05f43b3cc101b292079c520471085.json.gz",
+    "original_sha256": "b3db71a384473579c37d8202e17936b707e05f43b3cc101b292079c520471085",
+    "original_bytes": 2758554,
+    "record_bytes": 7742,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/joint_pitch_4.01.json.gz": {
+    "record": "investigations/repository_data/legacy_records/41e46cc688d482f623530026868eadcc9fb9bc05cd337d7b332a21ed90e112bb.json.gz",
+    "original_sha256": "41e46cc688d482f623530026868eadcc9fb9bc05cd337d7b332a21ed90e112bb",
+    "original_bytes": 3007418,
+    "record_bytes": 7917,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/joint_pitch_6.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ece0778a9206139a8f8c7b62ba378427e202cb9199b4f2472bffacb32a775959.json.gz",
+    "original_sha256": "ece0778a9206139a8f8c7b62ba378427e202cb9199b4f2472bffacb32a775959",
+    "original_bytes": 2976919,
+    "record_bytes": 7875,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/joint_pitch_8.json.gz": {
+    "record": "investigations/repository_data/legacy_records/186dad3197fc29ad28a1670f23d785ffe2f180a65833626f2823ad04a165a0b1.json.gz",
+    "original_sha256": "186dad3197fc29ad28a1670f23d785ffe2f180a65833626f2823ad04a165a0b1",
+    "original_bytes": 2973790,
+    "record_bytes": 7891,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/joint_radius_0.0002.json.gz": {
+    "record": "investigations/repository_data/legacy_records/995da861df76a19eff0b4ba97b4b081c92d2b2b6a42884f020adfb3a6f4ec095.json.gz",
+    "original_sha256": "995da861df76a19eff0b4ba97b4b081c92d2b2b6a42884f020adfb3a6f4ec095",
+    "original_bytes": 6970868,
+    "record_bytes": 7905,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/joint_radius_0.0005.json.gz": {
+    "record": "investigations/repository_data/legacy_records/9f7c3ed48bef571533eed3351f8354863e9bb8ba94e953bcbb58a45478efe1f5.json.gz",
+    "original_sha256": "9f7c3ed48bef571533eed3351f8354863e9bb8ba94e953bcbb58a45478efe1f5",
+    "original_bytes": 2785463,
+    "record_bytes": 7897,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/lean_joint_pitch_4.01.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f3b1f5d8cac1eb317f848daf862228b4c1230415990357f05926ce7470529e7b.json.gz",
+    "original_sha256": "f3b1f5d8cac1eb317f848daf862228b4c1230415990357f05926ce7470529e7b",
+    "original_bytes": 2945435,
+    "record_bytes": 7905,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/lean_joint_pitch_6.json.gz": {
+    "record": "investigations/repository_data/legacy_records/5b8c0d51485b28f516f8a5e49e31c46818092ca37406e93cebed9aacca71db10.json.gz",
+    "original_sha256": "5b8c0d51485b28f516f8a5e49e31c46818092ca37406e93cebed9aacca71db10",
+    "original_bytes": 2923784,
+    "record_bytes": 7897,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_all_pitch_ratio_12.json.gz": {
+    "record": "investigations/repository_data/legacy_records/da8b084b2dbb1cedb6d965ed5e64e13284b41336c91e60c5f892cbeaf2438c64.json.gz",
+    "original_sha256": "da8b084b2dbb1cedb6d965ed5e64e13284b41336c91e60c5f892cbeaf2438c64",
+    "original_bytes": 2706516,
+    "record_bytes": 7863,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_all_pitch_ratio_16.json.gz": {
+    "record": "investigations/repository_data/legacy_records/4872cfba478b6a4c9c258c6c8c509b6cb7fbfba0f51bcbd53912f16b345c5180.json.gz",
+    "original_sha256": "4872cfba478b6a4c9c258c6c8c509b6cb7fbfba0f51bcbd53912f16b345c5180",
+    "original_bytes": 2548941,
+    "record_bytes": 7876,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_all_pitch_ratio_4.01.json.gz": {
+    "record": "investigations/repository_data/legacy_records/53f2458ebd9d59fc5a8423172c6cd796489267a313b582031bcd284d7058d51a.json.gz",
+    "original_sha256": "53f2458ebd9d59fc5a8423172c6cd796489267a313b582031bcd284d7058d51a",
+    "original_bytes": 2974816,
+    "record_bytes": 7844,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_all_pitch_ratio_6.json.gz": {
+    "record": "investigations/repository_data/legacy_records/dd5996ff1f8fc71cd01944c2c2c5366f28775e0ed7ba6a69b4705d3e097dc5c0.json.gz",
+    "original_sha256": "dd5996ff1f8fc71cd01944c2c2c5366f28775e0ed7ba6a69b4705d3e097dc5c0",
+    "original_bytes": 2831612,
+    "record_bytes": 7839,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_all_pitch_ratio_8.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f8e1b6b000bd341f9abc869657ddbcfe2205548105d76b519c4363d72af8bc5c.json.gz",
+    "original_sha256": "f8e1b6b000bd341f9abc869657ddbcfe2205548105d76b519c4363d72af8bc5c",
+    "original_bytes": 2760384,
+    "record_bytes": 7825,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_all_radius_0.0002.json.gz": {
+    "record": "investigations/repository_data/legacy_records/67868342a7d11fb524351eed812a6474383510f990811e736c58cac50977ed93.json.gz",
+    "original_sha256": "67868342a7d11fb524351eed812a6474383510f990811e736c58cac50977ed93",
+    "original_bytes": 4218215,
+    "record_bytes": 7865,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_all_radius_0.0005.json.gz": {
+    "record": "investigations/repository_data/legacy_records/41821b3f24a060325b048b020e682b18e077dfeb9b7d8cf897976c319670f926.json.gz",
+    "original_sha256": "41821b3f24a060325b048b020e682b18e077dfeb9b7d8cf897976c319670f926",
+    "original_bytes": 2800877,
+    "record_bytes": 7840,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_all_radius_0.002.json.gz": {
+    "record": "investigations/repository_data/legacy_records/de09d9b89fb9d2a47ef079ad1801737734813f62126be61f34cc2c3eca9c9640.json.gz",
+    "original_sha256": "de09d9b89fb9d2a47ef079ad1801737734813f62126be61f34cc2c3eca9c9640",
+    "original_bytes": 3774271,
+    "record_bytes": 7727,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_combined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/654e00383845b0f587500fceef24b96650bba20559ce1647261c16eb936008d4.json.gz",
+    "original_sha256": "654e00383845b0f587500fceef24b96650bba20559ce1647261c16eb936008d4",
+    "original_bytes": 2828470,
+    "record_bytes": 7883,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_battery_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/646d7f12239e9981658ffe151217cfa19d7ee92958b778cdae73d29b1014c897.json.gz",
+    "original_sha256": "646d7f12239e9981658ffe151217cfa19d7ee92958b778cdae73d29b1014c897",
+    "original_bytes": 2890931,
+    "record_bytes": 7842,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_battery_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/4dfcffa86a778dcb401a3f0ecd89fea4388c926b3bf4383924a3c25276cbd2fd.json.gz",
+    "original_sha256": "4dfcffa86a778dcb401a3f0ecd89fea4388c926b3bf4383924a3c25276cbd2fd",
+    "original_bytes": 2890930,
+    "record_bytes": 7847,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_battery_MWh_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b087a3123e57fb6c200daa89261a6dddea2ad33ee2cdd24e0989262beba197bd.json.gz",
+    "original_sha256": "b087a3123e57fb6c200daa89261a6dddea2ad33ee2cdd24e0989262beba197bd",
+    "original_bytes": 2797960,
+    "record_bytes": 7876,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_battery_MWh_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3c47cd621a188323a5194f74ec509fe6c3d55503865477424b492b488c9b8bba.json.gz",
+    "original_sha256": "3c47cd621a188323a5194f74ec509fe6c3d55503865477424b492b488c9b8bba",
+    "original_bytes": 2962850,
+    "record_bytes": 7874,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_burn_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/737cf30c055974b6c0bf2b1edcb4d9831a9ef3c4bcfa3742b6db2c52bbc471c3.json.gz",
+    "original_sha256": "737cf30c055974b6c0bf2b1edcb4d9831a9ef3c4bcfa3742b6db2c52bbc471c3",
+    "original_bytes": 4684818,
+    "record_bytes": 7874,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_burn_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/87ae147a1cc6cbc6d491c55991582ce0aefc6d321779f630e68a6d71e2031a16.json.gz",
+    "original_sha256": "87ae147a1cc6cbc6d491c55991582ce0aefc6d321779f630e68a6d71e2031a16",
+    "original_bytes": 2791415,
+    "record_bytes": 7816,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_bus_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/23bb29de13cbcd881e58cb3baa18f2715eb180bf5635c81266a3f65f029e89e6.json.gz",
+    "original_sha256": "23bb29de13cbcd881e58cb3baa18f2715eb180bf5635c81266a3f65f029e89e6",
+    "original_bytes": 2994541,
+    "record_bytes": 7847,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_coast_motor_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/a812a44b962c78a824b90dfed593bdba3039481d263075b7d4ed61d37d692df9.json.gz",
+    "original_sha256": "a812a44b962c78a824b90dfed593bdba3039481d263075b7d4ed61d37d692df9",
+    "original_bytes": 2933742,
+    "record_bytes": 7861,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_coast_motor_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/22c492c17df0a6266ad138e0505161fd3f399f84412717062412e0ea9a5ba888.json.gz",
+    "original_sha256": "22c492c17df0a6266ad138e0505161fd3f399f84412717062412e0ea9a5ba888",
+    "original_bytes": 2879717,
+    "record_bytes": 7845,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_isp_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/a1df23815d430cce4222f5102d97af0c9242d4c41da8592854fcb35af0dbc20f.json.gz",
+    "original_sha256": "a1df23815d430cce4222f5102d97af0c9242d4c41da8592854fcb35af0dbc20f",
+    "original_bytes": 2895427,
+    "record_bytes": 7849,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_isp_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/df437e4e8f36b25b4c1e84a05a7733877b68ecca10a292b0fa843a7b5d245116.json.gz",
+    "original_sha256": "df437e4e8f36b25b4c1e84a05a7733877b68ecca10a292b0fa843a7b5d245116",
+    "original_bytes": 4474609,
+    "record_bytes": 7878,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_motor_0_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/1f61f5428e29d201fc3ea9ad45a40c9c05051fb798f8616096bd02d3b4465a9e.json.gz",
+    "original_sha256": "1f61f5428e29d201fc3ea9ad45a40c9c05051fb798f8616096bd02d3b4465a9e",
+    "original_bytes": 3018429,
+    "record_bytes": 7857,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_motor_0_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/6baaf59643f7288474cca993ccd8c4aa157ce1511c930ee8c019c42f8e157fe1.json.gz",
+    "original_sha256": "6baaf59643f7288474cca993ccd8c4aa157ce1511c930ee8c019c42f8e157fe1",
+    "original_bytes": 2978690,
+    "record_bytes": 7848,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_motor_1_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/21045b5c57ca9b2d3056d80e21dfd91bb39cc68b86790d23bc1be6715e060c0b.json.gz",
+    "original_sha256": "21045b5c57ca9b2d3056d80e21dfd91bb39cc68b86790d23bc1be6715e060c0b",
+    "original_bytes": 2958527,
+    "record_bytes": 7874,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_motor_1_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/95608b1a36a2a62fa1e81b9ccf80929b885d48613075d7f0a42f6a771b3be023.json.gz",
+    "original_sha256": "95608b1a36a2a62fa1e81b9ccf80929b885d48613075d7f0a42f6a771b3be023",
+    "original_bytes": 2862075,
+    "record_bytes": 7864,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_motor_2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0cc001ef5ab29f5bf78dd2ee03777663090745c8ea0d38a99af2c9da01233510.json.gz",
+    "original_sha256": "0cc001ef5ab29f5bf78dd2ee03777663090745c8ea0d38a99af2c9da01233510",
+    "original_bytes": 2933188,
+    "record_bytes": 7860,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_motor_2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/1b1cc12f932c3894b1b57a479f196797c18b1da68975e46c80368623cb18864d.json.gz",
+    "original_sha256": "1b1cc12f932c3894b1b57a479f196797c18b1da68975e46c80368623cb18864d",
+    "original_bytes": 2928561,
+    "record_bytes": 7848,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_motor_3_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b3f1bb8340bdadd668253f6fd1dc2191dc9ecd9c6a9d26e586e7ce0e1dfda3bb.json.gz",
+    "original_sha256": "b3f1bb8340bdadd668253f6fd1dc2191dc9ecd9c6a9d26e586e7ce0e1dfda3bb",
+    "original_bytes": 2960132,
+    "record_bytes": 7854,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_motor_3_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/7a9d8405c4c3b6b6feb2b53f0a0e1380c38bc1acb152d018410ce0679109b020.json.gz",
+    "original_sha256": "7a9d8405c4c3b6b6feb2b53f0a0e1380c38bc1acb152d018410ce0679109b020",
+    "original_bytes": 2871129,
+    "record_bytes": 7809,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_plant_electric_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/6054b737cf2063e1152db5717f21030e3eb3474998a3cffc2a7e4cab6872c4bf.json.gz",
+    "original_sha256": "6054b737cf2063e1152db5717f21030e3eb3474998a3cffc2a7e4cab6872c4bf",
+    "original_bytes": 2946043,
+    "record_bytes": 7849,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_plant_electric_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/67f6eebd950af3ddf17af7e5de7b8be9571b031281434011a20741fa7bf33d36.json.gz",
+    "original_sha256": "67f6eebd950af3ddf17af7e5de7b8be9571b031281434011a20741fa7bf33d36",
+    "original_bytes": 2880963,
+    "record_bytes": 7855,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_plant_flow_kg_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/6f9ebadd325bb0938010dc357c5d30d0e0190eeb432b9e5f08c5412b886ca03e.json.gz",
+    "original_sha256": "6f9ebadd325bb0938010dc357c5d30d0e0190eeb432b9e5f08c5412b886ca03e",
+    "original_bytes": 2974846,
+    "record_bytes": 7850,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_plant_flow_kg_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8dff4f6ddf54ac8160a9fe5358ab80ed372975cf1d18438ec2f7b03e2860293f.json.gz",
+    "original_sha256": "8dff4f6ddf54ac8160a9fe5358ab80ed372975cf1d18438ec2f7b03e2860293f",
+    "original_bytes": 2792860,
+    "record_bytes": 7849,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_solar_area_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/40f71b09550fcc226f70c67331677879c000e2826ba87439df3e4a80bcc3f690.json.gz",
+    "original_sha256": "40f71b09550fcc226f70c67331677879c000e2826ba87439df3e4a80bcc3f690",
+    "original_bytes": 2829062,
+    "record_bytes": 7835,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_solar_area_m2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/13c64f80d7e0592ee9b4300be150b014278ef972bab3ed27fc73b45d6147920f.json.gz",
+    "original_sha256": "13c64f80d7e0592ee9b4300be150b014278ef972bab3ed27fc73b45d6147920f",
+    "original_bytes": 2913320,
+    "record_bytes": 7849,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_warm_radiator_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ab7236c18860ac68fbd4df1c020680aef34d4862f318c503bb8665ce282827c5.json.gz",
+    "original_sha256": "ab7236c18860ac68fbd4df1c020680aef34d4862f318c503bb8665ce282827c5",
+    "original_bytes": 2870015,
+    "record_bytes": 7846,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_warm_radiator_m2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ab1ee2ec00fd1ff403d477088dae5cbe4243c4750e35a21c922cb1d99367e81f.json.gz",
+    "original_sha256": "ab1ee2ec00fd1ff403d477088dae5cbe4243c4750e35a21c922cb1d99367e81f",
+    "original_bytes": 2961641,
+    "record_bytes": 7836,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_warm_store_kg_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/7bc56d29ad39592c9aff2356f54d5433a31e05e1360e18ba9be71257c39fd6e8.json.gz",
+    "original_sha256": "7bc56d29ad39592c9aff2356f54d5433a31e05e1360e18ba9be71257c39fd6e8",
+    "original_bytes": 2849420,
+    "record_bytes": 7836,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_hw_warm_store_kg_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d9be2d0662fa2ea82f8fcedf88ca3924d9105e086ffe90ce172a7c65cc138201.json.gz",
+    "original_sha256": "d9be2d0662fa2ea82f8fcedf88ca3924d9105e086ffe90ce172a7c65cc138201",
+    "original_bytes": 3008311,
+    "record_bytes": 7850,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_pitch_0_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3c2958ece123bd6a825c3fb67713b7efa370282c7fb688f111f76d1ea05bdf16.json.gz",
+    "original_sha256": "3c2958ece123bd6a825c3fb67713b7efa370282c7fb688f111f76d1ea05bdf16",
+    "original_bytes": 2921131,
+    "record_bytes": 7875,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_pitch_0_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e87fdd9438e1dbe2fb0cb2a64ea66c906c1f4cdd3d4b6753e4822a9e0d8ab6ed.json.gz",
+    "original_sha256": "e87fdd9438e1dbe2fb0cb2a64ea66c906c1f4cdd3d4b6753e4822a9e0d8ab6ed",
+    "original_bytes": 2827419,
+    "record_bytes": 7850,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_pitch_1_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f63575854c5b9f198a07a7287ec47cfbd858bb42e2cb8935f26d28ade71866f9.json.gz",
+    "original_sha256": "f63575854c5b9f198a07a7287ec47cfbd858bb42e2cb8935f26d28ade71866f9",
+    "original_bytes": 2831988,
+    "record_bytes": 7855,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_pitch_1_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/bd350b2b13a796094a9f940bdf7db72b9a9d5936b7a6c69e5242473f00271897.json.gz",
+    "original_sha256": "bd350b2b13a796094a9f940bdf7db72b9a9d5936b7a6c69e5242473f00271897",
+    "original_bytes": 2798104,
+    "record_bytes": 7843,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_pitch_2_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/132a7f14ce93b5a28d9b210bf9b739eaae2469e50b1af0d27f2b2e64287141c4.json.gz",
+    "original_sha256": "132a7f14ce93b5a28d9b210bf9b739eaae2469e50b1af0d27f2b2e64287141c4",
+    "original_bytes": 2804685,
+    "record_bytes": 7850,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_pitch_2_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/df6b90acac6303b8e4a24d91ca77922cd15ceabf4852ff522672e3358055dde8.json.gz",
+    "original_sha256": "df6b90acac6303b8e4a24d91ca77922cd15ceabf4852ff522672e3358055dde8",
+    "original_bytes": 2735280,
+    "record_bytes": 7851,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_pitch_3_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/424ba61aa1b57e3ac606ec641b71f9fe6710379a3f4ed53b98af380009481cb0.json.gz",
+    "original_sha256": "424ba61aa1b57e3ac606ec641b71f9fe6710379a3f4ed53b98af380009481cb0",
+    "original_bytes": 2699133,
+    "record_bytes": 7873,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_pitch_3_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/199794d6b34679287da30ce2ae0a3b34aaa091f5b361c57d11e07e37cd1f24ed.json.gz",
+    "original_sha256": "199794d6b34679287da30ce2ae0a3b34aaa091f5b361c57d11e07e37cd1f24ed",
+    "original_bytes": 2915769,
+    "record_bytes": 7862,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_pitch_4_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/c80ae0a05565fdeb5f8566e07d0b4102d708dcf35ce03684805e9b4daa0eb608.json.gz",
+    "original_sha256": "c80ae0a05565fdeb5f8566e07d0b4102d708dcf35ce03684805e9b4daa0eb608",
+    "original_bytes": 2788099,
+    "record_bytes": 7848,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_pitch_4_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f98e393255890be96aedcd4024bc7627b5804edc7a07420531850c6f38a3e1ba.json.gz",
+    "original_sha256": "f98e393255890be96aedcd4024bc7627b5804edc7a07420531850c6f38a3e1ba",
+    "original_bytes": 2920815,
+    "record_bytes": 7875,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_radius_0_0.5.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d4bf03e337cb30bc6f2b5298459e24e66d7d993d53d8134200174b32febcc8ea.json.gz",
+    "original_sha256": "d4bf03e337cb30bc6f2b5298459e24e66d7d993d53d8134200174b32febcc8ea",
+    "original_bytes": 2848992,
+    "record_bytes": 7838,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_radius_0_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/74d0bb835fd05a42ed145fa347cd4e5ec66b389dbede0578508952aac1c3dd0d.json.gz",
+    "original_sha256": "74d0bb835fd05a42ed145fa347cd4e5ec66b389dbede0578508952aac1c3dd0d",
+    "original_bytes": 3859425,
+    "record_bytes": 7846,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_radius_1_0.5.json.gz": {
+    "record": "investigations/repository_data/legacy_records/4f6b1118e0d4f1a5a5d1ceb99aa5ba9b9d0ce9ff5286742b1483fc4945e41fbd.json.gz",
+    "original_sha256": "4f6b1118e0d4f1a5a5d1ceb99aa5ba9b9d0ce9ff5286742b1483fc4945e41fbd",
+    "original_bytes": 2916538,
+    "record_bytes": 7871,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_radius_1_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8c046b9633c006a0d76c1d1bc8d26a065cc365513df5eade584c473d47204ace.json.gz",
+    "original_sha256": "8c046b9633c006a0d76c1d1bc8d26a065cc365513df5eade584c473d47204ace",
+    "original_bytes": 3204747,
+    "record_bytes": 7822,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_radius_2_0.5.json.gz": {
+    "record": "investigations/repository_data/legacy_records/a3d0faf49080e20d839df5b40affd95e39a390924961f5519f2bbc879d6f6e55.json.gz",
+    "original_sha256": "a3d0faf49080e20d839df5b40affd95e39a390924961f5519f2bbc879d6f6e55",
+    "original_bytes": 2929289,
+    "record_bytes": 7877,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_radius_2_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/9a6de0f51784e5069e3ed2a6cf680907605b716f1556b1d9c211be2f78291623.json.gz",
+    "original_sha256": "9a6de0f51784e5069e3ed2a6cf680907605b716f1556b1d9c211be2f78291623",
+    "original_bytes": 2926356,
+    "record_bytes": 7752,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_radius_3_0.5.json.gz": {
+    "record": "investigations/repository_data/legacy_records/631e3e6d9d6114f5f1a36174871c6b08cfde5f288c136eb1cefb47db7fc8a8fa.json.gz",
+    "original_sha256": "631e3e6d9d6114f5f1a36174871c6b08cfde5f288c136eb1cefb47db7fc8a8fa",
+    "original_bytes": 2790083,
+    "record_bytes": 7825,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_radius_3_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/161c2c45511b64c60980b59c002954181b541676f9aa4c1ddddde528ac30b330.json.gz",
+    "original_sha256": "161c2c45511b64c60980b59c002954181b541676f9aa4c1ddddde528ac30b330",
+    "original_bytes": 2739442,
+    "record_bytes": 7860,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_radius_4_0.5.json.gz": {
+    "record": "investigations/repository_data/legacy_records/2b326eb5b7fa971e9d2974b19423c451f30e9ab48d14eed081ffef6498dfe560.json.gz",
+    "original_sha256": "2b326eb5b7fa971e9d2974b19423c451f30e9ab48d14eed081ffef6498dfe560",
+    "original_bytes": 2907182,
+    "record_bytes": 7864,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/r0_radius_4_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f9c8cf6dd05731b4ad2b5c2934c4c34cda86f0f3dc5b8bc746b12a959efc6c18.json.gz",
+    "original_sha256": "f9c8cf6dd05731b4ad2b5c2934c4c34cda86f0f3dc5b8bc746b12a959efc6c18",
+    "original_bytes": 2890922,
+    "record_bytes": 7840,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_0.1/seed.json.gz": {
+    "record": "investigations/repository_data/legacy_records/73e23bc86584b95d108e0028889bc6190351af8468004c66b95b2ee7e24504eb.json.gz",
+    "original_sha256": "73e23bc86584b95d108e0028889bc6190351af8468004c66b95b2ee7e24504eb",
+    "original_bytes": 2831596,
+    "record_bytes": 7826,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/geometry_combined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/9d18e80c4cea3ff9fa88707ed0013b61f90585cbfee79bcb432561c72c1b0fdb.json.gz",
+    "original_sha256": "9d18e80c4cea3ff9fa88707ed0013b61f90585cbfee79bcb432561c72c1b0fdb",
+    "original_bytes": 2824229,
+    "record_bytes": 7722,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/joint_pitch_6.json.gz": {
+    "record": "investigations/repository_data/legacy_records/5db970cd877bdce2d8ebdf4d3ce7e609a610796cf6dfde6a8d179b1c258e9b86.json.gz",
+    "original_sha256": "5db970cd877bdce2d8ebdf4d3ce7e609a610796cf6dfde6a8d179b1c258e9b86",
+    "original_bytes": 3530736,
+    "record_bytes": 7875,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/joint_pitch_8.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ef5ca305980f5f9cee7c4dc7a008c3e85aea8b84a675eddfe993cd4760488859.json.gz",
+    "original_sha256": "ef5ca305980f5f9cee7c4dc7a008c3e85aea8b84a675eddfe993cd4760488859",
+    "original_bytes": 2898503,
+    "record_bytes": 7867,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/joint_radius_0.0002.json.gz": {
+    "record": "investigations/repository_data/legacy_records/a2e10f7acdd25a145135a06650d6fc1206469a662baae2334fe4565b7f497130.json.gz",
+    "original_sha256": "a2e10f7acdd25a145135a06650d6fc1206469a662baae2334fe4565b7f497130",
+    "original_bytes": 6005908,
+    "record_bytes": 7870,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/joint_radius_0.0005.json.gz": {
+    "record": "investigations/repository_data/legacy_records/7f17e2a7ac42719d38ca80cb646c9b694ed7624539b3d9df38e1130136a16a49.json.gz",
+    "original_sha256": "7f17e2a7ac42719d38ca80cb646c9b694ed7624539b3d9df38e1130136a16a49",
+    "original_bytes": 3182742,
+    "record_bytes": 7869,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/lean_joint_pitch_6.json.gz": {
+    "record": "investigations/repository_data/legacy_records/91c580004ff96d581dd431a08789189af6bdf562bbf2c3d3983cba014b517858.json.gz",
+    "original_sha256": "91c580004ff96d581dd431a08789189af6bdf562bbf2c3d3983cba014b517858",
+    "original_bytes": 3406944,
+    "record_bytes": 7872,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_all_pitch_ratio_12.json.gz": {
+    "record": "investigations/repository_data/legacy_records/c63d88a8a2be718213d53afba6135fdd97ed011ddf57a38b1263ce8d950b86c1.json.gz",
+    "original_sha256": "c63d88a8a2be718213d53afba6135fdd97ed011ddf57a38b1263ce8d950b86c1",
+    "original_bytes": 2640876,
+    "record_bytes": 7852,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_all_pitch_ratio_16.json.gz": {
+    "record": "investigations/repository_data/legacy_records/74ffed168fdcb8fcb205cde81862a3afe8346ab4110515c87e92d1557442b58e.json.gz",
+    "original_sha256": "74ffed168fdcb8fcb205cde81862a3afe8346ab4110515c87e92d1557442b58e",
+    "original_bytes": 2495357,
+    "record_bytes": 7891,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_all_pitch_ratio_6.json.gz": {
+    "record": "investigations/repository_data/legacy_records/855deefef26fec4f6a64a86118973dbd2b3a7970e5d37c9c6ffabc7fe9f31d64.json.gz",
+    "original_sha256": "855deefef26fec4f6a64a86118973dbd2b3a7970e5d37c9c6ffabc7fe9f31d64",
+    "original_bytes": 3706582,
+    "record_bytes": 7842,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_all_pitch_ratio_8.json.gz": {
+    "record": "investigations/repository_data/legacy_records/37605111b7caf671d4aec5afe8109675d2dbbdaa7719686ee5de3173bb15cc8c.json.gz",
+    "original_sha256": "37605111b7caf671d4aec5afe8109675d2dbbdaa7719686ee5de3173bb15cc8c",
+    "original_bytes": 3171179,
+    "record_bytes": 7839,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_all_radius_0.0005.json.gz": {
+    "record": "investigations/repository_data/legacy_records/87cf60afc0e96eb6c13bb479f202a6c0b7bf4137a0a6cfb0aff6685c99883ac9.json.gz",
+    "original_sha256": "87cf60afc0e96eb6c13bb479f202a6c0b7bf4137a0a6cfb0aff6685c99883ac9",
+    "original_bytes": 3454388,
+    "record_bytes": 7846,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_all_radius_0.002.json.gz": {
+    "record": "investigations/repository_data/legacy_records/9c0d728d1c05029b013ac5e8ccc1b651d9f1c2c90f63ee137518f09847df6441.json.gz",
+    "original_sha256": "9c0d728d1c05029b013ac5e8ccc1b651d9f1c2c90f63ee137518f09847df6441",
+    "original_bytes": 3683810,
+    "record_bytes": 7811,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_combined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/5a005d66bac6fc74456b9fed95851af2f426e33f556463c169620f57627ab1c7.json.gz",
+    "original_sha256": "5a005d66bac6fc74456b9fed95851af2f426e33f556463c169620f57627ab1c7",
+    "original_bytes": 2838846,
+    "record_bytes": 7860,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_battery_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/27e8508e2b2c1ef1201186af4953252c5596adb06a77ea2fc7b73b95abc5e831.json.gz",
+    "original_sha256": "27e8508e2b2c1ef1201186af4953252c5596adb06a77ea2fc7b73b95abc5e831",
+    "original_bytes": 2741359,
+    "record_bytes": 7817,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_battery_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0e977379b40c6c842bc6f217c1eabac7ba9fdb910e415bdb5c5c3f0e6acc3055.json.gz",
+    "original_sha256": "0e977379b40c6c842bc6f217c1eabac7ba9fdb910e415bdb5c5c3f0e6acc3055",
+    "original_bytes": 2741359,
+    "record_bytes": 7822,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_battery_MWh_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d2b09393cbdb780ba837c7f6d7aec0d87dbffd682a00d9e40517abe11a0a11df.json.gz",
+    "original_sha256": "d2b09393cbdb780ba837c7f6d7aec0d87dbffd682a00d9e40517abe11a0a11df",
+    "original_bytes": 2696988,
+    "record_bytes": 7850,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_battery_MWh_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/c3de95650e215f9ff57e7e0669df1a1741cff5fb62145b651ea73574235c1243.json.gz",
+    "original_sha256": "c3de95650e215f9ff57e7e0669df1a1741cff5fb62145b651ea73574235c1243",
+    "original_bytes": 2747562,
+    "record_bytes": 7847,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_burn_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e452de144d8095607a5c00ec1ff129fa69818b33ad04aefc1f3a84ed30a3b277.json.gz",
+    "original_sha256": "e452de144d8095607a5c00ec1ff129fa69818b33ad04aefc1f3a84ed30a3b277",
+    "original_bytes": 4403111,
+    "record_bytes": 7843,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_burn_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ac7185d6a85fc1198f47df43df2ef769eb7b1a3563e8c55b3c1f0e435a1be4c1.json.gz",
+    "original_sha256": "ac7185d6a85fc1198f47df43df2ef769eb7b1a3563e8c55b3c1f0e435a1be4c1",
+    "original_bytes": 2772413,
+    "record_bytes": 7828,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_bus_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d72f6933e18999a52c17e7d29f2f7ce8be784d3341ebd099dcb826352386a1d2.json.gz",
+    "original_sha256": "d72f6933e18999a52c17e7d29f2f7ce8be784d3341ebd099dcb826352386a1d2",
+    "original_bytes": 2784601,
+    "record_bytes": 7850,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_coast_motor_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f17d404aaf585502b16da151463138b1d598ecafbd6fa658ae13bbaea8382e93.json.gz",
+    "original_sha256": "f17d404aaf585502b16da151463138b1d598ecafbd6fa658ae13bbaea8382e93",
+    "original_bytes": 2787414,
+    "record_bytes": 7835,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_coast_motor_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ef69541b5a31994b515c2b0468afdd0dee1941a3bfa524eb480ee287f63f9563.json.gz",
+    "original_sha256": "ef69541b5a31994b515c2b0468afdd0dee1941a3bfa524eb480ee287f63f9563",
+    "original_bytes": 2806841,
+    "record_bytes": 7813,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_isp_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8fdd82fff73965887d27a44ca97008564a10f91e2a613313c123fdf71a631d6a.json.gz",
+    "original_sha256": "8fdd82fff73965887d27a44ca97008564a10f91e2a613313c123fdf71a631d6a",
+    "original_bytes": 2737314,
+    "record_bytes": 7856,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_isp_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0dd7b446dfe635a4a95e9fae9efcccc552ccc1a7a54c156e0124e08b13ab07c1.json.gz",
+    "original_sha256": "0dd7b446dfe635a4a95e9fae9efcccc552ccc1a7a54c156e0124e08b13ab07c1",
+    "original_bytes": 3923658,
+    "record_bytes": 7860,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_motor_0_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/82151293ee82f1a7aa1f19ec1a975e21b42c817c8cc990ea10d1f7c313cb887c.json.gz",
+    "original_sha256": "82151293ee82f1a7aa1f19ec1a975e21b42c817c8cc990ea10d1f7c313cb887c",
+    "original_bytes": 3043657,
+    "record_bytes": 7858,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_motor_0_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/256618a7261b549ff438bd03bfa48a454560095c0d374b36ada871c94d228d10.json.gz",
+    "original_sha256": "256618a7261b549ff438bd03bfa48a454560095c0d374b36ada871c94d228d10",
+    "original_bytes": 2662410,
+    "record_bytes": 7836,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_motor_1_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/845fe2fa579d65db389df2e68dd424f2f24643adfc5aa7283d853b9e3745617f.json.gz",
+    "original_sha256": "845fe2fa579d65db389df2e68dd424f2f24643adfc5aa7283d853b9e3745617f",
+    "original_bytes": 2895735,
+    "record_bytes": 7840,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_motor_1_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8f7402caf49fbd125d8b9e36ef905b02952eb0e10fdfab50027724de99710806.json.gz",
+    "original_sha256": "8f7402caf49fbd125d8b9e36ef905b02952eb0e10fdfab50027724de99710806",
+    "original_bytes": 2772061,
+    "record_bytes": 7839,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_motor_2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/164b3ee04155549092bd27e060c9995e0139ab2ae44791020109ddc0767a4203.json.gz",
+    "original_sha256": "164b3ee04155549092bd27e060c9995e0139ab2ae44791020109ddc0767a4203",
+    "original_bytes": 2788680,
+    "record_bytes": 7832,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_motor_2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/efec6ad30bc0fdc02de52c441aeda655a90741fbded46ca0d238371e2d2610f8.json.gz",
+    "original_sha256": "efec6ad30bc0fdc02de52c441aeda655a90741fbded46ca0d238371e2d2610f8",
+    "original_bytes": 2774208,
+    "record_bytes": 7838,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_motor_3_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/6296d7426e0486281aaa0f7dce6a65e95359f95e6ff42e9aa79c14f626a9696f.json.gz",
+    "original_sha256": "6296d7426e0486281aaa0f7dce6a65e95359f95e6ff42e9aa79c14f626a9696f",
+    "original_bytes": 2819338,
+    "record_bytes": 7827,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_motor_3_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/cae9c4588053e9ff7588bbe91b4d74633779db86ff21cfec272144ffdb592d15.json.gz",
+    "original_sha256": "cae9c4588053e9ff7588bbe91b4d74633779db86ff21cfec272144ffdb592d15",
+    "original_bytes": 2679806,
+    "record_bytes": 7822,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_plant_electric_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f988ba9c6c5244f1918d68a02130e4c7d79977782b6f974360884a8622908391.json.gz",
+    "original_sha256": "f988ba9c6c5244f1918d68a02130e4c7d79977782b6f974360884a8622908391",
+    "original_bytes": 2778794,
+    "record_bytes": 7826,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_plant_electric_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3d98c13bbc01ef8d696bd5318febd8afcff5c4e5b64b67512dcc9869f6732c52.json.gz",
+    "original_sha256": "3d98c13bbc01ef8d696bd5318febd8afcff5c4e5b64b67512dcc9869f6732c52",
+    "original_bytes": 2739247,
+    "record_bytes": 7842,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_plant_flow_kg_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/c1669d5be7ddede3848c3c25a26244ad9bc2699358a7fe45758344b3a3af6f7e.json.gz",
+    "original_sha256": "c1669d5be7ddede3848c3c25a26244ad9bc2699358a7fe45758344b3a3af6f7e",
+    "original_bytes": 2725717,
+    "record_bytes": 7843,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_plant_flow_kg_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/07b922743d0e602faff2f3f3eda65b1735214213023016e75bb2352d9ccf75a3.json.gz",
+    "original_sha256": "07b922743d0e602faff2f3f3eda65b1735214213023016e75bb2352d9ccf75a3",
+    "original_bytes": 2761700,
+    "record_bytes": 7842,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_solar_area_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3030098faa43eda7b38865695c205554e7c29c7cfc4666a6b651e2172bbd4aa2.json.gz",
+    "original_sha256": "3030098faa43eda7b38865695c205554e7c29c7cfc4666a6b651e2172bbd4aa2",
+    "original_bytes": 2808412,
+    "record_bytes": 7835,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_solar_area_m2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/adb31ef6dc53f7eb18bb5663e670e8003f35da5573c1ffdf9f51d7f82881c850.json.gz",
+    "original_sha256": "adb31ef6dc53f7eb18bb5663e670e8003f35da5573c1ffdf9f51d7f82881c850",
+    "original_bytes": 2841319,
+    "record_bytes": 7821,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_warm_radiator_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b8f2b41268ed73b9d1d003b53b8267b2fd0743ace0229591847cb6944eed1cd8.json.gz",
+    "original_sha256": "b8f2b41268ed73b9d1d003b53b8267b2fd0743ace0229591847cb6944eed1cd8",
+    "original_bytes": 2725935,
+    "record_bytes": 7848,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_warm_radiator_m2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3cf4ced56af8f18224047bad37a0c090a5f8bec2031e24f8f5d4bfd7fec12108.json.gz",
+    "original_sha256": "3cf4ced56af8f18224047bad37a0c090a5f8bec2031e24f8f5d4bfd7fec12108",
+    "original_bytes": 2705923,
+    "record_bytes": 7840,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_warm_store_kg_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/5a59f3779bf4ea52edd8415c35ae67da9cfde9a9804e718db2b104c993433237.json.gz",
+    "original_sha256": "5a59f3779bf4ea52edd8415c35ae67da9cfde9a9804e718db2b104c993433237",
+    "original_bytes": 2525060,
+    "record_bytes": 7812,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_hw_warm_store_kg_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f9571e6508c6379562179c5f16f3dc6e9f07a81d7feff407e329c4d803f8303f.json.gz",
+    "original_sha256": "f9571e6508c6379562179c5f16f3dc6e9f07a81d7feff407e329c4d803f8303f",
+    "original_bytes": 2760739,
+    "record_bytes": 7809,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_pitch_0_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/5d14e9c79da0f13510ba790c7e29beb85b71da50d443f0c92a8d73d3709cb19c.json.gz",
+    "original_sha256": "5d14e9c79da0f13510ba790c7e29beb85b71da50d443f0c92a8d73d3709cb19c",
+    "original_bytes": 3500444,
+    "record_bytes": 7851,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_pitch_0_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/78a4635b4d296f351018438c6f3a17de739256fc7245cbb4bc649c5012e0a98a.json.gz",
+    "original_sha256": "78a4635b4d296f351018438c6f3a17de739256fc7245cbb4bc649c5012e0a98a",
+    "original_bytes": 2633881,
+    "record_bytes": 7834,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_pitch_1_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d9d79680eb9cb5414f8d25ebd30b5b4bbdfa3d0df251e7dd75ab011c2afec78c.json.gz",
+    "original_sha256": "d9d79680eb9cb5414f8d25ebd30b5b4bbdfa3d0df251e7dd75ab011c2afec78c",
+    "original_bytes": 2792143,
+    "record_bytes": 7811,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_pitch_1_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/9c58c19fdbe4365260afe11307dcf69e954066b63cbcec704dde264dfcd756fb.json.gz",
+    "original_sha256": "9c58c19fdbe4365260afe11307dcf69e954066b63cbcec704dde264dfcd756fb",
+    "original_bytes": 2718459,
+    "record_bytes": 7821,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_pitch_2_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/18c38a11ca8d5441de60cb692e4c333d315790e8f0a0735248d4bb488e2a670f.json.gz",
+    "original_sha256": "18c38a11ca8d5441de60cb692e4c333d315790e8f0a0735248d4bb488e2a670f",
+    "original_bytes": 2854770,
+    "record_bytes": 7813,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_pitch_2_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/afbfde22325a10e962fe2c5c1d9c2fc0be4170c314f78771dec8280464698bcc.json.gz",
+    "original_sha256": "afbfde22325a10e962fe2c5c1d9c2fc0be4170c314f78771dec8280464698bcc",
+    "original_bytes": 2753321,
+    "record_bytes": 7834,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_pitch_3_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/a72d9c3f1ef70958fef96faa825696bf794c1b5a5ddb046497ef7b270c22269d.json.gz",
+    "original_sha256": "a72d9c3f1ef70958fef96faa825696bf794c1b5a5ddb046497ef7b270c22269d",
+    "original_bytes": 2819358,
+    "record_bytes": 7811,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_pitch_3_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/417a489e3e8ba13aee2e787c51605c089ea56e44185810e11469650ab297dbfd.json.gz",
+    "original_sha256": "417a489e3e8ba13aee2e787c51605c089ea56e44185810e11469650ab297dbfd",
+    "original_bytes": 2697981,
+    "record_bytes": 7802,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_pitch_4_0.7.json.gz": {
+    "record": "investigations/repository_data/legacy_records/426d7dfc01c2f5f61a395b3ad37ab52c6da6ea5d7150ec70bb3d72b5a66ed27a.json.gz",
+    "original_sha256": "426d7dfc01c2f5f61a395b3ad37ab52c6da6ea5d7150ec70bb3d72b5a66ed27a",
+    "original_bytes": 2783274,
+    "record_bytes": 7807,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_pitch_4_1.4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/4367a454de9e551b6003109c9ad2fd28c3541f46bf5af09ae9a826669bc6da99.json.gz",
+    "original_sha256": "4367a454de9e551b6003109c9ad2fd28c3541f46bf5af09ae9a826669bc6da99",
+    "original_bytes": 2715851,
+    "record_bytes": 7838,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_radius_0_0.5.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ac67e3217bcef756fb7bc4da5a4f3c68a19e54b49dfa6441539da5e9ce3d69a7.json.gz",
+    "original_sha256": "ac67e3217bcef756fb7bc4da5a4f3c68a19e54b49dfa6441539da5e9ce3d69a7",
+    "original_bytes": 3566213,
+    "record_bytes": 7826,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_radius_0_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b656d43de9ba3392022f2f813dbb3107305297c020c478e6676be0f968ffd562.json.gz",
+    "original_sha256": "b656d43de9ba3392022f2f813dbb3107305297c020c478e6676be0f968ffd562",
+    "original_bytes": 4489969,
+    "record_bytes": 7831,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_radius_1_0.5.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8bbfd274deade1f0c67b6b935c8b2a63841d922e46f67e20938a2afe43a67ae6.json.gz",
+    "original_sha256": "8bbfd274deade1f0c67b6b935c8b2a63841d922e46f67e20938a2afe43a67ae6",
+    "original_bytes": 2823114,
+    "record_bytes": 7829,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_radius_1_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/99273f4d5d15f2dbbf6b372efca866075df1478ef52da7abd112a60c6ec71c93.json.gz",
+    "original_sha256": "99273f4d5d15f2dbbf6b372efca866075df1478ef52da7abd112a60c6ec71c93",
+    "original_bytes": 3180358,
+    "record_bytes": 7817,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_radius_2_0.5.json.gz": {
+    "record": "investigations/repository_data/legacy_records/036a71a3510ba37f5c72ebec5648f726625d9ae7e0ad33b960e29fdc48889b7e.json.gz",
+    "original_sha256": "036a71a3510ba37f5c72ebec5648f726625d9ae7e0ad33b960e29fdc48889b7e",
+    "original_bytes": 2799413,
+    "record_bytes": 7831,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_radius_2_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f8cbcfee2d30dd1091d94d47f629eebb4ac21aa4e8bf2635bc25c125cf5a069a.json.gz",
+    "original_sha256": "f8cbcfee2d30dd1091d94d47f629eebb4ac21aa4e8bf2635bc25c125cf5a069a",
+    "original_bytes": 2859335,
+    "record_bytes": 7851,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_radius_3_0.5.json.gz": {
+    "record": "investigations/repository_data/legacy_records/1fc65897af9bd7e031eb27eca54deafbb99e1d437c0ed0b01594bdbeb5fdf053.json.gz",
+    "original_sha256": "1fc65897af9bd7e031eb27eca54deafbb99e1d437c0ed0b01594bdbeb5fdf053",
+    "original_bytes": 2713385,
+    "record_bytes": 7806,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_radius_3_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/2354b3be8f06550b8def5ecf48e96e32a8d57f336c4186ffe9d63df8465abb07.json.gz",
+    "original_sha256": "2354b3be8f06550b8def5ecf48e96e32a8d57f336c4186ffe9d63df8465abb07",
+    "original_bytes": 2686207,
+    "record_bytes": 7810,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_radius_4_0.5.json.gz": {
+    "record": "investigations/repository_data/legacy_records/cf5f61e2c1501402c4c853d28d3f33a125dc74c253df58eea940735dd4d9794c.json.gz",
+    "original_sha256": "cf5f61e2c1501402c4c853d28d3f33a125dc74c253df58eea940735dd4d9794c",
+    "original_bytes": 2727838,
+    "record_bytes": 7828,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/r0_radius_4_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f31cf31a1da5078d048dd34359c80398b62fa12ec321bef7dd840ab228c6c4cd.json.gz",
+    "original_sha256": "f31cf31a1da5078d048dd34359c80398b62fa12ec321bef7dd840ab228c6c4cd",
+    "original_bytes": 2741354,
+    "record_bytes": 7813,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/radius_1/seed.json.gz": {
+    "record": "investigations/repository_data/legacy_records/a88d22466ecb0233b0e0a5e76ea9f0236a1d5f8704fc5cd2d1a97a431ac29a13.json.gz",
+    "original_sha256": "a88d22466ecb0233b0e0a5e76ea9f0236a1d5f8704fc5cd2d1a97a431ac29a13",
+    "original_bytes": 2757844,
+    "record_bytes": 7797,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/seed_0.1/baseline.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d9f99ca26d8e6c4c433777203107eb719e1aa89c4545fc29a5b5af71e2d4638e.json.gz",
+    "original_sha256": "d9f99ca26d8e6c4c433777203107eb719e1aa89c4545fc29a5b5af71e2d4638e",
+    "original_bytes": 2824263,
+    "record_bytes": 7734,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/seed_1/baseline.json.gz": {
+    "record": "investigations/repository_data/legacy_records/71ad46c4dcbb6d0e3aef9cd290e98404a0c18e4e9328fad03240d99eabb8d6a4.json.gz",
+    "original_sha256": "71ad46c4dcbb6d0e3aef9cd290e98404a0c18e4e9328fad03240d99eabb8d6a4",
+    "original_bytes": 2778608,
+    "record_bytes": 7726,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/seed_1/baseline_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f3026dbaf04689f50b1d4536453bcf6903bc86ead73db0d3a2e2494c206d44c8.json.gz",
+    "original_sha256": "f3026dbaf04689f50b1d4536453bcf6903bc86ead73db0d3a2e2494c206d44c8",
+    "original_bytes": 3618519,
+    "record_bytes": 7744,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/seed_1_repaired/baseline.json.gz": {
+    "record": "investigations/repository_data/legacy_records/398b6e5b1d101430599edde1917b50b74855bf4c041356589ea4cb0669573a64.json.gz",
+    "original_sha256": "398b6e5b1d101430599edde1917b50b74855bf4c041356589ea4cb0669573a64",
+    "original_bytes": 2758558,
+    "record_bytes": 7751,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/seed_1_repaired/baseline_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8ebe807d3cdaf4311706d94d17265900e99c2b052ec536ffcce8701197c77b6f.json.gz",
+    "original_sha256": "8ebe807d3cdaf4311706d94d17265900e99c2b052ec536ffcce8701197c77b6f",
+    "original_bytes": 3559650,
+    "record_bytes": 7757,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/verify_pitch_0.1/check_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3c7ce30fa365f3158030e3fb0ac97a275bc33afdcf2315c49c96373d1515fee4.json.gz",
+    "original_sha256": "3c7ce30fa365f3158030e3fb0ac97a275bc33afdcf2315c49c96373d1515fee4",
+    "original_bytes": 3681091,
+    "record_bytes": 7839,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/verify_pitch_1/check_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3f7c42f92b7b7212d4a716355e55628eb7d319a0eec03b5f8a9c1221513847c2.json.gz",
+    "original_sha256": "3f7c42f92b7b7212d4a716355e55628eb7d319a0eec03b5f8a9c1221513847c2",
+    "original_bytes": 3622633,
+    "record_bytes": 7807,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/verify_radius_0.1/check_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/2babdf1b909a71b43a98d90ce9ac173c6b1e749cd3fd76d3e381fa15953e4032.json.gz",
+    "original_sha256": "2babdf1b909a71b43a98d90ce9ac173c6b1e749cd3fd76d3e381fa15953e4032",
+    "original_bytes": 3725277,
+    "record_bytes": 7868,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/power_only/verify_radius_1/check_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f28b833d83182cd8e5b92f7bf0271a27af2e6efa779aac24d738dfcab6fc277f.json.gz",
+    "original_sha256": "f28b833d83182cd8e5b92f7bf0271a27af2e6efa779aac24d738dfcab6fc277f",
+    "original_bytes": 3703679,
+    "record_bytes": 7697,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/pressure_continuation/p105/replay.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ffec452f2b3e6903543980641074031fc23e908929e881f5a88a31aeabdb787e.json.gz",
+    "original_sha256": "ffec452f2b3e6903543980641074031fc23e908929e881f5a88a31aeabdb787e",
+    "original_bytes": 5765149,
+    "record_bytes": 9535,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/pressure_continuation/p105/seed.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f292af6c0094b02c78be367eca084143df3f7fdc8280c67e077946ec043efad8.json.gz",
+    "original_sha256": "f292af6c0094b02c78be367eca084143df3f7fdc8280c67e077946ec043efad8",
+    "original_bytes": 4687967,
+    "record_bytes": 9558,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/pressure_continuation/p105/selected.json.gz": {
+    "record": "investigations/repository_data/legacy_records/14a70bc16b319db9cd44f6e850c1d25a6c4e0f36e3159b95e56e3a78f74a956b.json.gz",
+    "original_sha256": "14a70bc16b319db9cd44f6e850c1d25a6c4e0f36e3159b95e56e3a78f74a956b",
+    "original_bytes": 4710484,
+    "record_bytes": 9534,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/pressure_continuation/p110/seed.json.gz": {
+    "record": "investigations/repository_data/legacy_records/a63dd3d820ffe254c3fc4ffc85e3ba5fcbe0515ddc48862456c9e502af48fe07.json.gz",
+    "original_sha256": "a63dd3d820ffe254c3fc4ffc85e3ba5fcbe0515ddc48862456c9e502af48fe07",
+    "original_bytes": 4786159,
+    "record_bytes": 9587,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/rack_optimization/best.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d4667ff890619a3c3c3cda26f5a9032880e340527b8c6e8d03a6ad2505df36e0.json.gz",
+    "original_sha256": "d4667ff890619a3c3c3cda26f5a9032880e340527b8c6e8d03a6ad2505df36e0",
+    "original_bytes": 2745227,
+    "record_bytes": 8063,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/rack_seed_probes/case_3.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e365bfd05a422c2a5c6c1a40351e69d41e5eaa1fc985101dae0db698eba9648b.json.gz",
+    "original_sha256": "e365bfd05a422c2a5c6c1a40351e69d41e5eaa1fc985101dae0db698eba9648b",
+    "original_bytes": 3102504,
+    "record_bytes": 7299,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/rack_wide_optimization/best.json.gz": {
+    "record": "investigations/repository_data/legacy_records/7c0d3289ddc91aedd74a9c08c9bff34e1898f23c531e55c267645fc7f220ebe1.json.gz",
+    "original_sha256": "7c0d3289ddc91aedd74a9c08c9bff34e1898f23c531e55c267645fc7f220ebe1",
+    "original_bytes": 2364404,
+    "record_bytes": 7273,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/reduced_coordinates/baseline.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3aaae9bfdd1875b6d51fb1578f00a98e1457e1c01145db0c4aea7799ab6267c6.json.gz",
+    "original_sha256": "3aaae9bfdd1875b6d51fb1578f00a98e1457e1c01145db0c4aea7799ab6267c6",
+    "original_bytes": 4649306,
+    "record_bytes": 9571,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/reduced_coordinates/rack_minus_1pct.json.gz": {
+    "record": "investigations/repository_data/legacy_records/73c2d53a953f19119b9e9e3ef710782bf075d452e2422ed2c4f52d6559c8a630.json.gz",
+    "original_sha256": "73c2d53a953f19119b9e9e3ef710782bf075d452e2422ed2c4f52d6559c8a630",
+    "original_bytes": 4693787,
+    "record_bytes": 9563,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/reduced_coordinates/rack_plus_1pct.json.gz": {
+    "record": "investigations/repository_data/legacy_records/7756d119172c5a90a20d1ccbb8410306827f7c3ea38c38ccf63b8f4f7d013680.json.gz",
+    "original_sha256": "7756d119172c5a90a20d1ccbb8410306827f7c3ea38c38ccf63b8f4f7d013680",
+    "original_bytes": 4714652,
+    "record_bytes": 9532,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/reduced_optimization/pressure/replay.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e6013253ad01195114bb6788ba9ae1fb57b9d2b657c998bbb7189cff43a97bbd.json.gz",
+    "original_sha256": "e6013253ad01195114bb6788ba9ae1fb57b9d2b657c998bbb7189cff43a97bbd",
+    "original_bytes": 15405920,
+    "record_bytes": 9527,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/reduced_optimization/pressure/selected.json.gz": {
+    "record": "investigations/repository_data/legacy_records/66025c83aa82faefdb8d36be5fc5cd4aed8697e3288f8e9259bee59eafcfa6e8.json.gz",
+    "original_sha256": "66025c83aa82faefdb8d36be5fc5cd4aed8697e3288f8e9259bee59eafcfa6e8",
+    "original_bytes": 10045146,
+    "record_bytes": 9565,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/reduced_optimization/pressure_wide_closed/replay.json.gz": {
+    "record": "investigations/repository_data/legacy_records/732d0de270ba5a042d1ee50034b6ca075a62a5c92ec38eaeb42cacecfea528ed.json.gz",
+    "original_sha256": "732d0de270ba5a042d1ee50034b6ca075a62a5c92ec38eaeb42cacecfea528ed",
+    "original_bytes": 23257523,
+    "record_bytes": 9542,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/reduced_optimization/pressure_wide_closed/seed.json.gz": {
+    "record": "investigations/repository_data/legacy_records/9697e6114f8a6b5835f0fdedeeb97dc41d603159f4365458758142a01271b1c3.json.gz",
+    "original_sha256": "9697e6114f8a6b5835f0fdedeeb97dc41d603159f4365458758142a01271b1c3",
+    "original_bytes": 15225111,
+    "record_bytes": 9544,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/reduced_optimization/pressure_wide_closed/selected.json.gz": {
+    "record": "investigations/repository_data/legacy_records/81fab1b21c6ba8e9519d1910cb99b27b2984e200fce575c622440133c397e374.json.gz",
+    "original_sha256": "81fab1b21c6ba8e9519d1910cb99b27b2984e200fce575c622440133c397e374",
+    "original_bytes": 15142766,
+    "record_bytes": 9578,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/reduced_optimization/pressure_wide_mass_reserve/low_rack_trial.json.gz": {
+    "record": "investigations/repository_data/legacy_records/5d5d98e94f6de08c14a190e5d5768e54ec149b9ad506c4021cdc6b7479eea69e.json.gz",
+    "original_sha256": "5d5d98e94f6de08c14a190e5d5768e54ec149b9ad506c4021cdc6b7479eea69e",
+    "original_bytes": 10914831,
+    "record_bytes": 9575,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/reduced_optimization/rack_mass/selected.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b0ec63d7dcda3d231db31c7a6c48a2dc3a6944d8cf32fec36374aca0b9eb49db.json.gz",
+    "original_sha256": "b0ec63d7dcda3d231db31c7a6c48a2dc3a6944d8cf32fec36374aca0b9eb49db",
+    "original_bytes": 3863500,
+    "record_bytes": 9573,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/reduced_optimization/rack_mass_precise/replay.json.gz": {
+    "record": "investigations/repository_data/legacy_records/6c324f76dd6aa591b54268183e29f7a42837ac7213d117ff34f60e3ffd5225f4.json.gz",
+    "original_sha256": "6c324f76dd6aa591b54268183e29f7a42837ac7213d117ff34f60e3ffd5225f4",
+    "original_bytes": 14814868,
+    "record_bytes": 9571,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/reduced_optimization/rack_mass_precise/selected.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e2c8ba1c5d39ef1f02a429eaa422c5f1025f1eadd424b1aa41a2242bea49301e.json.gz",
+    "original_sha256": "e2c8ba1c5d39ef1f02a429eaa422c5f1025f1eadd424b1aa41a2242bea49301e",
+    "original_bytes": 9556077,
+    "record_bytes": 9588,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/reduced_optimization/rack_mass_resolved/resolution_check_trajectory.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e2c8ba1c5d39ef1f02a429eaa422c5f1025f1eadd424b1aa41a2242bea49301e.json.gz",
+    "original_sha256": "e2c8ba1c5d39ef1f02a429eaa422c5f1025f1eadd424b1aa41a2242bea49301e",
+    "original_bytes": 9556077,
+    "record_bytes": 9590,
+    "source_subtree": "7bcf8b111005c3d680bfbd02e1223f20ceb7d5d2"
+  },
+  "results/transient/search/cycle_0.json.gz": {
+    "record": "investigations/repository_data/legacy_records/9709eee26d7f9e315845224102af16fde6659b26af5c895b82c990fd0f987d93.json.gz",
+    "original_sha256": "9709eee26d7f9e315845224102af16fde6659b26af5c895b82c990fd0f987d93",
+    "original_bytes": 2322637,
+    "record_bytes": 5808,
+    "source_subtree": "d3fa884fd601fa7c522393a23fb072a7d20d56eb"
+  },
+  "results/transient/search/cycle_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/dacecf41416c9720363b93a344c47b82d8fcca838d47ccba696253fbdcc094b3.json.gz",
+    "original_sha256": "dacecf41416c9720363b93a344c47b82d8fcca838d47ccba696253fbdcc094b3",
+    "original_bytes": 2338291,
+    "record_bytes": 5789,
+    "source_subtree": "d3fa884fd601fa7c522393a23fb072a7d20d56eb"
+  },
+  "results/transient/search/cycle_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b30494303b6495da166703a6cdf0b98a022149a16bd9754c2454f9b9c96d3ecb.json.gz",
+    "original_sha256": "b30494303b6495da166703a6cdf0b98a022149a16bd9754c2454f9b9c96d3ecb",
+    "original_bytes": 2245314,
+    "record_bytes": 5828,
+    "source_subtree": "d3fa884fd601fa7c522393a23fb072a7d20d56eb"
+  },
+  "results/transient/search/cycle_3.json.gz": {
+    "record": "investigations/repository_data/legacy_records/2a7738a8281a8648db40f129e073190f05e88c1879f9ec62baa92aaa122665db.json.gz",
+    "original_sha256": "2a7738a8281a8648db40f129e073190f05e88c1879f9ec62baa92aaa122665db",
+    "original_bytes": 2368260,
+    "record_bytes": 5809,
+    "source_subtree": "d3fa884fd601fa7c522393a23fb072a7d20d56eb"
+  },
+  "results/transient/search/cycle_4.json.gz": {
+    "record": "investigations/repository_data/legacy_records/31cfc36b5a0da105fc107d812e356e303c8192d03f84a757538f80ab7b51cb3b.json.gz",
+    "original_sha256": "31cfc36b5a0da105fc107d812e356e303c8192d03f84a757538f80ab7b51cb3b",
+    "original_bytes": 2341236,
+    "record_bytes": 5821,
+    "source_subtree": "d3fa884fd601fa7c522393a23fb072a7d20d56eb"
+  },
+  "results/transient/search/cycle_5.json.gz": {
+    "record": "investigations/repository_data/legacy_records/efeba89655b6b6fe58205bc5c10688fb79ae1b41469e67d614c4d66c1ae889f2.json.gz",
+    "original_sha256": "efeba89655b6b6fe58205bc5c10688fb79ae1b41469e67d614c4d66c1ae889f2",
+    "original_bytes": 4251163,
+    "record_bytes": 6120,
+    "source_subtree": "d3fa884fd601fa7c522393a23fb072a7d20d56eb"
+  },
+  "results/transient/sizing/cycle_0.json.gz": {
+    "record": "investigations/repository_data/legacy_records/26c664ef141e3b1bdfa67b68c44c3f0ca0c5f3dbac81032440a94fb38663ede9.json.gz",
+    "original_sha256": "26c664ef141e3b1bdfa67b68c44c3f0ca0c5f3dbac81032440a94fb38663ede9",
+    "original_bytes": 2295067,
+    "record_bytes": 5723,
+    "source_subtree": "d3fa884fd601fa7c522393a23fb072a7d20d56eb"
+  },
+  "results/transient/sizing/cycle_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/450e26028eed3451756f6b59074d1df31d52ab3af6a30ceb62cb49b801aef5c5.json.gz",
+    "original_sha256": "450e26028eed3451756f6b59074d1df31d52ab3af6a30ceb62cb49b801aef5c5",
+    "original_bytes": 2374068,
+    "record_bytes": 5702,
+    "source_subtree": "d3fa884fd601fa7c522393a23fb072a7d20d56eb"
+  },
+  "results/transient/sizing/cycle_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f6a49961275497f25bc53a2fd61c75056ea7e90aa03151feb42e1b8c20244176.json.gz",
+    "original_sha256": "f6a49961275497f25bc53a2fd61c75056ea7e90aa03151feb42e1b8c20244176",
+    "original_bytes": 1760815,
+    "record_bytes": 5664,
+    "source_subtree": "d3fa884fd601fa7c522393a23fb072a7d20d56eb"
+  },
+  "results/transient/skin_friction/cycle_0.json.gz": {
+    "record": "investigations/repository_data/legacy_records/61aea7fab4aebc4825a89850ecd2cc137e575ec946031b065a940d33fa2d2373.json.gz",
+    "original_sha256": "61aea7fab4aebc4825a89850ecd2cc137e575ec946031b065a940d33fa2d2373",
+    "original_bytes": 1829281,
+    "record_bytes": 6083,
+    "source_subtree": "d3fa884fd601fa7c522393a23fb072a7d20d56eb"
+  },
+  "results/transient/skin_friction/cycle_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/789adcf4862c2ab1b0a86c30c1d821774d187ce42b90ee685a84f7a0f579e058.json.gz",
+    "original_sha256": "789adcf4862c2ab1b0a86c30c1d821774d187ce42b90ee685a84f7a0f579e058",
+    "original_bytes": 1784056,
+    "record_bytes": 6178,
+    "source_subtree": "d3fa884fd601fa7c522393a23fb072a7d20d56eb"
+  },
+  "results/transient/skin_friction/cycle_2.json.gz": {
+    "record": "investigations/repository_data/legacy_records/a5b13f28547e2d3743fd938fc572de3c5acc442a061ade5ec916722bf7c696d9.json.gz",
+    "original_sha256": "a5b13f28547e2d3743fd938fc572de3c5acc442a061ade5ec916722bf7c696d9",
+    "original_bytes": 1773936,
+    "record_bytes": 6172,
+    "source_subtree": "d3fa884fd601fa7c522393a23fb072a7d20d56eb"
+  },
+  "results/transient/skin_friction/cycle_3.json.gz": {
+    "record": "investigations/repository_data/legacy_records/cdcca780705102143ace0a38a5a260bd5e200c57389a4209077501532137ed9f.json.gz",
+    "original_sha256": "cdcca780705102143ace0a38a5a260bd5e200c57389a4209077501532137ed9f",
+    "original_bytes": 1825084,
+    "record_bytes": 6158,
+    "source_subtree": "d3fa884fd601fa7c522393a23fb072a7d20d56eb"
+  },
+  "results/transient/staged/bypass/baseline.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0026be31c4534a327bd3e08ab2ece4ccb1cbdc8d2bc1337f20280f504edcf272.json.gz",
+    "original_sha256": "0026be31c4534a327bd3e08ab2ece4ccb1cbdc8d2bc1337f20280f504edcf272",
+    "original_bytes": 2129534,
+    "record_bytes": 7115,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass/baseline_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d151244c6a85db22e0b3a593dbd73a9cc8c375786eba4f164ef3d43518652e64.json.gz",
+    "original_sha256": "d151244c6a85db22e0b3a593dbd73a9cc8c375786eba4f164ef3d43518652e64",
+    "original_bytes": 2751782,
+    "record_bytes": 7118,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_reboost/isp_1500.json.gz": {
+    "record": "investigations/repository_data/legacy_records/2f306b18e2849bc65b8a8298688865b6c936334857879eaa74e4903ebf9b6bf6.json.gz",
+    "original_sha256": "2f306b18e2849bc65b8a8298688865b6c936334857879eaa74e4903ebf9b6bf6",
+    "original_bytes": 2199361,
+    "record_bytes": 7197,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_reboost/isp_2600.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b80964c0805f42edd9c4768c18a782d8c2ef06774c96078d7b5970b27bb1377b.json.gz",
+    "original_sha256": "b80964c0805f42edd9c4768c18a782d8c2ef06774c96078d7b5970b27bb1377b",
+    "original_bytes": 2056729,
+    "record_bytes": 7174,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_battery_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0ab8dd56473a9f4477e2e0f8f57ed031a030824c1d9bd255caac64476c48e533.json.gz",
+    "original_sha256": "0ab8dd56473a9f4477e2e0f8f57ed031a030824c1d9bd255caac64476c48e533",
+    "original_bytes": 2129559,
+    "record_bytes": 7143,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_battery_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/aeb6350dd3fb1e3b7d4a397974dda9c530f7cdc8aa10cbbb9b69ec07f8edb949.json.gz",
+    "original_sha256": "aeb6350dd3fb1e3b7d4a397974dda9c530f7cdc8aa10cbbb9b69ec07f8edb949",
+    "original_bytes": 2129563,
+    "record_bytes": 7147,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_battery_MWh_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/826c893e3abe566f17c8f0acd958cdb2bba5d80013b52bf2b41a96775c5ebf7d.json.gz",
+    "original_sha256": "826c893e3abe566f17c8f0acd958cdb2bba5d80013b52bf2b41a96775c5ebf7d",
+    "original_bytes": 2111166,
+    "record_bytes": 7165,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_battery_MWh_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/5295772c93c4f6aef5db1f92db0f62154fcc37bf9f3be5885c66850295eadf0e.json.gz",
+    "original_sha256": "5295772c93c4f6aef5db1f92db0f62154fcc37bf9f3be5885c66850295eadf0e",
+    "original_bytes": 2133487,
+    "record_bytes": 7158,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_burn_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/4b24c5bfdce604c4e60a34ef9411f1427f67e7d1c9a598be4c2d66697d3b0622.json.gz",
+    "original_sha256": "4b24c5bfdce604c4e60a34ef9411f1427f67e7d1c9a598be4c2d66697d3b0622",
+    "original_bytes": 2150216,
+    "record_bytes": 7137,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_burn_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/75db289319951049b35aa8748e8097c74aceeb3a039be8a684897bc10da38c88.json.gz",
+    "original_sha256": "75db289319951049b35aa8748e8097c74aceeb3a039be8a684897bc10da38c88",
+    "original_bytes": 2121182,
+    "record_bytes": 7121,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_bus_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/6c981ad6e462145dd02704168f89688713f41357b821c9f0ea73c22c30a4c71b.json.gz",
+    "original_sha256": "6c981ad6e462145dd02704168f89688713f41357b821c9f0ea73c22c30a4c71b",
+    "original_bytes": 2078920,
+    "record_bytes": 7145,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_bus_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/24d2b5577aff01e0f11e526d3d714d4997a035b20f15041e4064a09c62bea841.json.gz",
+    "original_sha256": "24d2b5577aff01e0f11e526d3d714d4997a035b20f15041e4064a09c62bea841",
+    "original_bytes": 2139225,
+    "record_bytes": 7163,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_combined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/7b5c7a02b2a67df3df17698bce3256bef33ceb772ee8767501671f00d1af8669.json.gz",
+    "original_sha256": "7b5c7a02b2a67df3df17698bce3256bef33ceb772ee8767501671f00d1af8669",
+    "original_bytes": 2152718,
+    "record_bytes": 7142,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_isp_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/bd505b326b43b6db86c99f8a4276f31bd14f27a741ab9108b942ff8030a1f571.json.gz",
+    "original_sha256": "bd505b326b43b6db86c99f8a4276f31bd14f27a741ab9108b942ff8030a1f571",
+    "original_bytes": 2131477,
+    "record_bytes": 7136,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_isp_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8a441ee6c27244b97e4d9497ea64a82d7b4721e459b62ffc1909ad9c93949b76.json.gz",
+    "original_sha256": "8a441ee6c27244b97e4d9497ea64a82d7b4721e459b62ffc1909ad9c93949b76",
+    "original_bytes": 2103183,
+    "record_bytes": 7159,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_plant_electric_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/35aa853ee28ccc0d589a1bebda2a3555676dc65177915d26c1b2a87809500c6a.json.gz",
+    "original_sha256": "35aa853ee28ccc0d589a1bebda2a3555676dc65177915d26c1b2a87809500c6a",
+    "original_bytes": 2165712,
+    "record_bytes": 7143,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_plant_electric_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8623c58b66d52ce05b0753f0e90352513f2c1943d71a100010471b3bcdf81d66.json.gz",
+    "original_sha256": "8623c58b66d52ce05b0753f0e90352513f2c1943d71a100010471b3bcdf81d66",
+    "original_bytes": 2108766,
+    "record_bytes": 7145,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_plant_flow_kg_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/a48b18a4d801139eabe95c5faac3bf861277688808e6327513f84cdf543a478b.json.gz",
+    "original_sha256": "a48b18a4d801139eabe95c5faac3bf861277688808e6327513f84cdf543a478b",
+    "original_bytes": 2096569,
+    "record_bytes": 7130,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_plant_flow_kg_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/dee6972971ce66528fa90612a6bfd1ae2baf7eea2b5a0891c357814422be48b2.json.gz",
+    "original_sha256": "dee6972971ce66528fa90612a6bfd1ae2baf7eea2b5a0891c357814422be48b2",
+    "original_bytes": 2106709,
+    "record_bytes": 7125,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_solar_area_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f16ac46819f041ff53d8df08b0cd06662bf554bc5426da7994bba77bb2e46c36.json.gz",
+    "original_sha256": "f16ac46819f041ff53d8df08b0cd06662bf554bc5426da7994bba77bb2e46c36",
+    "original_bytes": 2137363,
+    "record_bytes": 7131,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_solar_area_m2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ca07524264428de9734f45e67dd81e14495950d6068ecf57fc8acac11549582e.json.gz",
+    "original_sha256": "ca07524264428de9734f45e67dd81e14495950d6068ecf57fc8acac11549582e",
+    "original_bytes": 2061170,
+    "record_bytes": 7130,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_warm_radiator_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b47aac11c39a476a35b07f3f0db706e8aa0934d23c670c3b664b0067ab6a6568.json.gz",
+    "original_sha256": "b47aac11c39a476a35b07f3f0db706e8aa0934d23c670c3b664b0067ab6a6568",
+    "original_bytes": 2149467,
+    "record_bytes": 7139,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_warm_radiator_m2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/602ecfdf5c3eeb4fd897dc291dba9f275e42fde12c8b9b06fd4c3f808a4a992a.json.gz",
+    "original_sha256": "602ecfdf5c3eeb4fd897dc291dba9f275e42fde12c8b9b06fd4c3f808a4a992a",
+    "original_bytes": 2133598,
+    "record_bytes": 7148,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_warm_store_kg_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/5dbca4eb20d02467e309cc014b6941e58e6af0ba0efdda9d57ea6f9f44689677.json.gz",
+    "original_sha256": "5dbca4eb20d02467e309cc014b6941e58e6af0ba0efdda9d57ea6f9f44689677",
+    "original_bytes": 2086624,
+    "record_bytes": 7147,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r0_warm_store_kg_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8b4bedc3a5789e641f895e5ff12bb32c7a3e28f02ca073b9357bd726b9040946.json.gz",
+    "original_sha256": "8b4bedc3a5789e641f895e5ff12bb32c7a3e28f02ca073b9357bd726b9040946",
+    "original_bytes": 2101067,
+    "record_bytes": 7134,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_battery_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e26befadbb42265ad1587121045053acee3a1066f0c077dfce9245dc19a4c4d7.json.gz",
+    "original_sha256": "e26befadbb42265ad1587121045053acee3a1066f0c077dfce9245dc19a4c4d7",
+    "original_bytes": 2152721,
+    "record_bytes": 7145,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_battery_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/343427a715a81f27f182069d01e75da290908abdc61ba4b115939a5bb45c42e9.json.gz",
+    "original_sha256": "343427a715a81f27f182069d01e75da290908abdc61ba4b115939a5bb45c42e9",
+    "original_bytes": 2152723,
+    "record_bytes": 7144,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_battery_MWh_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/cd05910a056bc1909894462e95cdf7fe0eb0f4f39e3aca3e92db094280883507.json.gz",
+    "original_sha256": "cd05910a056bc1909894462e95cdf7fe0eb0f4f39e3aca3e92db094280883507",
+    "original_bytes": 2136300,
+    "record_bytes": 7155,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_battery_MWh_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/5f7652be1750a6a7c8754f59bfe0160fa47934aa58f5e4ab2986d007fbbd2878.json.gz",
+    "original_sha256": "5f7652be1750a6a7c8754f59bfe0160fa47934aa58f5e4ab2986d007fbbd2878",
+    "original_bytes": 2076094,
+    "record_bytes": 7163,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_burn_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/52c722cd8dd6413ff97b1b425fa363d56909629350cb6e1963c8c9d65c8aeeea.json.gz",
+    "original_sha256": "52c722cd8dd6413ff97b1b425fa363d56909629350cb6e1963c8c9d65c8aeeea",
+    "original_bytes": 2682051,
+    "record_bytes": 7171,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_burn_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/7cfd583393a06a7ff1e61f6d3e70b50ce0d978d0baad0087d58fd80864b07dd0.json.gz",
+    "original_sha256": "7cfd583393a06a7ff1e61f6d3e70b50ce0d978d0baad0087d58fd80864b07dd0",
+    "original_bytes": 2117770,
+    "record_bytes": 7149,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_bus_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/1f5b13ca254d3a609f1e40ba1e2462908ebb6a29cda53d29c35a4171d4bb34c5.json.gz",
+    "original_sha256": "1f5b13ca254d3a609f1e40ba1e2462908ebb6a29cda53d29c35a4171d4bb34c5",
+    "original_bytes": 2762874,
+    "record_bytes": 7201,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_bus_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/6a05915d25f2633ae2c122dc10b947865f7a1aed0e751e3bb0d0ecb613e6a56f.json.gz",
+    "original_sha256": "6a05915d25f2633ae2c122dc10b947865f7a1aed0e751e3bb0d0ecb613e6a56f",
+    "original_bytes": 2116996,
+    "record_bytes": 7147,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_combined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/615d0a4150602ef38288b792eacb992ddd73326ea69b983a467c254860b9881c.json.gz",
+    "original_sha256": "615d0a4150602ef38288b792eacb992ddd73326ea69b983a467c254860b9881c",
+    "original_bytes": 2103066,
+    "record_bytes": 7169,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_isp_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f207d8981fc4c88aa3fe84a8aef3c3bd296fd13c836b1379fd118958651cdf48.json.gz",
+    "original_sha256": "f207d8981fc4c88aa3fe84a8aef3c3bd296fd13c836b1379fd118958651cdf48",
+    "original_bytes": 2043454,
+    "record_bytes": 7159,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_isp_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/048d76e61b94023f527bad1d8b37d6ac7db75e2cb065a1010b8fd8b4f9773d12.json.gz",
+    "original_sha256": "048d76e61b94023f527bad1d8b37d6ac7db75e2cb065a1010b8fd8b4f9773d12",
+    "original_bytes": 2774939,
+    "record_bytes": 7197,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_plant_electric_MW_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/dbeec8a62b601341991b0637f4ca93ce0e45afa64e5b65c63d32afe3ac037611.json.gz",
+    "original_sha256": "dbeec8a62b601341991b0637f4ca93ce0e45afa64e5b65c63d32afe3ac037611",
+    "original_bytes": 2132428,
+    "record_bytes": 7157,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_plant_electric_MW_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d205ae67a939bef699af8f5afdd7f2b088d19e720d73b449c7629ad2719315af.json.gz",
+    "original_sha256": "d205ae67a939bef699af8f5afdd7f2b088d19e720d73b449c7629ad2719315af",
+    "original_bytes": 2115621,
+    "record_bytes": 7157,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_plant_flow_kg_s_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3ad2fd4704e7a97fd50156953dc177ffcd7e34a506b05b38ced8a1a43c350da0.json.gz",
+    "original_sha256": "3ad2fd4704e7a97fd50156953dc177ffcd7e34a506b05b38ced8a1a43c350da0",
+    "original_bytes": 2044004,
+    "record_bytes": 7157,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_plant_flow_kg_s_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f5c8ea58b27f9c3ab786058cbaec3411b3c2792fb24061fe6b424bd5cdb20598.json.gz",
+    "original_sha256": "f5c8ea58b27f9c3ab786058cbaec3411b3c2792fb24061fe6b424bd5cdb20598",
+    "original_bytes": 2146560,
+    "record_bytes": 7158,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_solar_area_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/3a5ed550575840b8d597c79e892528c8484ee849c5ddcc02b1b403379bf74e9b.json.gz",
+    "original_sha256": "3a5ed550575840b8d597c79e892528c8484ee849c5ddcc02b1b403379bf74e9b",
+    "original_bytes": 2137965,
+    "record_bytes": 7154,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_solar_area_m2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d3ae43eac8fb4663228fee1abab4490828d036eb445ef461b108168a7b5b9100.json.gz",
+    "original_sha256": "d3ae43eac8fb4663228fee1abab4490828d036eb445ef461b108168a7b5b9100",
+    "original_bytes": 2158080,
+    "record_bytes": 7153,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_warm_radiator_m2_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d5b0571791d7ea5379938061d6febf8290d07d4ba8910c08f08244eb097ff071.json.gz",
+    "original_sha256": "d5b0571791d7ea5379938061d6febf8290d07d4ba8910c08f08244eb097ff071",
+    "original_bytes": 2125956,
+    "record_bytes": 7172,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_warm_radiator_m2_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e85907bd025a5727fc4bd52ea09bf49675ed489b27598f53becd50ae1887c5cc.json.gz",
+    "original_sha256": "e85907bd025a5727fc4bd52ea09bf49675ed489b27598f53becd50ae1887c5cc",
+    "original_bytes": 2055705,
+    "record_bytes": 7132,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_warm_store_kg_-1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0adc64caf338698a9ef162add2f66b717c779a9db438a05ad5fde19b1d918dfa.json.gz",
+    "original_sha256": "0adc64caf338698a9ef162add2f66b717c779a9db438a05ad5fde19b1d918dfa",
+    "original_bytes": 2042430,
+    "record_bytes": 7162,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/r1_warm_store_kg_1.json.gz": {
+    "record": "investigations/repository_data/legacy_records/1247908e3329c5cc194d716a28e1c9430996508934075e582e7b72dc2ffd290b.json.gz",
+    "original_sha256": "1247908e3329c5cc194d716a28e1c9430996508934075e582e7b72dc2ffd290b",
+    "original_bytes": 2103205,
+    "record_bytes": 7153,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_search/seed.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ceb41cc842ff310851495d873db2318c525d47297348b29224c64ea6beb95788.json.gz",
+    "original_sha256": "ceb41cc842ff310851495d873db2318c525d47297348b29224c64ea6beb95788",
+    "original_bytes": 2129547,
+    "record_bytes": 7131,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_verify/check.json.gz": {
+    "record": "investigations/repository_data/legacy_records/b8d0fb8cf0ff0b14771c3df37a437ec3458ac9feb482924dfb94fd58d33de6d8.json.gz",
+    "original_sha256": "b8d0fb8cf0ff0b14771c3df37a437ec3458ac9feb482924dfb94fd58d33de6d8",
+    "original_bytes": 2103060,
+    "record_bytes": 7168,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/bypass_verify/check_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0dd6c01ea7bc68e80936debffa5cc4adf939ff0eb4b36a37a89d997c6b6d8a14.json.gz",
+    "original_sha256": "0dd6c01ea7bc68e80936debffa5cc4adf939ff0eb4b36a37a89d997c6b6d8a14",
+    "original_bytes": 2767429,
+    "record_bytes": 7166,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/loss_fixed_extended/baseline_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e0489e826974e2aad2b38975cb237081e979e8e7122129268276cc7e3dd6fb5b.json.gz",
+    "original_sha256": "e0489e826974e2aad2b38975cb237081e979e8e7122129268276cc7e3dd6fb5b",
+    "original_bytes": 5062461,
+    "record_bytes": 7240,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/loss_reboost/isp_2400.json.gz": {
+    "record": "investigations/repository_data/legacy_records/5150ec318fd8173786dc998ab386e86fb98cab64ab27d7cad850ca9a4b59073d.json.gz",
+    "original_sha256": "5150ec318fd8173786dc998ab386e86fb98cab64ab27d7cad850ca9a4b59073d",
+    "original_bytes": 5249278,
+    "record_bytes": 7276,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/loss_reboost/isp_4000.json.gz": {
+    "record": "investigations/repository_data/legacy_records/891610a6d4d7332eebd9a6b9992f2bec91cfea80d8a88a922100d4a663ca5be2.json.gz",
+    "original_sha256": "891610a6d4d7332eebd9a6b9992f2bec91cfea80d8a88a922100d4a663ca5be2",
+    "original_bytes": 4947899,
+    "record_bytes": 7297,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/loss_verify/check.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0dcffe6ba309794254d503ed5c3e23dbcb50f1f89aac4068b92fc38092a9e2a6.json.gz",
+    "original_sha256": "0dcffe6ba309794254d503ed5c3e23dbcb50f1f89aac4068b92fc38092a9e2a6",
+    "original_bytes": 5018096,
+    "record_bytes": 7285,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staged/segmentation_probe/bypass.json.gz": {
+    "record": "investigations/repository_data/legacy_records/518d0970e62fd274a9c515f7282b2d492e8bd209e86cd37a4ef78a866ecdcd80.json.gz",
+    "original_sha256": "518d0970e62fd274a9c515f7282b2d492e8bd209e86cd37a4ef78a866ecdcd80",
+    "original_bytes": 2338384,
+    "record_bytes": 7177,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/staggered/checkpoint_a/evacuated_start/baseline.json.gz": {
+    "record": "investigations/repository_data/legacy_records/075e6e3c61a7b30ce3a32dfa24b00bad27971e15418ba55e053aa4e1d63e0729.json.gz",
+    "original_sha256": "075e6e3c61a7b30ce3a32dfa24b00bad27971e15418ba55e053aa4e1d63e0729",
+    "original_bytes": 3446507,
+    "record_bytes": 8918,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/checkpoint_a/evacuated_start/baseline_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/6e9a7e19969b6052ae3a1e05f7ca5c9904f5803e6cedc97dde094e95c7b0c9db.json.gz",
+    "original_sha256": "6e9a7e19969b6052ae3a1e05f7ca5c9904f5803e6cedc97dde094e95c7b0c9db",
+    "original_bytes": 4094744,
+    "record_bytes": 8910,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/checkpoint_a/first_step_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/55e9aebd34545ea560042ffca2f15d37f10b924ba13f6beed7e83546cffc0419.json.gz",
+    "original_sha256": "55e9aebd34545ea560042ffca2f15d37f10b924ba13f6beed7e83546cffc0419",
+    "original_bytes": 4070360,
+    "record_bytes": 9126,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/checkpoint_a/optimization/best.json.gz": {
+    "record": "investigations/repository_data/legacy_records/81c4387cabb95dfa1ad304ac2e4882b8f161e016b278b9d847adc43a2bd92d85.json.gz",
+    "original_sha256": "81c4387cabb95dfa1ad304ac2e4882b8f161e016b278b9d847adc43a2bd92d85",
+    "original_bytes": 3437922,
+    "record_bytes": 8912,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/checkpoint_a/packing_verified/baseline.json.gz": {
+    "record": "investigations/repository_data/legacy_records/895589270a8514fc4c618f7ecf6e9152757459e4960039a9fe95201b7279bfc4.json.gz",
+    "original_sha256": "895589270a8514fc4c618f7ecf6e9152757459e4960039a9fe95201b7279bfc4",
+    "original_bytes": 3336252,
+    "record_bytes": 9132,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/checkpoint_a/seed_tight_absolute.json.gz": {
+    "record": "investigations/repository_data/legacy_records/45f46d7287bb9c9ace0ae9094b71fcf73e5231fca82edb57b068a68f2e1e2303.json.gz",
+    "original_sha256": "45f46d7287bb9c9ace0ae9094b71fcf73e5231fca82edb57b068a68f2e1e2303",
+    "original_bytes": 3379782,
+    "record_bytes": 9047,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/checkpoint_a/validated_seed/baseline.json.gz": {
+    "record": "investigations/repository_data/legacy_records/a2a5bab45800c9454085e5e189ee45bbacbe34fb17ce1e9acb8b36e63e1cd262.json.gz",
+    "original_sha256": "a2a5bab45800c9454085e5e189ee45bbacbe34fb17ce1e9acb8b36e63e1cd262",
+    "original_bytes": 3379771,
+    "record_bytes": 9054,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/checkpoint_a/validated_seed/baseline_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/249b2fd877f704584e7e7d3e39e852870d11085bb324ac93edefbfabf18819e3.json.gz",
+    "original_sha256": "249b2fd877f704584e7e7d3e39e852870d11085bb324ac93edefbfabf18819e3",
+    "original_bytes": 4037885,
+    "record_bytes": 9080,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/checkpoint_a/warm_optimization/best.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0e1c2f6f0ec61442b403a7dec4115aa7943bcf19e01fcffa14cae659dc332b1d.json.gz",
+    "original_sha256": "0e1c2f6f0ec61442b403a7dec4115aa7943bcf19e01fcffa14cae659dc332b1d",
+    "original_bytes": 3382405,
+    "record_bytes": 8925,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/checkpoint_a/warm_start/old_pitch_new_layout.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d46d78ba8e5cdf2f648283e9e8061cd6307d8456e6dc20bd2f2189a36bb6b7a3.json.gz",
+    "original_sha256": "d46d78ba8e5cdf2f648283e9e8061cd6307d8456e6dc20bd2f2189a36bb6b7a3",
+    "original_bytes": 3291920,
+    "record_bytes": 8931,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/isolation/no_entry.json.gz": {
+    "record": "investigations/repository_data/legacy_records/82ae2feb8f33de164fa6a69b91b67d8e4a12cd049acbdeeef59b7f30b7b98a51.json.gz",
+    "original_sha256": "82ae2feb8f33de164fa6a69b91b67d8e4a12cd049acbdeeef59b7f30b7b98a51",
+    "original_bytes": 2903929,
+    "record_bytes": 9058,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/thermal_equivalence/optimization/best.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e2d392a6561215bc2fdea424854a65155db80974676c15a67d185e9ffa5857eb.json.gz",
+    "original_sha256": "e2d392a6561215bc2fdea424854a65155db80974676c15a67d185e9ffa5857eb",
+    "original_bytes": 3372306,
+    "record_bytes": 9184,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/thermal_equivalence/provisional_validation_61/check.json.gz": {
+    "record": "investigations/repository_data/legacy_records/84ce774c6af3255f79b22e67cc079ee63ab352060e2915234cf28d56b675e569.json.gz",
+    "original_sha256": "84ce774c6af3255f79b22e67cc079ee63ab352060e2915234cf28d56b675e569",
+    "original_bytes": 3372307,
+    "record_bytes": 9188,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/thermal_equivalence/seed_gate/baseline.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ec56d14e9d92f09d38b25f3ebf029a0b70764acf80a777fbd512dc9cd170a121.json.gz",
+    "original_sha256": "ec56d14e9d92f09d38b25f3ebf029a0b70764acf80a777fbd512dc9cd170a121",
+    "original_bytes": 3256951,
+    "record_bytes": 9168,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/thermal_equivalence/seed_gate/baseline_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e9c84d797fc5fbc8e0587746c03abdfef69a255f1e7762265ba9ad5419f6339c.json.gz",
+    "original_sha256": "e9c84d797fc5fbc8e0587746c03abdfef69a255f1e7762265ba9ad5419f6339c",
+    "original_bytes": 3975319,
+    "record_bytes": 9150,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/thermal_equivalence/selected_validation/check.json.gz": {
+    "record": "investigations/repository_data/legacy_records/84ce774c6af3255f79b22e67cc079ee63ab352060e2915234cf28d56b675e569.json.gz",
+    "original_sha256": "84ce774c6af3255f79b22e67cc079ee63ab352060e2915234cf28d56b675e569",
+    "original_bytes": 3372307,
+    "record_bytes": 9184,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/thermal_equivalence/start_step_check_61/first_step.json.gz": {
+    "record": "investigations/repository_data/legacy_records/1152c1787d1309d71edc7ec7573abbda2eb1ee5de658c4bd3d337b75baaea926.json.gz",
+    "original_sha256": "1152c1787d1309d71edc7ec7573abbda2eb1ee5de658c4bd3d337b75baaea926",
+    "original_bytes": 4142573,
+    "record_bytes": 9210,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/staggered/thermal_equivalence/start_step_check_61/tenth_ms.json.gz": {
+    "record": "investigations/repository_data/legacy_records/122321fcf98c7042bcbb3d4153dc772d6350843e384a6a32244e312b0a7757df.json.gz",
+    "original_sha256": "122321fcf98c7042bcbb3d4153dc772d6350843e384a6a32244e312b0a7757df",
+    "original_bytes": 3979356,
+    "record_bytes": 9343,
+    "source_subtree": "beced13b2af4da0d6b022a688d056e6f4282e57c"
+  },
+  "results/transient/valve_restore/checkpoint_99_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/58c51f990435560afeafb78b1b86042d20d47ce23fd39584a899c872529a9f82.json.gz",
+    "original_sha256": "58c51f990435560afeafb78b1b86042d20d47ce23fd39584a899c872529a9f82",
+    "original_bytes": 4499847,
+    "record_bytes": 9562,
+    "source_subtree": "f5af64392485e2beb0c0e6ff162593a2e2ed3b70"
+  },
+  "results/transient/valve_restore/gate_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/04995a8f600235dce9a0987828561db8cfaa7334dfb9ab02abe331459f04574e.json.gz",
+    "original_sha256": "04995a8f600235dce9a0987828561db8cfaa7334dfb9ab02abe331459f04574e",
+    "original_bytes": 4421129,
+    "record_bytes": 9396,
+    "source_subtree": "f5af64392485e2beb0c0e6ff162593a2e2ed3b70"
+  },
+  "results/transient/valve_restore/seed.json.gz": {
+    "record": "investigations/repository_data/legacy_records/d12d35bda08eace7dd39d4d2603571b4bddd003d6a7da0e4dab1c243a836b574.json.gz",
+    "original_sha256": "d12d35bda08eace7dd39d4d2603571b4bddd003d6a7da0e4dab1c243a836b574",
+    "original_bytes": 3383623,
+    "record_bytes": 9300,
+    "source_subtree": "f5af64392485e2beb0c0e6ff162593a2e2ed3b70"
+  },
+  "results/transient/valve_restore/seed_ports.json.gz": {
+    "record": "investigations/repository_data/legacy_records/0e792e9c56baf5264d24d26666ed71e09b62e2ebcaa74492b9769dc3d06ea10f.json.gz",
+    "original_sha256": "0e792e9c56baf5264d24d26666ed71e09b62e2ebcaa74492b9769dc3d06ea10f",
+    "original_bytes": 3186222,
+    "record_bytes": 9312,
+    "source_subtree": "f5af64392485e2beb0c0e6ff162593a2e2ed3b70"
+  },
+  "results/transient/valve_restore/selected_search.json.gz": {
+    "record": "investigations/repository_data/legacy_records/bf1b4907009ff9ade2a0f616b29834f63fca87fc52ea5011b0bd14702277fb6a.json.gz",
+    "original_sha256": "bf1b4907009ff9ade2a0f616b29834f63fca87fc52ea5011b0bd14702277fb6a",
+    "original_bytes": 3148162,
+    "record_bytes": 9551,
+    "source_subtree": "f5af64392485e2beb0c0e6ff162593a2e2ed3b70"
+  },
+  "results/transient/valve_restore/table_manual.json.gz": {
+    "record": "investigations/repository_data/legacy_records/edae1101e4de521cd7064a11dceacdcb3a000f28047f0225fa300e4752c8ddd6.json.gz",
+    "original_sha256": "edae1101e4de521cd7064a11dceacdcb3a000f28047f0225fa300e4752c8ddd6",
+    "original_bytes": 3200100,
+    "record_bytes": 9394,
+    "source_subtree": "f5af64392485e2beb0c0e6ff162593a2e2ed3b70"
+  },
+  "results/transient/vent_seed.json.gz": {
+    "record": "investigations/repository_data/legacy_records/8f984eff4d540a8fc320fe6bde25699c6000c78836a43d621c7a19c320f0ef53.json.gz",
+    "original_sha256": "8f984eff4d540a8fc320fe6bde25699c6000c78836a43d621c7a19c320f0ef53",
+    "original_bytes": 2801033,
+    "record_bytes": 7152,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/wide_rack_double_loss.json.gz": {
+    "record": "investigations/repository_data/legacy_records/e84fda25b05713b9433b0a9673ca1563ca69f796f03d1695c9715d94e820c2e0.json.gz",
+    "original_sha256": "e84fda25b05713b9433b0a9673ca1563ca69f796f03d1695c9715d94e820c2e0",
+    "original_bytes": 2678546,
+    "record_bytes": 7265,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/wide_rack_inlet_check.json.gz": {
+    "record": "investigations/repository_data/legacy_records/ef0af6f9b4bddc320e837e1eac34cce791f45cdda851a2c25690f1dbab5b38d1.json.gz",
+    "original_sha256": "ef0af6f9b4bddc320e837e1eac34cce791f45cdda851a2c25690f1dbab5b38d1",
+    "original_bytes": 2916706,
+    "record_bytes": 7322,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  },
+  "results/transient/wide_rack_refined.json.gz": {
+    "record": "investigations/repository_data/legacy_records/f6ce3e7045543a7e3a24a41a0ef84035fc2dc0f234872855f0838161eeb06970.json.gz",
+    "original_sha256": "f6ce3e7045543a7e3a24a41a0ef84035fc2dc0f234872855f0838161eeb06970",
+    "original_bytes": 2957785,
+    "record_bytes": 7255,
+    "source_subtree": "fb11a29ce78d09eca378c769e2731ef868a162c9"
+  }
+}

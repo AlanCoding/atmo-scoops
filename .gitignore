@@ -95,3 +95,8 @@ results/transient/fixed_stores/coupled/**/curves.npz
 /results/transient/**/selected_replay.json.gz
 /results/transient/**/selected.json.gz
 /results/transient/reduced_optimization/dynamic_skin_closed/seed.json.gz
+
+# Full exploratory histories retired from published history; inputs and scalar
+# evidence live in investigations/repository_data/legacy_records. Existing
+# deliberately tracked publication/test baselines remain tracked.
+/results/transient/**/*.json.gz
