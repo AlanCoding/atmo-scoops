@@ -1,0 +1,545 @@
+{
+  "cases": {
+    "outbound": {
+      "inputs": {
+        "power_mass_fraction": 0.5,
+        "propellant_mass_fraction": 0.05,
+        "ballistic_kg_m2": 1000.0,
+        "isp_s": 1811.98,
+        "efficiency": 0.6,
+        "power_kg_W": 0.009666666666666667,
+        "inclination_deg": 99.3513,
+        "power_gate_km": 400.0,
+        "stowed_below_km": 200.0,
+        "deployment_s": 100.0,
+        "target_perigee_km": 250.0,
+        "max_hours": 120.0,
+        "step_s": 30.0,
+        "payload_mass_fraction": 0.35,
+        "target_radius_km": 2000.0,
+        "orbit_tolerance_m": 1000.0,
+        "solar_beta_deg": 90.0,
+        "semimajor_weight": 1.0,
+        "eccentricity_weight": 1.0,
+        "plane_weight": 1.0,
+        "gradient_floor_s_m": 1e-07,
+        "wall_seconds": 120.0,
+        "maximum_rhs": 250000
+      },
+      "target": {
+        "a": 8378137.0,
+        "evec": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normal": [
+          -0.0,
+          -0.9867106282529778,
+          -0.16248734133037454
+        ]
+      },
+      "status": "target_orbit_shape",
+      "start_s": 0.0,
+      "elapsed_s": 238616.9380890975,
+      "terminal_state": [
+        -6676476.842990545,
+        821950.0745576575,
+        -4991321.4534358485,
+        4165.749736193399,
+        893.4941249748391,
+        -5425.778718396232,
+        0.9551407028117939
+      ],
+      "mass_consumed": 0.04485929718820614,
+      "target_errors_m": [
+        882.0479124002159,
+        999.9999999993895,
+        0.41004731404987116
+      ],
+      "work_residual_J_kg": -3.4458935260772705e-08,
+      "torque_residual_m2_s": 0.00011347216310252946,
+      "total_orbital_energy_residual_J": 1.8146820366382599e-06,
+      "total_angular_momentum_residual": 0.0042515293182296115,
+      "electricity_J": 11803732.800050035,
+      "incident_kinetic_column_J_m2": 9758190.146771898,
+      "thrust_on_s": 228205.50080099326,
+      "perigees": [
+        {
+          "time_s": 3176.1908120092894,
+          "altitude_km": 106.8513609271124
+        },
+        {
+          "time_s": 9571.577773434241,
+          "altitude_km": 151.3273498534225
+        },
+        {
+          "time_s": 16005.345782516939,
+          "altitude_km": 196.75375658673047
+        },
+        {
+          "time_s": 22478.337533014135,
+          "altitude_km": 243.14714694644232
+        },
+        {
+          "time_s": 28991.234777462934,
+          "altitude_km": 290.51392552826184
+        },
+        {
+          "time_s": 35544.33410768007,
+          "altitude_km": 338.83553670051043
+        },
+        {
+          "time_s": 42137.11713337725,
+          "altitude_km": 388.0482685939381
+        },
+        {
+          "time_s": 48766.865089102525,
+          "altitude_km": 438.01908684756046
+        },
+        {
+          "time_s": 55430.41898307387,
+          "altitude_km": 488.6573483894393
+        },
+        {
+          "time_s": 62128.108664574436,
+          "altitude_km": 539.9659766209684
+        },
+        {
+          "time_s": 68860.2976977273,
+          "altitude_km": 591.9566243586187
+        },
+        {
+          "time_s": 75627.34995733481,
+          "altitude_km": 644.6410550026744
+        },
+        {
+          "time_s": 82429.62928822039,
+          "altitude_km": 698.0311265759822
+        },
+        {
+          "time_s": 89267.49913650728,
+          "altitude_km": 752.1387727952078
+        },
+        {
+          "time_s": 96141.32216201052,
+          "altitude_km": 806.9759805046888
+        },
+        {
+          "time_s": 103051.45984275172,
+          "altitude_km": 862.5547626623604
+        },
+        {
+          "time_s": 109998.27208831129,
+          "altitude_km": 918.88712583639
+        },
+        {
+          "time_s": 116982.11688938604,
+          "altitude_km": 975.9850308396341
+        },
+        {
+          "time_s": 124003.35004954938,
+          "altitude_km": 1033.860344646208
+        },
+        {
+          "time_s": 131062.32507677609,
+          "altitude_km": 1092.5247810208937
+        },
+        {
+          "time_s": 138159.3933690897,
+          "altitude_km": 1151.9898261540766
+        },
+        {
+          "time_s": 145294.904930812,
+          "altitude_km": 1212.266643788662
+        },
+        {
+          "time_s": 152469.21004314726,
+          "altitude_km": 1273.365951371829
+        },
+        {
+          "time_s": 159682.66268227136,
+          "altitude_km": 1335.297853478266
+        },
+        {
+          "time_s": 166935.6272266927,
+          "altitude_km": 1398.0716089916025
+        },
+        {
+          "time_s": 174228.4916135653,
+          "altitude_km": 1461.6952891650778
+        },
+        {
+          "time_s": 181561.69385301982,
+          "altitude_km": 1526.1752421284755
+        },
+        {
+          "time_s": 188935.77829340735,
+          "altitude_km": 1591.5151814393764
+        },
+        {
+          "time_s": 196351.52484105306,
+          "altitude_km": 1657.7144568214092
+        },
+        {
+          "time_s": 203810.28208766776,
+          "altitude_km": 1724.7642683043043
+        },
+        {
+          "time_s": 211314.98729709606,
+          "altitude_km": 1792.637599943986
+        },
+        {
+          "time_s": 218874.27788051395,
+          "altitude_km": 1861.2537676083166
+        },
+        {
+          "time_s": 226530.21013370255,
+          "altitude_km": 1930.2806873426568
+        },
+        {
+          "time_s": 235128.81749266293,
+          "altitude_km": 1996.5547569250753
+        }
+      ],
+      "rhs": 144983,
+      "wall_seconds": 21.566385092912242,
+      "qualified": false,
+      "rendezvous_complete": false,
+      "delivered_payoff_days": null
+    },
+    "return_fuel05": {
+      "inputs": {
+        "power_mass_fraction": 0.5,
+        "propellant_mass_fraction": 0.05,
+        "ballistic_kg_m2": 1000.0,
+        "isp_s": 1811.98,
+        "efficiency": 0.6,
+        "power_kg_W": 0.009666666666666667,
+        "inclination_deg": 99.3513,
+        "power_gate_km": 400.0,
+        "stowed_below_km": 200.0,
+        "deployment_s": 100.0,
+        "target_perigee_km": 250.0,
+        "max_hours": 120.0,
+        "step_s": 30.0,
+        "payload_mass_fraction": 0.35,
+        "target_radius_km": 2000.0,
+        "orbit_tolerance_m": 1000.0,
+        "solar_beta_deg": 90.0,
+        "semimajor_weight": 1.0,
+        "eccentricity_weight": 1.0,
+        "plane_weight": 1.0,
+        "gradient_floor_s_m": 1e-07,
+        "wall_seconds": 120.0,
+        "maximum_rhs": 250000
+      },
+      "target": {
+        "a": 7420637.0,
+        "evec": [
+          0.129032049404923,
+          -0.0,
+          0.0
+        ],
+        "normal": [
+          -0.0,
+          -0.9867106282529778,
+          -0.16248734133037454
+        ]
+      },
+      "status": "fuel",
+      "start_s": 238616.9380890975,
+      "elapsed_s": 26154.75197072915,
+      "terminal_state": [
+        5731032.031766753,
+        -913592.807187969,
+        5547825.8527920265,
+        -4922.20654805824,
+        -828.4309880744585,
+        5030.680464588518,
+        0.6
+      ],
+      "mass_consumed": 0.005140702811793907,
+      "target_errors_m": [
+        701885.0242373291,
+        854521.2851886674,
+        0.3437336870906119
+      ],
+      "work_residual_J_kg": 1.7578713595867157e-08,
+      "torque_residual_m2_s": 1.9221775473991775e-05,
+      "total_orbital_energy_residual_J": 2.153683453798294e-07,
+      "total_angular_momentum_residual": 0.00047702208315139523,
+      "electricity_J": 1352662.3509126767,
+      "incident_kinetic_column_J_m2": 0.0,
+      "thrust_on_s": 26151.472117644906,
+      "perigees": [
+        {
+          "time_s": 244387.31478721477,
+          "altitude_km": 1929.2742160836272
+        },
+        {
+          "time_s": 250006.04065381348,
+          "altitude_km": 1839.8711146397432
+        },
+        {
+          "time_s": 256968.38400543598,
+          "altitude_km": 1736.082424964047
+        },
+        {
+          "time_s": 264122.9002094029,
+          "altitude_km": 1631.374784507133
+        }
+      ],
+      "rhs": 11405,
+      "wall_seconds": 1.6530523640103638,
+      "qualified": false,
+      "rendezvous_complete": false,
+      "delivered_payoff_days": null
+    },
+    "outbound_refined": {
+      "inputs": {
+        "power_mass_fraction": 0.5,
+        "propellant_mass_fraction": 0.05,
+        "ballistic_kg_m2": 1000.0,
+        "isp_s": 1811.98,
+        "efficiency": 0.6,
+        "power_kg_W": 0.009666666666666667,
+        "inclination_deg": 99.3513,
+        "power_gate_km": 400.0,
+        "stowed_below_km": 200.0,
+        "deployment_s": 100.0,
+        "target_perigee_km": 250.0,
+        "max_hours": 120.0,
+        "step_s": 20.0,
+        "payload_mass_fraction": 0.35,
+        "target_radius_km": 2000.0,
+        "orbit_tolerance_m": 1000.0,
+        "solar_beta_deg": 90.0,
+        "semimajor_weight": 1.0,
+        "eccentricity_weight": 1.0,
+        "plane_weight": 1.0,
+        "gradient_floor_s_m": 1e-07,
+        "wall_seconds": 120.0,
+        "maximum_rhs": 250000
+      },
+      "target": {
+        "a": 8378137.0,
+        "evec": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normal": [
+          -0.0,
+          -0.9867106282529778,
+          -0.16248734133037454
+        ]
+      },
+      "status": "target_orbit_shape",
+      "start_s": 0.0,
+      "elapsed_s": 238616.93767926816,
+      "terminal_state": [
+        -6676478.584588776,
+        821949.7010574854,
+        -4991319.185341153,
+        4165.747843001548,
+        893.4943580178328,
+        -5425.780133559065,
+        0.9551407028049212
+      ],
+      "mass_consumed": 0.04485929719507875,
+      "target_errors_m": [
+        882.0479150041938,
+        1000.000000000779,
+        0.4100474184749187
+      ],
+      "work_residual_J_kg": 7.12461769580841e-08,
+      "torque_residual_m2_s": 7.894718722524987e-05,
+      "total_orbital_energy_residual_J": 1.2380070984363556e-05,
+      "total_angular_momentum_residual": 0.02735842084975684,
+      "electricity_J": 11803732.80175108,
+      "incident_kinetic_column_J_m2": 9758189.520832239,
+      "thrust_on_s": 228205.5008338416,
+      "perigees": [
+        {
+          "time_s": 3176.190812088944,
+          "altitude_km": 106.85136089471169
+        },
+        {
+          "time_s": 9571.577773574027,
+          "altitude_km": 151.32734997740295
+        },
+        {
+          "time_s": 16005.345783134937,
+          "altitude_km": 196.75375678195712
+        },
+        {
+          "time_s": 22478.33753411084,
+          "altitude_km": 243.14714712800273
+        },
+        {
+          "time_s": 28991.234778969043,
+          "altitude_km": 290.513925799408
+        },
+        {
+          "time_s": 35544.33410959744,
+          "altitude_km": 338.8355370219285
+        },
+        {
+          "time_s": 42137.11713557998,
+          "altitude_km": 388.04826892440764
+        },
+        {
+          "time_s": 48766.86509134977,
+          "altitude_km": 438.01908718568365
+        },
+        {
+          "time_s": 55430.41898537665,
+          "altitude_km": 488.6573487332873
+        },
+        {
+          "time_s": 62128.10866695005,
+          "altitude_km": 539.9659769702432
+        },
+        {
+          "time_s": 68860.29770019125,
+          "altitude_km": 591.956624713691
+        },
+        {
+          "time_s": 75627.34995990274,
+          "altitude_km": 644.6410553634939
+        },
+        {
+          "time_s": 82429.62929090856,
+          "altitude_km": 698.0311269434653
+        },
+        {
+          "time_s": 89267.49913933029,
+          "altitude_km": 752.1387731693183
+        },
+        {
+          "time_s": 96141.3221649825,
+          "altitude_km": 806.9759808853408
+        },
+        {
+          "time_s": 103051.45984588713,
+          "altitude_km": 862.5547630500105
+        },
+        {
+          "time_s": 109998.27209162222,
+          "altitude_km": 918.8871262311861
+        },
+        {
+          "time_s": 116982.11689288501,
+          "altitude_km": 975.9850312417681
+        },
+        {
+          "time_s": 124003.3500532491,
+          "altitude_km": 1033.8603450558483
+        },
+        {
+          "time_s": 131062.32508068839,
+          "altitude_km": 1092.5247814382733
+        },
+        {
+          "time_s": 138159.39337322584,
+          "altitude_km": 1151.989826579351
+        },
+        {
+          "time_s": 145294.9049351829,
+          "altitude_km": 1212.26664422197
+        },
+        {
+          "time_s": 152469.2100477631,
+          "altitude_km": 1273.3659518133188
+        },
+        {
+          "time_s": 159682.66268714188,
+          "altitude_km": 1335.297853928037
+        },
+        {
+          "time_s": 166935.6272318274,
+          "altitude_km": 1398.0716094497898
+        },
+        {
+          "time_s": 174228.49161897326,
+          "altitude_km": 1461.6952896317737
+        },
+        {
+          "time_s": 181561.69385871006,
+          "altitude_km": 1526.175242603748
+        },
+        {
+          "time_s": 188935.7782993896,
+          "altitude_km": 1591.5151819232776
+        },
+        {
+          "time_s": 196351.52484733902,
+          "altitude_km": 1657.714457313885
+        },
+        {
+          "time_s": 203810.28209427552,
+          "altitude_km": 1724.7642688052981
+        },
+        {
+          "time_s": 211314.9873040631,
+          "altitude_km": 1792.6376004531905
+        },
+        {
+          "time_s": 218874.27788796058,
+          "altitude_km": 1861.2537681246522
+        },
+        {
+          "time_s": 226530.21014238207,
+          "altitude_km": 1930.280687860703
+        },
+        {
+          "time_s": 235128.8175652001,
+          "altitude_km": 1996.554757337887
+        }
+      ],
+      "rhs": 190067,
+      "wall_seconds": 28.26977136102505,
+      "qualified": false,
+      "rendezvous_complete": false,
+      "delivered_payoff_days": null
+    },
+    "return_fuel10": {
+      "status": "resource_cap",
+      "diagnostic": {
+        "last_rhs_time_s": 481978.2944777798,
+        "last_rhs_mass": 0.6133260283867437,
+        "last_rhs_target_errors_m": [
+          213655.4127728641,
+          228869.7917537373,
+          3584.718229853271
+        ],
+        "rhs": 250001
+      },
+      "qualification": "Last RHS trial is not an accepted terminal integration state; physical feasibility unresolved."
+    }
+  },
+  "offload": {
+    "mass": 0.35,
+    "orbital_energy_J": -8326722.502055059,
+    "angular_momentum": [
+      -989.6646647930145,
+      -19956188698.76457,
+      -3286300899.3483615
+    ]
+  },
+  "refinement": {
+    "elapsed_difference_s": -0.00040982934297062457,
+    "mass_difference": 6.8726135893371065e-12
+  },
+  "curve_sha256": "f6ae69b542ddd59135a907a1899612dc49cabb448299035e165ccfd3f23c6c95",
+  "source_sha256": {
+    "/home/arominge/repos/atmo-scoops/investigations/apogee_departure/transfer.py": "a75776328106e0d08c5007dd5b0da7cd21f95b3688fc67c81a5338fbf629add4",
+    "/home/arominge/repos/atmo-scoops/investigations/apogee_departure/transfer_run.py": "48836bdda77ffaac41f555d06b42478199acaeab7bb949f6e189b5e263eb8d58"
+  },
+  "qualified": false,
+  "rendezvous_complete": false,
+  "delivered_payoff_days": null,
+  "rejected_implementation": "Unregularized unit-gradient steering failed with required step below floating spacing. Replaced by continuous low-gradient throttling, with power and fuel reduced together.",
+  "scope": "Orbit-shape guidance only; no rendezvous, return closure, complete carrier hardware or delivered-payoff credit."
+}

@@ -146,3 +146,5 @@ General component calculations and annotated references live in
 - [Warm-loop coupling to the primary cycle](thermal_recovery/WARM_COUPLED.md): finite water and radiator-metal states, live heat-sink temperature, paid pumping and folded-volume replacement.
 - [Rack expansion, support compliance and accumulated heating](rack_supports/README.md): real row dimensions, bounded material properties, plate buckling and the distinction between thermal recurrence and mechanical lifetime.
 - [Finite-rate LN₂ mixing](reacting_inlet/MIXING_KINETICS.md): energy-consistent molecular versus dissociated preparations, recombination reheating, volume and recycled-inventory accounting.
+
+- [Finite-thrust circularization and return attempt](apogee_departure/TRANSFER.md): repeatable outbound integration, exhausted return fuel and a retained bounded failure; no delivered payoff.
