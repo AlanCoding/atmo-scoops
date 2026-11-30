@@ -1,0 +1,290 @@
+{
+  "files": {
+    "results/transient/apogee_sizing/optimization/replay.json.gz": {
+      "original_sha256": "49098d6f54512128d0d19526a43a777aa5662b2e2d046c0427db93865362ad97",
+      "original_bytes": 23041440,
+      "fixture": "/home/arominge/repos/atmo-scoops/investigations/model_evidence/fixtures/results__transient__apogee_sizing__optimization__replay.json.gz.fixture.gz",
+      "fixture_sha256": "43d84f20bf48b2b5d66fc7599ade37cef5becd601e873e840ea859161526951c",
+      "fixture_bytes": 1042341,
+      "source_archive": "investigations/model_evidence/primary_source.zip",
+      "source_archive_sha256": "1ab36f5c51ec44311be79520827202712637bd089aaf6b3629ad1f9c06656b5e",
+      "source_archive_basis": "Archived original validation checkpoint",
+      "environment": {
+        "python": "3.14.10",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "cantera": "3.2.0",
+        "CoolProp": "8.0.0",
+        "pymsis": "0.13.0",
+        "data_sha256": {
+          "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+          "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+        }
+      }
+    },
+    "results/transient/blade_count/restored/cycle.json.gz": {
+      "original_sha256": "649e1e7202085f25313f3c299a869c79357eef42158bac6d04ca15af1d99660c",
+      "original_bytes": 15156486,
+      "fixture": "/home/arominge/repos/atmo-scoops/investigations/model_evidence/fixtures/results__transient__blade_count__restored__cycle.json.gz.fixture.gz",
+      "fixture_sha256": "154761f082ae33bc0034ba1d4490e5d9d26f8f681f824a1cf38352312d3a09e8",
+      "fixture_bytes": 1010071,
+      "source_archive": "investigations/compressor_calibration/primary_source.zip",
+      "source_archive_sha256": "bd5889352b4f6a6c2363a80ea10143e547cea6494977cf8461de5c0ffadf25b9",
+      "source_archive_basis": "Archived original validation checkpoint",
+      "environment": {
+        "python": "3.14.10",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "cantera": "3.2.0",
+        "CoolProp": "8.0.0",
+        "pymsis": "0.13.0",
+        "data_sha256": {
+          "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+          "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+        }
+      }
+    },
+    "results/transient/blade_count/tighter/cycle.json.gz": {
+      "original_sha256": "faa92cb18df61cd8cc2bf775b0515da2bf0046222da74907ccca42b775532ed6",
+      "original_bytes": 22745339,
+      "fixture": "/home/arominge/repos/atmo-scoops/investigations/model_evidence/fixtures/results__transient__blade_count__tighter__cycle.json.gz.fixture.gz",
+      "fixture_sha256": "2623f4816af7cab95e9cb617c25ffbe8288f19b396163a17788a0bf9c0ca22c1",
+      "fixture_bytes": 1027831,
+      "source_archive": "investigations/compressor_calibration/primary_source.zip",
+      "source_archive_sha256": "bd5889352b4f6a6c2363a80ea10143e547cea6494977cf8461de5c0ffadf25b9",
+      "source_archive_basis": "Archived original validation checkpoint",
+      "environment": {
+        "python": "3.14.10",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "cantera": "3.2.0",
+        "CoolProp": "8.0.0",
+        "pymsis": "0.13.0",
+        "data_sha256": {
+          "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+          "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+        }
+      }
+    },
+    "results/transient/coupled_sizing/pressure1025/replay.json.gz": {
+      "original_sha256": "8ad4ca3ff106a52295b7afd16191d580814e7d176b60f7942b6648a5a0890978",
+      "original_bytes": 23110455,
+      "fixture": "/home/arominge/repos/atmo-scoops/investigations/model_evidence/fixtures/results__transient__coupled_sizing__pressure1025__replay.json.gz.fixture.gz",
+      "fixture_sha256": "3ce115e608a23bc8a35a50e4e71163f2572db8f81fe15cada4064c29d0ef5244",
+      "fixture_bytes": 1030557,
+      "source_archive": "investigations/model_evidence/primary_source.zip",
+      "source_archive_sha256": "1ab36f5c51ec44311be79520827202712637bd089aaf6b3629ad1f9c06656b5e",
+      "source_archive_basis": "Archived original validation checkpoint",
+      "environment": {
+        "python": "3.14.10",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "cantera": "3.2.0",
+        "CoolProp": "8.0.0",
+        "pymsis": "0.13.0",
+        "data_sha256": {
+          "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+          "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+        }
+      }
+    },
+    "results/transient/coupled_sizing/pressure1025/selected.json.gz": {
+      "original_sha256": "63a239fe1eb60923e0a94c4f1b707cc25cfe291957e678fece90adff0e1724b9",
+      "original_bytes": 15411478,
+      "fixture": "/home/arominge/repos/atmo-scoops/investigations/model_evidence/fixtures/results__transient__coupled_sizing__pressure1025__selected.json.gz.fixture.gz",
+      "fixture_sha256": "8d78ff3fdd810eae8f978bdc90f834c0167d3cff0cfa9a5c2445e2492b2bf967",
+      "fixture_bytes": 1021065,
+      "source_archive": "investigations/model_evidence/primary_source.zip",
+      "source_archive_sha256": "1ab36f5c51ec44311be79520827202712637bd089aaf6b3629ad1f9c06656b5e",
+      "source_archive_basis": "Same-family archived physics; auxiliary seed/selected inputs retained for regeneration",
+      "environment": {
+        "python": "3.14.10",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "cantera": "3.2.0",
+        "CoolProp": "8.0.0",
+        "pymsis": "0.13.0",
+        "data_sha256": {
+          "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+          "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+        }
+      }
+    },
+    "results/transient/expanded_guard/refreshed/replay.json.gz": {
+      "original_sha256": "de60568ff727e2dfbc93539884b806eda01ccae9dc5f13ff3884d397a2c91b57",
+      "original_bytes": 22558614,
+      "fixture": "/home/arominge/repos/atmo-scoops/investigations/model_evidence/fixtures/results__transient__expanded_guard__refreshed__replay.json.gz.fixture.gz",
+      "fixture_sha256": "6a61f4ef815d76be2a3738e67632de78ab12711dd3b7d75960d52281d9a55cff",
+      "fixture_bytes": 1026754,
+      "source_archive": "investigations/model_evidence/primary_source.zip",
+      "source_archive_sha256": "1ab36f5c51ec44311be79520827202712637bd089aaf6b3629ad1f9c06656b5e",
+      "source_archive_basis": "Archived original validation checkpoint",
+      "environment": {
+        "python": "3.14.10",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "cantera": "3.2.0",
+        "CoolProp": "8.0.0",
+        "pymsis": "0.13.0",
+        "data_sha256": {
+          "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+          "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+        }
+      }
+    },
+    "results/transient/length_sizing/10.4/replay.json.gz": {
+      "original_sha256": "795f9bc6180b88b86c49f7b4cd2e809a7b95a22fab23cc63d16e021444830376",
+      "original_bytes": 23155592,
+      "fixture": "/home/arominge/repos/atmo-scoops/investigations/model_evidence/fixtures/results__transient__length_sizing__10.4__replay.json.gz.fixture.gz",
+      "fixture_sha256": "5c1f6e59b021f132b47cc6d4a676dbcb927ee4b19a2d5023a2bdc7b382f1f494",
+      "fixture_bytes": 1029267,
+      "source_archive": "investigations/model_evidence/primary_source.zip",
+      "source_archive_sha256": "1ab36f5c51ec44311be79520827202712637bd089aaf6b3629ad1f9c06656b5e",
+      "source_archive_basis": "Archived original validation checkpoint",
+      "environment": {
+        "python": "3.14.10",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "cantera": "3.2.0",
+        "CoolProp": "8.0.0",
+        "pymsis": "0.13.0",
+        "data_sha256": {
+          "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+          "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+        }
+      }
+    },
+    "results/transient/map_validation/pressure1025/replay.json.gz": {
+      "original_sha256": "09f71d90b38a16f3cd23b5f6a3397caa3833ca2ccc5f7009d1613ed26c50f077",
+      "original_bytes": 22497059,
+      "fixture": "/home/arominge/repos/atmo-scoops/investigations/model_evidence/fixtures/results__transient__map_validation__pressure1025__replay.json.gz.fixture.gz",
+      "fixture_sha256": "47113c9067446a1ce770a3db264835c1258acf4bbef599fc7b80b8e643d7580b",
+      "fixture_bytes": 1029994,
+      "source_archive": "investigations/model_evidence/primary_source.zip",
+      "source_archive_sha256": "1ab36f5c51ec44311be79520827202712637bd089aaf6b3629ad1f9c06656b5e",
+      "source_archive_basis": "Archived original validation checkpoint",
+      "environment": {
+        "python": "3.14.10",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "cantera": "3.2.0",
+        "CoolProp": "8.0.0",
+        "pymsis": "0.13.0",
+        "data_sha256": {
+          "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+          "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+        }
+      }
+    },
+    "results/transient/plate_scale/2/optimization/replay.json.gz": {
+      "original_sha256": "fd80cd0de1b13f5e20ea207bb4a11ca25c8e70ba1df6e248da25171585278bed",
+      "original_bytes": 19077896,
+      "fixture": "/home/arominge/repos/atmo-scoops/investigations/model_evidence/fixtures/results__transient__plate_scale__2__optimization__replay.json.gz.fixture.gz",
+      "fixture_sha256": "92da12300832d282f7452e0247536be3a04ab267db2642063e8919c6f5de7dca",
+      "fixture_bytes": 987110,
+      "source_archive": "investigations/model_evidence/primary_source.zip",
+      "source_archive_sha256": "1ab36f5c51ec44311be79520827202712637bd089aaf6b3629ad1f9c06656b5e",
+      "source_archive_basis": "Archived original validation checkpoint",
+      "environment": {
+        "python": "3.14.10",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "cantera": "3.2.0",
+        "CoolProp": "8.0.0",
+        "pymsis": "0.13.0",
+        "data_sha256": {
+          "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+          "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+        }
+      }
+    },
+    "results/transient/plate_scale/4/optimization/replay.json.gz": {
+      "original_sha256": "773c4620ac0c92d3cd56b03865c8b3a40ea6ff880168faf78c90870a3e5a9b90",
+      "original_bytes": 16837407,
+      "fixture": "/home/arominge/repos/atmo-scoops/investigations/model_evidence/fixtures/results__transient__plate_scale__4__optimization__replay.json.gz.fixture.gz",
+      "fixture_sha256": "37e1016fb5aaba1481767c6a1d84579a397e04f9c1b01fcebfff46c64a14966e",
+      "fixture_bytes": 981550,
+      "source_archive": "investigations/model_evidence/primary_source.zip",
+      "source_archive_sha256": "1ab36f5c51ec44311be79520827202712637bd089aaf6b3629ad1f9c06656b5e",
+      "source_archive_basis": "Archived original validation checkpoint",
+      "environment": {
+        "python": "3.14.10",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "cantera": "3.2.0",
+        "CoolProp": "8.0.0",
+        "pymsis": "0.13.0",
+        "data_sha256": {
+          "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+          "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+        }
+      }
+    },
+    "results/transient/reduced_optimization/dynamic_skin_closed/replay.json.gz": {
+      "original_sha256": "e71d2bfbe11b40cfc3d74f1869c0e318bb99b3534988054197dc27c2c2112b30",
+      "original_bytes": 23243461,
+      "fixture": "/home/arominge/repos/atmo-scoops/investigations/model_evidence/fixtures/results__transient__reduced_optimization__dynamic_skin_closed__replay.json.gz.fixture.gz",
+      "fixture_sha256": "f9b3275513cf1bed3fefcc7df7a61b4993f1b2f56c96abb7d8d681ece1f80142",
+      "fixture_bytes": 1037005,
+      "source_archive": "investigations/model_evidence/primary_source.zip",
+      "source_archive_sha256": "1ab36f5c51ec44311be79520827202712637bd089aaf6b3629ad1f9c06656b5e",
+      "source_archive_basis": "Archived original validation checkpoint",
+      "environment": {
+        "python": "3.14.10",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "cantera": "3.2.0",
+        "CoolProp": "8.0.0",
+        "pymsis": "0.13.0",
+        "data_sha256": {
+          "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+          "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+        }
+      }
+    },
+    "results/transient/reduced_optimization/dynamic_skin_closed/seed.json.gz": {
+      "original_sha256": "813547cca626fb2427891d4e78032f2f6f2c7ea04b48d112c78e094e933b4f5b",
+      "original_bytes": 15289812,
+      "fixture": "/home/arominge/repos/atmo-scoops/investigations/model_evidence/fixtures/results__transient__reduced_optimization__dynamic_skin_closed__seed.json.gz.fixture.gz",
+      "fixture_sha256": "047d389190593b062517e7793ba7f21afa6cd0488458e55f25bb90e435b70f18",
+      "fixture_bytes": 1023083,
+      "source_archive": "investigations/model_evidence/primary_source.zip",
+      "source_archive_sha256": "1ab36f5c51ec44311be79520827202712637bd089aaf6b3629ad1f9c06656b5e",
+      "source_archive_basis": "Same-family archived physics; auxiliary seed/selected inputs retained for regeneration",
+      "environment": {
+        "python": "3.14.10",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "cantera": "3.2.0",
+        "CoolProp": "8.0.0",
+        "pymsis": "0.13.0",
+        "data_sha256": {
+          "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+          "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+        }
+      }
+    },
+    "results/transient/reserve_sizing/selected_replay.json.gz": {
+      "original_sha256": "386563fcc0894c2c250cb3c9f9186d06dee969a48c5c0ce3e90adf1109a75905",
+      "original_bytes": 22973145,
+      "fixture": "/home/arominge/repos/atmo-scoops/investigations/model_evidence/fixtures/results__transient__reserve_sizing__selected_replay.json.gz.fixture.gz",
+      "fixture_sha256": "4b5c8d88d4546ad1dcb8b5378dba24ec2afa1ed55fef89281823e4d83cc5ae2e",
+      "fixture_bytes": 1030894,
+      "source_archive": "investigations/model_evidence/primary_source.zip",
+      "source_archive_sha256": "1ab36f5c51ec44311be79520827202712637bd089aaf6b3629ad1f9c06656b5e",
+      "source_archive_basis": "Archived original validation checkpoint",
+      "environment": {
+        "python": "3.14.10",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "cantera": "3.2.0",
+        "CoolProp": "8.0.0",
+        "pymsis": "0.13.0",
+        "data_sha256": {
+          "airNASA9.yaml": "34f53fdbe840b3e4aec7f8a082335cc026cb6c02b2e2fc13f8a23230aa75f1e3",
+          "nasa_gas.yaml": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db"
+        }
+      }
+    }
+  }
+}

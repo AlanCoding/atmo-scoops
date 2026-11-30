@@ -1,6 +1,6 @@
 import numpy as np
 import pytest
-from atmo_scoops.transient.io import read_result
+from investigations.model_evidence.fixtures import read_regression as read_result
 from investigations.reserve_sizing.reduced import predict,SOURCE
 
 @pytest.fixture(scope='module')
@@ -9,7 +9,7 @@ def source():return read_result(SOURCE)
 def test_equalization_reconstructs_reference_preload(source):
     import json
     from investigations.model_evidence.command import run
-    r=json.loads(run('investigations.reserve_sizing.identity',capture=True).stdout)
+    r=json.loads(run('investigations.reserve_sizing.identity',capture=True,regression_fixtures=True).stdout)
     assert r['initial_kg']==pytest.approx(r['source_initial_kg'],rel=3e-4)
     assert abs(r['predicted_catch_s']-r['source_catch_s'])<.1
     assert source['inputs']['design']['reserve_depth_m']==125.

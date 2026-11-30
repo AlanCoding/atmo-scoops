@@ -71,7 +71,8 @@ def test_curated_routed_cycles_close_energy_without_claiming_gas_payoff():
     assert r['operating_payoff_days'] is None and not r['physical_cycle_changed']
     assert r['max_refinement_peak_K']<.002 and r['max_refinement_final_K']<.005
     for c in r['cases'].values():
-        assert c['source_sha256']==hashlib.sha256(SOURCE.read_bytes()).hexdigest()
+        from investigations.model_evidence.fixtures import verify_replacement
+        verify_replacement(SOURCE,c['source_sha256'])
         assert c['phase_property_passed']
         assert c['total_stored_drift_MJ']==pytest.approx(1000*(c['gas_GJ']+c['pump_GJ']-c['radiation_GJ']),abs=1e-6)
         for row in c['rows']:

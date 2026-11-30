@@ -36,10 +36,8 @@ AGENTS.md
 /results/transient/length_sizing/**/cycle.json.gz
 /results/transient/apogee_sizing/**/cycle.json.gz
 
-# Blade-count restoration probes are regenerable; retain the two checked cycles.
+# Blade-count histories are regenerated from retained fixtures and frozen source.
 /results/transient/blade_count/**/cycle.json.gz
-!/results/transient/blade_count/restored/cycle.json.gz
-!/results/transient/blade_count/tighter/cycle.json.gz
 
 # Environmental sensitivity histories: keep inputs, summaries and compact curves.
 /results/transient/robustness/**/cycle.json.gz
@@ -91,3 +89,9 @@ results/transient/fixed_stores/coupled/**/curves.npz
 /results/transient/plate_scale/2/optimization/selected.json.gz
 /results/transient/plate_scale/4/optimization/selected.json.gz
 /results/transient/reduced_optimization/dynamic_skin_closed/selected.json.gz
+
+# Full validation histories are regenerated; compact regression fixtures live in investigations.
+/results/transient/**/replay.json.gz
+/results/transient/**/selected_replay.json.gz
+/results/transient/**/selected.json.gz
+/results/transient/reduced_optimization/dynamic_skin_closed/seed.json.gz

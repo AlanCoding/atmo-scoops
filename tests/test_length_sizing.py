@@ -2,7 +2,7 @@ from dataclasses import replace
 from pathlib import Path
 import numpy as np
 import pytest
-from atmo_scoops.transient.io import read_result
+from investigations.model_evidence.fixtures import read_regression as read_result
 from atmo_scoops.transient.inputs import read_config
 from atmo_scoops.transient.hardware import compile_hardware
 from investigations.length_sizing.provenance import canonical_inputs,OLD,NEW,equation_hash

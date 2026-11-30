@@ -1,6 +1,6 @@
 import numpy as np
 import pytest
-from atmo_scoops.transient.io import read_result
+from investigations.model_evidence.fixtures import read_regression as read_result
 from investigations.apogee_sizing.worksheet import resize,availability
 from investigations.apogee_sizing.family import definition,candidate,SOURCE
 

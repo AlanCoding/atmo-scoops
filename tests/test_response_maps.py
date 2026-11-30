@@ -1,6 +1,6 @@
 import numpy as np
 import pytest
-from atmo_scoops.transient.io import read_result
+from investigations.model_evidence.fixtures import read_regression as read_result
 from investigations.map_validation.components import metrics,MASS_GROUPS
 from investigations.map_validation.map import predict
 

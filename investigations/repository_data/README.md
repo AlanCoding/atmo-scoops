@@ -1,3 +1,6 @@
+Current follow-up: [compact validation fixtures](COMPACT_FIXTURES.md) replace the
+large replay files retained during the initial cleanup below.
+
 # Generated-output audit
 
 The cleanup removes eleven redundant selected-run histories, totaling 161,880,885

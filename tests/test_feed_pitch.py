@@ -48,7 +48,7 @@ def test_gas_tanks_displace_receiver_and_charge_mass():
     with pytest.raises(ValueError,match='outlet-plane'):read_config(x)
 
 def test_saved_gas_cycle_refills_before_next_burn_without_liquid_propellant():
-    from atmo_scoops.transient.io import read_result
+    from investigations.model_evidence.fixtures import read_regression as read_result
     r=read_result('results/transient/gas_trial.json')
     assert r['feasible'] and r['audits']['forward_integrations']==1
     assert r['audits']['species_kg']<1e-4 and r['audits']['energy_MJ']<.01
@@ -61,7 +61,7 @@ def test_saved_gas_cycle_refills_before_next_burn_without_liquid_propellant():
     assert r['delivered_payoff_days'] is None
 
 def test_saved_resistance_cycle_conserves_and_reduces_capture():
-    from atmo_scoops.transient.io import read_result
+    from investigations.model_evidence.fixtures import read_regression as read_result
     loss=read_result('results/transient/rack_trial.json')
     zero=read_result('results/transient/feed_pitch/cycle_layout_only.json')
     assert loss['audits']['species_kg']<1e-4 and loss['audits']['energy_MJ']<.01
@@ -71,7 +71,7 @@ def test_saved_resistance_cycle_conserves_and_reduces_capture():
     assert not loss['feasible'] and loss['operating_payoff_days'] is None
 
 def test_combined_cycle_cannot_count_product_while_depleting_gas_reserve():
-    from atmo_scoops.transient.io import read_result
+    from investigations.model_evidence.fixtures import read_regression as read_result
     r=read_result('results/transient/feed_pitch/cycle_joint_dense.json')
     assert r['net_liquid_kg']>0
     deficit=-sum(r['closure']['gas_reserve_species_kg'])

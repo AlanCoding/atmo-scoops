@@ -8,11 +8,16 @@ import runpy,sys
 sys.path.insert(0,sys.argv[1]);sys.path.insert(1,sys.argv[2])
 import atmo_scoops
 assert sys.argv[1] in atmo_scoops.__file__
-module=sys.argv[3];sys.argv=[module,*sys.argv[4:]]
+module=sys.argv[3]
+if sys.argv[4]=='fixtures':
+ from investigations.model_evidence.fixtures import read_regression
+ import atmo_scoops.transient.io as io
+ io.read_result=read_regression
+sys.argv=[module,*sys.argv[5:]]
 runpy.run_module(module,run_name='__main__')
 '''
 
-def run(module,args=(),*,capture=False,timeout=360,manifest_path=MANIFEST):
+def run(module,args=(),*,capture=False,timeout=360,manifest_path=MANIFEST,regression_fixtures=False):
     manifest=json.loads(Path(manifest_path).read_text())
     if environment()!=manifest['environment']:raise RuntimeError('Archived dependency fingerprint changed')
     sources=manifest['source_files']
@@ -23,7 +28,7 @@ def run(module,args=(),*,capture=False,timeout=360,manifest_path=MANIFEST):
         with zipfile.ZipFile(archive) as z:
             if any(not n.startswith('atmo_scoops/') or '..' in Path(n).parts for n in z.namelist()):raise ValueError('Invalid archive member')
             z.extractall(temp)
-        return subprocess.run([sys.executable,'-c',PROGRAM,temp,str(ROOT),module,*map(str,args)],
+        return subprocess.run([sys.executable,'-c',PROGRAM,temp,str(ROOT),module,'fixtures' if regression_fixtures else 'full',*map(str,args)],
             cwd=ROOT,env={**os.environ,'OPENBLAS_NUM_THREADS':'1','OMP_NUM_THREADS':'1'},
             timeout=timeout,check=True,capture_output=capture,text=True)
 

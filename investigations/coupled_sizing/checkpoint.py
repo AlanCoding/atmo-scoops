@@ -8,9 +8,11 @@ from investigations.coupled_sizing.evaluate import model_hash
 
 def check(folder):
     p=Path(folder);load=lambda name:json.loads((p/name).read_text())
-    done=load('termination.json');selected=load('selected_summary.json');r=read_result(p/'replay.json.gz')
+    done=load('termination.json');selected=load('selected_summary.json')
     assert done['success'] and done['solver_success'] and done['status']==0
     assert done['model_sha256']==model_hash(), 'Different physical model'
+    r=read_result(p/'replay.json.gz')
+    if '_regression_fixture' in r:raise ValueError('A compact historical fixture cannot certify a fresh cycle')
     names,v=constraint_vector(r)
     assert r['feasible'] and min(v)>=-1e-7,dict(zip(names,v))
     assert r['audits']['forward_integrations']==1

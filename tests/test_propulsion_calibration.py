@@ -1,5 +1,5 @@
 import pytest
-from atmo_scoops.transient.io import read_result
+from investigations.model_evidence.fixtures import read_regression as read_result
 from investigations.propulsion_calibration.run import SOURCE
 from investigations.propulsion_calibration.budget import chemistry_floor,screen,footprint
 

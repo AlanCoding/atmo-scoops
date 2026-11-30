@@ -2,7 +2,7 @@ from copy import deepcopy
 import json
 from pathlib import Path
 import pytest
-from atmo_scoops.transient.io import read_result
+from investigations.model_evidence.fixtures import read_regression as read_result
 from investigations.design_worksheet.worksheet import build,register
 
 @pytest.fixture(scope='module')
@@ -15,7 +15,7 @@ def archived_reports(tmp_path_factory):
     folder=tmp_path_factory.mktemp('historical-worksheets');rows=[]
     for i,source in enumerate(('results/transient/reduced_optimization/dynamic_skin_closed/replay.json.gz','results/transient/valve_restore/selected_refined.json.gz')):
         out=folder/str(i)
-        run('investigations.design_worksheet.worksheet',['--cycle',source,'--output',out],capture=True,timeout=60)
+        run('investigations.design_worksheet.worksheet',['--cycle',source,'--output',out],capture=True,regression_fixtures=True,timeout=60)
         rows.append((json.loads((out/'config.json').read_text()),json.loads((out/'worksheet.json').read_text())))
     return rows
 

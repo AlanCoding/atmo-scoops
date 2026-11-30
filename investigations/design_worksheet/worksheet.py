@@ -78,23 +78,31 @@ def cycle_audit(config,h,r):
     for g,old in zip(h['geometry'],r['hardware']['geometry']):
         if not math.isclose(g['gas_m3'],old['gas_m3'],abs_tol=1e-6,rel_tol=1e-12):raise ValueError('Cycle/compiler gas-volume mismatch')
     d=config['design'];c=config['capabilities'];t=np.asarray(r['time_s']);hist=r['history'];led={k:v[-1] for k,v in r['ledger'].items()}
-    integral=lambda v:float(np.trapezoid(v,t)/3600.)
+    stats=r.get('_regression_fixture',{}).get('full_history_statistics')
+    def integral(v,key=None):
+        if stats is not None:
+            if key is None:raise ValueError('Compact fixture requires an explicit full-history integral')
+            return float(stats[key]['integral'][0]/3600.)
+        return float(np.trapezoid(v,t)/3600.)
     load=np.asarray(hist['load_MW']);sun=np.asarray(hist['solar_MW']);warm=np.asarray(hist['warm_K'])
     E=np.asarray(hist['SOC'])*d['battery_MWh'];delta=np.diff(E)
     discharge=-float(delta[delta<0].sum())*c['discharge_eta'];charge=float(delta[delta>0].sum())/c['charge_eta']
+    if stats is not None:
+        discharge=-stats['history/SOC']['negative_variation'][0]*d['battery_MWh']*c['discharge_eta']
+        charge=stats['history/SOC']['positive_variation'][0]*d['battery_MWh']/c['charge_eta']
     loss=charge-discharge-(E[-1]-E[0]);used=led['solar_MJ']/3600
     hold=c['tank_heat_W']*np.maximum((warm+20)/70-1,0)/c['carnot_fraction']/1e6
     period=h['orbit'].period
     thrust=led['thrust_Ns']*d['isp_s']*9.80665/(2*c['eta_thruster'])/3.6e9
     plant=led['plant_MJ']/3600;aux=c['auxiliary_W']*period/3.6e9
-    raw_delivered=integral(load)
-    thrust_boundary_correction=thrust-integral(hist['thrust_MW'])
+    raw_delivered=integral(load,'history/load_MW')
+    thrust_boundary_correction=thrust-integral(hist['thrust_MW'],'history/thrust_MW')
     delivered=raw_delivered+thrust_boundary_correction
-    dive=delivered-thrust-plant-integral(hold)-aux
+    dive=delivered-thrust-plant-integral(hold,'derived/holding_MW')-aux
     energy=dict(thrust_MWh=thrust,dive_motors_spin_idle_losses_MWh=dive,
-        coast_processing_MWh=plant,holding_MWh=integral(hold),auxiliary_MWh=aux,
+        coast_processing_MWh=plant,holding_MWh=integral(hold,'derived/holding_MW'),auxiliary_MWh=aux,
         delivered_MWh=delivered,raw_sampled_load_MWh=raw_delivered,
-        thrust_boundary_correction_MWh=thrust_boundary_correction,solar_used_MWh=used,solar_available_MWh=integral(sun),
+        thrust_boundary_correction_MWh=thrust_boundary_correction,solar_used_MWh=used,solar_available_MWh=integral(sun,'history/solar_MW'),
         battery_charge_input_MWh=charge,battery_discharge_output_MWh=discharge,
         battery_losses_MWh=loss,battery_net_change_MWh=float(E[-1]-E[0]),
         sampled_electrical_residual_MWh=used-delivered-loss-(E[-1]-E[0]),
@@ -117,7 +125,7 @@ def cycle_audit(config,h,r):
         operating_payoff_days=payoff if r['feasible'] and not failures else None,
         energy=energy,limiting_times=timings,valve_events=r['reserve_events'],
         state_register=['five chamber species inventories and energies','five rack enthalpies','battery energy','waste-heat buffer energy','rotor energies','reserve species and energy','liquid product species'],
-        disposition='Observed saved-cycle audit; no state reset, capacity resizing, or new simulation')
+        disposition='Compact historical regression; full-history integral summaries retained, no new simulation' if stats is not None else 'Observed saved-cycle audit; no state reset, capacity resizing, or new simulation')
 
 def warm_capacity_MWh(d,c):
     # Historical reproduction loads its archived primary package, which has only
@@ -162,7 +170,17 @@ def main():
     r=read_result(a.cycle) if a.cycle else None
     source=json.loads(a.config.read_text()) if a.config else r['inputs']
     config,report=build(source,a.batch_kg,r)
-    report['sources']={name:dict(path=str(path),sha256=hashlib.sha256(path.read_bytes()).hexdigest()) for name,path in [('config',a.config),('cycle',a.cycle)] if path}
+    report['sources']={}
+    for name,path in [('config',a.config),('cycle',a.cycle)]:
+        if path is None:continue
+        if path.exists():record=dict(path=str(path),sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+        else:
+            from investigations.model_evidence.fixtures import entry,verify_replacement
+            item=entry(path)
+            if item is None:raise FileNotFoundError(path)
+            verify_replacement(path,item['original_sha256'])
+            record=dict(path=str(path),original_sha256=item['original_sha256'],fixture=item['fixture'],fixture_sha256=item['fixture_sha256'],kind='compact historical fixture')
+        report['sources'][name]=record
     a.output.mkdir(parents=True,exist_ok=True)
     (a.output/'config.json').write_text(json.dumps(config,indent=2)+'\n')
     (a.output/'worksheet.json').write_text(json.dumps(report,indent=2,allow_nan=False)+'\n')

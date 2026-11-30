@@ -1,0 +1,24 @@
+{
+  "source": "results/transient/coupled_sizing/pressure1025/replay.json.gz",
+  "archive": "investigations/model_evidence/primary_source.zip",
+  "old_days": 278.5580784499917,
+  "new_days": 278.5580784499917,
+  "payoff_difference_days": 0.0,
+  "net_liquid_difference_kg": 0.0,
+  "fresh_feasible": true,
+  "fresh_audits": {
+    "species_kg": 3.637978807091713e-11,
+    "energy_MJ": 2.537854015827179e-08,
+    "min_gas_kg": -4.622921776325298e-11,
+    "forward_integrations": 1,
+    "rhs_evaluations": 230881
+  },
+  "fixture_audits": {
+    "species_kg": 3.637978807091713e-11,
+    "energy_MJ": 2.537854015827179e-08,
+    "min_gas_kg": -4.622921776325298e-11,
+    "forward_integrations": 1,
+    "rhs_evaluations": 230881
+  },
+  "scope": "One forward integration with archived physics and retained inputs; full output remains outside Git."
+}

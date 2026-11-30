@@ -21,9 +21,14 @@ def environment():
 def historical_check(folder,*,root=ROOT,manifest_path=MANIFEST):
     """Verify original evidence, never grant current-equation acceptance."""
     manifest=json.loads(Path(manifest_path).read_text());entry=manifest['checkpoints'][str(folder)]
+    replacements=[]
     for name,sha in {**manifest['source_files'],**entry['artifact_files']}.items():
-        if digest(Path(root)/name)!=sha:raise ValueError(f'Historical evidence changed: {name}')
-    return dict(entry['original_validation'],validation_kind='historical artifact integrity',
+        path=Path(root)/name
+        if not path.exists() and Path(root).resolve()==ROOT:
+            from .fixtures import verify_replacement
+            verify_replacement(path,sha);replacements.append(name)
+        elif digest(path)!=sha:raise ValueError(f'Historical evidence changed: {name}')
+    return dict(entry['original_validation'],validation_kind='historical compact fixture integrity' if replacements else 'historical artifact integrity',compact_replacements=replacements,
         current_equation_replay=False,source_equation_sha256=manifest['canonical_equation_sha256'])
 
 def freeze():

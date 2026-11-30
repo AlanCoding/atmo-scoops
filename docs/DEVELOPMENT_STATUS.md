@@ -76,3 +76,13 @@ The full existing suite passed with the removed files absent (**482 tests**).
 The new delivery tests add **3 passes**, for **485 tests covered**. Recent cycle/
 Kepler audits passed all eight cases. No physical acceptance criterion was
 weakened to make cleanup or a failed return pass.
+
+### Compact-fixture follow-up
+
+The subsequent [fixture migration](../investigations/repository_data/COMPACT_FIXTURES.md)
+replaces the 265.1 MB of full validation/seed histories retained above with
+13.3 MB of compact regression fixtures. Inputs, exact scalar results, full-series
+statistics and frozen source remain; arbitrary waveform analysis requires
+regeneration. A representative archived forward replay reproduced the original
+payoff, liquid mass and conservation diagnostics exactly. No physical model or
+acceptance tolerance was changed.
