@@ -76,3 +76,18 @@ results/transient/fixed_stores/coupled/**/curves.npz
 
 # Coupled warm-loop trajectories are regenerable; retain inputs, carried states and compact evidence.
 /results/transient/warm_coupled/**/cycle.json.gz
+
+# Local data/history backups are never publication artifacts.
+/.local-artifacts/
+# Redundant selected-run trajectories: keep configs, summaries and validated replays.
+/results/transient/apogee_sizing/2100/selected.json.gz
+/results/transient/apogee_sizing/optimization/selected.json.gz
+/results/transient/coupled_sizing/pressure105/selected.json.gz
+/results/transient/expanded_guard/optimization/selected.json.gz
+/results/transient/expanded_guard/refreshed/selected.json.gz
+/results/transient/length_sizing/10.2/selected.json.gz
+/results/transient/length_sizing/10.4/selected.json.gz
+/results/transient/map_validation/pressure1025/selected.json.gz
+/results/transient/plate_scale/2/optimization/selected.json.gz
+/results/transient/plate_scale/4/optimization/selected.json.gz
+/results/transient/reduced_optimization/dynamic_skin_closed/selected.json.gz
