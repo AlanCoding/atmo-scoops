@@ -1,0 +1,87 @@
+{
+  "anchor": "feasible_start",
+  "secant_updates": true,
+  "equality_singular_values": [
+    166.638139620333,
+    29.97965277248148,
+    3.4989801249903105
+  ],
+  "equality_condition": 47.62477455364067,
+  "variables": [
+    "L/D",
+    "batch scale",
+    "SiC mass factor",
+    "downstream mass factor",
+    "reserve mass factor",
+    "reserve initial K",
+    "cold radiator factor",
+    "receiver thermal initial offset K"
+  ],
+  "bounds": [
+    [
+      45.0,
+      60.0
+    ],
+    [
+      4.0,
+      7.0
+    ],
+    [
+      0.5,
+      1.5
+    ],
+    [
+      0.35,
+      2.0
+    ],
+    [
+      0.7,
+      1.5
+    ],
+    [
+      298.0,
+      400.0
+    ],
+    [
+      0.5,
+      4.0
+    ],
+    [
+      -3.0,
+      3.0
+    ]
+  ],
+  "steps": [
+    -0.1,
+    0.003,
+    0.01,
+    0.01,
+    0.003,
+    0.2,
+    0.02,
+    0.05
+  ],
+  "base": "seed",
+  "probes": "p",
+  "model_sha256": "9a481b3c94da06fdc3e748506a5dad1ba59427dcfee02368bf37fbc19a62084f",
+  "proposal_success": true,
+  "proposal_message": "Optimization terminated successfully",
+  "proposal_x": [
+    60.0,
+    5.165017553592831,
+    0.7803206467763621,
+    0.3500000000000003,
+    0.9541808201104793,
+    360.4969264250616,
+    0.5000000000000004,
+    0.9684406270846297
+  ],
+  "proposal_eq": [
+    -1.8707257964933888e-14,
+    -1.2639195245967016e-14,
+    -9.13331910101789e-16
+  ],
+  "proposal_min": -2.220446049250313e-16,
+  "method": "Full-cycle SLSQP with locally measured derivative matrix",
+  "maximum_batch_times_SiC": 5.431486994645629
+}

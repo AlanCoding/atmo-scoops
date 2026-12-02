@@ -1,0 +1,37 @@
+{
+  "method": "SLSQP; true forward-cycle values, measured local derivatives, measured monotone thermal derivative and analytic penalty chain rule",
+  "bounds": [
+    [
+      14.0,
+      15.0
+    ],
+    [
+      0.8962032881470297,
+      1.0362032881470296
+    ],
+    [
+      3.2,
+      4.2
+    ],
+    [
+      1.0174289015960538,
+      1.3174289015960536
+    ],
+    [
+      298.0,
+      330.0
+    ]
+  ],
+  "coordinates": [
+    "L/D",
+    "batch ratio",
+    "total rack factor",
+    "reserve initial mass factor",
+    "reserve initial K"
+  ],
+  "maximum_new_cycles": 12,
+  "ftol_score_days": 0.02,
+  "objective_scale_days": 10.0,
+  "liquid_roundoff_tolerance_kg": 1e-06,
+  "model_sha256": "6dc91b3af5157bf78ec1f459bf90dbb25d5de406a3e8019b7ea209dc5e3d6437"
+}

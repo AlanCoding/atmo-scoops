@@ -1,0 +1,64 @@
+{
+  "model_sha256": "9b2221fe8b5d3263e045c129521e7f4a499b5f98b8c3c84d5e1c9088963e6659",
+  "scope": "Forward-cycle evidence for the unpenalized SLSQP line-search slowdown; not selected designs",
+  "points": [
+    {
+      "x": [
+        60.0,
+        5.276474659812547,
+        0.7803671009830899,
+        0.9176568916518989,
+        1.0741064865500725,
+        332.7859252755891,
+        0.7000000000000001,
+        -0.08634761776267019
+      ],
+      "diagnostic_days": 452.44969738755566,
+      "balanced_days": 452.4872789617685,
+      "absolute_equality_sum": 0.23396283760183173,
+      "negative_inequality_sum": 22.139246903543587,
+      "min_inequality": -2.612322719690913,
+      "feasible": false,
+      "seconds": 177.36152558900358
+    },
+    {
+      "x": [
+        60.0,
+        5.273311843352459,
+        0.7803664250393897,
+        0.909409843206753,
+        1.0702334540288776,
+        333.6253098294244,
+        0.7707301213891442,
+        -0.08739224166735358
+      ],
+      "diagnostic_days": 452.588792270763,
+      "balanced_days": 452.5897019529063,
+      "absolute_equality_sum": 0.008909638761205617,
+      "negative_inequality_sum": 4.4083114029276445,
+      "min_inequality": -0.7911240197966234,
+      "feasible": false,
+      "seconds": 175.96291448800184
+    },
+    {
+      "x": [
+        60.0,
+        5.27600419338708,
+        0.7803670004370038,
+        0.9164301497743345,
+        1.0735303760520536,
+        332.910783058397,
+        0.7105210491353847,
+        -0.08650300473519784
+      ],
+      "diagnostic_days": 452.4703347477678,
+      "balanced_days": 452.50250025695016,
+      "absolute_equality_sum": 0.1998098266490997,
+      "negative_inequality_sum": 17.873692308877903,
+      "min_inequality": -2.225237517209128,
+      "feasible": false,
+      "seconds": 179.16640595599893
+    }
+  ],
+  "correction": "Retain explicit constraints; add 0.1*(sum(h^2)+sum(min(g,0)^2)) to payoff/10 off the feasible set, with analytic chain-rule derivative. Reduce local radiator half-step to 0.15. Same objective and gradient on feasible set."
+}

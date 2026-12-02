@@ -1,0 +1,193 @@
+{
+  "allocation": {
+    "available_slots": 765,
+    "used_slots": 648,
+    "axial_rows": 51,
+    "full_slot_m3": 4.299750000000001,
+    "radial_center_m": 3.755528094054621,
+    "axial_pitch_m": 5.0,
+    "around": 15
+  },
+  "collision": {
+    "pair_checks": 4533,
+    "collisions": []
+  },
+  "sector_margin_rad": 0.015158659516544187,
+  "raw_package_m3": 2823.5183866147263,
+  "annular_raw_m3": 2759.8467947402273,
+  "geometry": {
+    "bay": {
+      "start_m": 46.58300850122957,
+      "end_m": 55.52788886889044,
+      "length_m": 8.944880367660875,
+      "duct_radius_m": 0.9927748957943278,
+      "duct_wall_m": 0.001,
+      "duct_gas_m3": 27.696569621648667,
+      "duct_mass_kg": 281.771179311331,
+      "end_clearance_m": 0.25,
+      "note": "Parallel coast modules and axial gas duct; discrete module fit checked separately"
+    },
+    "receiver_start_m": 55.52788886889044,
+    "receiver_end_m": 314.2856605707215,
+    "receiver_radius_m": 3.3905280940546207,
+    "bore_radius_m": 4.2586750788643535,
+    "length_m": 539.9999999999999
+  },
+  "deployment": {
+    "solar_square_side_m": 528.9976803520066,
+    "solar_wing_axial_span_m": [
+      55.52788886889044,
+      584.5255692208971
+    ],
+    "solar_wing_transverse_widths_m": [
+      264.9967495595167,
+      264.0009307924942
+    ],
+    "radiator_half_side_m": 54.73067213920894,
+    "solar_max_carrier_travel_m": 333.2198342385714,
+    "solar_paid_clearance_m": 528.9976803520066,
+    "radiator_max_carrier_travel_m": 389.2128116307923,
+    "radiator_paid_clearance_m": 400.0,
+    "solar_one_way_s": 105.79953607040132,
+    "radiator_one_way_s": 47.740085881706456,
+    "solar_unobstructed_projection_fraction": 1.0,
+    "endpoint_assumptions": "Zero-thickness coplanar panels, Sun normal to plane; hull and panels have disjoint projected regions. Supports and other deployed equipment are excluded.",
+    "route_assumptions": "Radial extraction to 6 m, axial carriage, circumferential carriage, outboard translation, then unfold. Parallel independently routed carriers; deployment collisions, drive forces and support mass are not certified."
+  },
+  "groups": [
+    {
+      "component": "coast_compressors",
+      "boxes": 6,
+      "volume_m3": 63.67159187449912,
+      "mass_kg": 15917.89796862478,
+      "axial_range_m": [
+        46.83300850122957,
+        55.27788886889044
+      ]
+    },
+    {
+      "component": "refrigerator",
+      "boxes": 16,
+      "volume_m3": 67.47763556087426,
+      "mass_kg": 16869.40889021856,
+      "axial_range_m": [
+        57.52763883212168,
+        65.92522921488435
+      ]
+    },
+    {
+      "component": "external_exchangers",
+      "boxes": 1,
+      "volume_m3": 1.0308101376884253,
+      "mass_kg": 257.70253442210634,
+      "axial_range_m": [
+        62.52763883212168,
+        63.70235123974382
+      ]
+    },
+    {
+      "component": "separator",
+      "boxes": 1,
+      "volume_m3": 1.2005930873896686,
+      "mass_kg": 300.14827184741716,
+      "axial_range_m": [
+        62.52763883212168,
+        63.8958360827082
+      ]
+    },
+    {
+      "component": "bus",
+      "boxes": 96,
+      "volume_m3": 409.99850549941766,
+      "mass_kg": 102499.62637485443,
+      "axial_range_m": [
+        62.52763883212168,
+        97.42763883212169
+      ]
+    },
+    {
+      "component": "auxiliary",
+      "boxes": 5,
+      "volume_m3": 20.0,
+      "mass_kg": 5000.000000000001,
+      "axial_range_m": [
+        92.52763883212168,
+        97.42763883212169
+      ]
+    },
+    {
+      "component": "receiver_rack_mechanism",
+      "boxes": 1,
+      "volume_m3": 2.0139863960289235,
+      "mass_kg": 503.4965990072308,
+      "axial_range_m": [
+        92.52763883212168,
+        94.82278002417743
+      ]
+    },
+    {
+      "component": "battery",
+      "boxes": 48,
+      "volume_m3": 202.74439564871687,
+      "mass_kg": 364939.91216769035,
+      "axial_range_m": [
+        97.52763883212168,
+        117.42763883212169
+      ]
+    },
+    {
+      "component": "warm_store",
+      "boxes": 42,
+      "volume_m3": 178.5305667187949,
+      "mass_kg": 142824.45337503593,
+      "axial_range_m": [
+        112.52763883212168,
+        127.42763883212169
+      ]
+    },
+    {
+      "component": "liquid_tanks",
+      "boxes": 1,
+      "volume_m3": 2.7488270338358007,
+      "mass_kg": 687.2067584589502,
+      "axial_range_m": [
+        127.52763883212168,
+        130.66020525244738
+      ]
+    },
+    {
+      "component": "gas_reserve_system",
+      "boxes": 2,
+      "volume_m3": 5.29270438382393,
+      "mass_kg": 1323.1760959559824,
+      "axial_range_m": [
+        127.52763883212167,
+        132.42763883212166
+      ]
+    },
+    {
+      "component": "warm_radiator",
+      "boxes": 28,
+      "volume_m3": 119.81785891238323,
+      "mass_kg": 59908.92945619161,
+      "axial_range_m": [
+        127.52763883212167,
+        141.77220739324213
+      ]
+    },
+    {
+      "component": "solar",
+      "boxes": 407,
+      "volume_m3": 1748.9909113612873,
+      "mass_kg": 466397.57636301,
+      "axial_range_m": [
+        137.52763883212168,
+        277.42763883212166
+      ]
+    }
+  ],
+  "source": "investigations/packing_9m/deployment_selected.json",
+  "source_sha256": "2e081dbc7648336b8ec302872c1fedb140a691fe2c62fcbe20680e784cbe82b4",
+  "box_count": 654,
+  "status": "Stowed envelope candidate. Manufactured dimensions, drives, supports and deployed routing remain unqualified."
+}

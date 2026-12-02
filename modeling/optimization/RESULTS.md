@@ -1,4 +1,19 @@
-# Active optimization model
+# Optimization entry points
+
+The current coupled v1.0.2 search is documented in the
+[ammonia-fin calculation](../../investigations/ammonia_fins/README.md) and
+[main version document](../../docs/V1_0_2.md). The primary driver
+`python -m investigations.ammonia_fins.optimize` includes **apogee as the eighth
+coordinate**, at fixed 9 m diameter and 540 m length, with one forward orbit per
+evaluation. The constrained search converged at **1,314.3 km apogee**; its
+independent tighter replay passes at **415.400 operating-orbit days**. This is
+a local result within the inherited capacity-sizing family, with battery
+recovery limiting lower apogee. Full runtime, failed trials and eclipse-resolution
+qualifications are retained in the calculation page. The final continuation
+took 15.48 minutes; the complete campaign took approximately 138.4 minutes.
+The equations and commands below describe the separate legacy scalar optimizer.
+
+## Legacy scalar optimization
 
 The optimizer calls the same continuous open-inlet `system.simulate` as the CLI.
 Its objective is operating-orbit dry mass divided by net daily new liquid;

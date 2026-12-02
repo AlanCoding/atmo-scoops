@@ -1,5 +1,12 @@
 # Diameter, length and solar deployment before a Blender freeze
 
+**Disposition:** no small-diameter candidate from this investigation is accepted.
+The [v1.0.2 sizing contract](../../docs/V1_0_2.md) requires complete collection
+and a feasible seed before comparing payoffs. The failures below diagnose an
+unfinished sizing procedure; they are not permissible design tradeoffs. Proxy
+payoff columns have been removed from the human-facing comparison. Raw worksheet
+diagnostics remain in the evidence files and must not be used as accepted objectives.
+
 This is a **development worksheet and bounded forward-check investigation**, not a new released spacecraft. The published v1.0.1 assets remain frozen. The fixed downstream coolant system has its own validated development comparison; it has not been jointly resized into these smaller candidates.
 
 ## Revised solar motion
@@ -22,15 +29,15 @@ The reserve retains its fraction of total length for this first sensitivity. Its
 
 First-bank suction capacity scales with inlet area; downstream capacity, rack inventory and process loads initially scale with collected mass. Reboost propellant and electricity are recomputed from the actual orbit, skin drag and finite-burn penalty. Motor ratings also pay for rotor startup, and new arrays pay the clearance travel. Nominal receiver thermodynamic state and processing yield still come from the source, so full cycles must verify them.
 
-| Outside diameter | L/D | Length | Perigee proposal | Dry mass | Receiver gas volume | Payoff proxy | Side-shear / incident impulse |
-|---:|---:|---:|---:|---:|---:|---:|---:|
-| 9 m | 10 | 90.0 m | 99.08 km | 437.8 t | 684 m³ | 1263.1 d | 13.88% |
-| 9 m | 12 | 108.0 m | 95.88 km | 518.3 t | 1153 m³ | 863.7 d | 11.29% |
-| 9 m | 15 | 135.0 m | 92.73 km | 647.0 t | 1909 m³ | 640.4 d | 9.59% |
-| 31.7 m | 10 | 317.0 m | 85.11 km | 17842.5 t | 84955 m³ | 369.0 d | 2.08% |
-| 31.7 m | 10.4 | 329.7 m | 84.82 km | 18571.9 t | 89221 m³ | 365.6 d | 2.06% |
+| Outside diameter | L/D | Length | Perigee proposal | Dry mass | Receiver gas volume | Side-shear / incident impulse |
+|---:|---:|---:|---:|---:|---:|---:|
+| 9 m | 10 | 90.0 m | 99.08 km | 437.8 t | 684 m³ | 13.88% |
+| 9 m | 12 | 108.0 m | 95.88 km | 518.3 t | 1153 m³ | 11.29% |
+| 9 m | 15 | 135.0 m | 92.73 km | 647.0 t | 1909 m³ | 9.59% |
+| 31.7 m | 10 | 317.0 m | 85.11 km | 17842.5 t | 84955 m³ | 2.08% |
+| 31.7 m | 10.4 | 329.7 m | 84.82 km | 18571.9 t | 89221 m³ | 2.06% |
 
-**None of the proxy payoffs above is accepted as repeatable production.** They are dry mass divided by a retained/scaled processing yield after charging recomputed propellant. The small-craft cycle checks are separate. Their useful message is that compressor axial length and startup do not scale with batch the way a simple volume argument suggests.
+**These are packing worksheets, not feasible production designs.** The raw records retain rejected arithmetic payoff proxies for diagnosis; they are not ranked here. The forward checks below show why collection and closure must be solved before accepting any dimensions or payoff. Compressor axial length and startup do not scale with batch as a simple volume argument would suggest.
 
 ## Startup accounting and bounded numerical checks
 
@@ -44,7 +51,7 @@ Final `*_startup.replay.json` files report independent bounded forward checks of
 
 The intended architecture is implemented as an optional coupled model: deploy the first SiC rack; keep four downstream Al stores fixed; regenerate those stores with embedded channels, pumps, manifolds, inventory and radiators during coast. [The closed-cycle development case](../fixed_stores/CLOSURE.md) gave 358.259 days versus its matched deployable basis at 355.878 days, a 2.38-day / 0.67% penalty. It retains the old extraction-mechanism mass allowance and does not claim hatch-deletion credit.
 
-The fluid is **pressurized water**, not ammonia (NH₃; ammonium is NH₄⁺). Local coolant reached about 495 K. [NIST gives ammonia’s critical temperature near 405.4 K](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7664417&Mask=1F), so pressure alone cannot make an ordinary liquid-ammonia loop serve this hot state. A colder ammonia circuit, a separate hot primary circuit/heat exchanger, or a deliberately supercritical system requires different sizing and verification.
+The implemented fluid is **pressurized water**, not ammonia (NH₃; ammonium is NH₄⁺). Local coolant reached about 495 K in the filled, pump-off case. [NIST gives ammonia’s critical temperature near 405.4 K](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7664417&Mask=1F), so ammonia cannot remain liquid in that same local state. **That state is not mandatory:** protective circulation can keep the channel region cold while fins store the pulse; controlled emptying or a vapor-receiving accumulator are alternatives. A separate hot circuit is not inherently required. The [clarified design comparison](../../docs/V1_1_FIXED_THERMAL_STORES.md#ammonia-channel-protection-during-collection) distinguishes these choices from the unchanged water calculation.
 
 [Issue #15](https://github.com/AlanCoding/atmo-scoops/issues/15) and [#14](https://github.com/AlanCoding/atmo-scoops/issues/14) remain open for complete integration/qualification. The demonstrated fixed-store loop cannot yet be combined with the newer distributed warm network in one cycle; the adapter explicitly refuses that combination.
 

@@ -1,0 +1,77 @@
+{
+  "success": false,
+  "fixed_length_m": 540.0,
+  "fixed_diameter_m": 9.0,
+  "variables": [
+    "batch scale",
+    "SiC mass factor",
+    "downstream mass factor",
+    "reserve mass factor",
+    "reserve initial K",
+    "cold radiator factor",
+    "receiver thermal initial offset K"
+  ],
+  "bounds": [
+    [
+      4.0,
+      7.0
+    ],
+    [
+      0.5,
+      1.5
+    ],
+    [
+      0.35,
+      2.0
+    ],
+    [
+      0.7,
+      1.5
+    ],
+    [
+      298.0,
+      400.0
+    ],
+    [
+      0.5,
+      4.0
+    ],
+    [
+      -3.0,
+      3.0
+    ]
+  ],
+  "steps": [
+    0.003,
+    0.005,
+    0.005,
+    0.003,
+    0.05,
+    0.01,
+    0.01
+  ],
+  "coordinate_scale": [
+    0.1,
+    0.05,
+    0.3,
+    0.1,
+    15.0,
+    0.4,
+    0.3
+  ],
+  "local_half_width": [
+    0.03,
+    0.02,
+    0.15,
+    0.03,
+    5.0,
+    0.15,
+    0.1
+  ],
+  "residual_weight": 0.1,
+  "method": "Full-cycle SLSQP; fresh finite-difference Jacobian at every requested point; no secant updates",
+  "objective_ftol": 0.002,
+  "algorithm_sha256": "dc0a3c480abed026717d43ba0c2d4cb56a6a1452d210a306a3387d113d0db928",
+  "stages": [],
+  "iterations": []
+}

@@ -1,0 +1,32 @@
+{
+  "source": ".local-artifacts/packing_9m/deployment_tight.json.gz",
+  "source_sha256": "e5747f7b991961cbb78dc11b9f92c08ca82a5e0917bb46e94123454a2f2b45f5",
+  "inputs_sha256": "2e081dbc7648336b8ec302872c1fedb140a691fe2c62fcbe20680e784cbe82b4",
+  "conditions": [
+    {
+      "p_Pa": 942.8209239923689,
+      "T_K": 451.0198738552904,
+      "flow_kg_s": 4.60402143995478,
+      "UA_W_K": 80739.46999221198
+    },
+    {
+      "p_Pa": 3118.734184684936,
+      "T_K": 425.70980360274154,
+      "flow_kg_s": 4.560036223569597,
+      "UA_W_K": 32882.57062374645
+    },
+    {
+      "p_Pa": 7148.567826650495,
+      "T_K": 398.66537615786547,
+      "flow_kg_s": 4.55671378482163,
+      "UA_W_K": 18799.30673190554
+    },
+    {
+      "p_Pa": 3711.35923424226,
+      "T_K": 340.15011944307105,
+      "flow_kg_s": 0.0,
+      "UA_W_K": 31421.586096515606
+    }
+  ],
+  "scope": "Compact prescribed forcing for subsystem proposals; not a full validation trajectory"
+}

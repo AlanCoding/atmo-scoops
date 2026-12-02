@@ -4,6 +4,7 @@ Research dossiers develop evidence-backed replacement models before code updates
 
 ## Numerical model and studies
 
+- [Turbulent exterior shear](aerodynamics/TURBULENT_SHEAR.md): Reynolds numbers, reference-enthalpy comparison, local-to-mean integration and limits of a length optimum.
 - [External flat-plate shear](aerodynamics/FLAT_PLATE_SHEAR.md): finite-length boundary-layer derivation, reference enthalpy, applicability checks and an optional impulse model.
 
 - [implemented staged worksheet](../investigations/design_worksheet/README.md): worksheet accounting, derived altitude and configuration export; linked investigations cover implemented subsystem sizing and correction maps.
@@ -31,6 +32,17 @@ Research dossiers develop evidence-backed replacement models before code updates
 - [Flight stability study](stability/FLIGHT_STUDY.md) and [stability research](stability/README.md).
 
 ## Finite racks and close-pass packing
+
+The [thickness-grading calculation](../investigations/row_thickness/README.md)
+separates the uniform-first-row assumption from total-bank thermal capacity.
+It conserves material and surface area while checking local temperature,
+channel loss and coast recovery; graded rows remain outside the primary solver.
+
+The [independent first-row diagnostic](metal_coolers/FIRST_ROW.md) integrates
+the physical front SiC row's finite heat capacity and convective heat transfer.
+It replaces the prescribed-deposition thermal screen for the
+[9 m constrained length study](../investigations/starship_length/README.md),
+without changing the blended primary-cycle energy ledger.
 
 The primary model now implements [finite rack heat transfer](metal_coolers/FINITE_RACK_MODEL.md)
 with [optional PCM cores](metal_coolers/PCM_MODEL.md),

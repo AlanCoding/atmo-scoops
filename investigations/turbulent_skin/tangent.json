@@ -1,0 +1,11 @@
+{
+  "method": "local measured response, equality + Al-bank-2 cap tangent",
+  "direction_per_LD": [
+    1.0,
+    0.09160848310925615,
+    -0.003629799674800908,
+    -0.0011166996977383609,
+    0.3019863176177381
+  ],
+  "days_per_m": -0.07583287204700503
+}

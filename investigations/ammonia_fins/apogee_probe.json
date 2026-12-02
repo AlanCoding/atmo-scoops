@@ -1,0 +1,38 @@
+{
+  "model_sha256": "c221c9a1a10f07b623e211a05fadc7e746d3cd55b8458d2047f9485c77f3e0ab",
+  "thermal_relative_slope_change": 0.0008948933070769432,
+  "objective_slope_days_per_km": 0.0556004397079846,
+  "half_step_objective_slope_days_per_km": 0.05559717641676798,
+  "points": [
+    {
+      "apogee_km": 2000.0,
+      "perigee_km": 82.88455435070662,
+      "days": 452.66559665804624,
+      "feasible": true,
+      "capture_fraction": 0.9998806967943291,
+      "seconds": 192.2440839720075,
+      "reserve_mass_residual_kg": 0.00013384771453139876,
+      "receiver_fill_residual_Pa": -0.006950777340534842
+    },
+    {
+      "apogee_km": 2005.0,
+      "perigee_km": 82.87878872644808,
+      "days": 452.9105766810834,
+      "feasible": true,
+      "capture_fraction": 0.9998808589346929,
+      "seconds": 191.1075243060186,
+      "reserve_mass_residual_kg": -0.02879704322266541,
+      "receiver_fill_residual_Pa": 0.42888996824422065
+    },
+    {
+      "apogee_km": 2002.5,
+      "perigee_km": 82.88166861541458,
+      "days": 452.7880821500409,
+      "feasible": true,
+      "capture_fraction": 0.9998807927602735,
+      "seconds": 186.39914406300522,
+      "reserve_mass_residual_kg": -0.01433302112460666,
+      "receiver_fill_residual_Pa": 0.21163428866111644
+    }
+  ]
+}

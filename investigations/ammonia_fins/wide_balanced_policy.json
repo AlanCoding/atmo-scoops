@@ -1,0 +1,90 @@
+{
+  "objective_extension": "liquid plus reserve mass drift; equivalent at closure; final payoff credits liquid only",
+  "extra_response": "wide_02",
+  "full_cycle_ftol": 0.03,
+  "anchor": "wide_start",
+  "secant_updates": true,
+  "equality_singular_values": [
+    166.27557976798744,
+    29.894915114896712,
+    3.3861528705164186
+  ],
+  "equality_condition": 49.104569736282734,
+  "variables": [
+    "L/D",
+    "batch scale",
+    "SiC mass factor",
+    "downstream mass factor",
+    "reserve mass factor",
+    "reserve initial K",
+    "cold radiator factor",
+    "receiver thermal initial offset K"
+  ],
+  "bounds": [
+    [
+      45.0,
+      60.0
+    ],
+    [
+      4.0,
+      7.0
+    ],
+    [
+      0.5,
+      1.5
+    ],
+    [
+      0.35,
+      2.0
+    ],
+    [
+      0.7,
+      1.5
+    ],
+    [
+      298.0,
+      400.0
+    ],
+    [
+      0.5,
+      4.0
+    ],
+    [
+      -3.0,
+      3.0
+    ]
+  ],
+  "steps": [
+    -0.1,
+    0.003,
+    0.01,
+    0.01,
+    0.003,
+    0.2,
+    0.02,
+    0.05
+  ],
+  "base": "seed",
+  "probes": "p",
+  "model_sha256": "9a481b3c94da06fdc3e748506a5dad1ba59427dcfee02368bf37fbc19a62084f",
+  "proposal_success": true,
+  "proposal_message": "Optimization terminated successfully",
+  "proposal_x": [
+    59.99999999999999,
+    5.220652859247091,
+    0.7803414538252263,
+    0.6423323795868202,
+    1.0139100143128463,
+    346.78035359371523,
+    0.5,
+    0.5081187745968045
+  ],
+  "proposal_eq": [
+    5.917488721252084e-14,
+    1.511768141226888e-14,
+    -2.8449465006019636e-16
+  ],
+  "proposal_min": -1.9702121878406587e-15,
+  "method": "Full-cycle SLSQP with locally measured derivative matrix",
+  "maximum_batch_times_SiC": 5.431486994645628
+}

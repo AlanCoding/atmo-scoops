@@ -1,0 +1,47 @@
+{
+  "base": "seed20",
+  "probe_prefix": "p20",
+  "rack_curve": [
+    "rack15",
+    "rack25"
+  ],
+  "bounds": [
+    [
+      14.0,
+      60.0
+    ],
+    [
+      0.8,
+      10.0
+    ],
+    [
+      0.5,
+      4.0
+    ],
+    [
+      0.7,
+      1.5
+    ],
+    [
+      298.0,
+      400.0
+    ]
+  ],
+  "maximum_batch_times_rack": 5.4314869946456295,
+  "proposal_x": [
+    28.87158373255203,
+    2.262581717211656,
+    2.400570531162213,
+    1.1544223838979613,
+    321.0497701111641
+  ],
+  "variables": [
+    "L/D",
+    "batch scale",
+    "rack factor",
+    "reserve mass factor",
+    "reserve temperature K"
+  ],
+  "model_sha256": "b4f650fa6ac997d819cec67ba58080a127d766ecb89120c9b95ca6115b0f2404",
+  "method": "SLSQP with actual cycle values and measured local response derivatives"
+}

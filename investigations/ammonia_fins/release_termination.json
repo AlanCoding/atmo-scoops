@@ -1,0 +1,287 @@
+{
+  "success": true,
+  "fixed_length_m": 540.0,
+  "fixed_diameter_m": 9.0,
+  "variables": [
+    "batch scale",
+    "SiC mass factor",
+    "downstream mass factor",
+    "reserve mass factor",
+    "reserve initial K",
+    "cold radiator factor",
+    "receiver thermal initial offset K"
+  ],
+  "bounds": [
+    [
+      4.0,
+      7.0
+    ],
+    [
+      0.5,
+      1.5
+    ],
+    [
+      0.35,
+      2.0
+    ],
+    [
+      0.7,
+      1.5
+    ],
+    [
+      298.0,
+      400.0
+    ],
+    [
+      0.5,
+      4.0
+    ],
+    [
+      -3.0,
+      3.0
+    ]
+  ],
+  "steps": [
+    0.003,
+    0.005,
+    0.005,
+    0.003,
+    0.05,
+    0.01,
+    0.01
+  ],
+  "coordinate_scale": [
+    0.1,
+    0.05,
+    0.3,
+    0.1,
+    15.0,
+    0.4,
+    0.3
+  ],
+  "local_half_width": [
+    0.03,
+    0.02,
+    0.15,
+    0.03,
+    5.0,
+    0.15,
+    0.1
+  ],
+  "residual_weight": 0.1,
+  "method": "Full-cycle SLSQP; fresh finite-difference Jacobian at every requested point; no secant updates",
+  "objective_ftol": 0.002,
+  "algorithm_sha256": "dc0a3c480abed026717d43ba0c2d4cb56a6a1452d210a306a3387d113d0db928",
+  "stages": [
+    {
+      "solver_success": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 3,
+      "days": 452.66559665804624,
+      "feasible": true,
+      "eq": [
+        -0.00039648771813893054,
+        2.5376145880375287e-05,
+        -3.152603631009606e-05
+      ],
+      "min_inequality": 9.99999999995701e-09,
+      "numerical_step_bound_hits": [],
+      "x": [
+        60.0,
+        5.274548592302595,
+        0.7803661767993263,
+        0.9142735988058669,
+        1.0716388018202634,
+        333.3269025425095,
+        0.8432389930872318,
+        -0.08778491514477198
+      ]
+    }
+  ],
+  "iterations": [
+    {
+      "stage": 0,
+      "iteration": 1,
+      "days": 452.67876183818413,
+      "feasible": true,
+      "eq": [
+        -0.000413290921895892,
+        2.2446563427776143e-05,
+        -2.982790557779427e-05
+      ],
+      "min_inequality": 1e-08,
+      "x": [
+        60.0,
+        5.2737501178496435,
+        0.7803661749829056,
+        0.910997918556132,
+        1.070647416852326,
+        333.53071706342905,
+        0.8534648652371435,
+        -0.08749238627709417
+      ]
+    },
+    {
+      "stage": 0,
+      "iteration": 2,
+      "days": 452.6650987208953,
+      "feasible": true,
+      "eq": [
+        -0.0004814853093365088,
+        3.824379017490511e-05,
+        -3.756441933518089e-05
+      ],
+      "min_inequality": -0.00812730820798091,
+      "x": [
+        60.0,
+        5.274228573077019,
+        0.7803661285974864,
+        0.9129815015500429,
+        1.071249246701504,
+        333.4077154556746,
+        0.8419332755562113,
+        -0.08764233070806879
+      ]
+    },
+    {
+      "stage": 0,
+      "iteration": 3,
+      "days": 452.66559665804624,
+      "feasible": true,
+      "eq": [
+        -0.00039648771813893054,
+        2.5376145880375287e-05,
+        -3.152603631009606e-05
+      ],
+      "min_inequality": 9.99999999995701e-09,
+      "x": [
+        60.0,
+        5.274548592302595,
+        0.7803661767993263,
+        0.9142735988058669,
+        1.0716388018202634,
+        333.3269025425095,
+        0.8432389930872318,
+        -0.08778491514477198
+      ]
+    }
+  ],
+  "derivative_checks": [
+    {
+      "variable": "downstream mass factor",
+      "thermal_relative_slope_change": 0.0032535927846768873
+    },
+    {
+      "variable": "cold radiator factor",
+      "thermal_relative_slope_change": 0.02314574542936203
+    }
+  ],
+  "layout": {
+    "slots": {
+      "available_slots": 720,
+      "used_slots": 681,
+      "axial_rows": 48,
+      "full_slot_m3": 4.299750000000001,
+      "radial_center_m": 3.6800778466144317,
+      "axial_pitch_m": 5.0,
+      "around": 15
+    },
+    "collision": {
+      "pair_checks": 4755,
+      "collisions": []
+    },
+    "compensator_modules": [
+      11,
+      11,
+      11,
+      7
+    ],
+    "compensator_extra_envelope_m3": 4.2595211424930435,
+    "utilization_with_envelopes": 0.7429618871007418,
+    "routes_m": {
+      "solar": 418.1555656529011,
+      "shared_radiator": 210.08573586797826,
+      "coolant_trunk": 140.9839227841671
+    },
+    "paid_m": {
+      "solar": 537.648311559659,
+      "shared_radiator": 250.0,
+      "coolant_trunk": 150.0
+    },
+    "solar_inner_edge_m": 100.0,
+    "cold_rectangles": [],
+    "shared_rectangle": {
+      "x_m": [
+        30.0,
+        113.01867389328805
+      ],
+      "y_m": [
+        8.0,
+        91.01867389328805
+      ],
+      "physical_m2": 6892.100215000107,
+      "zones": [
+        {
+          "component": "cold_radiator_2",
+          "x_m": [
+            30.0,
+            38.47602792967722
+          ],
+          "y_m": [
+            8.0,
+            50.20247094605543
+          ]
+        },
+        {
+          "component": "cold_radiator_3",
+          "x_m": [
+            30.0,
+            38.47602792967722
+          ],
+          "y_m": [
+            50.20247094605543,
+            68.08592232957085
+          ]
+        },
+        {
+          "component": "cold_radiator_4",
+          "x_m": [
+            30.0,
+            38.47602792967722
+          ],
+          "y_m": [
+            68.08592232957085,
+            81.17084377279666
+          ]
+        },
+        {
+          "component": "cold_radiator_5",
+          "x_m": [
+            30.0,
+            38.47602792967722
+          ],
+          "y_m": [
+            81.17084377279666,
+            91.01867389328805
+          ]
+        },
+        {
+          "component": "warm_radiator",
+          "x_m": [
+            38.47602792967722,
+            113.01867389328805
+          ],
+          "y_m": [
+            8.0,
+            91.01867389328805
+          ]
+        }
+      ]
+    },
+    "assumptions": "One coplanar radiator assembly with thermally isolated internal zones. Nonoverlapping endpoint envelopes, not a qualified support or deployment mechanism."
+  },
+  "cycles": 27,
+  "new_integrations": 26,
+  "seconds": 1847.7297605579952,
+  "model_sha256": "9b2221fe8b5d3263e045c129521e7f4a499b5f98b8c3c84d5e1c9088963e6659"
+}

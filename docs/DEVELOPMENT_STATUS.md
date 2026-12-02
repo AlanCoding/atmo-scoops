@@ -1,23 +1,35 @@
-# Development handoff — 2026-11-29
+# Development handoff — 2026-12-01
 
-## Owner-requested follow-up — 2026-11-30
+## Current reference — 2026-12-01
 
-The [published-history cleanup](../investigations/repository_data/PUBLISHED_HISTORY.md)
-was authorized and pushed with force-with-lease. Whole-branch packed history
-fell from 1.46 GB to about 202 MB. Original full trials remain only in ignored
-local backups; exact inputs, scalar evidence, source trees, publication assets
-and compact regression fixtures remain available.
+The owner selected **540 m length at 9 m diameter** for [v1.0.2](V1_0_2.md).
+That main document now owns the current architecture, budgets, figures and
+publication material. Its [ammonia-fin calculation](../investigations/ammonia_fins/README.md)
+owns optimizer/replay evidence. The former scope plan and three overlapping
+ammonia progress documents have been consolidated. The milestones below retain
+historical context and should not be read as the latest reference values.
 
-The active solar model now pays two square-side lengths at 10 m/s, with no
-generation during the first length. [The diameter/length investigation](../investigations/diameter_length/README.md)
-records the new schedule and 9 m geometry proposals. The corrected 90 m and
-135 m forward cycles complete within bounded runtime but miss full collection,
-warm-temperature and periodic closure requirements. No 9 m payoff or Blender
-length is accepted. The geometric worksheet values are explicitly proxies.
-The existing fixed downstream coolant-store implementation uses water; ammonia
-requires a colder or otherwise revised loop. Issues #14 and #15 remain open.
-The original broader issue-completion run remains stopped; this follow-up does
-not claim that the outstanding physical qualification work is complete.
+Implemented: calculated skin friction; complete-collection batch/perigee sizing;
+fixed downstream 12 cm aluminum fins and real-fluid ammonia with coast recovery;
+deployable front SiC; one shared radiator field; explicit annular packages and
+coast machinery bay. Wider-search repair uses fresh local Jacobians, immutable
+line-search derivatives and bounded steps. Solver status and cycle acceptance
+are recorded separately. Exact current status is in the main version document.
+
+The issue queue has not been refreshed as part of this publication consolidation.
+
+The subsequent [performance/apogee check](../investigations/ammonia_fins/README.md#runtime-and-restored-apogee-coordinate)
+adds bounded exact-state caches: a nominal cycle falls from 196.6 to 138.4 s,
+with identical numerical histories and solver steps. Apogee was unintentionally
+held at 2,000 km in the release search; the corrected primary driver exposes
+eight coordinates and its 5/2.5 km derivative probes pass. The free-apogee search
+now converges at **1,314.3 km**, with **415.400 days** on the accepted tighter
+replay. Length stays 540 m. Battery recharge limits lower apogee within the
+installed-capacity family; the sampled eclipse boundary limits physical precision.
+The final warm start took 15.48 minutes, but all search attempts together took
+approximately 138.4 minutes, plus 3.81 minutes for the tighter replay. This is
+not a return to fast global optimization. See the
+[complete campaign record](../investigations/ammonia_fins/README.md#free-apogee-campaign).
 
 Further issue work is stopped at the owner's request after finishing the current
 bounded delivery investigation and generated-data cleanup. The GitHub queue has

@@ -1,0 +1,34 @@
+{
+  "success": false,
+  "exit_code": 143,
+  "seconds": 744.6892211437225,
+  "timing": "Elapsed from policy creation to restart preparation; includes observation/setup delay and is an approximate upper estimate of process execution.",
+  "new_integrations": 12,
+  "interrupted_forward_attempts": 1,
+  "visited_points": 21,
+  "cause": "SIGTERM; no solver or integration exception logged; source not established",
+  "last_trial": {
+    "name": "orbit_c5bdd49aeca5cf4e",
+    "kind": "trial",
+    "x": [
+      60.0,
+      5.276386250861631,
+      0.7691754360421675,
+      0.9060644183956192,
+      1.0799479917216084,
+      332.90734098952515,
+      0.8871653947290381,
+      -0.08875767230915553,
+      1745.4019545769338
+    ],
+    "days": 438.5239282363449,
+    "feasible": true,
+    "seconds": 145.4106645300053,
+    "eq": [
+      -0.00521325142533041,
+      8.903680517966183e-05,
+      -1.3225487380439705e-05
+    ],
+    "min_inequality": -3.742694901688992e-05
+  }
+}

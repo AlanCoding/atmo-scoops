@@ -1,0 +1,74 @@
+{
+  "success": true,
+  "seconds": 8305.657576072728,
+  "new_integrations": 155,
+  "phases": [
+    {
+      "source": "orbit_narrow_termination.json",
+      "success": false,
+      "seconds": 3372.7089120059973,
+      "visited_points": 58,
+      "new_integrations": 63,
+      "major_iterations": 6,
+      "local_half_width": [
+        0.03,
+        0.02,
+        0.15,
+        0.03,
+        5.0,
+        0.15,
+        0.1,
+        100.0
+      ],
+      "stop_reason": "KeyboardInterrupt()"
+    },
+    {
+      "source": "orbit_interruption.json",
+      "success": false,
+      "seconds": 744.6892211437225,
+      "visited_points": 21,
+      "new_integrations": 12,
+      "stop_reason": "SIGTERM; no solver or integration exception logged; source not established",
+      "timing": "Elapsed from policy creation to restart preparation; includes observation/setup delay and is an approximate upper estimate of process execution."
+    },
+    {
+      "source": "orbit_budget_termination.json",
+      "success": false,
+      "seconds": 3259.2329664069985,
+      "visited_points": 80,
+      "new_integrations": 59,
+      "major_iterations": 8,
+      "local_half_width": [
+        0.03,
+        0.02,
+        0.15,
+        0.03,
+        5.0,
+        0.15,
+        0.1,
+        1000.0
+      ],
+      "stop_reason": "RuntimeError('Declared forward-point budget exhausted')"
+    },
+    {
+      "source": "orbit_termination.json",
+      "success": true,
+      "seconds": 929.02647651601,
+      "visited_points": 22,
+      "new_integrations": 21,
+      "major_iterations": 2,
+      "local_half_width": [
+        0.03,
+        0.02,
+        0.15,
+        0.03,
+        5.0,
+        0.15,
+        0.1,
+        1000.0
+      ],
+      "stop_reason": "Converged"
+    }
+  ],
+  "note": "Combined optimizer timing, including worker completion at the deliberate restart and the separately documented interrupted attempt. Interruption timing includes observation/setup delay and is approximate. Tests and independent tighter replay are additional. Cached cycles are not new integrations."
+}

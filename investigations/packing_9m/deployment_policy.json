@@ -1,0 +1,63 @@
+{
+  "base": "deployment_seed",
+  "restored_start": null,
+  "measured_x": [
+    60.0,
+    5.106181842296555,
+    0.787390552389108,
+    1.0072400082656197,
+    360.4644674301093
+  ],
+  "probe_prefix": "deployment_probe",
+  "rack_curve": [],
+  "bounds": [
+    [
+      14.0,
+      60.0
+    ],
+    [
+      0.8,
+      10.0
+    ],
+    [
+      0.5,
+      4.0
+    ],
+    [
+      0.7,
+      1.5
+    ],
+    [
+      298.0,
+      400.0
+    ]
+  ],
+  "steps": [
+    -0.1,
+    0.003,
+    0.02,
+    0.003,
+    0.2
+  ],
+  "maximum_batch_times_rack": 5.431486994645628,
+  "proposal_x": [
+    59.99999999999999,
+    5.1061816485506615,
+    0.7873923241498411,
+    1.007239940801559,
+    360.4644890387925
+  ],
+  "variables": [
+    "L/D",
+    "batch scale",
+    "rack factor",
+    "reserve mass factor",
+    "reserve temperature K"
+  ],
+  "equality_scaling": "receiver pressure residual times V/1500; reserve mass and energy residuals divided by batch scale",
+  "separate_material_constraints": true,
+  "thermal_curve_only": false,
+  "temperature_buffer_K": 0.1,
+  "model_sha256": "2e85bf4c7fff8f7859ab87e58c3e766a47f2155ca48e3d54d60af2f35f5fe6ec",
+  "method": "SLSQP with actual cycle values and measured local response derivatives"
+}

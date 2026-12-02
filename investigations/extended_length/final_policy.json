@@ -1,0 +1,60 @@
+{
+  "base": "closed60_1",
+  "restored_start": "closed60_2",
+  "measured_x": [
+    60.0,
+    5.245359224738866,
+    0.95,
+    1.0512157623428673,
+    348.7116772215402
+  ],
+  "probe_prefix": "fresh60",
+  "rack_curve": [],
+  "bounds": [
+    [
+      14.0,
+      60.0
+    ],
+    [
+      0.8,
+      10.0
+    ],
+    [
+      0.5,
+      4.0
+    ],
+    [
+      0.7,
+      1.5
+    ],
+    [
+      298.0,
+      400.0
+    ]
+  ],
+  "steps": [
+    -0.1,
+    0.003,
+    0.02,
+    0.003,
+    0.2
+  ],
+  "maximum_batch_times_rack": 5.431486994645627,
+  "proposal_x": [
+    60.0,
+    5.187285556119697,
+    0.7336075790146184,
+    1.0068220985867746,
+    360.6522974899799
+  ],
+  "variables": [
+    "L/D",
+    "batch scale",
+    "rack factor",
+    "reserve mass factor",
+    "reserve temperature K"
+  ],
+  "equality_scaling": "receiver pressure residual times V/1500; reserve mass and energy residuals divided by batch scale",
+  "model_sha256": "b4f650fa6ac997d819cec67ba58080a127d766ecb89120c9b95ca6115b0f2404",
+  "method": "SLSQP with actual cycle values and measured local response derivatives"
+}

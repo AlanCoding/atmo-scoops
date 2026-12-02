@@ -1,0 +1,59 @@
+{
+  "anchor": "cycles/wide_balanced_01.json",
+  "probe": "cycles/diagnose_radiator.json",
+  "radiator_increase_fraction": 0.023271966735953973,
+  "probe_feasible": true,
+  "seconds": 178.22675531399727,
+  "model_sha256": "9a481b3c94da06fdc3e748506a5dad1ba59427dcfee02368bf37fbc19a62084f",
+  "thermal_slopes": [
+    {
+      "bank": 2,
+      "state": "outer_fin_cell",
+      "predicted_delta_K": -0.25994510738922233,
+      "measured_delta_K": -0.049141922852413686
+    },
+    {
+      "bank": 2,
+      "state": "remote_coolant",
+      "predicted_delta_K": -0.07460357961550126,
+      "measured_delta_K": -0.001541501094436628
+    },
+    {
+      "bank": 3,
+      "state": "outer_fin_cell",
+      "predicted_delta_K": -0.16901394819636228,
+      "measured_delta_K": -0.0267233641055782
+    },
+    {
+      "bank": 3,
+      "state": "remote_coolant",
+      "predicted_delta_K": -0.07557858723131144,
+      "measured_delta_K": -0.0015982280450543875
+    },
+    {
+      "bank": 4,
+      "state": "outer_fin_cell",
+      "predicted_delta_K": -0.0728041051674853,
+      "measured_delta_K": -0.009031697664909206
+    },
+    {
+      "bank": 4,
+      "state": "remote_coolant",
+      "predicted_delta_K": -0.03869904856215896,
+      "measured_delta_K": -0.0008040914917728493
+    },
+    {
+      "bank": 5,
+      "state": "outer_fin_cell",
+      "predicted_delta_K": -0.02397047579202919,
+      "measured_delta_K": -0.0010188179718966406
+    },
+    {
+      "bank": 5,
+      "state": "remote_coolant",
+      "predicted_delta_K": -0.012761977210486539,
+      "measured_delta_K": -7.172898142471018e-05
+    }
+  ],
+  "conclusion": "Forward integration completed; the earlier secant-updated Jacobian materially mispredicts local thermal sensitivity. More budget alone is not a demonstrated remedy."
+}

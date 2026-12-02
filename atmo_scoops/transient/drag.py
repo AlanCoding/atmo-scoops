@@ -27,7 +27,8 @@ def air_viscosity(T):
 
 
 def flat_plate_laminar(time_s, density_kg_m3, speed_m_s, temperature_K,
-                       diameter_m, length_m, wall_K=600., area_multiplier=1.):
+                       diameter_m, length_m, wall_K=600., area_multiplier=1.,
+                       *, turbulent_envelope=False):
     """Finite plate, frozen-air Eckert enthalpy/Blasius shear screening model.
 
     Boundary-layer edge is assumed equal to freestream. Not a transition,
@@ -55,14 +56,34 @@ def flat_plate_laminar(time_s, density_kg_m3, speed_m_s, temperature_K,
     ratio=T/Ts;C=ratio*mus/mu
     Re=rho*U*length_m/mu
     cf=1.328*np.sqrt(C/Re)  # length average; local coefficient is half this
+    laminar_cf=cf.copy()
+    Restar=Re*ratio*mu/mus
+    turbulent=None
+    if turbulent_envelope:
+        # NASA TP-2914, section 4.2: reference enthalpy, turbulent recovery,
+        # local cf*=0.0592/Re_x*^.2. Integrating from 0 to L gives 0.074.
+        # Convert reference dynamic pressure back to freestream q explicitly.
+        ht=.28*he+.5*hw+.22*(he+Pr**(1/3)*U**2/2)
+        if ht.max()>hh[-1]:raise ValueError('Turbulent reference enthalpy outside caloric table')
+        Tt=np.interp(ht,hh,p.T);mut=air_viscosity(Tt)
+        Rt=Re*(T/Tt)*mu/mut
+        ct=(T/Tt)*.074/Rt**.2
+        # Integrate max(local laminar, local turbulent) along the actual plate.
+        # Taking max of the two LENGTH AVERAGES misses the laminar forebody
+        # contribution when the turbulent branch dominates farther aft.
+        # This is an explicit envelope, NOT a transition-location prediction.
+        a=laminar_cf/2;b=.8*ct
+        cross=np.minimum(1.,(a/b)**(1/.3))  # crossover x/L
+        cf=2*a*np.sqrt(cross)+ct*(1-cross**.8)
+        turbulent=(Tt,Rt,ct,cross)
     area=math.pi*diameter_m*length_m*area_multiplier
     q=.5*rho*U**2;force=q*area*cf
     J=float(np.trapezoid(force,t));qdt=float(np.trapezoid(q,t))
     peak=int(np.argmax(q));mfp=mu/rho*np.sqrt(np.pi/(2*R*T))
     # Reference-state thickness is a scale diagnostic, not a compressible profile.
-    Restar=Re*ratio*mu/mus;delta_proxy=5*length_m/np.sqrt(Restar)
+    delta_proxy=5*length_m/np.sqrt(Restar)
     def weighted(mask):return float(np.trapezoid(force*np.asarray(mask),t)/J) if J else 0.
-    return dict(model='flat_plate_laminar',wall_K=wall_K,Pr=Pr,
+    out=dict(model='flat_plate_turbulent_envelope' if turbulent_envelope else 'flat_plate_laminar',wall_K=wall_K,Pr=Pr,
       coefficient=J/(area*qdt) if area*qdt else 0.,wetted_area_m2=area,
       impulse_Ns=J,peak_force_N=float(force.max()),
       mechanical_work_J=float(np.trapezoid(force*U,t)),
@@ -77,3 +98,14 @@ def flat_plate_laminar(time_s, density_kg_m3, speed_m_s, temperature_K,
       assumptions=['laminar attached smooth wall; zero pressure gradient',
         'freestream edge; frozen molecular air calorics; Sutherland viscosity',
         'no rarefaction correction or transition prediction; no wall-heating budget'])
+    if turbulent is not None:
+        Tt,Rt,ct,cross=turbulent
+        out['peak_dynamic_state'].update(turbulent_reference_K=float(Tt[peak]),
+          turbulent_Re_reference_L=float(Rt[peak]),turbulent_raw_Cf=float(ct[peak]),
+          laminar_Cf=float(laminar_cf[peak]),envelope_crossover_x_m=float(cross[peak]*length_m))
+        out.update(raw_turbulent_impulse_Ns=float(np.trapezoid(q*area*ct,t)),
+          impulse_fraction_entire_hull_laminar_floor=weighted(cross>=1.),
+          impulse_fraction_turbulent_Re_reference_above_1e7=weighted(Rt>1e7))
+        out['assumptions'][0]='axial integral of maximum(local laminar, local turbulent); NOT a transition prediction'
+        out['assumptions'].append('turbulent local 0.0592 law integrated to mean 0.074; low-Re floor is a comparison policy, not measured transition')
+    return out

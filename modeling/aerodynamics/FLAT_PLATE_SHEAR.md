@@ -1,5 +1,11 @@
 # External skin shear from a finite flat plate
 
+The [wider 9 m length study](../../investigations/extended_length/RESULTS.md)
+now tests this law along a density-matched constrained family. Skin impulse
+per kilogram decreases toward a plateau through 540 m length; this distinction
+from a fixed-altitude length comparison matters when interpreting an apparent
+absence of a finite length optimum. It does not validate the screening law.
+
 This replaces an arbitrary coefficient with a conditional engineering equation.
 It is an optional **laminar screening model**, not a qualified drag prediction.
 The [numerical investigation](../../investigations/flat_plate_skin/RESULTS.md)
@@ -117,3 +123,10 @@ now integrates supplied transition positions and a separate Stanton heat flux.
 Its turbulent rows fall below the supporting Reynolds-number regime and are
 explicitly rejected as improvement credits. Roughness and molecular accommodation
 are diagnostics, not invented blend coefficients or a qualified uncertainty band.
+
+## Turbulent comparison
+
+The [turbulent shear dossier](TURBULENT_SHEAR.md) now supplies a separate
+reference-enthalpy envelope and the [9 m length investigation](../../investigations/turbulent_skin/RESULTS.md).
+The prior laminar law remains an explicitly conditional scenario, not a
+transition finding. The comparison does not validate either law at Mach 28.

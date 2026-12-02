@@ -1,0 +1,7 @@
+{
+  "status": "Interrupted after first completed trial and algebraic reproducer",
+  "cause": "Unshifted empty liquid inventory constraint at -1.168e-19 kg, despite existing cycle acceptance tolerance of 1e-6 kg",
+  "linear_subproblem_unshifted": "Positive directional derivative for linesearch; proposes worse objective 780.498 days",
+  "linear_subproblem_roundoff_removed": "Successful; predicted 737.689 days",
+  "change": "Translate only the optimizer inventory inequality by the existing cycle tolerance; no changed physics or simulation feasibility"
+}

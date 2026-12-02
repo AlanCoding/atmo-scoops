@@ -1,0 +1,294 @@
+{
+  "note": "cProfile adds overhead; use paired unprofiled runs for speed comparisons. Cumulative entries overlap.",
+  "seconds": 149.15279191399168,
+  "feasible": true,
+  "days": 448.4723500408183,
+  "history_points": 18666,
+  "total_calls": 216869471,
+  "top_functions": [
+    {
+      "file": "cycle.py",
+      "line": 29,
+      "function": "simulate",
+      "calls": 1,
+      "self_seconds": 0.243029231,
+      "cumulative_seconds": 149.12833455
+    },
+    {
+      "file": "cycle.py",
+      "line": 110,
+      "function": "rates",
+      "calls": 127369,
+      "self_seconds": 28.065878388,
+      "cumulative_seconds": 133.184976946
+    },
+    {
+      "file": "ivp.py",
+      "line": 160,
+      "function": "solve_ivp",
+      "calls": 14,
+      "self_seconds": 0.096424906,
+      "cumulative_seconds": 128.50855764300002
+    },
+    {
+      "file": "base.py",
+      "line": 179,
+      "function": "step",
+      "calls": 18266,
+      "self_seconds": 0.048668281,
+      "cumulative_seconds": 126.13454035100001
+    },
+    {
+      "file": "bdf.py",
+      "line": 314,
+      "function": "_step_impl",
+      "calls": 18266,
+      "self_seconds": 0.723887554,
+      "cumulative_seconds": 126.08587207000001
+    },
+    {
+      "file": "cycle.py",
+      "line": 355,
+      "function": "rhs",
+      "calls": 108703,
+      "self_seconds": 1.341433227,
+      "cumulative_seconds": 119.649346159
+    },
+    {
+      "file": "jacobian.py",
+      "line": 14,
+      "function": "__call__",
+      "calls": 1905,
+      "self_seconds": 0.049983009,
+      "cumulative_seconds": 63.635009688000004
+    },
+    {
+      "file": "bdf.py",
+      "line": 294,
+      "function": "jac_wrapped",
+      "calls": 1891,
+      "self_seconds": 0.009684622,
+      "cumulative_seconds": 63.289328780000005
+    },
+    {
+      "file": "common.py",
+      "line": 268,
+      "function": "num_jac",
+      "calls": 1905,
+      "self_seconds": 0.037301558000000005,
+      "cumulative_seconds": 61.446234485000005
+    },
+    {
+      "file": "common.py",
+      "line": 343,
+      "function": "_dense_num_jac",
+      "calls": 1905,
+      "self_seconds": 0.191311064,
+      "cumulative_seconds": 61.397173192000004
+    },
+    {
+      "file": "jacobian.py",
+      "line": 19,
+      "function": "batch",
+      "calls": 3730,
+      "self_seconds": 0.375655611,
+      "cumulative_seconds": 61.124583642000005
+    },
+    {
+      "file": "bdf.py",
+      "line": 36,
+      "function": "solve_bdf_system",
+      "calls": 24252,
+      "self_seconds": 0.500250199,
+      "cumulative_seconds": 60.855917991000005
+    },
+    {
+      "file": "base.py",
+      "line": 156,
+      "function": "fun",
+      "calls": 51782,
+      "self_seconds": 0.048376618,
+      "cumulative_seconds": 57.833275320000006
+    },
+    {
+      "file": "base.py",
+      "line": 23,
+      "function": "fun_wrapped",
+      "calls": 51782,
+      "self_seconds": 0.047968346,
+      "cumulative_seconds": 57.78489870200001
+    },
+    {
+      "file": "thermo.py",
+      "line": 40,
+      "function": "compression",
+      "calls": 490672,
+      "self_seconds": 3.3369771860000004,
+      "cumulative_seconds": 27.234350017
+    },
+    {
+      "file": "thermo.py",
+      "line": 30,
+      "function": "at",
+      "calls": 1062188,
+      "self_seconds": 8.322109624000001,
+      "cumulative_seconds": 22.020648912000002
+    },
+    {
+      "file": "_function_base_impl.py",
+      "line": 1550,
+      "function": "interp",
+      "calls": 9981517,
+      "self_seconds": 8.313060205000001,
+      "cumulative_seconds": 19.691052726000002
+    },
+    {
+      "file": "property_table.py",
+      "line": 17,
+      "function": "work",
+      "calls": 350556,
+      "self_seconds": 2.217423058,
+      "cumulative_seconds": 18.92935993
+    },
+    {
+      "file": "cycle.py",
+      "line": 100,
+      "function": "decode",
+      "calls": 135324,
+      "self_seconds": 4.672433968,
+      "cumulative_seconds": 17.871696905
+    },
+    {
+      "file": "_fitpack2.py",
+      "line": 1342,
+      "function": "__call__",
+      "calls": 2152780,
+      "self_seconds": 6.206255779,
+      "cumulative_seconds": 15.725495123000002
+    },
+    {
+      "file": "_fitpack2.py",
+      "line": 1598,
+      "function": "ev",
+      "calls": 1777502,
+      "self_seconds": 0.822826059,
+      "cumulative_seconds": 13.845668274000001
+    },
+    {
+      "file": "plates.py",
+      "line": 23,
+      "function": "diagnostics",
+      "calls": 1739719,
+      "self_seconds": 5.44436631,
+      "cumulative_seconds": 8.639850249
+    },
+    {
+      "file": "thermo.py",
+      "line": 36,
+      "function": "temperature",
+      "calls": 811938,
+      "self_seconds": 3.132388488,
+      "cumulative_seconds": 8.472018199
+    },
+    {
+      "file": "racks.py",
+      "line": 80,
+      "function": "conductance",
+      "calls": 603157,
+      "self_seconds": 0.806675883,
+      "cumulative_seconds": 8.219081343000001
+    },
+    {
+      "file": "fromnumeric.py",
+      "line": 48,
+      "function": "_wrapfunc",
+      "calls": 2578076,
+      "self_seconds": 1.395521177,
+      "cumulative_seconds": 8.201972988
+    },
+    {
+      "file": "loss_power_screen.py",
+      "line": 9,
+      "function": "charge",
+      "calls": 1273690,
+      "self_seconds": 1.578934931,
+      "cumulative_seconds": 7.204457671
+    },
+    {
+      "file": "plates.py",
+      "line": 47,
+      "function": "conductance",
+      "calls": 603157,
+      "self_seconds": 2.583663789,
+      "cumulative_seconds": 7.055566584
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method numpy._core._multiarray_umath.interp>",
+      "calls": 9981517,
+      "self_seconds": 6.334643375000001,
+      "cumulative_seconds": 6.334643375000001
+    },
+    {
+      "file": "fromnumeric.py",
+      "line": 2245,
+      "function": "clip",
+      "calls": 1350937,
+      "self_seconds": 1.3107499360000001,
+      "cumulative_seconds": 6.129862432
+    },
+    {
+      "file": "gas_feed.py",
+      "line": 34,
+      "function": "state",
+      "calls": 135318,
+      "self_seconds": 0.5618098410000001,
+      "cumulative_seconds": 5.078088622
+    },
+    {
+      "file": "plates.py",
+      "line": 40,
+      "function": "charge",
+      "calls": 1273690,
+      "self_seconds": 0.79906648,
+      "cumulative_seconds": 4.805944241000001
+    },
+    {
+      "file": "shape_base.py",
+      "line": 19,
+      "function": "atleast_1d",
+      "calls": 4305595,
+      "self_seconds": 2.295562546,
+      "cumulative_seconds": 4.2590883790000005
+    },
+    {
+      "file": "coordinates.py",
+      "line": 39,
+      "function": "derivative",
+      "calls": 108703,
+      "self_seconds": 1.7618682730000002,
+      "cumulative_seconds": 3.8065495960000004
+    },
+    {
+      "file": "fromnumeric.py",
+      "line": 3620,
+      "function": "round",
+      "calls": 1172727,
+      "self_seconds": 0.583489893,
+      "cumulative_seconds": 3.7919552000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'clip' of 'numpy.generic' objects>",
+      "calls": 1219756,
+      "self_seconds": 1.1774929010000001,
+      "cumulative_seconds": 3.5476090520000003
+    }
+  ],
+  "model_sha256": "fc08160b0a3a98078a0b110631e47bf1207f6392b80938dc4f63f4491bef8585",
+  "input_sha256": "185a7afae7c101ad628e15d44cf9219483203df6011d1a4e5d2e6303fdf5ea67",
+  "source": "investigations/turbulent_skin/comparison_selected.json",
+  "before_commit": "88b6623"
+}

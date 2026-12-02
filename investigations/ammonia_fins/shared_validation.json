@@ -1,0 +1,29 @@
+{
+  "replays": [
+    {
+      "source": "cycles/shared_nominal.json",
+      "model_sha256": "9b2221fe8b5d3263e045c129521e7f4a499b5f98b8c3c84d5e1c9088963e6659",
+      "feasible": true,
+      "seconds": 186.83616733500094,
+      "nodes": 6,
+      "payoff_days": 453.03058231903026,
+      "capture_fraction": 0.9998802025902556,
+      "max_fin_drift_K": 0.10066229130399051,
+      "max_coolant_drift_K": 0.0901187224630462
+    },
+    {
+      "source": "cycles/shared_tight10.json",
+      "model_sha256": "9b2221fe8b5d3263e045c129521e7f4a499b5f98b8c3c84d5e1c9088963e6659",
+      "feasible": true,
+      "seconds": 288.7972031209938,
+      "nodes": 10,
+      "payoff_days": 453.031480454404,
+      "capture_fraction": 0.9998801887653032,
+      "max_fin_drift_K": 0.10089674284876082,
+      "max_coolant_drift_K": 0.09011769199764785
+    }
+  ],
+  "pytest_passed": 536,
+  "audit_cases_passed": 8,
+  "full_trajectories": "ignored .local-artifacts/ammonia_fins/"
+}

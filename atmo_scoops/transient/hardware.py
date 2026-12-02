@@ -29,8 +29,8 @@ def compile_hardware(d,c):
  outside=d.bore_m+2*d.clearance_m;length=outside*d.length_diameter
  if c.skin_model=='constant':
   skin=skin_impulse(times,state['density_kg_m3'],state['speed_m_s'],outside,length,c.skin_friction_coefficient,c.skin_area_multiplier)
- elif c.skin_model=='flat_plate_laminar':
-  skin=flat_plate_laminar(times,state['density_kg_m3'],state['speed_m_s'],state['temperature_K'],outside,length,c.skin_wall_K,c.skin_area_multiplier)
+ elif c.skin_model in ('flat_plate_laminar','flat_plate_turbulent_envelope'):
+  skin=flat_plate_laminar(times,state['density_kg_m3'],state['speed_m_s'],state['temperature_K'],outside,length,c.skin_wall_K,c.skin_area_multiplier,turbulent_envelope=c.skin_model=='flat_plate_turbulent_envelope')
  else:raise ValueError('Unknown external skin model')
  J=inlet_impulse+skin['impulse_Ns']
  penalty=arc_restore(o,0,d.burn_s/2,samples=1001);power=J*penalty['impulse_multiplier']*d.isp_s*9.80665/(2*c.eta_thruster*d.burn_s)
@@ -106,12 +106,38 @@ def compile_hardware(d,c):
   other=dict(packages)
   front_mechanisms=footprint[:4]*c.rack_mechanism_kg_m2
   other['machines']-=(masses['dive_compressors']+float(sum(front_mechanisms)))/c.machinery_kg_m3
+  coast_bay=None
+  if d.coast_machinery_bay:
+   # Parallel intact modules, not an unexplained machinery-length allowance.
+   # A central receiver-pressure duct crosses the unpressurized bay. Its
+   # inventory belongs to the receiver; its wall is explicitly charged below.
+   Lc=max(b['bank_length_m'] for b in coast)+2*d.coast_bay_end_clearance_m
+   duct_area=4*d.suction_m3_s[-1]/spec.axial_velocity_m_s
+   duct_r=math.sqrt(duct_area/math.pi)
+   if duct_r>=rad:raise ValueError('Coast bay transfer duct exceeds bore')
+   thickness=max(.001,1.5*d.rated_pressure_Pa[-1]*duct_r/150e6)
+   shell_area=2*math.pi*duct_r*Lc
+   coast_bay=dict(start_m=x,end_m=x+Lc,length_m=Lc,duct_radius_m=duct_r,
+       duct_wall_m=thickness,duct_gas_m3=duct_area*Lc,
+       duct_mass_kg=shell_area*thickness*2700*1.5+shell_area,
+       end_clearance_m=d.coast_bay_end_clearance_m,
+       note='Parallel coast modules and axial gas duct; discrete module fit checked separately')
+   other['machines']-=masses['coast_compressors']/c.machinery_kg_m3
+   bay+=Lc;x+=Lc
   if any(front_mechanisms/c.machinery_kg_m3 > d.stage_hatch_buffer_m*A*c.fill_fraction):
    raise ValueError('Rack mechanisms exceed dedicated hatch equipment buffers')
   packing=dict(stages=stages,receiver_start_m=x,receiver_end_m=length,
        front_mechanisms_m3=(front_mechanisms/c.machinery_kg_m3).tolist(),
        aft_packages_m3=other,aft_displacement_m3=sum(other.values())/c.fill_fraction,
        note='Aft package displacement preserves all hardware; radial layout pending')
+  if coast_bay:packing['coast_machinery_bay']=coast_bay
+  required=packing['aft_displacement_m3']
+  allocated=d.aft_equipment_allowance_m3 or required
+  if required>allocated*(1+1e-12):
+   raise ValueError('Aft packages exceed allocated equipment volume; revise outer layout budget')
+  packing.update(aft_required_m3=required,aft_displacement_m3=allocated,
+                 aft_spare_m3=max(0.,allocated-required),
+                 aft_utilization=required/allocated)
  depths.append(length-bay-sum(depths)-(d.reserve_depth_m if d.propellant_storage=='valve' else 0.))
  receiver_rad=rad
  if d.propellant_storage=='valve':
@@ -137,6 +163,8 @@ def compile_hardware(d,c):
   gross=va*L if i==0 else va*(L-hd)+math.pi*hd**3/3
   displacement=packing['aft_displacement_m3'] if packing and i==4 else 0.
   gas_volume=gross-g['solid_m3']-(0. if d.propellant_storage=='valve' and i==4 else displacement)
+  if i==4 and d.coast_machinery_bay:
+   gas_volume+=packing['coast_machinery_bay']['duct_gas_m3']
   if gas_volume<=0 or (i==4 and gas_volume<g['envelope_m3']-g['solid_m3']):raise ValueError('Aft equipment/rack displacement exceeds receiver')
   g.update(gross_m3=gross,gas_m3=gas_volume,depth_m=L,deployed_physical_m2=float(footprint[i]))
   if packing:g['equipment_displacement_m3']=displacement
@@ -148,11 +176,12 @@ def compile_hardware(d,c):
   barrel=2*math.pi*rad*(L-2*hd);heads=2*math.pi*(rad**2+hd**2);R=(rad**2+hd**2)/(2*hd)
   shell=(barrel*max(.001,1.5*rating*rad/150e6)+heads*max(.001,1.5*rating*R/(2*150e6)))*2700*1.5+(barrel+heads)
   vessel+=shell;gas_system['shell_and_support_kg']=shell
+ if d.coast_machinery_bay:vessel+=packing['coast_machinery_bay']['duct_mass_kg']
  masses['pressure_vessels']=vessel;masses['hull']=math.pi*outside*length*4
  masses['margin']=sum(masses.values())*c.margin
  prop=J*penalty['impulse_multiplier']/(d.isp_s*9.80665)
  return dict(orbit=o,warm_store=warm_hardware,geometry=geom,stage_packing=packing,gas_system=gas_system,banks=banks,coast_banks=coast,masses_kg=masses,dry_kg=sum(masses.values()),packages_m3=packages,bay_m=bay,length_m=length,outside_m=outside,
   thrust_W=power,required_impulse_Ns=J*penalty['impulse_multiplier'],geometric_impulse_Ns=inlet_impulse,total_drag_impulse_Ns=J,skin_friction=skin,skin_impulse_fraction=skin['impulse_Ns']/inlet_impulse,unresolved_exospheric_incident_kg=float(np.trapezoid(supply*(1-inlet_window),times)),propellant_reference_kg=prop,arc=penalty,
   start_s=start,end_s=end,forcing=dict(time=times,phase=phase,supply=supply*inlet_window,pressure=state['ram_Pa']*inlet_window,temperature=state['temperature_K'],speed=state['speed_m_s'],density=state['density_kg_m3']),
-  array_motion_s=solar_timing(d.solar_area_m2,c.deployment_m_s,c.solar_clearance_lengths)['total_s'],array_clearance_s=solar_timing(d.solar_area_m2,c.deployment_m_s,c.solar_clearance_lengths)['clearance_s'],radiator_motion_s=math.sqrt(d.warm_radiator_m2)/c.deployment_m_s,
+  array_motion_s=solar_timing(d.solar_area_m2,c.deployment_m_s,c.solar_clearance_lengths)['total_s'],array_clearance_s=solar_timing(d.solar_area_m2,c.deployment_m_s,c.solar_clearance_lengths)['clearance_s'],radiator_motion_s=(d.radiator_clearance_m+math.sqrt(d.warm_radiator_m2))/c.deployment_m_s,radiator_clearance_s=d.radiator_clearance_m/c.deployment_m_s,
   rack_motion_s=np.sqrt(footprint)/c.deployment_m_s,safe_s=o.time_at_altitude(200.))

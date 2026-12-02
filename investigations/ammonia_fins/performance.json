@@ -1,0 +1,47 @@
+{
+  "baseline_commit": "2b33fc5",
+  "baseline_forward_seconds": 196.584897541994,
+  "cached_forward_seconds": 138.4277783879952,
+  "speedup": 1.4201260746307138,
+  "baseline_search_seconds": 1847.7297605579952,
+  "search_breakdown": {
+    "derivative_cycles": 21,
+    "derivative_batch_seconds": [
+      301.43629663198953,
+      383.0292674880038,
+      310.51460281200707
+    ],
+    "derivative_check_cycles": 2,
+    "derivative_check_parallel_seconds": 198.79008367699862,
+    "trial_cycles": 3,
+    "trial_seconds": 605.4669906529889
+  },
+  "profile": {
+    "integration_seconds": 327.2,
+    "internal_jacobian_seconds": 191.981,
+    "internal_jacobian_rebuilds": 1819,
+    "solver_rhs_evaluations": 152448,
+    "physical_and_diagnostic_rates": 169305,
+    "fin_decodes": 2738536
+  },
+  "cached_history_points": 16857,
+  "cached_jacobians": 1819,
+  "alternative_integrators": {
+    "LSODA": "Stopped at 300 s cap; no accepted result",
+    "BDF": "Process terminated without a result; not adopted"
+  },
+  "scope": "Previously measured nominal timing versus cached nominal timing; profiling overhead excluded from speedup. Outer search has not been re-timed; no 30.8-minute-to-90-second claim.",
+  "exact_matches": {
+    "time_s": true,
+    "history": true,
+    "physical_state": true,
+    "closure": true,
+    "margins": true,
+    "audits": true,
+    "ledger": true,
+    "net_liquid_kg": true,
+    "dry_kg": true,
+    "cooling": true
+  },
+  "model_sha256": "c221c9a1a10f07b623e211a05fadc7e746d3cd55b8458d2047f9485c77f3e0ab"
+}

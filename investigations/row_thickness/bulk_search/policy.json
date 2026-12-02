@@ -1,0 +1,37 @@
+{
+  "method": "SLSQP, actual forward-cycle values, measured initial derivatives and accepted-iterate Broyden updates",
+  "variables": [
+    "L/D",
+    "batch scale",
+    "total rack factor",
+    "initial reserve mass factor",
+    "initial reserve K"
+  ],
+  "bounds": [
+    [
+      14.0,
+      15.0
+    ],
+    [
+      0.86,
+      1.08
+    ],
+    [
+      0.5,
+      4.2
+    ],
+    [
+      0.9,
+      1.4
+    ],
+    [
+      298.0,
+      350.0
+    ]
+  ],
+  "max_cycles": 18,
+  "max_iterations": 12,
+  "objective_scale_days": 10,
+  "constraints": "All primary cycle constraints retained. Only independent first-row cap and preference removed.",
+  "physical_scope": "Uniform plates still used by primary model; thickness tailoring is an offline engineering allowance."
+}

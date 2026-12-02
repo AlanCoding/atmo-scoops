@@ -1,0 +1,43 @@
+{
+  "replays": [
+    {
+      "source": "restore_balanced_selected.json",
+      "feasible": true,
+      "model_sha256": "9a481b3c94da06fdc3e748506a5dad1ba59427dcfee02368bf37fbc19a62084f",
+      "nodes": 6,
+      "seconds": 185.52307989500696,
+      "payoff_days": 453.01689564448253,
+      "capture_fraction": 0.9998802168516502,
+      "peak_metal_K": 428.9324418260786,
+      "max_cell_drift_K": 0.09842215565180368,
+      "max_coolant_drift_K": 0.08988563107681102
+    },
+    {
+      "source": "cycles/restore_balanced_tight6.json",
+      "feasible": true,
+      "model_sha256": "9a481b3c94da06fdc3e748506a5dad1ba59427dcfee02368bf37fbc19a62084f",
+      "nodes": 6,
+      "seconds": 283.7673358100001,
+      "payoff_days": 453.01691772399244,
+      "capture_fraction": 0.9998801876148867,
+      "peak_metal_K": 428.93243991464675,
+      "max_cell_drift_K": 0.09842200632863296,
+      "max_coolant_drift_K": 0.08988558819436321
+    },
+    {
+      "source": "cycles/restore_balanced_tight10.json",
+      "feasible": true,
+      "model_sha256": "9a481b3c94da06fdc3e748506a5dad1ba59427dcfee02368bf37fbc19a62084f",
+      "nodes": 10,
+      "seconds": 320.02833446899604,
+      "payoff_days": 453.01780303246693,
+      "capture_fraction": 0.9998801904895179,
+      "peak_metal_K": 428.9993397811897,
+      "max_cell_drift_K": 0.09865216858395343,
+      "max_coolant_drift_K": 0.08988453739618762
+    }
+  ],
+  "pytest_passed": 535,
+  "audit_cases_passed": 8,
+  "full_trajectories": "ignored .local-artifacts/ammonia_fins/"
+}

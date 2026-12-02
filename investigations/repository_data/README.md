@@ -1,3 +1,5 @@
+Current commit policy: [staged-data guard and latest audit](COMMIT_HYGIENE.md).
+
 Current follow-up: [compact validation fixtures](COMPACT_FIXTURES.md) replace the
 large replay files retained during the initial cleanup below.
 

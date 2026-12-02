@@ -1,0 +1,83 @@
+{
+  "slots": {
+    "available_slots": 735,
+    "used_slots": 679,
+    "axial_rows": 49,
+    "full_slot_m3": 4.299750000000001,
+    "radial_center_m": 3.687248364701798,
+    "axial_pitch_m": 5.0,
+    "around": 15
+  },
+  "collision": {
+    "pair_checks": 4746,
+    "collisions": []
+  },
+  "compensator_modules": [
+    11,
+    11,
+    11,
+    7
+  ],
+  "compensator_extra_envelope_m3": 4.280680841727616,
+  "utilization_with_envelopes": 0.7442510365212042,
+  "routes_m": {
+    "solar": 397.8959846895123,
+    "warm": 466.68723754876487,
+    "cold": 83.55149747221805,
+    "coolant_trunk": 110.75462185356366
+  },
+  "paid_m": {
+    "solar": 536.7509567264041,
+    "warm": 500.0,
+    "cold": 150.0,
+    "coolant_trunk": 150.0
+  },
+  "cold_rectangles": [
+    {
+      "bank": 2,
+      "x_m": [
+        67.62858963669976,
+        89.19414627265394
+      ],
+      "y_m": [
+        7.999999999999998,
+        29.56555663595418
+      ]
+    },
+    {
+      "bank": 3,
+      "x_m": [
+        71.39217136413485,
+        85.43056454521884
+      ],
+      "y_m": [
+        -22.038393181084,
+        -8.0
+      ]
+    },
+    {
+      "bank": 4,
+      "x_m": [
+        112.40727652889694,
+        124.41545938045675
+      ],
+      "y_m": [
+        8.0,
+        20.008182851559795
+      ]
+    },
+    {
+      "bank": 5,
+      "x_m": [
+        113.2026359744494,
+        123.6200999349043
+      ],
+      "y_m": [
+        -18.417463960454917,
+        -7.999999999999999
+      ]
+    }
+  ],
+  "solar_inner_edge_m": 80.0,
+  "assumptions": "Zero-thickness unshadowed endpoint planes, subdivided pressure compensators in two-column axial packs; no dynamic deployment or manufactured fin/header/drive qualification. Added package mass placement is not a CM model."
+}

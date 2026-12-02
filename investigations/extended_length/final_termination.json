@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "solver_success": false,
+  "message": "Interrupted after one hot trial; replace aggregate material minimum by equivalent separate bank constraints",
+  "completed_cycles": 1
+}

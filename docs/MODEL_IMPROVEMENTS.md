@@ -1,6 +1,14 @@
 # Model scope and evidence limits
 
-The accepted [v1.0.1 reference](publication/V1_0_1.md) is a repeat-cycle numerical
+The current [v1.0.2 reference](V1_0_2.md) is the selected 9 m × 540 m design
+with deployable front SiC, fixed downstream ammonia fins and one shared radiator.
+Its main document owns current budgets, validation and publication material.
+The limitations below remain engineering qualifications, not capabilities
+implied by convergence.
+
+## Historical development comparisons
+
+The frozen [v1.0.1 reference](publication/V1_0_1.md) is a repeat-cycle numerical
 study with a 306.4-day operating-orbit payoff. Its limitations are part of that
 result, not extra capabilities credited to the design.
 
@@ -44,17 +52,59 @@ The working-optimizer acceptance (#1) and bounded initialization/search/replay w
 The former improvement register is preserved there as supporting context; some
 of its statements predate the implemented coupled model.
 
+The [capacity-scaled length investigation](../investigations/length_survey/README.md)
+adds an optional installed equipment allowance. Small package changes consume
+explicit annular headroom instead of automatically narrowing the receiver.
+Perigee is rematched to the full incident batch for each outer length case;
+complete-collection and cycle-closure checks remain unchanged. This methodology
+work retains the existing diameter and deployable coolers, ahead of the physical
+v1.0.2 changes.
+
+The [9 m constrained length study](../investigations/starship_length/README.md)
+adds an independent convective first-row SiC temperature screen. It uses the
+actual physical row's thermal inertia and admitted stagnation enthalpy, with no
+prescribed deposition fraction. The earlier length survey passed the primary
+cycle checks only; its representative 317 m case reaches about 2094 K under
+this additional screen and fails the provisional 1000 K limit. Neither that
+survey nor the new development study replaces the frozen publication reference.
+
+The [row-thickness comparison](../investigations/row_thickness/RESULTS.md)
+separates that uniform-row screen from a component design choice. Serial finite-
+convection calculations redistribute SiC thickness at fixed total mass, pitch
+and wetted area, accounting for channel narrowing and cooldown. A conditional
+bulk-temperature-only constrained search passes tighter replay at 734.969 days
+for the 9 m × 135 m craft. The 1000 K bulk SiC limit remains; complete collection
+limits rack reduction before that bulk temperature does. Thickness grading is
+an offline component check, not yet an integrated primary geometry. The local
+row screen is not a reacting leading-edge or axial-tip qualification, and the
+absolute hot-channel pressure loss still needs a coupled pressure-flow treatment.
+
+The [wider 9 m length search](../investigations/extended_length/RESULTS.md)
+retains those bulk material limits and reaches the new L/D 60 boundary at
+approximately 445.48 operating-orbit days, with perigee near 82.98 km. The
+implemented laminar skin law does not produce an interior optimum in this
+range: raising density with usable length reduces the skin impulse per kilogram
+toward a nearly constant value. This is a conditional model finding, not an
+unlimited-length or exterior-flow qualification. Separate per-bank temperature
+constraints preserve the existing limits while avoiding the derivative switch
+in a minimum over dissimilar materials; an inward 0.1 K numerical buffer keeps
+the final refinement clear of material-cap roundoff. The first aluminum bank
+is the active thermal limit. Stage mass proportions and grouped capacity rules
+remain fixed; this is not a new published design or a fully free subsystem search.
+
 ## What is implemented
 
-The reference integrates five gas/rack inventories, four dive compressors,
+The current reference integrates five gas/rack inventories, four dive compressors,
 receiver-dependent coast processing, gaseous propulsion feed through a valve-only
 reserve, and electrical and thermal recovery. It uses SiC followed by aluminum
-plates, finite heat transfer and storage, physical packing and deployment time.
+fins with finite radial conduction and ammonia recovery, physical packing and
+deployment time. Only the front SiC bank deploys. The shared radiator retains
+thermally isolated plant and fin zones, with one physical field and schedule.
 Real-species compressor work, rotor energy and installed capacities participate in
 the budget. Optional mixing remains supported; zero injection is a reference
 choice, not a finding that mixing can never help.
 
-## Limits of the published inference
+## Limits of the numerical inference
 
 | Area | What the result does and does not establish |
 |---|---|
@@ -65,7 +115,7 @@ choice, not a finding that mixing can never help.
 | Structure and packaging | Gas displacement and installed/folded envelopes are counted. Buckling, attachments, collision-free deployment and stability are not established by a mass/volume tally. |
 | Power and thermal recovery | Scheduled solar/battery/radiator/buffer accounting closes within tolerances. Full hardware qualification, shading and illumination/attitude fidelity are not implied. |
 | Cryogenics | Finite processing throughput and power produce receiver drawdown and liquid inventory. A fully engineered separation/recuperation train is not represented. |
-| Atmosphere and orbit | Deterministic forcing and impulse accounting support a conditional reference, not robust flight guidance across density variability. Existing exterior Cf=0.002 is an allowance, not calibrated shape aerodynamics. |
+| Atmosphere and orbit | Deterministic forcing and impulse accounting support a conditional reference, not robust flight guidance across density variability. Current exterior shear uses the compressible flat-plate comparison; transition, roughness and reacting-flow corrections remain uncertain. |
 | Payoff | Net useful liquid is counted in the operating orbit. Export, circular-apogee delivery and return are unimplemented. |
 | Optimization | A scoped local constrained solution with tighter replay; no global-optimality claim. Closure is necessary but not physical validation. |
 
@@ -314,3 +364,53 @@ oxygen and subsequent reheating. Ideal upstream molecular preparation and
 post-dissociation injection have different transient chemistry at equal
 enthalpy. Injector mixing/evaporation, actual residence and gas–surface reactions
 remain unresolved; no new capture, lifetime or payoff credit is applied.
+
+The [turbulent exterior comparison](../investigations/turbulent_skin/RESULTS.md)
+now reports perigee Re_L from 0.151 to 3.497 million for the 9 m length family.
+An optional reference-enthalpy turbulent/local-laminar envelope increases
+540 m skin impulse from 7.83% to 8.45% of incident-air impulse. Its constrained
+search still reaches L/D 60, at approximately 448.47 days operating-orbit payoff.
+A separate uncorrected turbulent propellant-budget diagnostic turns upward
+but is not a feasible optimized design. Transition, reacting transport,
+axisymmetric boundary-layer growth and exterior wall heating remain unqualified;
+the agreement of two compressibility transforms is not flight validation.
+
+The [cycle-performance audit](../investigations/cycle_performance/README.md)
+removes report-only work from solver RHS calls and hoists the constant vacuum
+reference state. A paired forward replay improves from 87.14 to 79.25 seconds
+with identical accepted histories, closure/margins/audits and payoff. Numerical
+Jacobian construction remains the largest measured improvement opportunity;
+no tolerance change or derivative-model rewrite is included.
+
+The [9 m package continuation](../investigations/packing_9m/README.md) separates
+intact coast-compressor modules into a length-charged forward bay and fits the
+remaining packages in discrete annular cells. It checks a solar/radiator endpoint
+layout and charges the radiator's folded transfer distance before exposure.
+Manufactured bulk packages, carrier kinematics, support/drive mass, full rack
+layout and plume clearance remain unqualified. Its constrained result still uses
+deployable coolers and does not finalize v1.0.2.
+
+The [fin recovery investigation](../investigations/fin_recovery/README.md) solves
+both straight and radial aluminum conduction with finite tube-root and fluid-film
+resistances. Circular fins have a root bottleneck absent from a straight-strip
+estimate. The optional [integrated ammonia-fin component](../modeling/metal_coolers/AMMONIA_FINS.md)
+now adds radial solid states, real liquid properties, continuous protective
+circulation, finite radiator exposure, pressure compensation and coolant/metal
+recurrence gates. Its [coupled investigation](../investigations/ammonia_fins/README.md)
+separates downstream mass allocation from front SiC, and radiator area from
+metal inventory. Gas-side stagger equivalence, bonded-joint performance,
+compensator/line/radiator capabilities and repeated-life hardware remain
+engineering assumptions; integration is not component qualification.
+
+The [v1.0.2 main document](V1_0_2.md) now owns the 9 m × 540 m numerical
+reference, budgets, three-area layout and publication assets. A single
+[ammonia-fin evidence page](../investigations/ammonia_fins/README.md) consolidates
+thermal integration, shared-radiator replay and wider-search diagnosis. Fresh
+finite-difference Jacobians and immutable line-search derivatives replace the
+older stale/secant matrix for the release search; exact convergence and replay
+status live with that calculation. Physical gates are retained.
+
+The shared assembly partitions plant and fin-recovery zones without mixing all
+fluid temperatures. The fin branches use explicit ammonia; the plant branch
+remains aggregate. No area or inventory is counted twice. Thermal coupling,
+qualified routing/supports and lifetime remain further engineering work.

@@ -100,3 +100,11 @@ results/transient/fixed_stores/coupled/**/curves.npz
 # evidence live in investigations/repository_data/legacy_records. Existing
 # deliberately tracked publication/test baselines remain tracked.
 /results/transient/**/*.json.gz
+
+# Local performance profiles and evaluation caches, regardless of study folder.
+*.prof
+*.pstats
+/investigations/**/eval_*.json
+/investigations/**/task_*.json
+/investigations/**/trajectory_*.json
+/investigations/**/trajectory_*.json.gz

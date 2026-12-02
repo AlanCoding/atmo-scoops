@@ -1,0 +1,287 @@
+{
+  "source": "/home/arominge/repos/atmo-scoops/investigations/ammonia_fins/cycles/restore_balanced_tight10.json",
+  "solar_wing_widths_m": [
+    268.87320411479976,
+    267.87775261160886
+  ],
+  "solar_axial_m": 536.7509567264041,
+  "warm_half_side_m": 55.532834498350965,
+  "SiC_square_equivalent_m": 86.78114792859648,
+  "groups": [
+    {
+      "component": "cold_radiator_2",
+      "package_m3": 9.301464660370952,
+      "axial_range_m": [
+        61.12636795467686,
+        66.02636795467686
+      ]
+    },
+    {
+      "component": "compensator_2",
+      "package_m3": 2.4269316725571315,
+      "axial_range_m": [
+        61.12636795467686,
+        64.64826523232092
+      ]
+    },
+    {
+      "component": "coolant_service_2",
+      "package_m3": 4.24673651768813,
+      "axial_range_m": [
+        61.12636795467686,
+        65.96595372982003
+      ]
+    },
+    {
+      "component": "cold_radiator_3",
+      "package_m3": 3.9415296621341156,
+      "axial_range_m": [
+        61.126367954676866,
+        65.61813964941659
+      ]
+    },
+    {
+      "component": "compensator_3",
+      "package_m3": 2.3810439896425666,
+      "axial_range_m": [
+        61.12636795467686,
+        64.62592686000269
+      ]
+    },
+    {
+      "component": "coolant_service_3",
+      "package_m3": 3.7107430178644485,
+      "axial_range_m": [
+        61.12636795467686,
+        65.35513492660216
+      ]
+    },
+    {
+      "component": "cold_radiator_4",
+      "package_m3": 2.883929107929894,
+      "axial_range_m": [
+        61.12636795467686,
+        64.41289685260266
+      ]
+    },
+    {
+      "component": "compensator_4",
+      "package_m3": 2.37198961885308,
+      "axial_range_m": [
+        61.12636795467686,
+        64.62148531341997
+      ]
+    },
+    {
+      "component": "coolant_service_4",
+      "package_m3": 3.604982962444026,
+      "axial_range_m": [
+        61.12636795467686,
+        65.23461064692076
+      ]
+    },
+    {
+      "component": "cold_radiator_5",
+      "package_m3": 2.1704711073475416,
+      "axial_range_m": [
+        61.12636795467686,
+        63.59983930208147
+      ]
+    },
+    {
+      "component": "compensator_5",
+      "package_m3": 1.5160025159067938,
+      "axial_range_m": [
+        61.12636795467686,
+        63.42390912833242
+      ]
+    },
+    {
+      "component": "coolant_service_5",
+      "package_m3": 2.2779653598923137,
+      "axial_range_m": [
+        61.12636795467686,
+        63.72233987478206
+      ]
+    },
+    {
+      "component": "refrigerator",
+      "package_m3": 69.47010822661534,
+      "axial_range_m": [
+        61.12636795467686,
+        71.89458245794216
+      ]
+    },
+    {
+      "component": "external_exchangers",
+      "package_m3": 1.0612477931551785,
+      "axial_range_m": [
+        71.12636795467685,
+        72.33576714915569
+      ]
+    },
+    {
+      "component": "separator",
+      "package_m3": 1.2360440762901852,
+      "axial_range_m": [
+        71.12636795467685,
+        72.53496519261438
+      ]
+    },
+    {
+      "component": "bus",
+      "package_m3": 421.2689647868081,
+      "axial_range_m": [
+        71.12636795467685,
+        106.02636795467686
+      ]
+    },
+    {
+      "component": "auxiliary",
+      "package_m3": 20.0,
+      "axial_range_m": [
+        101.12636795467685,
+        109.31839074669963
+      ]
+    },
+    {
+      "component": "battery",
+      "package_m3": 208.7310112600158,
+      "axial_range_m": [
+        106.12636795467685,
+        126.02636795467686
+      ]
+    },
+    {
+      "component": "warm_store",
+      "package_m3": 183.8021988859529,
+      "axial_range_m": [
+        121.12636795467685,
+        141.02636795467683
+      ]
+    },
+    {
+      "component": "liquid_tanks",
+      "package_m3": 2.8299941150804755,
+      "axial_range_m": [
+        136.12636795467685,
+        139.35143247328708
+      ]
+    },
+    {
+      "component": "gas_reserve_system",
+      "package_m3": 5.389931019384041,
+      "axial_range_m": [
+        136.12636795467685,
+        141.02636795467683
+      ]
+    },
+    {
+      "component": "warm_radiator",
+      "package_m3": 123.35582829684954,
+      "axial_range_m": [
+        136.12636795467685,
+        151.02636795467683
+      ]
+    },
+    {
+      "component": "solar",
+      "package_m3": 1800.6349346669533,
+      "axial_range_m": [
+        146.12636795467685,
+        291.02636795467686
+      ]
+    },
+    {
+      "component": "coast_compressors",
+      "package_m3": 66.24901603022631,
+      "axial_range_m": [
+        49.59271484873927,
+        58.161367954676855
+      ]
+    }
+  ],
+  "layout": {
+    "slots": {
+      "available_slots": 735,
+      "used_slots": 679,
+      "axial_rows": 49,
+      "full_slot_m3": 4.299750000000001,
+      "radial_center_m": 3.687248364701798,
+      "axial_pitch_m": 5.0,
+      "around": 15
+    },
+    "collision": {
+      "pair_checks": 4746,
+      "collisions": []
+    },
+    "compensator_modules": [
+      11,
+      11,
+      11,
+      7
+    ],
+    "compensator_extra_envelope_m3": 4.280680841727616,
+    "utilization_with_envelopes": 0.7442510365212042,
+    "routes_m": {
+      "solar": 397.8959846895123,
+      "warm": 466.68723754876487,
+      "cold": 83.55149747221805,
+      "coolant_trunk": 110.75462185356366
+    },
+    "paid_m": {
+      "solar": 536.7509567264041,
+      "warm": 500.0,
+      "cold": 150.0,
+      "coolant_trunk": 150.0
+    },
+    "cold_rectangles": [
+      {
+        "bank": 2,
+        "x_m": [
+          67.62858963669976,
+          89.19414627265394
+        ],
+        "y_m": [
+          7.999999999999998,
+          29.56555663595418
+        ]
+      },
+      {
+        "bank": 3,
+        "x_m": [
+          71.39217136413485,
+          85.43056454521884
+        ],
+        "y_m": [
+          -22.038393181084,
+          -8.0
+        ]
+      },
+      {
+        "bank": 4,
+        "x_m": [
+          112.40727652889694,
+          124.41545938045675
+        ],
+        "y_m": [
+          8.0,
+          20.008182851559795
+        ]
+      },
+      {
+        "bank": 5,
+        "x_m": [
+          113.2026359744494,
+          123.6200999349043
+        ],
+        "y_m": [
+          -18.417463960454917,
+          -7.999999999999999
+        ]
+      }
+    ],
+    "solar_inner_edge_m": 80.0,
+    "assumptions": "Zero-thickness unshadowed endpoint planes, subdivided pressure compensators in two-column axial packs; no dynamic deployment or manufactured fin/header/drive qualification. Added package mass placement is not a CM model."
+  }
+}

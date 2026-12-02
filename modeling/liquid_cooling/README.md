@@ -1,5 +1,11 @@
 # Fixed tubes, once-through liquid inventory and coast regeneration
 
+**Scope distinction:** the implementation below is the earlier direct gas-cooling
+architecture. The new [v1.0.2 requirement](../../docs/V1_0_2.md) uses fixed
+solid fins for pulse storage and ammonia primarily for coast regeneration, with
+protective dive circulation. The legacy ammonia model does not establish that
+new coupled design's collection, recovery or packing feasibility.
+
 **Current extension:** the [integrated ammonia model](INTEGRATED_MODEL.md) now couples this architecture to capture, compressors, packing and operating payoff. The standalone model described below remains a separate reproducible component screen.
 
 Status: **implemented standalone component model**, `atmo_scoops.liquid_cooling`.

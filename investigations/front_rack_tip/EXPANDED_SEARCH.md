@@ -1,5 +1,10 @@
 # Expanded searches with a conditional edge-temperature guard
 
+This is the archived prescribed-deposition guard. The
+[new convection/inertia calculation](../../modeling/metal_coolers/FIRST_ROW.md)
+replaces its assumed heat fraction in the
+[9 m constrained length investigation](../starship_length/README.md).
+
 The guard now participates in the constrained search, with physical payoff and
 the temperature preference reported separately. This completes the numerical
 integration in issue #27. It does **not** establish a reusable inlet heat flux,

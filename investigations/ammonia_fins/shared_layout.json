@@ -1,0 +1,104 @@
+{
+  "slots": {
+    "available_slots": 735,
+    "used_slots": 679,
+    "axial_rows": 49,
+    "full_slot_m3": 4.299750000000001,
+    "radial_center_m": 3.687248364701798,
+    "axial_pitch_m": 5.0,
+    "around": 15
+  },
+  "collision": {
+    "pair_checks": 4746,
+    "collisions": []
+  },
+  "compensator_modules": [
+    11,
+    11,
+    11,
+    7
+  ],
+  "compensator_extra_envelope_m3": 4.280680841727616,
+  "utilization_with_envelopes": 0.7442510365212042,
+  "routes_m": {
+    "solar": 417.8959846895123,
+    "shared_radiator": 208.76979813020833,
+    "coolant_trunk": 142.06991559977115
+  },
+  "paid_m": {
+    "solar": 536.7509567264041,
+    "shared_radiator": 250.0,
+    "coolant_trunk": 150.0
+  },
+  "solar_inner_edge_m": 100.0,
+  "cold_rectangles": [],
+  "shared_rectangle": {
+    "x_m": [
+      30.0,
+      114.15854764509427
+    ],
+    "y_m": [
+      8.0,
+      92.15854764509427
+    ],
+    "physical_m2": 7082.6611417316035,
+    "zones": [
+      {
+        "component": "cold_radiator_2",
+        "x_m": [
+          30.0,
+          40.870787964963824
+        ],
+        "y_m": [
+          8.0,
+          50.7819247801965
+        ]
+      },
+      {
+        "component": "cold_radiator_3",
+        "x_m": [
+          30.0,
+          40.870787964963824
+        ],
+        "y_m": [
+          50.7819247801965,
+          68.91092184479537
+        ]
+      },
+      {
+        "component": "cold_radiator_4",
+        "x_m": [
+          30.0,
+          40.870787964963824
+        ],
+        "y_m": [
+          68.91092184479537,
+          82.17550357164305
+        ]
+      },
+      {
+        "component": "cold_radiator_5",
+        "x_m": [
+          30.0,
+          40.870787964963824
+        ],
+        "y_m": [
+          82.17550357164305,
+          92.15854764509429
+        ]
+      },
+      {
+        "component": "warm_radiator",
+        "x_m": [
+          40.870787964963824,
+          114.15854764509427
+        ],
+        "y_m": [
+          8.0,
+          92.15854764509427
+        ]
+      }
+    ]
+  },
+  "assumptions": "One coplanar radiator assembly with thermally isolated internal zones. Nonoverlapping endpoint envelopes, not a qualified support or deployment mechanism."
+}

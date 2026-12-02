@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "solver_success": true,
+  "message": "Optimization terminated successfully",
+  "iterations": 1,
+  "cycles": 2,
+  "seconds": 377.38933614500274,
+  "x": [
+    60.0,
+    5.25695645380992,
+    0.7803657787283335,
+    0.8500000000000001,
+    1.0498212054539073,
+    337.8785737027649,
+    1.1,
+    -0.09184202656124117
+  ],
+  "days": 453.01689564448253,
+  "bound_hits": [
+    "L/D",
+    "downstream mass factor",
+    "cold radiator factor"
+  ],
+  "min_inequality": -1.7824810811362112e-07
+}

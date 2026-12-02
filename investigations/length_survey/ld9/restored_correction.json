@@ -1,0 +1,28 @@
+{
+  "x": [
+    1.0,
+    -2.190167254892162,
+    0.1944277475082349
+  ],
+  "delta": [
+    -2.190167254892162,
+    0.1944277475082349
+  ],
+  "residual": [
+    -0.9541181348162411,
+    0.2990307142623294
+  ],
+  "jacobian": [
+    [
+      -0.48505021803355675,
+      -0.5566230699379707
+    ],
+    [
+      -0.00041227122429177143,
+      -1.5426484184578848
+    ]
+  ],
+  "map_source": "results/transient/compressor_resized/restoration.json",
+  "map_sha256": "b3f077f2e1263b2e02125106db2fd6242686733d8373f7d94c3a1fbed8852380",
+  "method": "One bounded outer correction; retain pressure, tank volumes and complete-collection requirements"
+}

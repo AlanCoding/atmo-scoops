@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "solver_success": false,
+  "completed_cycles": 6,
+  "message": "Stopped boundary chatter at approximately 0.0002 K; use inward 0.1 K numerical buffer for final refinement"
+}

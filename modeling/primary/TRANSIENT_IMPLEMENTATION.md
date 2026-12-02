@@ -13,8 +13,8 @@ This does not model deployment acceleration, settling or motor hardware.
 Frozen publication results and archived source packages are not retroactively
 relabelled as results of these changed equations.
 
-Geometry validation admits 9–31.7 m outside diameter and L/D 8–15 for the
-[diameter/length study](../../investigations/diameter_length/README.md).
+Geometry validation admits 9–31.7 m outside diameter and L/D 8–60 for the
+[extended length study](../../investigations/extended_length/README.md).
 These are exploratory input ranges, not structural qualification. Its small-
 diameter worksheet preserves the 10 m mouth clearance, 1 m hatch zones and
 1.5 m head depths; it charges actual compressor envelopes and annular packages.
@@ -84,6 +84,28 @@ are included once. Installed suction/head/power set hardware, not trajectory
 maxima. The common 250 kg/m³ machinery packing capability is still a screening
 assumption. Shallow dished heads use a membrane stress estimate; buckling,
 attachment and hatch qualification remain outside this release.
+
+### Optional allocated equipment annulus
+
+For explicitly packed valve-reserve configurations,
+`design.aft_equipment_allowance_m3` fixes the installed volume allocated beside
+the main receiver, ahead of the propulsion reserve. It includes installation
+packing clearance. Zero retains the historical residual-volume behavior.
+
+The compiler compares `sum(aft_packages_m3) / fill_fraction` with this allocation.
+It reports `aft_required_m3`, `aft_spare_m3` and `aft_utilization`; packages that
+exceed the allocation are rejected rather than silently shrinking the tank.
+The whole allocation, including spare space, displaces the receiver once.
+Growing solar/radiator packages inside it changes mass and utilization while
+preserving receiver and reserve gas volumes. Changes to front compressor-bank
+geometry remain separate axial layout changes.
+
+The [capacity-scaled length survey](../../investigations/length_survey/README.md)
+targets 80% utilization of this equipment annulus, in addition to the existing
+local packing factor. It scales batch and hardware, derives perigee from the
+integrated atmospheric column and validates one cycle per candidate. This is
+an outer sizing method, not repeated-cycle closure inside the simulator, and
+not proof that detailed package cross-sections or deployment paths fit.
 
 ## States, equations and controls
 
@@ -286,3 +308,29 @@ into compression/processing, and carries all fluid/solid temperatures and
 pressure. Network energy enters the global ledger once; base state 26 is zero
 in this mode. State handoff must include the separate warm-network vector.
 The default and published configurations retain their existing behavior.
+
+### Optional forward coast-machinery bay and paid radiator transfer
+
+`design.coast_machinery_bay=1` places the three coast-compressor banks' intact
+modules in parallel in a dedicated bay after the fourth dive bank. Bay length is
+the largest bank length plus twice `coast_bay_end_clearance_m`; it is subtracted
+from main receiver length. Coast-module package volume is removed from the annular
+charge, not charged twice. Other equipment keeps the allocated annular budget.
+A central receiver-pressure transfer duct is sized to four times the last dive
+bank's nominal suction area at the existing 100 m/s axial design velocity. Its
+internal gas joins the lumped receiver inventory; its pressure wall/support mass
+is charged with the same screening allowables as the vessels. The reported main
+tank gross volume excludes this separate duct. The duct adds no new dynamic state.
+Manifold losses and transfer transients are not separately resolved. Discrete
+module/duct/bore fit is checked by `investigations/packing_9m/layout.py`, not inferred
+from the sum of package volumes. A turned-off bay preserves historical geometry.
+
+`design.radiator_clearance_m` adds a folded-carrier translation before exposed
+radiator area grows. With `s = sqrt(A)` and deployment speed `v`, exposure at time
+`t` after the safe-altitude boundary is `clip((t - clearance/v)/(s/v), 0, 1)`.
+The same absolute-phase rule retracts area before moving the folded package back
+inside. Both transitions are explicit integration boundaries when clearance is
+nonzero, and the warm-network Jacobian uses the same exposure. Zero preserves the
+previous radiator schedule. The new 9 m candidate pays a 400 m translation budget
+and checks its proposed carrier paths against it; this is a travel-time allowance,
+not a drive or support-structure qualification.

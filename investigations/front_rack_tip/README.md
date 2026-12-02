@@ -1,5 +1,11 @@
 # First-rack leading-edge temperature: preliminary conduction screen
 
+The prescribed-flux work below is historical sensitivity evidence. The new
+[first-row convection/inertia diagnostic](../../modeling/metal_coolers/FIRST_ROW.md)
+and [9 m constrained length study](../starship_length/README.md) remove the
+assumed deposited-energy fraction. They predict the first physical row's mean
+temperature; the axial tip-hotspot question remains distinct.
+
 **The completed [axial sensitivity calculation](AXIAL_MODEL.md) extends this analytical screen with conservative heat redistribution, time histories and convergence checks.**
 
 This is offline pre-work for a local thermal constraint, not a new optimized design.

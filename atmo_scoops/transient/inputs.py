@@ -27,6 +27,11 @@ class Design:
     plate_row_clearance_m: float=0.
     explicit_stage_packing: int=0
     stage_hatch_buffer_m: float=0.
+    # Installation volume including packing clearance; zero retains legacy sizing.
+    aft_equipment_allowance_m3: float=0.
+    # Intact coast compressor modules in a separate forward machinery bay.
+    coast_machinery_bay: int=0
+    coast_bay_end_clearance_m: float=.25
     rack_flow_layout: str="legacy_mixed"
     rack_pressure_model: str="layout"
     rack_loss_mode: str="pressure"
@@ -68,6 +73,8 @@ class Design:
     battery_MW: float=1600.
     bus_MW: float=1000.
     warm_radiator_m2: float=40000.
+    # Travel before the folded radiator begins exposing area, per deployment.
+    radiator_clearance_m: float=0.
     warm_store_kg: float=600000.
     warm_initial_K: float=340.
     warm_max_K: float=450.
@@ -178,12 +185,12 @@ def read_config(config):
         if not isinstance(d.warm_modules,int) or d.warm_modules<1 or min(c.warm_shell_density_kg_m3,c.warm_shell_cp_J_kg_K)<=0:raise ValueError('Invalid accumulator hardware')
     if d.state_coordinates not in ('full','fixed_air'):raise ValueError('Invalid state coordinate choice')
     if not math.isfinite(c.solar_clearance_lengths) or c.solar_clearance_lengths<0:raise ValueError('Invalid solar clearance distance')
-    if c.skin_model not in ('constant','flat_plate_laminar') or c.skin_wall_K<=0:raise ValueError('Invalid external skin model/wall temperature')
+    if c.skin_model not in ('constant','flat_plate_laminar','flat_plate_turbulent_envelope') or c.skin_wall_K<=0:raise ValueError('Invalid external skin model/wall temperature')
     if c.wall_thermal_model not in ('none','lumped'):raise ValueError('Unknown wall thermal model')
     if not 0<c.wall_active_mass_fraction<=1 or c.wall_cp_J_kg_K<=0 or not 0<=c.wall_emissivity<=1:raise ValueError('Invalid wall thermal properties')
     if c.wall_thermal_model=='lumped' and (c.skin_model!='flat_plate_laminar' or c.skin_area_multiplier!=1 or not 200<=d.wall_initial_K<c.wall_max_K):raise ValueError('Lumped wall requires the unit-area laminar cylinder and a valid initial temperature')
     if any(len(getattr(d,k))!=n for k,n in [('rack_depth_m',5),('clear_depth_m',4),('rack_initial_K',5),('materials',5),('suction_m3_s',4),('head_J_kg',4),('motor_MW',4),('rated_pressure_Pa',4)]):raise ValueError('Invalid stage count')
-    if not (d.bore_m>0 and d.clearance_m>0 and 9-1e-8<=d.bore_m+2*d.clearance_m<=31.7+1e-8 and 8<=d.length_diameter<=15):raise ValueError('Study permits 9–31.7 m outside diameter and L/D 8–15; these are study bounds, not structural qualification')
+    if not (d.bore_m>0 and d.clearance_m>0 and 9-1e-8<=d.bore_m+2*d.clearance_m<=31.7+1e-8 and 8<=d.length_diameter<=60):raise ValueError('Study permits 9–31.7 m outside diameter and L/D 8–60; these are study bounds, not structural qualification')
     if d.rod_pitch_m<=0 or not 0<d.rod_radius_m/d.rod_pitch_m<(.5 if d.rack_flow_layout=='inline_bank' else .25):raise ValueError('Invalid lattice')
     if not .2<d.battery_initial_soc<1 or min(d.max_step_s,d.rtol,d.warm_store_kg,d.battery_MWh,d.isp_s,d.burn_s)<=0:raise ValueError('Invalid integration/capacity')
     if any(v<=0 for v in (*d.rack_depth_m,*d.suction_m3_s,*d.head_J_kg,*d.motor_MW)):raise ValueError('Positive installed bank/rack required')
@@ -228,6 +235,9 @@ def read_config(config):
     if len(d.plate_rows)!=5 or any(not isinstance(n,int) or isinstance(n,bool) or n<1 for n in d.plate_rows):raise ValueError('Five positive integer plate row counts required')
     if not 0<=d.plate_offset_fraction<=.5 or not 0<=c.plate_entrance_credit<=1:raise ValueError('Invalid plate offset/entrance credit')
     if d.explicit_stage_packing not in (0,1):raise ValueError('explicit_stage_packing must be 0 or 1')
+    if d.coast_machinery_bay not in (0,1):raise ValueError('coast_machinery_bay must be 0 or 1')
+    if d.coast_machinery_bay and (not d.explicit_stage_packing or d.propellant_storage!='valve'):raise ValueError('Coast machinery bay requires explicit valve-reserve packing')
+    if d.aft_equipment_allowance_m3 and (not d.explicit_stage_packing or d.propellant_storage!='valve'):raise ValueError('Aft equipment allowance requires explicit valve-reserve packing')
     if (max(d.plate_rows)>1 or d.explicit_stage_packing) and d.rack_flow_layout!='parallel_plates':raise ValueError('Explicit row/packing study requires plates')
     if d.plate_thermal_model=='offset_equivalent':
         if d.rack_flow_layout!='parallel_plates':raise ValueError('Offset-equivalent spacing requires plates')

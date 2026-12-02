@@ -3,12 +3,16 @@
 **Current implementation:** [Finite convection, rack geometry and cyclic restoration are now implemented](FINITE_RACK_MODEL.md). See that specification for scope and unresolved physics.
 
 
-**Status: research specification, not a validated correlation or implemented
-replacement.** Metal thermal capacity alone cannot determine gas outlet
+**Status: reduced implementations above; component-validation specification
+below. No flight-qualified or universally calibrated correlation is claimed.** Metal thermal capacity alone cannot determine gas outlet
 temperature. Model how heat crosses from flowing gas to the actual lattice,
 how it diffuses into metal, and how that same metal cools during coast.
 
 The next [stage-specific pitch investigation](../../investigations/rack_pitch/PLAN.md) pairs heat transfer with pressure loss and defines geometry/correlation acceptance criteria.
+
+The optional [fixed ammonia-fin component](AMMONIA_FINS.md) couples radial
+aluminum conduction to finite liquid inventories and coast radiation, keeping
+the front SiC bank deployable. Its integrated acceptance is documented separately.
 
 ## Geometry and independent inputs
 
@@ -135,3 +139,9 @@ retained alloy temper and mechanical life. Front SiC requires nearly free
 expansion under the stated cold-frame comparison; the hottest aluminum racks
 cannot be assigned fresh T6 strength on every orbit. These are engineering
 requirements for supports, not new qualified optimizer constraints.
+
+The [9 m coast-fin calculation](../../investigations/fin_recovery/README.md)
+compares longitudinal strips with circular fins around coolant tubes. It solves
+finite root/film resistance and spatial, temperature-dependent aluminum heat
+storage. This determines useful fin reach before ammonia integration; it grants
+no inherited gas-side coefficient or new spacecraft payoff.

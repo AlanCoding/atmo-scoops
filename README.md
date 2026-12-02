@@ -8,25 +8,21 @@ The concept was first published on AlanCoding's
 [Atmospheric Scoop Divers page](https://alancoding.github.io/concepts/atmospheric-scoop-divers/).
 This repository develops its engineering description and numerical analysis.
 
-**Current publication reference: v1.0.1 — 306.4 days operating-orbit payoff.**
-See the [version design document](docs/publication/V1_0_1.md), [validated results](investigations/valve_reserve/README.md)
-and [version comparison](docs/VERSION_ROADMAP.md). v1.1 downstream coolant tubes and
-v2.0 propulsion-free diver/tether mothership remain future architectures.
-
-**Active-model correction:** the [compressor blade-count audit](investigations/compressor_calibration/README.md)
-corrects row mass and rotor inertia and restores a separate **364.97-day** cycle
-with earlier startup. This is a verified exploratory point, not a new optimum or
-version release. Published results keep their original equations in an archive;
-they are not silently relabeled as results of the corrected compiler.
+**Current named design: [v1.0.2 — 9 m diameter × 540 m length](docs/V1_0_2.md).**
+The main version document combines numerical evidence, budgets, scale images
+and publication material: deployable front SiC, stationary downstream ammonia
+fins, and one shared radiator. The selected length is not a demonstrated optimum.
+The [published v1.0.1 reference](docs/publication/V1_0_1.md) remains frozen at
+306.4 days; later model corrections and geometry are not retroactively applied.
 
 The concept is a spacecraft that collects air during repeated 7–8 km/s
 atmospheric passes, transfers it into rear tanks, and makes useful cryogenic
-liquids during the coast. A solid metal rack absorbs entry heat. Once clear of
-the atmosphere, the craft extends that same metal through its mouth to radiate
-the heat to space, unfolds solar arrays, and runs its separation and
-liquefaction plant. Recovered nitrogen and oxygen supply electric propulsion for reboost.
+liquids during the coast. A front SiC rack absorbs entry heat and deploys through the mouth to radiate
+during coast. Downstream aluminum fins stay inside their gas volumes; ammonia
+channels recover their stored heat through one shared radiator. The craft unfolds
+solar arrays and runs its separation and liquefaction plant. Recovered nitrogen and oxygen supply electric propulsion for reboost.
 
-![Atmospheric scoop diver during collection and coast](docs/images/spacecraft_overview.svg)
+![v1.0.2 deployed systems and stowed hull at scale](docs/images/v1_0_2_scale.svg)
 
 **Mouth → shock/diffuser → solid precooling rack → compressor wall → rear gas
 storage → coast liquefaction.**
@@ -40,7 +36,8 @@ Start with the [illustrated design description](docs/DESIGN.md). Completed
 engineering decisions and their numerical evidence live in
 [investigations/](investigations/README.md). The active program follows one open-inlet
 architecture, with an optional incremental LN2-mixing parameter for analysis.
-The drawings specify component roles, not a qualified layout or scale.
+The versioned scale drawings specify modeled envelopes; they do not qualify
+structures, deployment mechanisms or thruster plume clearance.
 
 The [atmospheric-column derivation](modeling/primary/ATMOSPHERIC_COLUMN.md)
 explains a central result: hundreds of kilometres of swept atmosphere still
@@ -59,14 +56,13 @@ model and design specification.
 
 ## The orbit is part of the machine
 
-![Scoop orbit, atmospheric pass and coast timing](docs/images/orbital_cycle.svg)
+![v1.0.2 operating orbit and illustrative product pickup orbit](docs/images/v1_0_2_orbit.svg)
 
-The illustrated **100 × 2,000 km** comparison orbit takes **106.2 minutes**.
-The Earth and orbit use the same distance scale; the low-altitude pass is enlarged
-at right. The dashed circle is the circular delivery destination at apogee
-altitude. Reaching apogee on the diving ellipse does not itself circularize the
-product's orbit. The diagram's cutoff and deployment timings come from the
-open-mouth control/capacity search at this geometry, not a final operating policy.
+The operating ellipse takes about **106 minutes**, with apogee at **2,000 km**.
+Perigee is rematched to the selected atmospheric batch. The dashed higher-perigee
+orbit illustrates product pickup; phasing, velocity matching and delivery cost
+are not solved by drawing intersecting orbits. The [version document](docs/V1_0_2.md)
+contains the exact current orbit and collection/reboost schedule.
 
 ## Modeling and analysis
 
@@ -85,10 +81,15 @@ primary model. The [scope and evidence limits](docs/MODEL_IMPROVEMENTS.md) descr
 interfaces and missing physics. [Sources](docs/SOURCES.md) separate evidence from
 hardware-development targets.
 
-The new [coupled forward-cycle model](modeling/primary/TRANSIENT_IMPLEMENTATION.md)
+The [coupled forward-cycle model](modeling/primary/TRANSIENT_IMPLEMENTATION.md)
 tracks gas and rack states, finite compressors, liquefaction, power storage,
 radiation and propellant through a complete orbit. Each candidate compiles its
-hardware first and integrates once. The accepted [v1.0.1 result](investigations/valve_reserve/README.md)
+hardware first and integrates once. The current [v1.0.2 reproduction commands](investigations/ammonia_fins/README.md#reproduction)
+include the constrained solve, independent tighter replay, and figure generation.
+
+### Frozen v1.0.1 reproduction
+
+The published [v1.0.1 result](investigations/valve_reserve/README.md)
 is **306.4 days**, **12,840 tonnes dry**, and **3,086 kg of new useful liquid per orbit**.
 A 46-coordinate constrained COBYLA solve terminated successfully and passed a
 tighter-resolution replay. Perigee is selected at **85.804 km**, apogee fixed at
@@ -109,7 +110,7 @@ point with the active package:
 
 The historical [skin-friction sensitivity](investigations/skin_friction/ANALYSIS.md) adds explicit external drag: a Cf=0.002 capacity proposal gives about 308 days, versus the 285-day zero-skin comparison. Cf is an illustrative scenario, not a calibrated prediction. Current development is tracked in the [issue queue](https://github.com/AlanCoding/atmo-scoops/issues).
 
-The published geometry is fixed at 30 m bore and 317 m overall length.
+That v1.0.1 geometry is fixed at 30 m bore and 317 m overall length.
 Later [grouped sizing studies](investigations/coupled_sizing/RESULTS.md) vary
 pressure/batch and total rack inventory while preserving explicit subsystem
 interfaces. Their original equations are also archived. None is a global

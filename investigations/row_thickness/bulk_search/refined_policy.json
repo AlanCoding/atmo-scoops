@@ -1,0 +1,58 @@
+{
+  "method": "SLSQP on actual cycle values with refreshed measured local derivatives",
+  "bounds": [
+    [
+      14.0,
+      15.0
+    ],
+    [
+      0.94,
+      1.01
+    ],
+    [
+      2.9,
+      3.15
+    ],
+    [
+      1.1,
+      1.23
+    ],
+    [
+      310.0,
+      330.0
+    ]
+  ],
+  "variables": [
+    "L/D",
+    "batch scale",
+    "total rack factor",
+    "initial reserve mass factor",
+    "initial reserve K"
+  ],
+  "front_row_guard": false,
+  "bulk_material_limits": true,
+  "minimum_admission_fraction": 0.99901,
+  "maximum_new_cycles": 8,
+  "objective_scale_days": 10,
+  "ftol_score_days": 0.02,
+  "proposal_x": [
+    15.0,
+    0.9686391415102104,
+    3.0327477090002852,
+    1.161597563726217,
+    318.35283857948536
+  ],
+  "base": "bracket_3.04",
+  "probe_prefix": "inside_probe",
+  "step_scale": 0.5,
+  "measured_rack_response": true,
+  "response_rack_values": [
+    2.8,
+    3.0,
+    3.04,
+    3.08,
+    3.0988502671696603,
+    3.15
+  ],
+  "model_sha256": "6dc91b3af5157bf78ec1f459bf90dbb25d5de406a3e8019b7ea209dc5e3d6437"
+}

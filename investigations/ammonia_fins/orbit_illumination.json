@@ -1,0 +1,20 @@
+{
+  "source": "orbit_selected.json",
+  "model_sha256": "c221c9a1a10f07b623e211a05fadc7e746d3cd55b8458d2047f9485c77f3e0ab",
+  "fixed_perigee_km": 83.90604162805026,
+  "apogee_range_km": [
+    1294.3258809420179,
+    1334.3258809420179
+  ],
+  "step_km": 0.25,
+  "forcing_nodes": 2401,
+  "worst": {
+    "apogee_km": 1325.3258809420179,
+    "exact_shadow_s": 2281.4953427408423,
+    "sampled_shadow_s": 2283.888256993475,
+    "error_s": 2.392914252632636
+  },
+  "solar_MW": 72.33286332985357,
+  "available_sunlight_error_MJ": 173.08633959573515,
+  "scope": "Geometry-only diagnostic, not a changed forcing model or new cycle. Perigee held fixed. Available-sunlight energy error is not battery error: charge limits, curtailment and timing intervene. Tight ODE replay retains this same forcing grid."
+}

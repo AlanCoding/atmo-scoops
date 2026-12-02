@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "solver_success": false,
+  "message": "Interrupted to refresh local derivatives after continuation outgrew their measured neighborhood",
+  "completed_cycles": 2
+}

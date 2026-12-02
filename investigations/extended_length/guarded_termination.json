@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "solver_success": true,
+  "message": "Optimization terminated successfully",
+  "iterations": 3,
+  "cycles": 7,
+  "seconds": 626.0471821879983,
+  "x": [
+    59.999999999999986,
+    5.184027922205058,
+    0.7843971427830225,
+    1.0079212460555242,
+    360.8409105089816
+  ],
+  "days": 445.48269807451067,
+  "bound_hits": [
+    "L/D"
+  ],
+  "packing_margin": 0.2513400668557873
+}

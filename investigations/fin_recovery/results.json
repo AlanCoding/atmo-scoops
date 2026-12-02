@@ -1,0 +1,344 @@
+{
+  "source": "investigations/turbulent_skin/comparison_selected.json",
+  "source_sha256": "1fcf439a34f2d514a49498ac86dc7834b6c374cf49b382d5a0b50c2241aae10a",
+  "scope": "Offline cooldown only; no change to cycle, mass or payoff",
+  "assumptions": {
+    "k_W_m_K": 150.0,
+    "rho_kg_m3": 2700.0,
+    "constant_cp_J_kg_K": 960.0,
+    "coolant_K": 290,
+    "fluid_h_W_m2_K": 1000,
+    "contact_h_W_m2_K": 10000,
+    "tube_outer_radius_m": 0.005,
+    "tube_inner_radius_m": 0.004,
+    "fin_thickness_m": 0.001,
+    "axial_fin_pitch_m": 0.016,
+    "hot_K": 550,
+    "target_K": 300
+  },
+  "orbit_period_s": 6360.392191254737,
+  "recovery_start_s": 650.0,
+  "recovery_end_s": 5160.392191254737,
+  "recovery_seconds": 4510.392191254737,
+  "cases": [
+    {
+      "kind": "strip",
+      "reach_m": 0.1,
+      "ideal_minutes": 4.084916113497942,
+      "finite_root_minutes": 7.499025627821757,
+      "tau_s": 130.82724231932065,
+      "tip_at_window_end_K": 290.00000000000034,
+      "mean_at_window_end_K": 290.0000000000003
+    },
+    {
+      "kind": "strip",
+      "reach_m": 0.15,
+      "ideal_minutes": 9.191061255359243,
+      "finite_root_minutes": 14.239271197475023,
+      "tau_s": 246.76927278231494,
+      "tip_at_window_end_K": 290.0000036784493,
+      "mean_at_window_end_K": 290.0000027858574
+    },
+    {
+      "kind": "strip",
+      "reach_m": 0.2,
+      "ideal_minutes": 16.33966445399177,
+      "finite_root_minutes": 23.007174909339415,
+      "tau_s": 397.32490298472356,
+      "tip_at_window_end_K": 290.0037914663845,
+      "mean_at_window_end_K": 290.0027839712409
+    },
+    {
+      "kind": "strip",
+      "reach_m": 0.25,
+      "ideal_minutes": 25.53072570933751,
+      "finite_root_minutes": 33.8095338399372,
+      "tau_s": 582.6821668763189,
+      "tip_at_window_end_K": 290.14132142793864,
+      "mean_at_window_end_K": 290.10153856335916
+    },
+    {
+      "kind": "strip",
+      "reach_m": 0.3,
+      "ideal_minutes": 36.76424502143697,
+      "finite_root_minutes": 46.649567727468785,
+      "tau_s": 802.9292391608718,
+      "tip_at_window_end_K": 291.1866294680799,
+      "mean_at_window_end_K": 290.83901191382273
+    },
+    {
+      "kind": "strip",
+      "reach_m": 0.4,
+      "ideal_minutes": 65.35865781596708,
+      "finite_root_minutes": 78.44876873980765,
+      "tau_s": 1348.2580188123823,
+      "tip_at_window_end_K": 301.569286577475,
+      "mean_at_window_end_K": 298.00153339062484
+    },
+    {
+      "kind": "strip",
+      "reach_m": 0.5,
+      "ideal_minutes": 102.12290283735004,
+      "finite_root_minutes": 118.41165615340586,
+      "tau_s": 2033.4955704822798,
+      "tip_at_window_end_K": 325.8151887377391,
+      "mean_at_window_end_K": 314.415413397131
+    },
+    {
+      "kind": "disk",
+      "reach_m": 0.1,
+      "ideal_minutes": 12.501861299272255,
+      "finite_root_minutes": 40.00659778103838,
+      "tau_s": 730.0878458676258,
+      "tip_at_window_end_K": 290.55572981312014,
+      "mean_at_window_end_K": 290.538248504242
+    },
+    {
+      "kind": "disk",
+      "reach_m": 0.15,
+      "ideal_minutes": 31.559415411043762,
+      "finite_root_minutes": 91.6138469474219,
+      "tau_s": 1672.4305317815101,
+      "tip_at_window_end_K": 308.0366981934657,
+      "mean_at_window_end_K": 307.4900506653857
+    },
+    {
+      "kind": "disk",
+      "reach_m": 0.2,
+      "ideal_minutes": 60.64436082624728,
+      "finite_root_minutes": 165.7883888827191,
+      "tau_s": 3027.2361655917884,
+      "tip_at_window_end_K": 350.2548723185861,
+      "mean_at_window_end_K": 348.48063168274393
+    },
+    {
+      "kind": "disk",
+      "reach_m": 0.25,
+      "ideal_minutes": 100.41884848923775,
+      "finite_root_minutes": 263.1945716188372,
+      "tau_s": 4806.73533900274,
+      "tip_at_window_end_K": 394.53886696729194,
+      "mean_at_window_end_K": 391.53077019358574
+    },
+    {
+      "kind": "disk",
+      "reach_m": 0.3,
+      "ideal_minutes": 151.3971024352642,
+      "finite_root_minutes": 384.3481304323774,
+      "tau_s": 7020.42234511811,
+      "tip_at_window_end_K": 430.4633872633604,
+      "mean_at_window_end_K": 426.49766734865796
+    },
+    {
+      "kind": "disk",
+      "reach_m": 0.4,
+      "ideal_minutes": 288.58359136960524,
+      "finite_root_minutes": 699.5203622672013,
+      "tau_s": 12780.237467667523,
+      "tip_at_window_end_K": 477.492331947579,
+      "mean_at_window_end_K": 472.35536160284437
+    },
+    {
+      "kind": "disk",
+      "reach_m": 0.5,
+      "ideal_minutes": 474.89332013211674,
+      "finite_root_minutes": 1114.001246116653,
+      "tau_s": 20356.315291007515,
+      "tip_at_window_end_K": 503.68832613939685,
+      "mean_at_window_end_K": 497.9674297239785
+    }
+  ],
+  "stages": [
+    {
+      "rack": 2,
+      "mass_kg": 2399.021818623665,
+      "hot_K": 549.9046015258904,
+      "target_K": 300.0972681655964,
+      "maximum_reach_m": 0.13645640165938472,
+      "selected_reach_m": 0.12,
+      "fin_count": 18325.654651062112,
+      "tube_length_m": 290.54467823636554,
+      "tube_metal_kg": 22.180384548493524,
+      "tube_liquid_m3": 0.014604368426991619,
+      "envelope_m3": 14.262078541984003,
+      "stored_energy_MJ": 577.1290387439199,
+      "variable_cp": {
+        "tip_K": 293.21198510880964,
+        "mean_K": 293.1125084300537,
+        "balance_J": 5.093170329928398e-11,
+        "removed_J": 32313.404445595566
+      }
+    },
+    {
+      "rack": 3,
+      "mass_kg": 1163.3468529165218,
+      "hot_K": 500.51710271934985,
+      "target_K": 300.05113089654174,
+      "maximum_reach_m": 0.14193158997826813,
+      "selected_reach_m": 0.12,
+      "fin_count": 8394.526070945996,
+      "tube_length_m": 148.8792216235912,
+      "tube_metal_kg": 11.365544214873633,
+      "tube_liquid_m3": 0.007483485902797452,
+      "envelope_m3": 7.308091701950638,
+      "stored_energy_MJ": 222.2095206813101,
+      "variable_cp": {
+        "tip_K": 292.35609086700174,
+        "mean_K": 292.2819437649863,
+        "balance_J": -2.546585164964199e-11,
+        "removed_J": 27436.806699726018
+      }
+    },
+    {
+      "rack": 4,
+      "mass_kg": 1061.9439041959083,
+      "hot_K": 444.9039524395026,
+      "target_K": 300.0224072287761,
+      "maximum_reach_m": 0.1474744497405776,
+      "selected_reach_m": 0.12,
+      "fin_count": 5817.966652992888,
+      "tube_length_m": 124.36111305371072,
+      "tube_metal_kg": 9.493814607631435,
+      "tube_liquid_m3": 0.006251071346588597,
+      "envelope_m3": 6.104561861902927,
+      "stored_energy_MJ": 144.72769034715088,
+      "variable_cp": {
+        "tip_K": 291.8972418380182,
+        "mean_K": 291.83907214975756,
+        "balance_J": 8.36735125631094e-11,
+        "removed_J": 26216.16190608157
+      }
+    },
+    {
+      "rack": 5,
+      "mass_kg": 1851.9419809759972,
+      "hot_K": 362.55826433616846,
+      "target_K": 302.4889539556908,
+      "maximum_reach_m": 0.18179581482057708,
+      "selected_reach_m": 0.12,
+      "fin_count": 10402.134383975668,
+      "tube_length_m": 212.45852532415518,
+      "tube_metal_kg": 16.219232859126553,
+      "tube_liquid_m3": 0.01067933027761419,
+      "envelope_m3": 10.429033474232607,
+      "stored_energy_MJ": 102.39723368170715,
+      "variable_cp": {
+        "tip_K": 290.87097765916064,
+        "mean_K": 290.84444064303557,
+        "balance_J": -3.637978807091713e-12,
+        "removed_J": 11704.924287569784
+      }
+    }
+  ],
+  "root_sensitivity": [
+    {
+      "reach_m": 0.12,
+      "fluid_h_W_m2_K": 1000,
+      "contact_h_W_m2_K": 10000,
+      "minutes": 57.99293855128023
+    },
+    {
+      "reach_m": 0.12,
+      "fluid_h_W_m2_K": 3000,
+      "contact_h_W_m2_K": 10000,
+      "minutes": 46.57929076475097
+    },
+    {
+      "reach_m": 0.12,
+      "fluid_h_W_m2_K": 1000,
+      "contact_h_W_m2_K": 100000000.0,
+      "minutes": 36.09366451397757
+    },
+    {
+      "reach_m": 0.12,
+      "fluid_h_W_m2_K": 3000,
+      "contact_h_W_m2_K": 100000000.0,
+      "minutes": 24.726893312055044
+    },
+    {
+      "reach_m": 0.15,
+      "fluid_h_W_m2_K": 1000,
+      "contact_h_W_m2_K": 10000,
+      "minutes": 91.6138469474219
+    },
+    {
+      "reach_m": 0.15,
+      "fluid_h_W_m2_K": 3000,
+      "contact_h_W_m2_K": 10000,
+      "minutes": 74.05321526186866
+    },
+    {
+      "reach_m": 0.15,
+      "fluid_h_W_m2_K": 1000,
+      "contact_h_W_m2_K": 100000000.0,
+      "minutes": 57.918935576470744
+    },
+    {
+      "reach_m": 0.15,
+      "fluid_h_W_m2_K": 3000,
+      "contact_h_W_m2_K": 100000000.0,
+      "minutes": 40.4233806054347
+    },
+    {
+      "reach_m": 0.2,
+      "fluid_h_W_m2_K": 1000,
+      "contact_h_W_m2_K": 10000,
+      "minutes": 165.7883888827191
+    },
+    {
+      "reach_m": 0.2,
+      "fluid_h_W_m2_K": 3000,
+      "contact_h_W_m2_K": 10000,
+      "minutes": 135.0543378499685
+    },
+    {
+      "reach_m": 0.2,
+      "fluid_h_W_m2_K": 1000,
+      "contact_h_W_m2_K": 100000000.0,
+      "minutes": 106.81345910216002
+    },
+    {
+      "reach_m": 0.2,
+      "fluid_h_W_m2_K": 3000,
+      "contact_h_W_m2_K": 100000000.0,
+      "minutes": 76.17894289743357
+    }
+  ],
+  "ammonia_saturation": [
+    {
+      "pressure_Pa": 2000000.0,
+      "saturation_K": 322.5214512470296
+    },
+    {
+      "pressure_Pa": 5000000.0,
+      "saturation_K": 362.0357542876911
+    },
+    {
+      "pressure_Pa": 8000000.0,
+      "saturation_K": 386.0585924865116
+    }
+  ],
+  "convergence": [
+    {
+      "nodes": 60,
+      "tip_K": 350.70193275736557,
+      "mean_K": 348.91361740897867,
+      "balance_J": 2.9103830456733704e-11,
+      "removed_J": 69814.74860316598
+    },
+    {
+      "nodes": 120,
+      "tip_K": 350.7024981558322,
+      "mean_K": 348.9140309519344,
+      "balance_J": 0.0,
+      "removed_J": 69814.61172870177
+    },
+    {
+      "nodes": 240,
+      "tip_K": 350.7026402300397,
+      "mean_K": 348.91413540956853,
+      "balance_J": 2.764863893389702e-10,
+      "removed_J": 69814.57716874994
+    }
+  ]
+}

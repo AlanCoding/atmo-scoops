@@ -1,0 +1,48 @@
+{
+  "attempts": [
+    {
+      "label": "initial",
+      "status": "diagnostic only",
+      "note": "Oversized early layout; older component hash. Not a closure result."
+    },
+    {
+      "label": "seed and p_0 through p_7",
+      "status": "measured response probes",
+      "note": "Off-closure samples build the local derivative matrix; not candidate payoffs."
+    },
+    {
+      "label": "coupled",
+      "status": "intentionally stopped",
+      "note": "First large proposal failed coast recovery; decoupled radiator area from downstream metal mass."
+    },
+    {
+      "label": "restore",
+      "status": "intentionally stopped",
+      "note": "Removed redundant extensive tolerance-band linearizations already implied by exact normalized equalities. Full-cycle acceptance was unchanged."
+    },
+    {
+      "label": "restore_smooth",
+      "status": "intentionally stopped",
+      "note": "Feasible samples exposed an off-closure objective bias from borrowed preloaded propellant. Replaced with an equality-equivalent reserve-balanced objective, not an altered reported product metric."
+    },
+    {
+      "label": "restore_balanced",
+      "status": "converged and independently replayed",
+      "termination": "restore_balanced_termination.json",
+      "validation": "validation.json",
+      "note": "Selected conservative reference, explicit local mass/radiator lower bounds and L/D upper bound."
+    },
+    {
+      "label": "wide",
+      "status": "intentionally stopped",
+      "note": "Response samples for broader bounds; selected feasible point supplies the next search anchor. No convergence claimed."
+    },
+    {
+      "label": "wide_balanced",
+      "status": "bounded search did not converge",
+      "termination": "wide_balanced_termination.json",
+      "note": "Eight completed forward integrations, no numerical integration failures. One new feasible trial at 452.714 days; later trials miss thermal recurrence. No wider optimum claimed."
+    }
+  ],
+  "rule": "Only solver success plus full-cycle physical acceptance is labeled converged. Off-closure diagnostic payoff is not a design result."
+}

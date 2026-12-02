@@ -1,0 +1,9 @@
+{
+  "source": "tight",
+  "omitted_before_s": -300,
+  "early_admitted_kg": 0.006211912967907076,
+  "maximum_available_enthalpy_J_kg": 30833376.764904976,
+  "minimum_cp_J_kg_K": 666.9542928252127,
+  "worst_case_all_energy_row_rise_K": 0.04160006010602352,
+  "scope": "All omitted early-stream energy assigned to first row for an error bound, not the heat-transfer model"
+}

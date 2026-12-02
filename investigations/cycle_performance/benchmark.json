@@ -1,0 +1,37 @@
+{
+  "before": {
+    "model_sha256": "fc08160b0a3a98078a0b110631e47bf1207f6392b80938dc4f63f4491bef8585",
+    "source": "investigations/turbulent_skin/comparison_selected.json",
+    "seconds": 87.14461765799206,
+    "profiled": false,
+    "feasible": true,
+    "days": 448.4723500408183,
+    "history_points": 18666,
+    "input_sha256": "185a7afae7c101ad628e15d44cf9219483203df6011d1a4e5d2e6303fdf5ea67"
+  },
+  "after": {
+    "model_sha256": "670f3bc38ed19dd3a1770c4dcf9a1572b3e4a298cffa54f1b36db8c6df693313",
+    "source": "investigations/turbulent_skin/comparison_selected.json",
+    "seconds": 79.25158722899505,
+    "profiled": false,
+    "feasible": true,
+    "days": 448.4723500408183,
+    "history_points": 18666,
+    "input_sha256": "185a7afae7c101ad628e15d44cf9219483203df6011d1a4e5d2e6303fdf5ea67",
+    "exact_matches": {
+      "time_s": true,
+      "history": true,
+      "physical_state": true,
+      "closure": true,
+      "margins": true,
+      "audits": true,
+      "ledger": true,
+      "net_liquid_kg": true,
+      "dry_kg": true
+    },
+    "before_seconds": 87.14461765799206,
+    "speedup": 1.099594603779863
+  },
+  "time_reduction_percent": 9.057392918945395,
+  "measurement": "One sequential pair; OPENBLAS_NUM_THREADS=1; no profiler; no simultaneous numerical jobs. Full result writing is excluded from both cycle timings."
+}

@@ -1,0 +1,12 @@
+{
+  "success": false,
+  "solver_success": false,
+  "message": "Bounded full-cycle budget exhausted",
+  "cycles": 8,
+  "summed_forward_seconds": 1495.3122196700133,
+  "integration_failures": 0,
+  "best_new_feasible": "cycles/wide_balanced_01.json",
+  "best_new_feasible_payoff_days": 452.7138504897804,
+  "anchor": "wide_start_selected.json",
+  "note": "Budget termination recorded from process log; not a converged optimum. Selected reference remains restore_balanced_tight10."
+}

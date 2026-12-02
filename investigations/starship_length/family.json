@@ -1,0 +1,19 @@
+{
+  "x": [
+    15.0,
+    0.901756775288943,
+    4.0,
+    1.0,
+    354.1082960582259
+  ],
+  "equipment_per_batch_m3": 1051.0698380361403,
+  "source": "investigations/diameter_length/d9_ld15_startup.inputs.json",
+  "source_sha256": "dc2973f6d58427b0d80cdc9713a093eddb578c86661bfa7c554ae105ddc596d9",
+  "coordinates": [
+    "length_diameter",
+    "batch_ratio",
+    "rack_multiplier",
+    "reserve_mass_factor",
+    "reserve_initial_K"
+  ]
+}

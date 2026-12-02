@@ -1,0 +1,23 @@
+{
+  "nominal_sha256": "2e081dbc7648336b8ec302872c1fedb140a691fe2c62fcbe20680e784cbe82b4",
+  "tight_sha256": "0a3bc7182241ba6e138d36512c88792040a5016e8a9e80ad2611e9410664a2b1",
+  "model_sha256": "2e85bf4c7fff8f7859ab87e58c3e766a47f2155ca48e3d54d60af2f35f5fe6ec",
+  "nominal_feasible": true,
+  "tight_feasible": true,
+  "payoff_difference_days": 0.00011761839147084174,
+  "maximum_peak_rack_difference_K": 1.328810390077706e-05,
+  "tight_capture_fraction": 0.9998339807463495,
+  "tight_receiver_fill_residual_Pa": -0.00028624052174563985,
+  "tight_reserve_mass_residual_kg": 8.315163418526339e-05,
+  "tight_reserve_energy_residual_MJ": -6.605918879643013e-05,
+  "tight_audits": {
+    "species_kg": 5.6843418860808015e-12,
+    "energy_MJ": 3.157765604555607e-09,
+    "min_gas_kg": -1.2648976808751592e-12,
+    "forward_integrations": 1,
+    "rhs_evaluations": 152272
+  },
+  "pytest_passed": 529,
+  "audit_cases_passed": 8,
+  "full_trajectories": "Ignored .local-artifacts/packing_9m; reproduce from recorded inputs"
+}

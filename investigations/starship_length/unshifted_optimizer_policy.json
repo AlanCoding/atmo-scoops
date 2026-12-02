@@ -1,0 +1,35 @@
+{
+  "method": "SLSQP; true forward-cycle values, measured fixed local derivatives, analytic penalty chain rule",
+  "bounds": [
+    [
+      14.0,
+      15.0
+    ],
+    [
+      0.8908109426134723,
+      1.0308109426134724
+    ],
+    [
+      3.2,
+      4.2
+    ],
+    [
+      1.0234435753462723,
+      1.323443575346272
+    ],
+    [
+      298.0,
+      330.0
+    ]
+  ],
+  "coordinates": [
+    "L/D",
+    "batch ratio",
+    "total rack factor",
+    "reserve initial mass factor",
+    "reserve initial K"
+  ],
+  "maximum_new_cycles": 12,
+  "ftol_score_days": 0.02,
+  "model_sha256": "6dc91b3af5157bf78ec1f459bf90dbb25d5de406a3e8019b7ea209dc5e3d6437"
+}

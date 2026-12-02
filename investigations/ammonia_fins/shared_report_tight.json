@@ -1,0 +1,196 @@
+{
+  "source": "cycles/shared_tight10.json",
+  "comparison": "Fixed-design replay, same independent coordinates; not reoptimized",
+  "architecture": "One radiator assembly, thermally isolated zones with separate existing fluid states",
+  "feasible": true,
+  "payoff_days": 453.031480454404,
+  "baseline_days": 453.01780303246693,
+  "dry_kg": 2433648.330926242,
+  "net_liquid_kg": 395.45442897930894,
+  "capture_fraction": 0.9998801887653032,
+  "radiator": {
+    "physical_m2": 7082.6611417316035,
+    "plant_m2": 6167.791414842479,
+    "fin_m2": 914.8697268891251,
+    "one_way_s": 33.415854764509426,
+    "scope": "One deployment assembly, thermally isolated zones; not a common mixed-temperature fluid inventory"
+  },
+  "folded_radiator_m3": 141.65322283463206,
+  "loop_inventory_kg": 6085.928940615178,
+  "layout": {
+    "slots": {
+      "available_slots": 735,
+      "used_slots": 679,
+      "axial_rows": 49,
+      "full_slot_m3": 4.299750000000001,
+      "radial_center_m": 3.687248364701798,
+      "axial_pitch_m": 5.0,
+      "around": 15
+    },
+    "collision": {
+      "pair_checks": 4746,
+      "collisions": []
+    },
+    "compensator_modules": [
+      11,
+      11,
+      11,
+      7
+    ],
+    "compensator_extra_envelope_m3": 4.280680841727616,
+    "utilization_with_envelopes": 0.7442510365212042,
+    "routes_m": {
+      "solar": 417.8959846895123,
+      "shared_radiator": 208.76979813020833,
+      "coolant_trunk": 142.06991559977115
+    },
+    "paid_m": {
+      "solar": 536.7509567264041,
+      "shared_radiator": 250.0,
+      "coolant_trunk": 150.0
+    },
+    "solar_inner_edge_m": 100.0,
+    "cold_rectangles": [],
+    "shared_rectangle": {
+      "x_m": [
+        30.0,
+        114.15854764509427
+      ],
+      "y_m": [
+        8.0,
+        92.15854764509427
+      ],
+      "physical_m2": 7082.6611417316035,
+      "zones": [
+        {
+          "component": "cold_radiator_2",
+          "x_m": [
+            30.0,
+            40.870787964963824
+          ],
+          "y_m": [
+            8.0,
+            50.7819247801965
+          ]
+        },
+        {
+          "component": "cold_radiator_3",
+          "x_m": [
+            30.0,
+            40.870787964963824
+          ],
+          "y_m": [
+            50.7819247801965,
+            68.91092184479537
+          ]
+        },
+        {
+          "component": "cold_radiator_4",
+          "x_m": [
+            30.0,
+            40.870787964963824
+          ],
+          "y_m": [
+            68.91092184479537,
+            82.17550357164305
+          ]
+        },
+        {
+          "component": "cold_radiator_5",
+          "x_m": [
+            30.0,
+            40.870787964963824
+          ],
+          "y_m": [
+            82.17550357164305,
+            92.15854764509429
+          ]
+        },
+        {
+          "component": "warm_radiator",
+          "x_m": [
+            40.870787964963824,
+            114.15854764509427
+          ],
+          "y_m": [
+            8.0,
+            92.15854764509427
+          ]
+        }
+      ]
+    },
+    "assumptions": "One coplanar radiator assembly with thermally isolated internal zones. Nonoverlapping endpoint envelopes, not a qualified support or deployment mechanism."
+  },
+  "thermal_recovery": [
+    {
+      "rack": 2,
+      "solid_cell_K": [
+        0.052572120191769045,
+        0.07041219817557476,
+        0.0802972823212258,
+        0.08690933698551362,
+        0.09164091714035294,
+        0.09509621150300518,
+        0.09759226696706946,
+        0.09931666453564958,
+        0.10039034910164446,
+        0.10089674284876082
+      ],
+      "local_K": 0.016759706345169434,
+      "remote_K": 0.0020436055951904564
+    },
+    {
+      "rack": 3,
+      "solid_cell_K": [
+        0.02141454946217891,
+        0.029178549031087186,
+        0.033482085743514745,
+        0.036361747966850544,
+        0.03842314097545341,
+        0.03992895538766561,
+        0.04101701067668273,
+        0.041768843063039185,
+        0.04223703378642085,
+        0.04245787087654662
+      ],
+      "local_K": 0.006085843674554781,
+      "remote_K": 0.0016158453645402915
+    },
+    {
+      "rack": 4,
+      "solid_cell_K": [
+        0.009165000056611916,
+        0.012359613033424921,
+        0.014129987708315639,
+        0.015314353955659499,
+        0.016162003464046393,
+        0.01678108597343453,
+        0.017228348378353076,
+        0.017537364227905528,
+        0.01772978207975484,
+        0.017820537424029226
+      ],
+      "local_K": 0.0028528736146427036,
+      "remote_K": 0.0009820728126896938
+    },
+    {
+      "rack": 5,
+      "solid_cell_K": [
+        0.07685301408781697,
+        0.07245016676796467,
+        0.07001246629312163,
+        0.06838320141929444,
+        0.06721816570939154,
+        0.06636794069692087,
+        0.0657540867458124,
+        0.06533018936374901,
+        0.06506633442273824,
+        0.06494191283906048
+      ],
+      "local_K": 0.08578660458533705,
+      "remote_K": 0.09011769199764785
+    }
+  ],
+  "seconds": 288.7972031209938,
+  "model_sha256": "9b2221fe8b5d3263e045c129521e7f4a499b5f98b8c3c84d5e1c9088963e6659"
+}

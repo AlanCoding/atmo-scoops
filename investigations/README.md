@@ -1,5 +1,17 @@
 # Design investigations
 
+- [v1.0.2 ammonia-fin calculation and validation](ammonia_fins/README.md): fresh-Jacobian constrained search, finite coast recovery, one shared radiator and discrete packing at the selected 9 m × 540 m dimensions. [Main design/publication document](../docs/V1_0_2.md).
+
+- [Cycle performance](cycle_performance/README.md): measured RHS/Jacobian costs and an exact-trajectory reporting cleanup.
+
+- [Turbulent skin-friction comparison](turbulent_skin/RESULTS.md): 9 m Reynolds numbers, corrected constrained length search and a separate uncorrected stress diagnostic.
+
+- [Wider 9 m length search](extended_length/RESULTS.md): constrained continuation to L/D 60 with bulk material limits; distinguishes density-matched skin drag from a finite length optimum.
+
+- [First-bank thickness grading](row_thickness/README.md): serial-row heat capacity, fixed-pitch resistance, coast recovery and a conditional bulk-temperature-only constrained comparison.
+
+- [9 m constrained length study](starship_length/README.md): length and total rack inventory varied with fixed stage allocation; independent first-row convection/inertia screen and full-cycle constraints.
+
 - [Resized compressor cycle](compressor_map/RESIZED_CYCLE.md): a head/displacement proposal closes at 355.88 days with tighter replay; aggressive early-cutoff resizing fails receiver/feed constraints, not numerical integration.
 
 - [Inlet angular momentum and attitude error](attitude_flux/README.md): exact capture conservation, saved-admission moment coefficient and corrective-torque scale; no assumed aerodynamic or controlled-flight stability.
@@ -148,3 +160,5 @@ General component calculations and annotated references live in
 - [Finite-rate LN₂ mixing](reacting_inlet/MIXING_KINETICS.md): energy-consistent molecular versus dissociated preparations, recombination reheating, volume and recycled-inventory accounting.
 
 - [Finite-thrust circularization and return attempt](apogee_departure/TRANSFER.md): repeatable outbound integration, exhausted return fuel and a retained bounded failure; no delivered payoff.
+
+- [Capacity-scaled length and equipment headroom](length_survey/README.md): existing physical architecture, variable length and matched perigee, complete-cycle validation before payoff reporting.

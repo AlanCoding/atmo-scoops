@@ -97,10 +97,12 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  r,vr,vt=state_at(o,forcing['time']);f=np.arctan2(vr*o.h/(MU*o.e),(o.h**2/(MU*r)-1)/o.e)
  shadow=(r*np.cos(f)<0)&(abs(r*np.sin(f))<R_EARTH);sun=(~shadow).astype(float)
  initial_liquid_h=float(y0[27:30]@th.liquid_h)
+ # This vacuum-reference state is fixed throughout a candidate, not a property
+ # inversion that needs repeating for every RHS/Jacobian/diagnostic call.
+ trace=c.vacuum_regularization_kg;u300=float(Y@th.at(300.)[0]-float(Y@th.R)*300.)
  def decode(y):
   mass=np.maximum(y[:15].reshape(5,3),0);total=mass.sum(axis=1);fractions=np.array([mm/tt if tt>1e-30 else Y for mm,tt in zip(mass,total)])
   # Smooth trace-mass regularization only for the singular vacuum limit.
-  trace=c.vacuum_regularization_kg;u300=float(Y@th.at(300.)[0]-float(Y@th.R)*300.)
   Tg=np.array([th.temperature(y[15+i]*1e6+trace*u300,mass[i]+trace*Y) for i in range(5)])
   Tm=np.array([m.temperature(y[20+i]*1e6/M[i]) for i,m in enumerate(mats)])
   if cooling is not None:Tm=cooling.rack_temperatures(y[20:25],y[extra_slice],Tm)
@@ -113,7 +115,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
   dy=np.zeros_like(y);mass,total,yy,T,Tm,p=decode(y);Tw=warm_network.temperature(y[warm_slice]) if warm_network is not None else warm_store.temperature(y[26]*1e6)
   state=[th.at(T[i],yy[i]) for i in range(5)];hs=np.array([s[0] for s in state]);cp=np.array([s[1] for s in state]);R=np.array([s[2] for s in state])
   phase=t if t<=o.period/2 else t-o.period
-  solar_exposure=float(solar_fraction(abs(phase)-hw['safe_s'],d.solar_area_m2,c.deployment_m_s,c.solar_clearance_lengths));rad_exposure=float(np.clip((abs(phase)-hw['safe_s'])/hw['radiator_motion_s'],0,1))
+  solar_exposure=float(solar_fraction(abs(phase)-hw['safe_s'],d.solar_area_m2,c.deployment_m_s,c.solar_clearance_lengths));rad_exposure=float(np.clip((abs(phase)-hw['safe_s']-hw['radiator_clearance_s'])/(hw['radiator_motion_s']-hw['radiator_clearance_s']),0,1))
   solar=d.solar_area_m2*c.solar_W_m2*env.solar_scale*solar_exposure*float(np.interp(t,forcing['time'],sun))
   S=float(np.interp(t,forcing['time'],forcing['supply']));support=float(np.interp(t,forcing['time'],forcing['pressure']));Tamb=float(np.interp(t,forcing['time'],forcing['temperature']));v=float(np.interp(t,forcing['time'],forcing['speed']))
   hin=th.at(Tamb)[0]+v*v/2
@@ -248,7 +250,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
   flows*=pump_fraction
   for i in range(5):dy[LI[f'rack_loss_{i}_MJ']]=loss_paid[i]/1e6
   liquid_flow*=coastP/max(coast_request,1e-30);gas_fill*=gasP/max(gas_request,1e-30);coast_flow=liquid_flow+gas_fill
-  if power_only:
+  if power_only and detail:
    for i,f in enumerate([*flows,coast_flow]):
     if f<=0:continue
     if d.rack_flow_layout=='parallel_plates':
@@ -288,7 +290,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
   dy[LI['prop_N2']:LI['prop_Ar']+1]=prop*prop_y;dy[LI['thrust_Ns']]=2*c.eta_thruster*thrust/(d.isp_s*9.80665)
   retained=(1-c.eta_thruster)*c.retained_thruster_loss;warm+=thrust*retained
   dy[LI['exhaust_MJ']]=(thrust*(1-retained)+prop*prop_h)/1e6
-  heats=np.zeros(5);exposures=np.zeros(5);biots=np.zeros(5);rad=0.
+  heats=np.zeros(5);gas_UA=np.zeros(5);exposures=np.zeros(5);biots=np.zeros(5);rad=0.
   for i,g in enumerate(geom):
    vent=total[i]/10 if vent_start[i]<=t<release[i] and not purged[i] else 0.
    if vent:
@@ -297,6 +299,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
    if not purged[i]:
     flow=(flows[i] if i<4 else coast_flow) if d.rack_flow_layout in ('outlet_planes','inline_bank','parallel_plates') else max(flows[i-1] if i else admitted+leak,flows[i] if i<4 else coast_flow,vent)
     UA,info=conductance(p[i],(T[i]+Tm[i])/2,flow,g['frontal_m2'],g,Racks(metal_conductivity_W_m_K=mats[i].conductivity),R=R[i],cp=cp[i]);biots[i]=info['Bi'];heats[i]=UA*(T[i]-Tm[i])
+    gas_UA[i]=UA
     dy[15+i]-=heats[i]/1e6;dy[20+i]+=heats[i]/1e6
    elif safe_hatch[i] and (cooling is None or i not in cooling.fixed_racks):
     motion=hw['rack_motion_s'][i];exposures[i]=min(np.clip((t-release[i])/motion,0,1),np.clip((end-10-t)/motion,0,1))
@@ -305,7 +308,8 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
   cooling_diag={}
   if cooling is not None:
    from .thermal_ports import validate_ports
-   cr=cooling.rates(t,y[20:25],y[extra_slice],T,heats,coolingP)
+   kwargs=dict(gas_UA_W_K=gas_UA) if getattr(cooling,'uses_local_gas_exchange',False) else {}
+   cr=cooling.rates(t,y[20:25],y[extra_slice],T,heats,coolingP,**kwargs)
    port_residual=validate_ports(cooling,cr,coolingP)
    dy[extra_slice]=cr.state_MW;dy[20:25]-=np.asarray(cr.rack_removed_W)/1e6;rad+=cr.radiation_W
    cooling_diag=dict(cooling_power_MW=coolingP/1e6,cooling_requested_MW=cooling_request/1e6,
@@ -328,6 +332,9 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
   else:dy[26]=(warm-qr)/1e6
   dy[LI['radiated_MJ']]=(rad+qr)/1e6
   if wall_enabled:dy[LI['radiated_MJ']]+=wall_radiated/1e6
+  # Solver stages need the derivative only. Preserve all diagnostics at every
+  # accepted/output state, including the states used for physical limits.
+  if not detail:return dy,None
   return dy,dict(**wall_diag,reserve_valve_open=bool(valve_mode and valve_open and t<max(d.pump_stop_s,d.burn_s/2)),valve_transfer_kg_s=valve_transfer,feed_capacity_kg_s=feed_capacity,incident_kg_s=S,admitted_kg_s=admitted,rack_loss_MW=(loss_paid/1e6).tolist(),compression_base_MW=float(flows@work+coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor/1e6,stage_compression_base_MW=(np.r_[flows*work/c.eta_motor,(coast_flow*coast_work+gas_fill*fill_work)/c.eta_motor]/1e6).tolist(),buffer_Pa=gs['p'] if gas_mode else 0.,buffer_K=gs['T'] if gas_mode else 0.,buffer_kg=gs['mass'] if gas_mode else 0.,gas_fill_kg_s=gas_fill,gas_fill_MW=gasP/1e6,liquefaction_kg_s=liquid_flow,compressor_suction_Pa=suction.tolist(),coast_suction_Pa=coast_suction,rack_drop_Pa=[a['drop_Pa'] for a in rack_info],rack_Re=[a['Re'] for a in rack_info],rack_Kn=[a['Kn'] for a in rack_info],rack_pore_Mach=[a['pore_Mach'] for a in rack_info],pressure_Pa=p.tolist(),gas_K=T.tolist(),rack_K=Tm.tolist(),warm_K=float(Tw),warm_store_Pa=warm_network.pressure(y[warm_slice]) if warm_network is not None else warm_store.pressure(Tw),SOC=float(y[25]/capacity),solar_MW=solar/1e6,load_MW=load/1e6,thrust_MW=thrust/1e6,coast_kg_s=coast_flow,pump_kg_s=flows.tolist(),heat_MW=(heats/1e6).tolist(),rack_exposure=exposures.tolist(),Bi=biots.tolist(),unmet_MW=max(0,demand-load)/1e6)
  # Event boundaries guarantee each hardware/control transition is visited once.
  breaks=sorted(set([start,end,-d.pump_lead_s,d.pump_stop_s,*release,d.plant_start_s,d.plant_stop_s,-d.burn_s/2,d.burn_s/2]))
@@ -335,6 +342,9 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  for peri in (0.,o.period):
   for offset in (hw['safe_s']+hw['array_clearance_s'],hw['safe_s']+hw['array_motion_s']):
    breaks.extend((peri-offset,peri+offset))
+  if d.radiator_clearance_m:
+   for offset in (hw['safe_s']+hw['radiator_clearance_s'],hw['safe_s']+hw['radiator_motion_s']):
+    breaks.extend((peri-offset,peri+offset))
  breaks=sorted(set(breaks))
  if cooling is not None:
   thermal_events=list(cooling.event_times_s())
@@ -366,7 +376,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
     if warm_network is not None and hasattr(warm_network,'passive_jacobian'):
      full=coordinates.expand(y);te=max(np.nextafter(left,right),min(t,np.nextafter(right,left)))
      phase=te if te<=o.period/2 else te-o.period
-     exposure=float(np.clip((abs(phase)-hw['safe_s'])/hw['radiator_motion_s'],0,1))
+     exposure=float(np.clip((abs(phase)-hw['safe_s']-hw['radiator_clearance_s'])/(hw['radiator_motion_s']-hw['radiator_clearance_s']),0,1))
      indices,thermal,emission=warm_network.passive_jacobian(full[warm_slice],exposure)
      if thermal.shape!=(warm_network.state_size,len(indices)) or emission.shape!=(len(indices),):raise ValueError('Warm-network passive Jacobian shape mismatch')
      for col,index in enumerate(indices):

@@ -42,6 +42,10 @@ is not proof of a louver mechanism.
 
 The water properties are real-fluid HEOS/IAPWS at 5 MPa. Water was selected for
 this example because the local pump-off fluid becomes too hot for liquid ammonia.
+This is a limitation of the filled, stagnant-channel case, not of all ammonia
+recovery architectures. The [ammonia protection alternatives](../../docs/V1_1_FIXED_THERMAL_STORES.md#ammonia-channel-protection-during-collection)
+retain heat in the fins while testing local protective circulation, controlled
+fluid removal, or a vapor-receiving accumulator. None has yet replaced this run.
 All evaluated cases remain above freezing and below saturation. A separate
 expansion-accumulator calculation charges finite containment; hot water is not
 assumed to remain at fixed pressure inside a perfectly rigid filled tube.
