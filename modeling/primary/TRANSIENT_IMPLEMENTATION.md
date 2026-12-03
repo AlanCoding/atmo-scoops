@@ -1,6 +1,17 @@
 # Coupled forward-cycle model
 
-## Current development changes (2026-11-30)
+## Current reference (2026-12-01)
+
+The selected integrated design is [v1.0.2](../../docs/V1_0_2.md): 9 m diameter,
+540 m length, deployable front SiC, four fixed ammonia-fin banks, one shared
+radiator and a valve-only aft reserve. The eight-coordinate constrained solve
+includes apogee; its accepted source is `ammonia_fins/cycles/orbit_tight10.json`.
+Use the [Blender handoff](../../docs/V1_0_2.md#blender-handoff) for current
+dimensions and source-specific package export. Its complete cycle passes the
+collection, feed, electrical and thermal checks. Earlier model fixtures and
+investigation ranges below are not alternative scene dimensions.
+
+## Earlier development changes (2026-11-30)
 
 The active solar schedule now travels `2 sqrt(A)` at the retained 10 m/s:
 the first `sqrt(A)` is clearance travel with zero electrical collection,
@@ -21,7 +32,7 @@ diameter worksheet preserves the 10 m mouth clearance, 1 m hatch zones and
 No resulting geometry is a frozen Blender reference until a complete cycle
 passes collection, reserve, electrical and thermal constraints.
 
-**Active reference:** [parallel plates](../../investigations/plates/README.md)
+**Earlier plate reference:** [parallel plates](../../investigations/plates/README.md)
 with gaseous propellant bypass, independently optimized plate thicknesses, gaps
 and inventories, and full plane-Poiseuille resistance charged as compressor
 electricity. A 33-coordinate constrained COBYLA solve completed all 99 forward

@@ -79,8 +79,7 @@ metal blanket.
 
 ## Mass distribution, movements and operating dependencies
 
-The [register](REGISTER.md) lists every equipment family, volume, mass and axial
-range. `layout.json` includes all package centers, dimensions, angles, masses,
+The numerical [layout record](layout.json) includes all package centers, dimensions, angles, masses,
 dependency connections and the complete dry mass allocation. Machinery and
 batteries precede most solar storage. The illustrative dry CM is **107.255 m**
 from the mouth (33.8% of hull length); transverse offsets are 0.015/0.054 m.
@@ -122,19 +121,7 @@ qualify this geometry or approximately 5,000 deployment cycles over the current
 development payoff interval. The primary model's speed remains a development
 assumption, not newly validated by this package construction.
 
-## Blender handoff and reproduction
-
-- [layout.json](layout.json): metres, right-handed coordinates, x from mouth to
-  tail; boxes include rotation about x, exact mass and charged volume. Tank/stage
-  bounds, mass placements, inertia, dependency map and rejected projection tests
-  are included. It identifies the source file by SHA-256.
-- [annular_packages.obj](annular_packages.obj): closed, outward-wound package
-  envelope meshes, one named object per package. Import as metres into Blender
-  or another mesh tool. It contains equipment only; gas regions and hull are
-  given in JSON, not overlapping opaque meshes. Import itself has not been
-  exercised because Blender is not installed in this environment.
-- [packaging.svg](packaging.svg): vector figure, with the rejection explicitly
-  labeled. Neither it nor the mesh is a publication replacement.
+## Reproduction
 
 ```
 .venv/bin/python -m investigations.packaged_geometry.build

@@ -117,9 +117,10 @@ it does not reject higher-power-density developed hardware. Placing several
 layers behind one another is not free because downstream heads obstruct upstream
 plumes. A remote head structure adds area, mass, loads and pointing constraints.
 
-The [earlier plume screen](../v1_layout/PACKAGING_REVIEW.md#plume-angle-and-location)
-uses 30–40° half-angles, with 45° sensitivity, based on **xenon** ion-current
-containment measurements. These are not erosion-safe boundaries for air.
+A plume screen can use 30–40° half-angles with 45° sensitivity, based on
+**xenon** ion-current containment measurements: [NASA-173M results, figure 9-3](https://ntrs.nasa.gov/api/citations/20040084644/downloads/20040084644.pdf)
+and [University of Michigan measurements](https://pepl.engin.umich.edu/wp-content/uploads/pdf/ICOPS-00-5P02-B_optimize.pdf).
+These are not erosion-safe boundaries for air.
 The source steering reaches 45.28° relative to the local tangent. Actual
 clearance must use steering relative to the rotating spacecraft body and deployed
 surfaces, then include charge-exchange tails; a static aft arrow cannot certify it.

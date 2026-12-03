@@ -122,7 +122,7 @@ def write_tables(report,compact):
         for label,lo,hi in [('Gas chamber','gas_start_m','gas_end_m'),('Cooler within chamber','rack_start_m','rack_end_m'),('Compressor','compressor_start_m','compressor_end_m')]:
             lines.append(f"| {label} {z['stage']} | {z[lo]:.3f} | {z[hi]:.3f} |")
     for label,z in [('Coast-compressor bay',r['coast_bay']),('Main receiver',r['receiver']),('Valve-only reserve',r['reserve'])]:lines.append(f"| {label} | {z['start_m']:.3f} | {z['end_m']:.3f} |")
-    lines += ['',f"The main receiver radius is **{r['receiver']['radius_m']:.3f} m**, within the **{d['bore_m']/2:.3f} m** bore. The compact register includes coast machinery and service allowances between the front blocks and receiver.",'',
+    lines += ['',f"The main receiver radius is **{r['receiver']['radius_m']:.3f} m**; the bore radius is **{d['bore_m']/2:.3f} m**. The compact register includes coast machinery and service allowances between the front blocks and receiver.",'',
       '### Deployed areas and folded packages','', '| System | Physical area m² | Equivalent square side m | Deploy / stow s each way |','|---|---:|---:|---:|',
       f"| Solar | {a['solar_m2']:,.2f} | {math.sqrt(a['solar_m2']):.2f} | {r['deployment_s']['solar']:.2f} |",
       f"| Shared radiator | {a['physical_m2']:,.2f} | {math.sqrt(a['physical_m2']):.2f} | {r['deployment_s']['shared_radiator']:.2f} |",

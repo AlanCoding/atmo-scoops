@@ -1,4 +1,4 @@
-# Diameter, length and solar deployment before a Blender freeze
+# Diameter, length and solar deployment sizing
 
 **Disposition:** no small-diameter candidate from this investigation is accepted.
 The [v1.0.2 sizing contract](../../docs/V1_0_2.md) requires complete collection
@@ -55,9 +55,7 @@ The implemented fluid is **pressurized water**, not ammonia (NH₃; ammonium is 
 
 [Issue #15](https://github.com/AlanCoding/atmo-scoops/issues/15) and [#14](https://github.com/AlanCoding/atmo-scoops/issues/14) remain open for complete integration/qualification. The demonstrated fixed-store loop cannot yet be combined with the newer distributed warm network in one cycle; the adapter explicitly refuses that combination.
 
-## What can be fixed for illustration
-
-9 m outside diameter is the requested scale study, not an accepted flight geometry. Fixed downstream stores with coast plumbing and a deployable front SiC rack are coherent illustration requirements. Length, actual compressor packaging, receiver/reserve split and coolant selection must remain provisional until the small-design cycle satisfies collection, feed and recovery. No blanket hatch-removal mass credit has been applied.
+## Reproduction
 
 ```sh
 .venv/bin/python -m investigations.diameter_length.screen

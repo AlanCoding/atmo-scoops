@@ -5,6 +5,8 @@ Its main document contains the numerical source, component budgets, figures,
 constraints and publication material. This page is the concise architecture
 index. [v1.0.1](publication/V1_0_1.md) remains the frozen published 306.4-day
 reference; version-specific dimensions and payoffs must not be mixed.
+Scene construction starts from the [v1.0.2 Blender handoff](V1_0_2.md#blender-handoff),
+including source identities, stowed packages and the three deployed systems.
 
 ![Three deployed surface systems at equal scale](images/v1_0_2_scale.svg)
 

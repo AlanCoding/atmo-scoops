@@ -55,16 +55,6 @@ def main():
     for suffix in ('png','svg'):fig.savefig(HERE/f'packaging.{suffix}',dpi=160)
     svg=HERE/'packaging.svg'
     svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')
-    lines=['# Allocated package and mass register','','Generated from `layout.json`; envelopes are not selected manufactured modules.','',
-           '| Package | Volume m³ | Mass t | x range m | Packages |','|---|---:|---:|---:|---:|']
-    for name in dict.fromkeys(z['name'] for z in r['packages']):
-        items=[z for z in r['packages'] if z['name']==name];group=[b for b in boxes if b['component']==name]
-        x0=min(b['center_m'][0]-b['size_m'][0]/2 for b in group);x1=max(b['center_m'][0]+b['size_m'][0]/2 for b in group)
-        lines.append(f"| {name} | {sum(z['volume_m3'] for z in items):,.3f} | {sum(z['mass_kg'] for z in items)/1000:,.3f} | {x0:.3f}–{x1:.3f} | {len(group)} |")
-    lines+=['','Gas tanks are separate from these equipment packages. The 10 m³ gas-reserve-system entry is valve/feed equipment; it does not represent the 74,316 m³ propulsion tank. Rack pores are already chamber gas, not additional package volume.','',
-            'The 47 coast modules retain their actual 7.27–8.51 m calculated lengths and occupy two axial cell positions each. Other package subdivision remains a declared layout assumption.','',
-            f"Dry CM = {r['mass']['center_m']} m; margin is distributed proportionally. Inertia about CM, kg m²:",'','```',str(r['mass']['inertia_about_CM_kg_m2']),'```']
-    (HERE/'REGISTER.md').write_text('\n'.join(lines)+'\n')
 
 
 if __name__=='__main__':main()

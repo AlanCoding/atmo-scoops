@@ -7,6 +7,9 @@ assumptions, numerical provenance and publication material. Implementation plans
 are temporary; completed decisions belong in the corresponding version document.
 Detailed calculations and comparisons remain linked investigations.
 
+The [Blender/illustration handoff](../V1_0_2.md#blender-handoff) and package-export
+instructions live in the main v1.0.2 document.
+
 | Version | Main document | Status |
 |---|---|---|
 | v1.0.0-alpha | [Original LN₂-mixing retention concept](V1_0_0_ALPHA.md) | Historical mixing-cooled concept; storage drawback and chemistry research directions |

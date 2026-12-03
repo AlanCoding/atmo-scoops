@@ -49,8 +49,7 @@ between the idealized envelopes. Later carrier redistribution is a separate
 kinematic problem, not proved by that extraction test.
 
 [The compact register](layout_summary.json) gives every system's mass, raw package
-volume and axial range. Running `report.py` also produces a full box register and
-Blender-importable OBJ under ignored `.local-artifacts/packing_9m/`.
+volume and axial range for this numerical comparison.
 
 ## Solar and radiator endpoint geometry
 

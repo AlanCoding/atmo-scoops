@@ -16,7 +16,7 @@
 
 - [Inlet angular momentum and attitude error](attitude_flux/README.md): exact capture conservation, saved-admission moment coefficient and corrective-torque scale; no assumed aerodynamic or controlled-flight stability.
 
-- [Discrete packaging and deployment geometry](packaged_geometry/README.md): collision-tested annular envelopes, intact coast modules, receiver-rack extraction, mass/inertia and a Blender-ready package mesh; rejects direct radial solar deployment because of mutual shadowing.
+- [Discrete packaging and deployment analysis](packaged_geometry/README.md): collision checks, mass/inertia and the rejected radial solar fan. Scene construction uses the [v1.0.2 Blender handoff](../docs/V1_0_2.md#blender-handoff).
 
 - [Retained cooling options](cooling_options/README.md): current-cycle LN2 mass/energy accounting, stage-temperature matching, and separate PCM/once-through/v1.1 model boundaries.
 - [Radial PCM accessibility](pcm_accessibility/README.md): conserved moving-front conduction, sensible and Stefan limits, finite pulse access and recovery; no new spacecraft payoff.
@@ -86,7 +86,7 @@ General component calculations and annotated references live in
 - [Plate thickness and clearance sensitivity](plate_scale/README.md): bounded constrained 2×/4× searches, independent replays, and the mass/space cost of recovering conductance.
 - [Collector-only mass yield](collector_metrics/README.md): frozen-reference one-pass battery and solar-assisted subsystem metrics; not a new optimized spacecraft.
 
-- [v1.0 axial placement and stability screen](v1_layout/README.md): complete mass-location register, CM calculation, and dawn–dusk sun-synchronous target.
+- [v1.0 mass allocation and stability calculation](v1_layout/README.md): CM arithmetic, placement sensitivity and a dawn–dusk sun-synchronous target.
 
 - [First-rack leading-edge conduction screen](front_rack_tip/README.md): current geometry, local diffusion scales, and proposed temperature-score separation; no new flight-temperature prediction.
 

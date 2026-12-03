@@ -1,5 +1,11 @@
 # Electrical bus, rack mechanisms and mass contingency
 
+**Historical coefficient explanation.** For current component quantities and
+scene placement, use the [v1.0.2 budgets and Blender handoff](../../docs/V1_0_2.md#blender-handoff).
+That design deploys only its front SiC cooler, keeps four ammonia-cooled fin
+banks fixed, and has explicit annular packing/growth allowances. The historical
+rod masses and deployment footprints below are not v1.0.2 drawing dimensions.
+
 Values below refer to the 285-day, zero-external-skin-friction comparison case
 in `results/transient/best.json`. These are **allowances**, not completed hardware
 bills of materials. `transient/hardware.py` contains their definitions.
@@ -11,7 +17,7 @@ bills of materials. `transient/hardware.py` contains their definitions.
 | `margin` | 25% × 11,213.9 t pre-margin subtotal | 2,803.5 t | Unallocated mass contingency. It is 20% of the final 14,017.4 t total, because it is applied to the subtotal. It is not a physical component and not an uncertainty confidence interval. |
 
 The mechanisms use **deployment footprint**, not rod wetted/emitting area.
-For the current rod representation the footprint is derived from solid volume,
+For that historical rod representation the footprint is derived from solid volume,
 rod radius and pitch; it is not an independently invented area.
 
 ## Boundaries that need refinement

@@ -1,4 +1,4 @@
-# v1.0 axial tour and stability screen
+# v1.0 mass allocation and stability calculation
 
 This is a **subjective but explicit placement of the existing component masses**,
 not a new optimized vehicle or a collision-free mechanical design. The mass
@@ -8,52 +8,6 @@ mass entry an interval and centroid; [results.json](results.json) preserves the
 unrounded arithmetic, package volumes, loaded-state estimates and orbit screen.
 
 ![Axial layout and cumulative mass](../../docs/images/v1_axial_mass.svg)
-
-## Tour from mouth to tail
-
-Take x=0 at the mouth and positive x toward the tail. Overall length is 317 m,
-with a 30 m bore and 31.7 m outer diameter. Positions below are rounded; use the
-register for precise, potentially disjoint spans.
-
-- **0–0.90 m: first gas/cooler volume.** The 383 t SiC cooler occupies the front
-  volume. This is the numerical model's compact front geometry, not evidence
-  that a shock/diffuser and protected leading edge fit into 0.90 m. That inlet
-  geometry remains an important refinement for the mechanical design.
-- **0.90–12.90 m: first equipment bay.** Compressor 1 (657 t), most of the rack
-  mechanisms and the 2,228 t battery inventory are forward. Batteries occupy
-  x≈0.90–5.89 m in a different radial sector from the compressor machinery.
-  Power electronics start at x≈5.89 m. This creates short high-power connections
-  to the largest compressor; the later compressors still require cable runs.
-- **12.90–15.95 m: second gas volume and Al cooler.** Its pressure vessel surrounds
-  the cooler; gas transitions between volumes through compressor ducting.
-- **15.95–25.95 m: second equipment bay.** Compressor 2 (192 t), its mechanisms,
-  continuing bus equipment and folded solar cassettes.
-- **25.95–28.98 m: third gas volume; 28.98–38.98 m: third equipment bay.** Another
-  Al cooler feeds the 46 t third compressor. Part of the thruster installation
-  starts here, in symmetric side pods with aft-directed exhaust. This requires
-  plume clearance outside the long receiver; it is a proposed placement, not a
-  qualified plume or external-drag design.
-- **38.98–42.01 m: fourth gas volume; 42.01–69.63 m: fourth equipment bay.** The
-  26 t fourth compressor shares axial space with the rest of the thrusters,
-  propellant reserve, warm buffer, coast compressors, refrigeration equipment,
-  folded arrays/radiators and small liquid tanks. These are parallel radial
-  sectors, not one serial pipe filling the bore. The register gives each span.
-- **69.63–317 m: large aft receiver.** This is the long, low-mass gas volume:
-  about 173,793 m³ of free gas volume and 132 t of modeled vessel mass. Its Al
-  cooler is near its forward end, x≈71.13–71.17 m, close to the coast-gas pickup
-  and withdrawal mechanism. Product liquid tanks stay near the front of this
-  zone, around x≈66–70 m, because their volume is small; it is the *gas receiver*
-  that extends far aft.
-- **Full length:** hull/thermal shell mass is distributed uniformly over
-  x=0–317 m. An aft fin/skirt station near x=300 m is a stability concept; no
-  separate fin sizing/mass has been established by this ledger.
-
-**Solar position:** folded cassettes occupy available dorsal/ventral sectors in
-all four equipment bays, x≈0.90–12.90, 15.95–25.95, 28.98–38.98 and 42.01–69.63 m.
-Their mass is not uniform along those spans: the script apportions volume to
-remaining local space after fixed machinery. They deploy outward, with separate
-corridors from lateral warm radiators and cooler hatches. Most of the receiver's
-length is free of these heavy folded packages.
 
 ## What the placement checks, and what it does not
 
@@ -134,7 +88,3 @@ This checks exact mass-category sums, total length, bank lengths and package
 volume allocation, then writes the register and publication figures. It does not
 change or rerun the optimizer. [Sun-synchronous target](SUN_SYNCHRONOUS.md) is a
 separate orbital assumption screen.
-
-## Perigee scale illustration
-
-[PNG side view](../../docs/images/v1_perigee_scale.png) / [SVG](../../docs/images/v1_perigee_scale.svg): hull dimensions use the same 4 drawing units per metre in both axes. The CM marker uses the loaded perigee state (32.80 m); dry CM is labeled separately. Thruster axial zones match the register, with illustrative staggered outboard mounts to avoid drawing an upstream exhaust through a downstream pod. Plume cones and fin sizes remain unresolved. Earth/altitude is a broken-scale indicator, not part of the hull scale. Rebuild this figure and the mechanism PNG with `.venv/bin/python investigations/v1_layout/draw_perigee.py` (ImageMagick required).

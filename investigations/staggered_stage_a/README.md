@@ -44,7 +44,6 @@ to plate friction.
 - [Rack masses, dimensions, temperatures, pressure losses, full mass budget and closure](OPTIMIZED_REVIEW.md)
 - [All 33 independent coordinates, selected values and bounds](VARIABLES.md)
 - [Archived scale drawing SVG](../../docs/design_archive/v1.0.1_rejected_boosted/scale.svg) / [PNG](../../docs/design_archive/v1.0.1_rejected_boosted/scale.png)
-- [Exact axial length table](../v1_layout/DRAWING_LENGTHS.md)
 - [Aft receiver coast draw-down and liquefaction audit](RECEIVER_COAST.md)
 - [Cycle P/T/inventory chart](optimized_cycle.png)
 - [Pressure-loss / inlet-pressure histories](optimized_pressure.png)

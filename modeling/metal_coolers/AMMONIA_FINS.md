@@ -109,12 +109,15 @@ Emission uses both physical faces, emissivity 0.85, view factor 0.7 and an
 thermostat ramps smoothly over 0.5 K above 300 K. Stored energy and panel
 exposure evolve through the coast; radiation is not evaluated only at peak T.
 
-Cold radiators have a charged carrier-clearance distance and subsequent
-sqrt(area) unfolding distance at the existing 10 m/s deployment capability.
-Supply/return trunk length is independently charged. A revised endpoint layout
-must reserve an unshadowed corridor alongside the hull for these radiators;
-old warm-radiator and solar endpoints cannot be reused silently. Warm-radiator
-carrier allowance is increased from 400 to 500 m for this investigation.
+In the selected v1.0.2 design, all four fin-loop zones and the plant zone occupy
+**one shared radiator field**. Its deployment pays 250 m carrier clearance and
+then sqrt(total physical area) unfolding at 10 m/s; the current 7,009.07 m²
+field takes 33.37 s each way. No zone radiates during carrier travel.
+Supply/return trunks are charged independently, with a 150 m one-way allowance.
+The [current Blender handoff](../../docs/V1_0_2.md#blender-handoff) gives the
+nonoverlapping endpoint coordinates and exact zone boundaries. Earlier separate
+warm/cold radiator patches and 400/500 m carrier allowances belong to comparison
+cases, not the selected scene or its timing.
 
 Counted additions: fin/tube/header/support mass, pressurized trunks, liquid
 inventory, compensation vessel, pump/drive, radiator panels and mechanisms,

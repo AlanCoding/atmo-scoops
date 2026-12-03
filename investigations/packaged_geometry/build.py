@@ -142,7 +142,6 @@ def main():
                     'radiator mutual view factors','tail head/support/plume design','drive/boom/cable mass and lifetime'])
     if collisions['collisions'] or sector_margin<=0:raise ValueError('Candidate envelope collision')
     (HERE/'layout.json').write_text(json.dumps(result,indent=2)+'\n')
-    write_obj(boxes,HERE/'annular_packages.obj')
     print(json.dumps(dict(boxes=len(boxes),allocation=allocation,collision=collisions,
         package_m3=sum(z['volume_m3'] for z in packages),center_m=cm['center_m'],
         solar_fraction_range=[min(v['projection_fraction'] for v in projections),max(v['projection_fraction'] for v in projections)]),indent=2))
