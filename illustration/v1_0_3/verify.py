@@ -18,6 +18,11 @@ assert len([o for o in bpy.data.objects if o.name.startswith('HP shared capsule'
 assert len([o for o in bpy.data.objects if o.name.startswith('LP aft side tank')])==12
 for s in r['stages']:
     assert len([o for o in bpy.data.objects if o.name.startswith(f'C{s["stage"]} module ')])==s['modules']
+assert len([o for o in bpy.data.objects if o.name.startswith('Coast compressor split casing ')])==8
+assert len([o for o in bpy.data.objects if o.name.startswith('Coast motor ')])==8
+assert not any(o.name.startswith('Coast compressor package') for o in bpy.data.objects)
+front=bpy.data.scenes['03 Forward detail']
+assert len([o for o in front.objects if o.name.startswith('Label: ')])==6
 stowed=bpy.data.scenes['01 Stowed'];deployed=bpy.data.scenes['04 Deployed']
 assert 'Stowed surfaces' in stowed.collection.children
 assert 'Stowed surfaces' not in deployed.collection.children

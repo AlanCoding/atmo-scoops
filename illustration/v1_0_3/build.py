@@ -138,6 +138,21 @@ def fin_bank(name,x0,radius,pitch):
     mesh(name+' sampled 12 cm fins',vs,fs,'frame','Collection train')
 
 
+def impeller(name,x,d,y,z):
+    """Open radial wheel as a visual cue, not a selected centrifugal stage design."""
+    lathe(name+' backplate',[(x-.04,d*.13),(x-.04,d*.42),(x,d*.42),(x,d*.13)],
+          'rotor','Collection train',center=(y,z),segments=24)
+    vs=[];fs=[]
+    for n in range(12):
+        start=len(vs)
+        for k in range(6):
+            u=k/5;rad=d*(.14+.28*u);a=n*math.pi/6+.55*u
+            for dx in [0,.12*d]:vs.append((x+dx,y+rad*math.cos(a),z+rad*math.sin(a)))
+        for k in range(5):
+            q=start+2*k;fs.append((q,q+1,q+3,q+2))
+    ob=mesh(name+' curved vanes',vs,fs,'rotor','Collection train');ob['illustrative_geometry']=True
+
+
 L=DATA['hull']['length_m'];R=DATA['hull']['diameter_m']/2;BORE=DATA['hull']['bore_m']/2
 profile=[(0,R),(L,R),(L,BORE),(0,BORE),(0,R)]
 lathe('Closed aerodynamic shell',profile,'hull','Hull closed',segments=96)
@@ -181,19 +196,25 @@ for stage in DATA['stages']:
           'cooler','Collection train')
     ring(f'Compressor {j} bulkhead perimeter',x0,BORE-.15,.18,'edge','Collection train')
     for k,(y,z) in enumerate(pts):
-        lathe(f'C{j} module {k+1:03d} casing',[(x0,d/2),(x1,d/2),(x1,d*.43),(x0,d*.43)],'frame','Collection train',center=(y,z),segments=16,half=j==1)
+        lathe(f'C{j} module {k+1:03d} casing',[(x0,d/2),(x1,d/2),(x1,d*.43),(x0,d*.43)],'frame','Collection train',center=(y,z),segments=16,half=True)
+        line(f'C{j} drive shaft {k+1:03d}',[(x0+.2,y,z),(x1-.1,y,z)],d*.10,'edge','Collection train')
         capsule(f'C{j} rotor hub {k+1:03d}',x0+.05,x0+(1.1 if j==1 else .45),d*.16,.10,'edge','Collection train',(y,z),segments=12)
         if j==1:
             blade_row(f'C1 rotor row {k+1:03d}',x0+.40,d,y,z)
             blade_row(f'C1 stator row {k+1:03d}',x0+.82,d,y,z,stationary=True)
             ring('C1 stationary vane support',x0+.82,d*.45,.025,'stator','Collection train',(y,z))
             continue
-        vs=[];fs=[]
-        for n in range(8):
-            a=n*math.pi/4;idx=len(vs)
-            for rr,aa,xx in [(d*.16,a,x0+.16),(d*.43,a+.12,x0+.12),(d*.43,a+.36,x0+.22),(d*.16,a+.25,x0+.24)]:vs.append((xx,y+rr*math.cos(aa),z+rr*math.sin(aa)))
-            fs.append(tuple(range(idx,idx+4)))
-        mesh(f'C{j} rotor face {k+1:03d}',vs,fs,'edge','Collection train')
+        for row,fraction in enumerate([.20,.43,.66]):
+            xx=x0+fraction*(x1-x0)
+            if j==2:
+                blade_row(f'C{j} axial rotor {k+1:03d}-{row}',xx,d,y,z)
+                blade_row(f'C{j} axial stator {k+1:03d}-{row}',xx+.15*d,d,y,z,stationary=True)
+            else:
+                impeller(f'C{j} radial wheel {k+1:03d}-{row}',xx,d,y,z)
+        box(f'C{j} drive motor {k+1:03d}',(x1-.25,y,z),(.45,.43*d,.43*d),'cooler','Collection train')
+        for xx in [x0+.15,x1-.45]:
+            lathe(f'C{j} split flange',[(xx-.04,d*.43),(xx-.04,d*.55),(xx+.04,d*.55),(xx+.04,d*.43)],
+                  'edge','Collection train',center=(y,z),segments=16,half=True)
     rx0=stage['rack_start_m'];rx1=stage['rack_end_m']
     collection='Front SiC stowed' if j==1 else 'Collection train'
     if j==1:
@@ -206,8 +227,14 @@ for stage in DATA['stages']:
             for z in [-2.,0.,2.]:line('Ammonia fin header',[(x,-3.5,z),(x,3.5,z)],.025,'coolant','Collection train')
 
 for k in range(8):
-    phi=k*math.pi/4;rad=1.8
-    capsule('Coast compressor package',45,52,.45,.45,'cooler','Collection train',(rad*math.cos(phi),rad*math.sin(phi)))
+    phi=k*math.pi/4;rad=1.8;y,z=rad*math.cos(phi),rad*math.sin(phi)
+    lathe(f'Coast compressor split casing {k+1}',[(45,.45),(49.1,.45),(49.1,.40),(45,.40)],
+          'frame','Collection train',center=(y,z),half=True,segments=24)
+    line('Coast compressor drive shaft',[(45,y,z),(50,y,z)],.10,'edge','Collection train')
+    for xx in [45.6,46.8,48.0]:impeller(f'Coast impeller {k+1} at {xx}',xx,.9,y,z)
+    box(f'Coast motor {k+1}',(50.5,y,z),(3.,.65,.65),'cooler','Collection train')
+    for xx in [49.4,50.,50.6,51.2,51.8]:box('Motor cooling rib',(xx,y,z),(.08,.76,.76),'frame','Collection train')
+    for yy in [y-.30,y+.30]:box('Coast machinery skid',(48.5,yy,z-.43),(7.,.10,.10),'edge','Collection train')
 duct=DATA['collection_duct'];dr=duct['duct_radius_m'];dw=duct['duct_wall_m']
 duct_start=DATA['stages'][-1]['compressor_end_m'];duct_end=55.3
 ob=lathe('Collection transfer duct — compressor 4 to receiver',
@@ -300,6 +327,26 @@ def camera_scene(name,groups,position,target,scale,title,subtitle,legend,height=
     return scene
 
 
+def callout(scene,label,pixel,point):
+    """Camera-space labels with leaders ending at projected physical components."""
+    from bpy_extras.object_utils import world_to_camera_view
+    bpy.context.window.scene=scene;bpy.context.view_layer.update()
+    cam=scene.camera;scale=cam.data.ortho_scale;w=scene.render.resolution_x;h=scene.render.resolution_y
+    ndc=world_to_camera_view(scene,cam,Vector(point))
+    x=(pixel[0]/w-.5)*scale;y=(h/2-pixel[1])/w*scale
+    tx=(ndc.x-.5)*scale;ty=(ndc.y-.5)*scale*h/w
+    f=bpy.data.curves.new(label,'FONT');f.body=label;f.size=scale*26/w;f.align_x='CENTER'
+    ob=bpy.data.objects.new('Label: '+label,f);scene.collection.objects.link(ob)
+    ob.parent=cam;ob.location=(x,y,-2);ob.hide_viewport=True;f.materials.append(MATS['label'])
+    cu=bpy.data.curves.new('Leader: '+label,'CURVE');cu.dimensions='3D';cu.bevel_depth=scale*.00045;cu.bevel_resolution=0
+    sp=cu.splines.new('POLY');sp.points.add(2)
+    start=y-scale*.006 if ty<y else y+scale*.019
+    elbow=start+(ty-start)*.55
+    for p,co in zip(sp.points,[(x,start,-2.1),(x,elbow,-2.1),(tx,ty,-2.1)]):p.co=(*co,1)
+    ob=bpy.data.objects.new('Leader: '+label,cu);scene.collection.objects.link(ob);ob.parent=cam;ob.hide_viewport=True
+    cu.materials.append(MATS['label'])
+
+
 base=['Structure','Receivers','Shared HP bank','Collection train','Feed line','Aft hardware','Fixed equipment']
 scenes=[]
 scenes.append(camera_scene('01 Stowed',base+['Hull closed','Front SiC stowed','Stowed surfaces'],
@@ -312,8 +359,15 @@ scenes.append(camera_scene('02 Cutaway',base+['Hull cutaway','Front SiC stowed',
     'Gold: shared HP capsules   Teal: receiver + aft side tanks   Blue: folded solar cassettes'))
 scenes.append(camera_scene('03 Forward detail',base+['Hull cutaway','Front SiC stowed','Stowed surfaces'],
     (5,-130,95),(38,0,0),100,'FRONT CUTAWAY  /  COOLING, COMPRESSION, RECEIVER',
-    'First compressor casings opened for inspection; blue collection duct connects block 4 to the receiver.',
-    'Amber: rotor blades   Pale blue: stators   Geometry is illustrative; module counts and stage dimensions are sourced.'))
+    'Upper casings removed. Machinery internals illustrative; saved module counts and stage dimensions retained.',
+    'Amber: rotating blades / impellers   Pale blue: stators   Gray ribbed blocks: drive motors'))
+for label,pixel,point in [
+    ('SiC cooler',(320,320),(12,-1,2.7)),
+    ('Collection compressors',(760,250),(32,-1,2.1)),
+    ('Coast compressors',(1170,210),(48,-1.3,1.3)),
+    ('Shared high-pressure tanks',(1680,210),(72,-1,3.7)),
+    ('Transfer duct',(1160,790),(53,-.9,.2)),
+    ('Main gas receiver',(1660,720),(60,-2.5,1.8))]:callout(scenes[-1],label,pixel,point)
 scenes.append(camera_scene('04 Deployed',base+['Hull closed','Deployment'],
     (220,-800,1100),(250,0,0),1100,'COAST  /  THREE DEPLOYED SURFACE SYSTEMS',
     'True metre scale. Areas retained from the numerical reference, pending shared-storage recalculation.',
