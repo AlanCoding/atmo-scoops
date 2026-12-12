@@ -1,8 +1,10 @@
 # Model scope and evidence limits
 
-The current [v1.0.2 reference](V1_0_2.md) is the selected 9 m × 540 m design
-with deployable front SiC, fixed downstream ammonia fins and one shared radiator.
-Its main document owns current budgets, validation and publication material.
+The accepted [v1.0.3 architecture](V1_0_3.md) adds five-day shared compressed-gas
+storage and a constant-radius receiver with aft side tanks. Its inventory and
+static packing calculations do not establish a new integrated payoff. The
+[v1.0.2 numerical reference](V1_0_2.md) retains its budgets and validation.
+Deployable front SiC, fixed ammonia fins and one shared radiator continue.
 The limitations below remain engineering qualifications, not capabilities
 implied by convergence.
 
@@ -414,3 +416,32 @@ The shared assembly partitions plant and fin-recovery zones without mixing all
 fluid temperatures. The fin branches use explicit ammonia; the plant branch
 remains aggregate. No area or inventory is counted twice. Thermal coupling,
 qualified routing/supports and lifetime remain further engineering work.
+
+The [persisted response-matrix comparison](../investigations/jacobian_reuse/README.md)
+adds opt-in exact-point Jacobian reuse to the constrained release search.
+A matched compact restart takes 274.64 rather than 508.13 seconds, with eight
+rather than sixteen new integrations and an identical converged endpoint;
+independent tighter replay passes. Retaining the complete existing evaluation
+cache takes only 17.84 seconds, so the matrix benefit applies when probe records
+are unavailable. Nearby-point transport and selective reuse after model changes
+remain unvalidated under [#41](https://github.com/AlanCoding/atmo-scoops/issues/41).
+
+The [v1.0.3 storage and compressor investigation](../investigations/storage_v1_0_3/README.md)
+adds a fully coupled high-pressure reserve option with a finite real-gas state,
+coast refill, paid spherical vessel and recovered main-receiver volume. Matched
+constrained searches resize the valve and boosted-reserve designs using the same
+compressor equations and discrete row/module branch. Generic compressor-sizing
+savings must be distinguished from savings caused by storage conversion. A
+terminal-inventory correction prevents initial reserve depletion from counting
+as new product. Independent tighter cycle and physical packing checks accompany
+the compact results. Product-only and shared gas storage retain their earlier
+conditional scope; this work does not freeze a new v1.0.3 release.
+
+The matched local endpoints give 381.04 / 381.50 days (valve / high-pressure
+reserve) after tighter replay. The admission gate passes in both, but it is not
+a total-retention gate: admission is 99.9793% / 99.9706%, while retention after
+later leakage and venting is 99.9547% / 99.8601%. Both quantities are now reported,
+and all losses reduce the product yield in the payoff denominator. A stricter retained-
+mass requirement would be a different constraint from the current admission
+requirement. Independent stage restaging, shorter hulls and denser collection
+passes remain outside this fixed-mission local comparison.

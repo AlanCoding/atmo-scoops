@@ -43,6 +43,7 @@ class Design:
     receiver_fill_Pa: float=4766.8327597
     receiver_fill_tolerance_Pa: float=50.
     capture_tolerance: float=.001
+    gas_eos: str='ideal'
     gas_volume_m3: float=500.
     gas_reserve_kg: float=4500.
     gas_initial_K: float=340.
@@ -173,7 +174,7 @@ def read_config(config):
         if set(data)-{f.name for f in fields(cls)}:raise ValueError(f'Unknown {name} inputs')
         obj=cls(**data)
         for k,v in asdict(obj).items():
-            if k in ('materials','propellant_storage','rack_flow_layout','rack_pressure_model','rack_loss_mode','integrator','compression_model','plate_thermal_model','skin_model','state_coordinates','wall_thermal_model','warm_store_model'):continue
+            if k in ('gas_eos','materials','propellant_storage','rack_flow_layout','rack_pressure_model','rack_loss_mode','integrator','compression_model','plate_thermal_model','skin_model','state_coordinates','wall_thermal_model','warm_store_model'):continue
             values=v if isinstance(v,(tuple,list)) else (v,)
             if any(not isinstance(z,(int,float)) or isinstance(z,bool) or not math.isfinite(z) or z<0 for z in values):raise ValueError(f'Invalid {name}.{k}')
         return obj
@@ -219,6 +220,8 @@ def read_config(config):
     if d.rack_loss_mode not in ('pressure','power_only'):raise ValueError('Unknown rack loss mode')
     if d.rack_pressure_model not in ('layout','inline_laminar'):raise ValueError('Unknown rack pressure model')
     if c.rack_loss_multiplier and d.rack_flow_layout not in ('outlet_planes','inline_bank','parallel_plates') and d.rack_pressure_model!='inline_laminar':raise ValueError('Rack loss requires the outlet-plane geometry or explicit inline pressure model')
+    if d.gas_eos not in ('ideal','HEOS_table'):raise ValueError('Unknown reserve EOS')
+    if d.gas_eos=='HEOS_table' and (d.propellant_storage!='gas' or max(abs(a-b) for a,b in zip(d.gas_initial_fractions,(.755,.232,.013)))>1e-9):raise ValueError('Reserve HEOS table requires fixed molecular-air boosted storage')
     if len(d.gas_initial_fractions)!=3 or abs(sum(d.gas_initial_fractions)-1)>1e-9:raise ValueError('Gas fractions must sum to one')
     if d.propellant_storage=='gas':
         if min(d.gas_volume_m3,d.gas_reserve_kg,d.gas_initial_K,d.gas_feed_min_Pa,d.gas_feed_max_kg_s,d.gas_fill_suction_m3_s,d.gas_fill_head_J_kg,d.gas_fill_motor_MW,d.gas_fill_UA_W_K,d.gas_thermal_UA_W_K)<=0:raise ValueError('Positive gas-feed capacities required')
@@ -236,8 +239,8 @@ def read_config(config):
     if not 0<=d.plate_offset_fraction<=.5 or not 0<=c.plate_entrance_credit<=1:raise ValueError('Invalid plate offset/entrance credit')
     if d.explicit_stage_packing not in (0,1):raise ValueError('explicit_stage_packing must be 0 or 1')
     if d.coast_machinery_bay not in (0,1):raise ValueError('coast_machinery_bay must be 0 or 1')
-    if d.coast_machinery_bay and (not d.explicit_stage_packing or d.propellant_storage!='valve'):raise ValueError('Coast machinery bay requires explicit valve-reserve packing')
-    if d.aft_equipment_allowance_m3 and (not d.explicit_stage_packing or d.propellant_storage!='valve'):raise ValueError('Aft equipment allowance requires explicit valve-reserve packing')
+    if d.coast_machinery_bay and (not d.explicit_stage_packing or d.propellant_storage not in ('valve','gas')):raise ValueError('Coast machinery bay requires explicit gas-reserve packing')
+    if d.aft_equipment_allowance_m3 and (not d.explicit_stage_packing or d.propellant_storage not in ('valve','gas')):raise ValueError('Aft equipment allowance requires explicit gas-reserve packing')
     if (max(d.plate_rows)>1 or d.explicit_stage_packing) and d.rack_flow_layout!='parallel_plates':raise ValueError('Explicit row/packing study requires plates')
     if d.plate_thermal_model=='offset_equivalent':
         if d.rack_flow_layout!='parallel_plates':raise ValueError('Offset-equivalent spacing requires plates')

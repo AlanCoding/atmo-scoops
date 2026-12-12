@@ -67,9 +67,14 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  capacity=d.battery_MWh*3600.;y0[25]=capacity*d.battery_initial_soc;y0[26]=warm_store.energy(d.warm_initial_K)/1e6;y0[27:30]=d.reserve_kg*Y
  gas_mode=d.propellant_storage in ('gas','valve');valve_mode=d.propellant_storage=='valve';boosted=d.propellant_storage=='gas'
  reserve_volume=hw['gas_system'].get('usable_internal_m3',d.gas_volume_m3)
+ eos=None
+ if d.gas_eos=='HEOS_table':
+  from .reserve_eos import reserve_eos
+  eos=reserve_eos()
  if gas_mode:
   y0[35:38]=d.gas_reserve_kg*np.array(d.gas_initial_fractions)
   h0,_,R0=th.at(d.gas_initial_K,np.array(d.gas_initial_fractions));y0[38]=d.gas_reserve_kg*(np.array(d.gas_initial_fractions)@h0-R0*d.gas_initial_K)/1e6
+ if eos is not None:y0[38]=d.gas_reserve_kg*eos.at(d.gas_reserve_kg/reserve_volume,d.gas_initial_K)['u']/1e6
  if initial_state is not None:
   y0[:base_size]=physical_state(initial_state,base_size)
   if y0[25]>capacity*(1+1e-9):raise ValueError('Carried battery exceeds installed capacity')
@@ -135,7 +140,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
   dy[0]+=injection;dy[15]+=injection*th.liquid_h[0]/1e6;dy[27]-=injection;dy[LI['mix_kg']]=injection
   active=np.array([-d.pump_lead_s<=t<d.pump_stop_s]*4+[d.plant_start_s<=t<d.plant_stop_s,boosted and d.plant_start_s<=t<d.plant_stop_s])
   rotor=np.r_[y[30:35],y[39]]
-  gs=gas_state(th,np.maximum(y[35:38],0),y[38],reserve_volume) if gas_mode else None
+  gs=gas_state(th,np.maximum(y[35:38],0),y[38],reserve_volume,eos) if gas_mode else None
   spinfrac=np.clip(rotor*1e6/np.maximum(Emax,1),0,1);speed=np.sqrt(spinfrac)
   spin_request=np.where(active,np.minimum(masses_limit,np.maximum(Emax-rotor*1e6,0)/c.spin_s/c.eta_motor),0.)
   flows=np.zeros(4);work=np.zeros(4);pump_request=np.zeros(4);suction=p[:4].copy();rack_info=[dict(drop_Pa=0.,Re=0.,Kn=0.,pore_Mach=0.) for _ in range(5)]
@@ -189,7 +194,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
     fw=th.compression(temp,1e5,max(gs['p'],1e5),yy[4],c.eta_compressor)
     cap=max(0.,1-(fw/max(d.gas_fill_head_J_kg*spinfrac[5],1.))**2)
     fill=min(capacity,max(0.,d.gas_reserve_kg-gs['mass'])/20,d.gas_fill_suction_m3_s*speed[5]*1e5/(R[4]*temp)*cap,max(0.,masses_limit[5]-spin_request[5])/max(fw/c.eta_motor,1),d.gas_fill_UA_W_K*20/max(fw,1))
-    fh=float(yy[4]@th.at(temp)[0])
+    fh=eos.delivery_h(max(gs['p'],1e5),temp) if eos is not None else float(yy[4]@th.at(temp)[0])
    liquid=min(max(0.,capacity-fill),d.plant_flow_kg_s,d.plant_electric_MW*1e6/max(pw,1),d.condenser_UA_W_K*5/max(float(yy[4]@th.latent),1))
    return liquid,fill,w,pw,fw,fh,ps,info
   if active[4] and total[4]>1e-7:
@@ -400,7 +405,7 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
    def pressure_catch(t,y):
     y=coordinates.expand(y)
     pmain=decode(y)[-1][4]
-    reserve=gas_state(th,np.maximum(y[35:38],0),y[38],reserve_volume)
+    reserve=gas_state(th,np.maximum(y[35:38],0),y[38],reserve_volume,eos)
     return pmain-reserve['p']
    pressure_catch.terminal=True;pressure_catch.direction=1
    catching=valve_mode and not valve_open and right<=max(d.pump_stop_s,d.burn_s/2)
@@ -454,14 +459,14 @@ def simulate(config,samples=1001,*,environment=None,initial_state=None,controls=
  if gas_mode:margins.update(gas_buffer_Pa=(d.rated_pressure_Pa[-1] if valve_mode else d.gas_rated_Pa)-max(history['buffer_Pa']),gas_buffer_K=500.-max(history['buffer_K']),gas_buffer_inventory_kg=float(states[:,35:38].min()))
  if c.warm_store_model=='water_accumulator':margins['warm_store_Pa']=d.warm_rated_Pa-max(history['warm_store_Pa'])
  if wall_enabled:margins['wall_K']=c.wall_max_K-max(history['wall_K'])
- if valve_mode:
+ if valve_mode or (boosted and d.coast_machinery_bay):
   # Integral supply is exact for the piecewise-linear forcing used in the RHS.
   incident=float(np.trapezoid(forcing['supply'],forcing['time']))
   admitted_total=float(sum(current[LI[k]] for k in ('in_N2','in_O2','in_Ar')))
   residuals['missed_capture_kg']=incident-admitted_total
   residuals['receiver_fill_Pa']=float(P[:,4].max()-d.receiver_fill_Pa)
   margins['full_capture']=d.capture_tolerance-(incident-admitted_total)/incident
-  margins['receiver_fill_Pa']=d.receiver_fill_tolerance_Pa-abs(residuals['receiver_fill_Pa'])
+  if valve_mode:margins['receiver_fill_Pa']=d.receiver_fill_tolerance_Pa-abs(residuals['receiver_fill_Pa'])
  if hydraulic_loss:margins['rack_Mach']=.3-float(np.max(history['rack_pore_Mach']))
  if d.rack_flow_layout=='inline_bank' or d.rack_pressure_model=='inline_laminar':
   margins['rack_Re']=75.-float(np.max(history['rack_Re']))

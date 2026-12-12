@@ -1,0 +1,382 @@
+{
+  "scope": "Late free-flight endpoint families, not a repeatable tether maneuver",
+  "provenance": {
+    "source": "investigations/ammonia_fins/cycles/orbit_tight10.json",
+    "source_sha256": "e6450bcde47da873364d470d03fbcfa908d0d485e7408d4474cf1f29bcb3fce1",
+    "perigee_km": 83.90604162805026,
+    "apogee_km": 1314.3258809420179,
+    "period_s": 5925.268824551243,
+    "collector_mass_kg": 1000000.0,
+    "prescribed_drag_impulse_Ns": 6979266.581003511,
+    "force_endpoint_N": 0.9050376604569755,
+    "release_radial_angular_rate_deg_min": 4.171459014727954
+  },
+  "script_sha256": "6799fe84d4063a6c86e9468228096c1712a3e6e1cb792ed801d4ec4081838299",
+  "assumptions": {
+    "collector_mass_kg": 1000000.0,
+    "mother_thrust_on_free_arc": false,
+    "release_min": -10.0,
+    "mother_perigee_floor_km": 200.0,
+    "service_allowance_min": 10.0,
+    "connected_cycle_solved": false,
+    "capture_position": "Coincidence target only; physical engagement must precede it"
+  },
+  "collector_apogee_min": 49.22735093334561,
+  "collector_tight_position_shift_m": 0.020628143037591962,
+  "cases": [
+    {
+      "feasible": true,
+      "encounter_min": 30.0,
+      "floor_km": 200.0,
+      "length_cap_km": null,
+      "encounter_altitude_km": 930.6139210263314,
+      "capture_speed_m_s": 45.951642263008885,
+      "encounter_radial_delta_v_m_s": -14.089135261856216,
+      "encounter_tangential_delta_v_m_s": 43.73842354544416,
+      "mother_perigee_km": 200.00000000000094,
+      "mother_encounter_state": [
+        -3489853.5078366506,
+        6421741.393068042,
+        -6656.357396802808,
+        -2991.86172095153
+      ],
+      "collector_encounter_state": [
+        -3489853.5078366506,
+        6421741.393068042,
+        -6624.654602530977,
+        -2958.597832693758
+      ],
+      "departure": {
+        "length_km": 333.56863655806796,
+        "angle_ahead_of_outward_radial_deg": 67.85774147684299,
+        "reel_in_m_s": 266.49430954138865,
+        "transverse_relative_m_s": 269.04592907964195,
+        "total_relative_m_s": 378.68843258313177,
+        "spin_deg_min": 2.7727779908509573,
+        "mother_state": [
+          5137953.498926216,
+          -4356432.956376194,
+          4775.214227868074,
+          6302.833280732299
+        ],
+        "collector_state": [
+          4835476.675983018,
+          -4497059.436376932,
+          5130.293576063628,
+          6171.2141884345265
+        ]
+      },
+      "optimizer": {
+        "success": true,
+        "iterations": 14
+      },
+      "checks": {
+        "forward_position_error_m": 2.0928871868405706e-08,
+        "tight_release_shift_m": 9.206913850667154e-08,
+        "energy_relative_error": 4.538436981206823e-15,
+        "angular_momentum_relative_error": 2.1516884590948728e-15
+      }
+    },
+    {
+      "encounter_min": 30.0,
+      "length_cap_km": 260.0,
+      "feasible": false,
+      "optimizer_message": "Positive directional derivative for linesearch",
+      "constraint_residuals_km": [
+        -4.920832524738273,
+        -22.225088262130043
+      ]
+    },
+    {
+      "encounter_min": 30.0,
+      "length_cap_km": 150.0,
+      "feasible": false,
+      "optimizer_message": "Positive directional derivative for linesearch",
+      "constraint_residuals_km": [
+        -16.292409868500187,
+        -99.48810749087957
+      ]
+    },
+    {
+      "feasible": true,
+      "encounter_min": 40.0,
+      "floor_km": 200.0,
+      "length_cap_km": null,
+      "encounter_altitude_km": 1198.7723047763063,
+      "capture_speed_m_s": 35.669405342931256,
+      "encounter_radial_delta_v_m_s": -4.6934115431393,
+      "encounter_tangential_delta_v_m_s": 35.35927552432402,
+      "mother_perigee_km": 199.99999999996646,
+      "mother_encounter_state": [
+        -6641457.197338778,
+        3646998.8906939253,
+        -3641.9871203728517,
+        -6000.562453868573
+      ],
+      "collector_encounter_state": [
+        -6641457.197338778,
+        3646998.8906939253,
+        -3629.0815750104366,
+        -5967.309583670394
+      ],
+      "departure": {
+        "length_km": 372.5215861106496,
+        "angle_ahead_of_outward_radial_deg": 75.52528037346073,
+        "reel_in_m_s": 211.27887497506353,
+        "transverse_relative_m_s": 329.565249245216,
+        "total_relative_m_s": 391.4741581775097,
+        "spin_deg_min": 3.0413321364393444,
+        "mother_state": [
+          5149301.250508807,
+          -4296344.542704086,
+          4774.735235434979,
+          6335.013708977754
+        ],
+        "collector_state": [
+          4835476.675983018,
+          -4497059.436376932,
+          5130.293576063628,
+          6171.2141884345265
+        ]
+      },
+      "optimizer": {
+        "success": true,
+        "iterations": 14
+      },
+      "checks": {
+        "forward_position_error_m": 3.919584771901176e-08,
+        "tight_release_shift_m": 2.379889104362696e-08,
+        "energy_relative_error": 3.729039240783427e-15,
+        "angular_momentum_relative_error": 1.866613326116678e-15
+      }
+    },
+    {
+      "feasible": true,
+      "encounter_min": 40.0,
+      "floor_km": 200.0,
+      "length_cap_km": 260.0,
+      "encounter_altitude_km": 1198.7723047763063,
+      "capture_speed_m_s": 82.45286877806086,
+      "encounter_radial_delta_v_m_s": 68.29349493014338,
+      "encounter_tangential_delta_v_m_s": 46.200369262145536,
+      "mother_perigee_km": 200.00000000000838,
+      "mother_encounter_state": [
+        -6641457.197338778,
+        3646998.8906939253,
+        -3711.1811480503015,
+        -5974.934259165391
+      ],
+      "collector_encounter_state": [
+        -6641457.197338778,
+        3646998.8906939253,
+        -3629.0815750104366,
+        -5967.309583670394
+      ],
+      "departure": {
+        "length_km": 259.99999999978814,
+        "angle_ahead_of_outward_radial_deg": 52.004640104649276,
+        "reel_in_m_s": 291.14862648272333,
+        "transverse_relative_m_s": 103.16374277832429,
+        "total_relative_m_s": 308.8855459985278,
+        "spin_deg_min": 1.3640416292252362,
+        "mother_state": [
+          5092217.605187686,
+          -4456021.70652971,
+          4826.51136565568,
+          6227.130636519767
+        ],
+        "collector_state": [
+          4835476.675983018,
+          -4497059.436376932,
+          5130.293576063628,
+          6171.2141884345265
+        ]
+      },
+      "optimizer": {
+        "success": true,
+        "iterations": 7
+      },
+      "checks": {
+        "forward_position_error_m": 1.2971822430551163e-08,
+        "tight_release_shift_m": 3.1000593634495956e-08,
+        "energy_relative_error": 4.544518959458968e-15,
+        "angular_momentum_relative_error": 2.1504601744885127e-15
+      }
+    },
+    {
+      "encounter_min": 40.0,
+      "length_cap_km": 150.0,
+      "feasible": false,
+      "optimizer_message": "Positive directional derivative for linesearch",
+      "constraint_residuals_km": [
+        -7.045362718841062,
+        -71.38386517139563
+      ]
+    },
+    {
+      "feasible": true,
+      "encounter_min": 49.22735093334561,
+      "floor_km": 200.0,
+      "length_cap_km": null,
+      "encounter_altitude_km": 1285.7658553276435,
+      "capture_speed_m_s": 33.285187450865955,
+      "encounter_radial_delta_v_m_s": -6.871583334080422e-06,
+      "encounter_tangential_delta_v_m_s": 33.285187450865244,
+      "mother_perigee_km": 200.00000000000188,
+      "mother_encounter_state": [
+        -7663902.854828731,
+        87.44847854382715,
+        -0.079084028047074,
+        -6931.452457061198
+      ],
+      "collector_encounter_state": [
+        -7663902.854828731,
+        87.44847854382715,
+        -0.07871110110535184,
+        -6898.1672696124215
+      ],
+      "departure": {
+        "length_km": 438.64614622399137,
+        "angle_ahead_of_outward_radial_deg": 81.18437803825046,
+        "reel_in_m_s": 170.8723838683874,
+        "transverse_relative_m_s": 408.7990313893729,
+        "total_relative_m_s": 443.07337951377195,
+        "spin_deg_min": 3.203829697710823,
+        "mother_state": [
+          5179900.149673849,
+          -4225429.33427501,
+          4742.9777769673565,
+          6386.389678219426
+        ],
+        "collector_state": [
+          4835476.675983018,
+          -4497059.436376932,
+          5130.293576063628,
+          6171.2141884345265
+        ]
+      },
+      "optimizer": {
+        "success": true,
+        "iterations": 8
+      },
+      "checks": {
+        "forward_position_error_m": 1.665421729143681e-08,
+        "tight_release_shift_m": 1.988978855333839e-07,
+        "energy_relative_error": 6.1228324347395486e-15,
+        "angular_momentum_relative_error": 2.872406027853955e-15
+      }
+    },
+    {
+      "feasible": true,
+      "encounter_min": 49.22735093334561,
+      "floor_km": 200.0,
+      "length_cap_km": 260.0,
+      "encounter_altitude_km": 1285.7658553276435,
+      "capture_speed_m_s": 68.85887751290858,
+      "encounter_radial_delta_v_m_s": 59.874425722216614,
+      "encounter_tangential_delta_v_m_s": 34.00879528552152,
+      "mother_perigee_km": 199.9999999999879,
+      "mother_encounter_state": [
+        -7663902.854828731,
+        87.44847854382715,
+        -59.95352487463066,
+        -6932.175381702384
+      ],
+      "collector_encounter_state": [
+        -7663902.854828731,
+        87.44847854382715,
+        -0.07871110110535184,
+        -6898.1672696124215
+      ],
+      "departure": {
+        "length_km": 260.0000000000054,
+        "angle_ahead_of_outward_radial_deg": 61.87362206603289,
+        "reel_in_m_s": 235.3049530679055,
+        "transverse_relative_m_s": 148.67600127656965,
+        "total_relative_m_s": 278.3396743079932,
+        "spin_deg_min": 1.9658093972374393,
+        "mother_state": [
+          5081384.726002711,
+          -4412624.663116651,
+          4859.459704425417,
+          6235.416900739667
+        ],
+        "collector_state": [
+          4835476.675983018,
+          -4497059.436376932,
+          5130.293576063628,
+          6171.2141884345265
+        ]
+      },
+      "optimizer": {
+        "success": true,
+        "iterations": 6
+      },
+      "checks": {
+        "forward_position_error_m": 7.485097573952712e-08,
+        "tight_release_shift_m": 5.268356063861754e-08,
+        "energy_relative_error": 6.5237345866198564e-15,
+        "angular_momentum_relative_error": 3.159316814282246e-15
+      }
+    },
+    {
+      "encounter_min": 49.22735093334561,
+      "length_cap_km": 150.0,
+      "feasible": false,
+      "optimizer_message": "Positive directional derivative for linesearch",
+      "constraint_residuals_km": [
+        -1.163352480269026,
+        -32.42490838777795
+      ]
+    }
+  ],
+  "pusher_screen": {
+    "service_min": 10.0,
+    "drift_min": 28.553191153501675,
+    "largest_position_gain_s": 3502.747403878328,
+    "trials": [
+      {
+        "push_m_s": 1.0,
+        "separation_km": 3.5031454420425523
+      },
+      {
+        "push_m_s": 5.0,
+        "separation_km": 17.523696431405003
+      },
+      {
+        "push_m_s": 10.0,
+        "separation_km": 35.067353945728776
+      }
+    ],
+    "linear_push_for_release_distance_m_s": 74.22744777774356,
+    "qualification": "Optimistic instantaneous relative push, best direction for distance only; passive drift, no tension, no mother thrust or finite pusher stroke; not the desired complete release state"
+  },
+  "lasso": {
+    "encounter_min": 49.22735093334561,
+    "separation_km": 48.0951830241587,
+    "relative_speed_m_s": 0.0,
+    "mother_perigee_km": 200.0,
+    "initial_relative_gravity_m_s2": 0.0843812831811854,
+    "departure": {
+      "length_km": 552.0230337329488,
+      "angle_ahead_of_outward_radial_deg": 84.03378179691558,
+      "reel_in_m_s": 169.2058848084084,
+      "transverse_relative_m_s": 559.8621147579929,
+      "total_relative_m_s": 584.8728229239998,
+      "spin_deg_min": 3.4865649791439846,
+      "mother_state": [
+        5251394.285900569,
+        -4134096.6675807363,
+        4634.68959979458,
+        6481.782888888061
+      ],
+      "collector_state": [
+        4835476.675983018,
+        -4497059.436376932,
+        5130.293576063628,
+        6171.2141884345265
+      ]
+    },
+    "qualification": "Instantaneous rest at finite separation, not stationkeeping or docking"
+  }
+}

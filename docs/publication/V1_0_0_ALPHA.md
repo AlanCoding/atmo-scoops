@@ -7,6 +7,10 @@ and a mouth closure to retain the batch. It was not an uncooled capture concept.
 This retrospective alpha label is distinct from the later numerical v1.0.0;
 there is no accepted alpha mass or payoff number.
 
+![Design decision detail](../images/version_alpha_decision.svg)
+
+[PNG](../images/version_alpha_decision.png)
+
 ## Original intent and source history
 
 The public starting point is the author's

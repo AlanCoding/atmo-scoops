@@ -1,0 +1,473 @@
+{
+  "scope": "Inventory/EOS and static layout screen; not a new integrated optimum",
+  "source": "coupled_comparison.json:candidate",
+  "source_sha256": "21e062d031b77e6337562326ba9b74cf851c541cb64e7426a88ce6cf4ab5b894",
+  "period_s": 5925.268824551244,
+  "requested_delivery_days": 5.0,
+  "delivery_passes": 73,
+  "actual_delivery_days": 5.006303520743527,
+  "product_per_pass_kg": 401.2904702935258,
+  "propellant_per_pass_kg": 425.7128309103541,
+  "product_export_kg": 29294.204331427383,
+  "gross_processed_per_pass_kg": 827.0033012038799,
+  "temperature_band_K": [
+    300.0,
+    360.0
+  ],
+  "nominal_temperature_K": 340.0,
+  "shared_bank": {
+    "count": 15,
+    "inner_diameter_m": 0.6,
+    "axial_range_m": [
+      65.0,
+      160.0
+    ],
+    "internal_m3": 402.0610278064217,
+    "heel_kg": 934.223898068486,
+    "handoff_remaining_kg": 1359.9367289788402,
+    "maximum_inventory_kg": 30654.141060406273,
+    "minimum_pressure_bar": 2.0,
+    "post_handoff_nominal_bar": 3.30132588894196,
+    "final_nominal_bar": 74.99439676703449,
+    "maximum_warm_bar": 79.95561607482588,
+    "rated_bar": 90.0,
+    "outer_diameter_m": 0.6566649002412045,
+    "wall_m": 0.02833245012060226,
+    "shell_only_kg": 215245.2482213281,
+    "shell_plus_50pct_support_kg": 322867.87233199214,
+    "assumed_allowable_MPa": 150.0,
+    "proof_factor": 1.5,
+    "mass_balance_error_kg": 4.956746124662459e-11
+  },
+  "receiver": {
+    "core_inner_diameter_m": 6.8,
+    "core_axial_range_m": [
+      55.0,
+      535.0
+    ],
+    "head_depth_m": 1.5,
+    "core_internal_m3": 17395.752505163542,
+    "flank_count": 12,
+    "flank_inner_diameter_m": 0.65,
+    "flank_axial_range_m": [
+      420.0,
+      535.0
+    ],
+    "flank_internal_m3": 457.0636392863901,
+    "solid_displacement_m3": 1.4547965478054283,
+    "net_gas_m3": 17851.361347902126,
+    "inventory_screen_pressure_kPa": 4.449174622141556,
+    "reference_inventory_kg": 822.3182254021111,
+    "reference_temperature_K": 336.44832853750125,
+    "inherited_rating_kPa": 7.9929681905074546
+  },
+  "stage_reference_peak_kPa": [
+    0.48750191770008683,
+    0.7042419893183384,
+    2.9163136309812416,
+    6.771010196294572
+  ],
+  "packing": {
+    "cell_m": [
+      4.9,
+      0.65,
+      1.35
+    ],
+    "slots": 849,
+    "cell_capacity_m3": 3650.487750000001,
+    "packages_m3": {
+      "solar": 1806.5257072416373,
+      "battery": 209.62205358085976,
+      "electrical_bus": 418.7054739773634,
+      "thermal_buffer": 184.58682373342015,
+      "shared_radiator": 123.06709503768,
+      "coolant_service": 22.73523984997,
+      "auxiliary": 20.0,
+      "added_compression_and_plumbing_allowance": 100.0
+    },
+    "utilization": 0.7903717505752292,
+    "main_shell_envelope_radius_m": 3.42,
+    "bore_radius_m": 4.2586750788643535,
+    "hp_radial_envelope_m": 0.7566649002412045,
+    "box_outer_radius_m": 4.165060023577092,
+    "qualification": "Envelope/volume screen; not a resolved service/deployment layout"
+  },
+  "coast_booster": {
+    "inlet_bar": 1.0,
+    "outlet_rating_bar": 90.0,
+    "intercool_K": 340.0,
+    "stages": 5,
+    "mean_active_flow_kg_s": 0.2633053884593889,
+    "active_seconds": 3140.8521718553184,
+    "shaft_kJ_kg": 670.9834557239413,
+    "mean_electric_MW": 0.18597216785180584,
+    "note": "Only 1 bar to storage; receiver-to-1-bar work remains additional"
+  },
+  "ledger": [
+    {
+      "pass_number": 1,
+      "after_burn_kg": 934.223898068486,
+      "after_fill_kg": 1761.2271992723659
+    },
+    {
+      "pass_number": 2,
+      "after_burn_kg": 1335.5143683620117,
+      "after_fill_kg": 2162.5176695658915
+    },
+    {
+      "pass_number": 3,
+      "after_burn_kg": 1736.8048386555374,
+      "after_fill_kg": 2563.808139859417
+    },
+    {
+      "pass_number": 4,
+      "after_burn_kg": 2138.095308949063,
+      "after_fill_kg": 2965.098610152943
+    },
+    {
+      "pass_number": 5,
+      "after_burn_kg": 2539.385779242589,
+      "after_fill_kg": 3366.3890804464686
+    },
+    {
+      "pass_number": 6,
+      "after_burn_kg": 2940.6762495361145,
+      "after_fill_kg": 3767.6795507399943
+    },
+    {
+      "pass_number": 7,
+      "after_burn_kg": 3341.96671982964,
+      "after_fill_kg": 4168.97002103352
+    },
+    {
+      "pass_number": 8,
+      "after_burn_kg": 3743.2571901231663,
+      "after_fill_kg": 4570.260491327046
+    },
+    {
+      "pass_number": 9,
+      "after_burn_kg": 4144.547660416692,
+      "after_fill_kg": 4971.550961620573
+    },
+    {
+      "pass_number": 10,
+      "after_burn_kg": 4545.838130710219,
+      "after_fill_kg": 5372.841431914099
+    },
+    {
+      "pass_number": 11,
+      "after_burn_kg": 4947.128601003746,
+      "after_fill_kg": 5774.131902207626
+    },
+    {
+      "pass_number": 12,
+      "after_burn_kg": 5348.419071297272,
+      "after_fill_kg": 6175.4223725011525
+    },
+    {
+      "pass_number": 13,
+      "after_burn_kg": 5749.709541590799,
+      "after_fill_kg": 6576.712842794679
+    },
+    {
+      "pass_number": 14,
+      "after_burn_kg": 6151.000011884325,
+      "after_fill_kg": 6978.003313088206
+    },
+    {
+      "pass_number": 15,
+      "after_burn_kg": 6552.290482177852,
+      "after_fill_kg": 7379.293783381732
+    },
+    {
+      "pass_number": 16,
+      "after_burn_kg": 6953.580952471379,
+      "after_fill_kg": 7780.584253675259
+    },
+    {
+      "pass_number": 17,
+      "after_burn_kg": 7354.871422764905,
+      "after_fill_kg": 8181.8747239687855
+    },
+    {
+      "pass_number": 18,
+      "after_burn_kg": 7756.161893058432,
+      "after_fill_kg": 8583.165194262312
+    },
+    {
+      "pass_number": 19,
+      "after_burn_kg": 8157.452363351958,
+      "after_fill_kg": 8984.455664555839
+    },
+    {
+      "pass_number": 20,
+      "after_burn_kg": 8558.742833645485,
+      "after_fill_kg": 9385.746134849365
+    },
+    {
+      "pass_number": 21,
+      "after_burn_kg": 8960.033303939012,
+      "after_fill_kg": 9787.036605142892
+    },
+    {
+      "pass_number": 22,
+      "after_burn_kg": 9361.323774232538,
+      "after_fill_kg": 10188.327075436418
+    },
+    {
+      "pass_number": 23,
+      "after_burn_kg": 9762.614244526065,
+      "after_fill_kg": 10589.617545729945
+    },
+    {
+      "pass_number": 24,
+      "after_burn_kg": 10163.904714819591,
+      "after_fill_kg": 10990.908016023472
+    },
+    {
+      "pass_number": 25,
+      "after_burn_kg": 10565.195185113118,
+      "after_fill_kg": 11392.198486316998
+    },
+    {
+      "pass_number": 26,
+      "after_burn_kg": 10966.485655406645,
+      "after_fill_kg": 11793.488956610525
+    },
+    {
+      "pass_number": 27,
+      "after_burn_kg": 11367.776125700171,
+      "after_fill_kg": 12194.779426904051
+    },
+    {
+      "pass_number": 28,
+      "after_burn_kg": 11769.066595993698,
+      "after_fill_kg": 12596.069897197578
+    },
+    {
+      "pass_number": 29,
+      "after_burn_kg": 12170.357066287224,
+      "after_fill_kg": 12997.360367491105
+    },
+    {
+      "pass_number": 30,
+      "after_burn_kg": 12571.647536580751,
+      "after_fill_kg": 13398.650837784631
+    },
+    {
+      "pass_number": 31,
+      "after_burn_kg": 12972.938006874278,
+      "after_fill_kg": 13799.941308078158
+    },
+    {
+      "pass_number": 32,
+      "after_burn_kg": 13374.228477167804,
+      "after_fill_kg": 14201.231778371684
+    },
+    {
+      "pass_number": 33,
+      "after_burn_kg": 13775.51894746133,
+      "after_fill_kg": 14602.522248665211
+    },
+    {
+      "pass_number": 34,
+      "after_burn_kg": 14176.809417754857,
+      "after_fill_kg": 15003.812718958738
+    },
+    {
+      "pass_number": 35,
+      "after_burn_kg": 14578.099888048384,
+      "after_fill_kg": 15405.103189252264
+    },
+    {
+      "pass_number": 36,
+      "after_burn_kg": 14979.39035834191,
+      "after_fill_kg": 15806.39365954579
+    },
+    {
+      "pass_number": 37,
+      "after_burn_kg": 15380.680828635437,
+      "after_fill_kg": 16207.684129839317
+    },
+    {
+      "pass_number": 38,
+      "after_burn_kg": 15781.971298928964,
+      "after_fill_kg": 16608.974600132842
+    },
+    {
+      "pass_number": 39,
+      "after_burn_kg": 16183.261769222489,
+      "after_fill_kg": 17010.26507042637
+    },
+    {
+      "pass_number": 40,
+      "after_burn_kg": 16584.552239516015,
+      "after_fill_kg": 17411.555540719895
+    },
+    {
+      "pass_number": 41,
+      "after_burn_kg": 16985.84270980954,
+      "after_fill_kg": 17812.846011013422
+    },
+    {
+      "pass_number": 42,
+      "after_burn_kg": 17387.13318010307,
+      "after_fill_kg": 18214.13648130695
+    },
+    {
+      "pass_number": 43,
+      "after_burn_kg": 17788.423650396595,
+      "after_fill_kg": 18615.426951600475
+    },
+    {
+      "pass_number": 44,
+      "after_burn_kg": 18189.71412069012,
+      "after_fill_kg": 19016.717421894
+    },
+    {
+      "pass_number": 45,
+      "after_burn_kg": 18591.004590983648,
+      "after_fill_kg": 19418.00789218753
+    },
+    {
+      "pass_number": 46,
+      "after_burn_kg": 18992.295061277175,
+      "after_fill_kg": 19819.298362481055
+    },
+    {
+      "pass_number": 47,
+      "after_burn_kg": 19393.5855315707,
+      "after_fill_kg": 20220.58883277458
+    },
+    {
+      "pass_number": 48,
+      "after_burn_kg": 19794.876001864228,
+      "after_fill_kg": 20621.879303068108
+    },
+    {
+      "pass_number": 49,
+      "after_burn_kg": 20196.166472157754,
+      "after_fill_kg": 21023.169773361635
+    },
+    {
+      "pass_number": 50,
+      "after_burn_kg": 20597.45694245128,
+      "after_fill_kg": 21424.46024365516
+    },
+    {
+      "pass_number": 51,
+      "after_burn_kg": 20998.747412744808,
+      "after_fill_kg": 21825.750713948688
+    },
+    {
+      "pass_number": 52,
+      "after_burn_kg": 21400.037883038334,
+      "after_fill_kg": 22227.041184242215
+    },
+    {
+      "pass_number": 53,
+      "after_burn_kg": 21801.32835333186,
+      "after_fill_kg": 22628.33165453574
+    },
+    {
+      "pass_number": 54,
+      "after_burn_kg": 22202.618823625387,
+      "after_fill_kg": 23029.622124829268
+    },
+    {
+      "pass_number": 55,
+      "after_burn_kg": 22603.909293918914,
+      "after_fill_kg": 23430.912595122794
+    },
+    {
+      "pass_number": 56,
+      "after_burn_kg": 23005.19976421244,
+      "after_fill_kg": 23832.20306541632
+    },
+    {
+      "pass_number": 57,
+      "after_burn_kg": 23406.490234505967,
+      "after_fill_kg": 24233.493535709847
+    },
+    {
+      "pass_number": 58,
+      "after_burn_kg": 23807.780704799494,
+      "after_fill_kg": 24634.784006003374
+    },
+    {
+      "pass_number": 59,
+      "after_burn_kg": 24209.07117509302,
+      "after_fill_kg": 25036.0744762969
+    },
+    {
+      "pass_number": 60,
+      "after_burn_kg": 24610.361645386547,
+      "after_fill_kg": 25437.364946590427
+    },
+    {
+      "pass_number": 61,
+      "after_burn_kg": 25011.652115680074,
+      "after_fill_kg": 25838.655416883954
+    },
+    {
+      "pass_number": 62,
+      "after_burn_kg": 25412.9425859736,
+      "after_fill_kg": 26239.94588717748
+    },
+    {
+      "pass_number": 63,
+      "after_burn_kg": 25814.233056267127,
+      "after_fill_kg": 26641.236357471007
+    },
+    {
+      "pass_number": 64,
+      "after_burn_kg": 26215.523526560653,
+      "after_fill_kg": 27042.526827764534
+    },
+    {
+      "pass_number": 65,
+      "after_burn_kg": 26616.81399685418,
+      "after_fill_kg": 27443.81729805806
+    },
+    {
+      "pass_number": 66,
+      "after_burn_kg": 27018.104467147707,
+      "after_fill_kg": 27845.107768351587
+    },
+    {
+      "pass_number": 67,
+      "after_burn_kg": 27419.394937441233,
+      "after_fill_kg": 28246.398238645113
+    },
+    {
+      "pass_number": 68,
+      "after_burn_kg": 27820.68540773476,
+      "after_fill_kg": 28647.68870893864
+    },
+    {
+      "pass_number": 69,
+      "after_burn_kg": 28221.975878028286,
+      "after_fill_kg": 29048.979179232167
+    },
+    {
+      "pass_number": 70,
+      "after_burn_kg": 28623.266348321813,
+      "after_fill_kg": 29450.269649525693
+    },
+    {
+      "pass_number": 71,
+      "after_burn_kg": 29024.55681861534,
+      "after_fill_kg": 29851.56011981922
+    },
+    {
+      "pass_number": 72,
+      "after_burn_kg": 29425.847288908866,
+      "after_fill_kg": 30252.850590112746
+    },
+    {
+      "pass_number": 73,
+      "after_burn_kg": 29827.137759202393,
+      "after_fill_kg": 30654.141060406273
+    }
+  ]
+}

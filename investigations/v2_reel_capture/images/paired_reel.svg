@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="468pt" viewBox="0 0 864 468" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T23:37:41.803045</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 468 
+L 864 468 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 90 249.84 
+L 147.6 249.84 
+L 147.6 210.96 
+L 90 210.96 
+z
+" clip-path="url(#p22d3a8ae18)" style="fill: #c4e2f3; stroke: #1769aa; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 212.4 249.84 
+L 270 249.84 
+L 270 210.96 
+L 212.4 210.96 
+z
+" clip-path="url(#p22d3a8ae18)" style="fill: #c4e2f3; stroke: #1769aa; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 223.2 247.68 
+C 227.78271 247.68 232.17834 245.85927 235.418805 242.618805 
+C 238.65927 239.37834 240.48 234.98271 240.48 230.4 
+C 240.48 225.81729 238.65927 221.42166 235.418805 218.181195 
+C 232.17834 214.94073 227.78271 213.12 223.2 213.12 
+C 218.61729 213.12 214.22166 214.94073 210.981195 218.181195 
+C 207.74073 221.42166 205.92 225.81729 205.92 230.4 
+C 205.92 234.98271 207.74073 239.37834 210.981195 242.618805 
+C 214.22166 245.85927 218.61729 247.68 223.2 247.68 
+z
+" clip-path="url(#p22d3a8ae18)" style="fill: #ffffff; stroke: #ba6528; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 246.582686 216.9 
+C 244.013157 212.449446 240.225612 208.82366 235.667213 206.450708 
+C 231.108813 204.077755 225.966297 203.054845 220.846795 203.502743 
+C 215.727293 203.950642 210.84053 205.851 206.763441 208.97946 
+C 202.686353 212.10792 199.58596 216.336322 197.828299 221.165456 
+C 196.070638 225.994591 195.727712 231.226628 196.840008 236.24387 
+C 197.952303 241.261111 200.474254 245.858021 204.108117 249.491883 
+C 207.741979 253.125746 212.338889 255.647697 217.35613 256.759992 
+C 222.373372 257.872288 227.605409 257.529362 232.434544 255.771701 
+" clip-path="url(#p22d3a8ae18)" style="fill: none; stroke: #ba6528; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 90 230.4 
+L 270 230.4 
+" clip-path="url(#p22d3a8ae18)" style="fill: none; stroke: #617281; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 104.4 249.84 
+L 104.4 210.96 
+" clip-path="url(#p22d3a8ae18)" style="fill: none; stroke: #1769aa; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 118.8 249.84 
+L 118.8 210.96 
+" clip-path="url(#p22d3a8ae18)" style="fill: none; stroke: #1769aa; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 133.2 249.84 
+L 133.2 210.96 
+" clip-path="url(#p22d3a8ae18)" style="fill: none; stroke: #1769aa; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 226.8 249.84 
+L 226.8 210.96 
+" clip-path="url(#p22d3a8ae18)" style="fill: none; stroke: #1769aa; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 241.2 249.84 
+L 241.2 210.96 
+" clip-path="url(#p22d3a8ae18)" style="fill: none; stroke: #1769aa; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 255.6 249.84 
+L 255.6 210.96 
+" clip-path="url(#p22d3a8ae18)" style="fill: none; stroke: #1769aa; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 201.6 230.4 
+L 615.6 230.4 
+" clip-path="url(#p22d3a8ae18)" style="fill: none; stroke: #ba6528; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203746" x="36" y="41.975508" transform="rotate(-0 36 41.975508)">Powered reel: pull to set the release state.</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #617281" x="36" y="76.557656" transform="rotate(-0 36 76.557656)">Tension first arrests separation, then can accelerate the craft toward one another.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #617281" x="36" y="450.438047" transform="rotate(-0 36 450.438047)">Paired spacecraft concept • hardware and distances not to scale</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 174.802588 291.6 
+Q 223.201802 291.6 268.805932 291.6 
+" style="fill: none; stroke: #1769aa; stroke-width: 2.5; stroke-linecap: round"/>
+    <path d="M 264.805932 289.6 
+L 268.805932 291.6 
+L 264.805932 293.6 
+z
+" style="fill: #1769aa; stroke: #1769aa; stroke-width: 2.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 681.997412 291.6 
+Q 633.598198 291.6 587.994068 291.6 
+" style="fill: none; stroke: #07816f; stroke-width: 2.5; stroke-linecap: round"/>
+    <path d="M 591.994068 293.6 
+L 587.994068 291.6 
+L 591.994068 289.6 
+z
+" style="fill: #07816f; stroke: #07816f; stroke-width: 2.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ba6528" x="432" y="155.09707" transform="rotate(-0 432 155.09707)">Motor + reel: long stroke, finite tension</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; fill: #203746" transform="translate(279.794531 342.089063)">The mother recoils. The cable only pulls.</text>
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; fill: #203746" transform="translate(240.901172 364.589063)">Release at the required angle and relative velocity.</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #617281" x="432" y="416.137852" transform="rotate(-0 432 416.137852)">Reeling changes the along-line motion; it does not independently set sideways velocity.</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 618.3 248.94 
+L 717.3 248.94 
+Q 718.74 248.94 718.74 247.5 
+L 718.74 213.3 
+Q 718.74 211.86 717.3 211.86 
+L 618.3 211.86 
+Q 616.86 211.86 616.86 213.3 
+L 616.86 247.5 
+Q 616.86 248.94 618.3 248.94 
+z
+" clip-path="url(#p22d3a8ae18)" style="fill: #dceee7; stroke: #07816f; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 712.8 248.4 
+L 742.5 259.2 
+L 742.5 201.6 
+L 712.8 212.4 
+z
+" clip-path="url(#p22d3a8ae18)" style="fill: #f3fbf8; stroke: #07816f; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 159.84 244.8 
+L 200.16 244.8 
+Q 202.32 244.8 202.32 242.64 
+L 202.32 218.16 
+Q 202.32 216 200.16 216 
+L 159.84 216 
+Q 157.68 216 157.68 218.16 
+L 157.68 242.64 
+Q 157.68 244.8 159.84 244.8 
+z
+" clip-path="url(#p22d3a8ae18)" style="fill: #e8edf2; stroke: #617281; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 742.5 259.2 
+L 742.5 201.6 
+" clip-path="url(#p22d3a8ae18)" style="fill: none; stroke: #07816f; stroke-width: 4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 649.8 242.1 
+L 649.8 218.7 
+" clip-path="url(#p22d3a8ae18)" style="fill: none; stroke: #617281; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 676.8 242.1 
+L 676.8 218.7 
+" clip-path="url(#p22d3a8ae18)" style="fill: none; stroke: #617281; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 699.3 242.1 
+L 699.3 218.7 
+" clip-path="url(#p22d3a8ae18)" style="fill: none; stroke: #617281; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p22d3a8ae18">
+   <rect x="0" y="0" width="864" height="468"/>
+  </clipPath>
+ </defs>
+</svg>

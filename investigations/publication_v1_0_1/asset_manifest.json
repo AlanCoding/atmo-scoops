@@ -69,6 +69,10 @@
     {
       "path": "investigations/valve_reserve/coordinates.py",
       "sha256": "afad94018b72028e34df7560bd4cdac1974bf5236cc4351fde41c7ff088eb276"
+    },
+    {
+      "path": "illustration/version_changes/draw.py",
+      "sha256": "e2f907a7d14d0576b598bfeac1bf8166d1709e079b7f70cae4a675ca13e8d20e"
     }
   ],
   "assets": [
@@ -227,6 +231,20 @@
       "rendering": "SVG numerical/diagram source"
     },
     {
+      "path": "docs/images/version_1_0_1_decision.png",
+      "sha256": "42df4835a75531c6c3b91bc9662ec6e28e4d356c4f82e4a5937dccc03dd23593",
+      "generator": "illustration/version_changes/draw.py",
+      "trajectory": null,
+      "rendering": "Functional valve-reserve schematic; no numerical trajectory or dimensions plotted"
+    },
+    {
+      "path": "docs/images/version_1_0_1_decision.svg",
+      "sha256": "61e011defdab1db17536356df366056c7eb6addeae3e7f19dc8cb5d242b59c11",
+      "generator": "illustration/version_changes/draw.py",
+      "trajectory": null,
+      "rendering": "Functional valve-reserve schematic; no numerical trajectory or dimensions plotted"
+    },
+    {
       "path": "investigations/valve_reserve/selected/cycle.png",
       "sha256": "154348dcedd25ae12951805ce7833a3a103b142bfb1e069eb515877151a20ea6",
       "generator": "investigations/valve_reserve/report.py",
@@ -331,15 +349,8 @@
       ]
     },
     {
-      "path": "investigations/v1_layout/DRAWING_LENGTHS.md",
-      "sha256": "9a4e08c805098ab7b03b2eb49d7edfcd905f713af372156c5867440f6c0e0c9f",
-      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
-      "generator": null,
-      "authorship": "manually reviewed narrative/table"
-    },
-    {
       "path": "docs/publication/V1_0_1.md",
-      "sha256": "ad2178783fa6639fa4202f7fa15323e0f3ae5adc38ed225ddf93592f96d8b3c5",
+      "sha256": "8d612c2b4726011126c1b6565114988da2134169b0652bda701754b1015b8b77",
       "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
       "generator": null,
       "authorship": "manually reviewed publication narrative and tables"
@@ -354,6 +365,33 @@
       "prior_sha256": "785858fedd2fe0b28e98ed459a505348edd7f2de47a9b3ac77b5a1660368b2cf",
       "sha256": "312e7c59397be03219e50300aacf16b8a63cfa2b2482c59a19e80d10a803d6d9",
       "change": "Replace ignored local methodology-plan link and obsolete next-work wording with the implemented public worksheet. Exact two-line replacement reviewed; no numerical table, source trajectory or figure changed."
+    },
+    {
+      "commit": "7ba1b1fb8e600bc9fa0893f03f28ed7102da3816",
+      "path": "docs/publication/V1_0_1.md",
+      "prior_sha256": "ad2178783fa6639fa4202f7fa15323e0f3ae5adc38ed225ddf93592f96d8b3c5",
+      "sha256": "1abde63ff2b12f5166bd8ff7110e9574d58dcd65c6d9fdc5a40af03a3a587b4b",
+      "change": "Reviewed exact one-line link replacement from the deleted DRAWING_LENGTHS.md handoff to the existing physical-layout-and-reserve section. Canonical trajectory, numerical prose/tables, 24 figure files and generators are unchanged. Retired document identity is retained separately."
+    },
+    {
+      "date": "2026-12-11",
+      "path": "docs/publication/V1_0_1.md",
+      "prior_sha256": "1abde63ff2b12f5166bd8ff7110e9574d58dcd65c6d9fdc5a40af03a3a587b4b",
+      "sha256": "8d612c2b4726011126c1b6565114988da2134169b0652bda701754b1015b8b77",
+      "change": "Added the reviewed functional valve-only reserve illustration (SVG/PNG) and its generator. All frozen numerical prose, tables, trajectory and previous figures remain unchanged; asset count increases from 24 to 26."
+    }
+  ],
+  "retired_records": [
+    {
+      "path": "investigations/v1_layout/DRAWING_LENGTHS.md",
+      "sha256": "9a4e08c805098ab7b03b2eb49d7edfcd905f713af372156c5867440f6c0e0c9f",
+      "trajectory": "results/transient/valve_restore/selected_refined.json.gz",
+      "generator": null,
+      "authorship": "manually reviewed narrative/table",
+      "retired_by_commit": "7ba1b1fb8e600bc9fa0893f03f28ed7102da3816",
+      "replacement_document": "docs/publication/V1_0_1.md",
+      "replacement_anchor": "physical-layout-and-reserve",
+      "reason": "Owner requested removal of obsolete Blender/handoff documents. Frozen publication retains layout ranges and its scale figures; the removed table remains recoverable from the parent commit. No numerical source or figure changed."
     }
   ]
 }

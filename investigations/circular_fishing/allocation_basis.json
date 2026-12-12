@@ -1,0 +1,36 @@
+{
+  "source": "investigations/ammonia_fins/cycles/orbit_tight10.json",
+  "source_sha256": "e6450bcde47da873364d470d03fbcfa908d0d485e7408d4474cf1f29bcb3fce1",
+  "publication_sha256": "3b7b78a7159ecf3a864ef739567fc794b341979098157106878ef25cab03f784",
+  "power_audit": {
+    "delivered_load_MWh": 33.534213573226275,
+    "thrust_load_MWh": 31.115796569393673,
+    "collection_load_MWh": 2.418417003832601,
+    "thrust_share_delivered": 0.9278821017063162,
+    "battery_delivered_MWh": 31.76988579056702,
+    "propulsion_battery_delivered_MWh": 30.924887085558552,
+    "collection_peak_battery_MW": 3.6894904217965494,
+    "battery_installed_MWh": 56.59795446683213,
+    "battery_installed_MW": 104.67636849434085,
+    "battery_endpoint_change_MWh": -0.027756764989385944,
+    "solar_fraction_with_proportional_endpoint_credit": 0.9321154296560529,
+    "battery_mass_from_energy_kg": 377319.69644554757,
+    "battery_mass_from_power_kg": 69784.2456628939,
+    "battery_energy_limited": true,
+    "solar_source_propulsion_MWh": 34.45547275323647,
+    "solar_source_collection_MWh": 2.4803542406163075,
+    "combined_array_battery_propulsion_fraction": 0.9506499944568936
+  },
+  "history_source": ".local-artifacts/ammonia_fins/orbit_tight10.json.gz",
+  "history_sha256": "5e41408b519bd7ba990db00c7642dcedf7730c5361d24dc5a20a66407fecd2f8",
+  "propulsion_fraction": {
+    "solar": 0.9328469282404558,
+    "battery": 0.9734025261979582,
+    "bus": 0.8664056398901328,
+    "warm_store": 0.708029429982097,
+    "warm_radiator": 0.708029429982097
+  },
+  "warm_heat_MWh": 8.232401985652725,
+  "propulsion_warm_heat_MWh": 5.828782885285182,
+  "convention": "Solar by source energy; battery by delivered energy; bus by installed thrust power; shared heat hardware by integrated heat. Full hull retained by collector."
+}

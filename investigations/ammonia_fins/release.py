@@ -41,7 +41,7 @@ def worker(job):
 class Forward:
     steps=STEPS
     bounds=BOUNDS[1:]
-    def __init__(self,base,budget,workers,local=LOCAL):
+    def __init__(self,base,budget,workers,local=LOCAL,jacobian_cache=None):
         self.local=Path(local)
         if len(base['x'])==9:
             self.steps=np.r_[STEPS,5.];self.bounds=np.vstack([BOUNDS[1:],[1000.,10000.]])
@@ -56,6 +56,19 @@ class Forward:
         cfg,h,_=build(base['x'],FinLoop(**base['loop']),allocation=base['allocation'])
         available=cfg['design']['stage_hatch_buffer_m']*np.pi*cfg['design']['bore_m']**2/4*cfg['capabilities']['fill_fraction']
         self.max_front=base['x'][1]*base['x'][2]*available/max(h['stage_packing']['front_mechanisms_m3'])*(1-1e-8)
+        self.persisted=None
+        if jacobian_cache is not None:
+            from investigations.jacobian_reuse.cache import ExactJacobians,implementation_identity,output_names
+            context=dict(implementation=implementation_identity(),outputs=output_names(base),
+                output_units=['day','normalized PV','kg / batch factor','MJ / batch factor']+['normalized margin']*(len(self.values(base))-4),
+                normalization='Exact search.vector / packing_9m.optimize.vector / row_thickness.search.values / constraint_vector source identities',
+                coordinate_names=NAMES[1:]+(['apogee km'] if len(base['x'])==9 else []),
+                coordinate_units=['factor','factor','factor','factor','K','factor','K']+(['km'] if len(base['x'])==9 else []),
+                coordinate_scale=(np.r_[SCALE,100.] if len(base['x'])==9 else SCALE).tolist(),
+                bounds=self.bounds.tolist(),max_front=self.max_front,nodes=6)
+            if len(context['outputs'])!=len(self.values(base)):raise ValueError('Output schema mismatch')
+            self.persisted=ExactJacobians(jacobian_cache,context)
+
 
     def values(self,r):
         # The last bound checks actual front mechanism capacity, not a stale
@@ -98,8 +111,21 @@ class Forward:
         for i,step in enumerate(steps):
             if x[i]+step>self.bounds[i,1]:steps[i]=-step
             y=np.array(x).copy();y[i]+=steps[i];points.append(y)
-        samples=self.records(points,'fresh-jacobian')
-        J=np.column_stack([(self.values(r)-v)/s for r,s in zip(samples,steps)])
+        J=None;probe_hashes=[]
+        if self.persisted is not None:
+            from investigations.jacobian_reuse.cache import digest,request
+            # Verify the current compiled inputs at every saved probe: catches
+            # geometry/data changes even when the anchor happens to be unchanged.
+            for y in points:
+                cfg,_,_=build([60.,*y],FinLoop(**self.base['loop']),allocation=self.base['allocation'])
+                cfg['design']['integrator']=self.base['inputs']['design']['integrator']
+                probe_hashes.append(digest(cfg))
+            J=self.persisted.load(request(base),x,v,steps,probe_hashes)
+        if J is None:
+            samples=self.records(points,'fresh-jacobian')
+            J=np.column_stack([(self.values(r)-v)/s for r,s in zip(samples,steps)])
+            if self.persisted is not None:
+                self.persisted.save(request(base),x,v,steps,J,probe_hashes)
         self.jac_key=key;self.jac_value=J
         self.jacobians.append(dict(x=[60.,*key],steps=steps.tolist(),values=v.tolist(),jacobian=J.tolist()))
         self.save();return J
@@ -108,12 +134,14 @@ class Forward:
         self.local.mkdir(parents=True,exist_ok=True)
         (self.local/'trace.json').write_text(json.dumps(self.trace,indent=2)+'\n')
         (self.local/'jacobians.json').write_text(json.dumps(self.jacobians,indent=2)+'\n')
+        if self.persisted is not None:(self.local/'derivative_cache_events.json').write_text(json.dumps(self.persisted.events,indent=2)+'\n')
 
     def close(self):self.pool.shutdown(wait=True,cancel_futures=True)
 
 
 def main(argv=None):
-    p=argparse.ArgumentParser();p.add_argument('--budget',type=int,default=80);p.add_argument('--workers',type=int,default=7);p.add_argument('--max-stages',type=int,default=3);p.add_argument('--maxiter',type=int,default=8);p.add_argument('--base',default='release_start.json');p.add_argument('--label',default='release');p.add_argument('--apogee',action='store_true');p.add_argument('--apogee-window-km',type=float,default=100.);a=p.parse_args(argv)
+    p=argparse.ArgumentParser();p.add_argument('--budget',type=int,default=80);p.add_argument('--workers',type=int,default=7);p.add_argument('--max-stages',type=int,default=3);p.add_argument('--maxiter',type=int,default=8);p.add_argument('--base',default='release_start.json');p.add_argument('--label',default='release');p.add_argument('--apogee',action='store_true');p.add_argument('--apogee-window-km',type=float,default=100.);p.add_argument('--jacobian-cache',type=Path);p.add_argument('--scratch-dir',type=Path);p.add_argument('--output-dir',type=Path);a=p.parse_args(argv)
+    output=a.output_dir or HERE;output.mkdir(parents=True,exist_ok=True)
     if a.apogee_window_km<=0:raise ValueError('Positive numerical apogee step window required')
     base=json.loads((HERE/a.base).read_text())
     if a.apogee and len(base['x'])==8:base['x'].append(base['inputs']['design']['apogee_km'])
@@ -123,10 +151,11 @@ def main(argv=None):
     scale=np.r_[SCALE,100.] if n==8 else SCALE
     trust=np.r_[TRUST,a.apogee_window_km] if n==8 else TRUST
     if not base['feasible'] or base['model_sha256']!=equation_hash():raise ValueError('A feasible seed from the current equations is required')
-    x=np.array(base['x'][1:]);forward=Forward(base,a.budget,a.workers,Path('.local-artifacts/ammonia_fins')/a.label)
+    x=np.array(base['x'][1:]);forward=Forward(base,a.budget,a.workers,a.scratch_dir or Path('.local-artifacts/ammonia_fins')/a.label,jacobian_cache=a.jacobian_cache)
     bounds=forward.bounds;steps=forward.steps
     status=dict(success=False,fixed_length_m=540.,fixed_diameter_m=9.,variables=names,bounds=bounds.tolist(),steps=steps.tolist(),coordinate_scale=scale.tolist(),local_half_width=trust.tolist(),residual_weight=RESIDUAL_WEIGHT,method='Full-cycle SLSQP; fresh finite-difference Jacobian at every requested point; no secant updates',objective_ftol=.002,algorithm_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),stages=[],iterations=[])
-    (HERE/(a.label+'_policy.json')).write_text(json.dumps(status,indent=2)+'\n')
+    if a.jacobian_cache is not None:status['method']='Full-cycle SLSQP; strictly matching persisted Jacobians; fresh finite differences at every other point'
+    (output/(a.label+'_policy.json')).write_text(json.dumps(status,indent=2)+'\n')
     chosen=base
     try:
         J=forward.jac(x)
@@ -169,15 +198,16 @@ def main(argv=None):
         status['success']=False
         status['error']=repr(exc)
     finally:
+        if forward.persisted is not None:status['derivative_cache']=forward.persisted.events
         forward.close();status.update(cycles=len(forward.seen),new_integrations=forward.sequence,seconds=time.monotonic()-forward.start,model_sha256=base['model_sha256'])
         if status['success']:
-            (HERE/(a.label+'_selected.json')).write_text(json.dumps(chosen,indent=2)+'\n')
-            (HERE/(a.label+'_response.json')).write_text(json.dumps(forward.jacobians[-1],indent=2)+'\n')
+            (output/(a.label+'_selected.json')).write_text(json.dumps(chosen,indent=2)+'\n')
+            (output/(a.label+'_response.json')).write_text(json.dumps(forward.jacobians[-1],indent=2)+'\n')
         else:
             feasible=[r for r in forward.cache.values() if r['feasible']]
             if feasible:status['best_feasible_days']=min(r['operating_payoff_days'] for r in feasible)
-        (HERE/(a.label+'_trace.json')).write_text(json.dumps(forward.trace,indent=2)+'\n')
-        (HERE/(a.label+'_termination.json')).write_text(json.dumps(status,indent=2)+'\n');print(json.dumps(status,indent=2),flush=True)
+        (output/(a.label+'_trace.json')).write_text(json.dumps(forward.trace,indent=2)+'\n')
+        (output/(a.label+'_termination.json')).write_text(json.dumps(status,indent=2)+'\n');print(json.dumps(status,indent=2),flush=True)
     if not status['success']:raise SystemExit(1)
 
 if __name__=='__main__':main()

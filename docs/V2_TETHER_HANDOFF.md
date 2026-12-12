@@ -12,13 +12,28 @@ Two explicit overrides from the accompanying user request:
 - The v2.0 diver has **no thrusting capability**, including the optional trim
   thrusters permitted in this brief. Resolve guidance and release requirements
   without silently restoring onboard propulsion.
-- The diver retains its own solar panels, batteries, collection/processing
-  equipment and deployable thermal systems. Mothership propulsion power does
-  not replace the diver's processing power for free.
+- The **circular multi-pass route** retains autonomous collector power and
+  deployable thermal systems. The **paired route now instead targets module
+  exchange after each pass, with no collector deployment**. Charged batteries
+  and cold thermal capacity still ride on the collector; the station regenerates
+  exchanged modules. This later direction overrides the all-equipment-retained
+  requirement in the original brief below.
 
 All suggested altitudes, resonance preferences and prior findings below are
 hypotheses to recalculate, not accepted simulation results. The equatorial
 starting model is distinct from the intended v1.0 sun-synchronous orientation.
+
+**Current conceptual publication:** [Fishing for atmospheric scoop divers](publication/V2_TETHER_CONCEPTS.md)
+defines the paired module-exchange route and the circular-station fishing
+route. The prior early sister-ship catch is retained only as a comparison. Direct circular-station release overrides this older brief's
+below-station release for that new branch; a zero-speed radial-tip catch is not
+assumed. The source brief below remains unchanged.
+
+**New conceptual branch:** [release, close pass and tether recapture](../investigations/v2_reel_capture/README.md)
+records the owner's later retractable-tether circular-station idea and the
+elliptical sister-ship release/recapture investigation. Its finite-speed capture
+with controlled payout is a different proposal from this source brief's
+zero-relative-speed resonant capture. Neither is a closed v2.0 hardware design.
 
 ---
 

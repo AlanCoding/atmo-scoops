@@ -1,25 +1,25 @@
 # Spacecraft design
 
-The current named reference is **[v1.0.2: 9 m diameter × 540 m length](V1_0_2.md)**.
-Its main document contains the numerical source, component budgets, figures,
-constraints and publication material. This page is the concise architecture
-index. [v1.0.1](publication/V1_0_1.md) remains the frozen published 306.4-day
-reference; version-specific dimensions and payoffs must not be mixed.
-Scene construction starts from the [v1.0.2 Blender handoff](V1_0_2.md#blender-handoff),
-including source identities, stowed packages and the three deployed systems.
+The current architecture is **[v1.0.3: shared compressed-gas storage](V1_0_3.md)**,
+retaining the 9 m × 540 m hull. Its main document owns the pressure calculations,
+publication figure and [Blender handoff](V1_0_3.md#blender-handoff).
+The architecture is accepted; its five-day shared-bank cycle has not yet been
+integrated and optimized. [v1.0.2](V1_0_2.md) and the published
+[v1.0.1](publication/V1_0_1.md) retain their own numerical evidence.
 
-![Three deployed surface systems at equal scale](images/v1_0_2_scale.svg)
+![Connected gas volumes and pressures](images/v1_0_3_volumes.svg)
 
 ## Purpose and gas path
 
 The concept first appeared on AlanCoding's
 [Atmospheric Scoop Divers page](https://alancoding.github.io/concepts/atmospheric-scoop-divers/).
 This repository develops the engineering and numerical analysis: collect air
-near perigee, remove encounter energy, store it aft and make useful cryogenic
-liquids during coast, repeatedly using the same spacecraft.
+near perigee, remove encounter energy, accumulate it in a low-pressure receiver
+and compress it into shared product/propellant storage during coast.
 
 **Open mouth → shock/diffuser → front SiC cooler → four cooled compressor
-blocks → aft gas receiver → coast compression and liquefaction → liquid tanks.**
+blocks → central receiver and aft side tanks → coast compression → shared
+high-pressure bank → delivery or thruster feed.**
 
 Five finite gas/cooler volumes are modeled. The fifth is the main receiver,
 whose cooler densifies the accumulated gas. Dive compressors move gas out of the
@@ -37,7 +37,7 @@ compressor always accepts the required flow.
 ## Heat, power and propulsion
 
 The front SiC cooler absorbs the first pulse and deploys through the open mouth
-to radiate during coast. In v1.0.2, the four higher-pressure banks use stationary
+to radiate during coast. The four higher-pressure banks use stationary
 aluminum fins with ammonia channels. Metal stores the short pulse; finite
 conduction and circulating fluid recover it over the coast. Protective dive
 circulation keeps tubes and local ammonia colder than the hottest fins.
@@ -53,24 +53,32 @@ remains less detailed than the explicit ammonia fin circuits.
 Solar powers coast processing and battery recharge. The arrays pay travel at
 10 m/s over two equivalent square-side lengths, with no generation during the
 first length. Batteries power the intense finite-duration reboost and collection
-loads. Atmospheric nitrogen/oxygen used for propulsion bypasses liquefaction.
-The aft reserve connects to the main receiver through a valve, with **no separate
-reserve-filling compressor**. Its inventory and pressure evolve through the burn
-and refill interval; isolation prevents later liquefaction drawdown from draining it.
+loads. In v1.0.3, product and propulsion draw on the **same high-pressure gas
+bank**. A coast compressor fills it from the pressure-drooping receiver; a
+forward regulator and hull-length feed trunk supply the aft thrusters. There
+is no dedicated propellant tank and no product liquefaction plant.
 
-The condenser is the cold product heat exchanger; the refrigerator supplies its
-cold sink. A coast compressor feeds processing from the pressure-drooping receiver.
-Waste heat goes to the shared radiator. Gas vessels, liquid tanks, compressors,
-thermal stores, batteries, power distribution and deployment hardware have
-separate mass and volume entries in the version document.
+The central receiver has a constant circular section. Parallel tanks flank its
+aft portion at the same low pressure. The forward shared product/propellant
+capsules are a separate pressure system. The initial illustration used 75 bar
+full at 340 K, versus approximately 4.45 kPa in the collection receiver.
+Storage pressure and dimensions remain open under the
+[pressure–volume trade](V1_0_3.md#pressurevolume-trade-before-freezing-storage).
+Five days of product
+storage, not five orbits, sets the common-bank inventory. Waste heat still goes
+to the shared radiator. The version document separates selected geometry,
+calculated inventory pressures and inherited numerical evidence.
 
 ## Repeatability and accounting
 
 Each candidate is one integrated orbit. An outer constrained solve enforces
 receiver/reserve targets, species and energy conservation, thermal and electrical
 recurrence, continuous thrust feed, material limits, near-complete collection and
-physical packing. Initial cold inventory is not free energy. All useful **new**
-liquid counts; recycled coolant and initial propellant do not.
+physical packing. Initial cold inventory is not free energy. Older numerical
+payoffs count useful **new liquid**. V1.0.3 delivers **compressed mixed gas**;
+its product metric must be labeled accordingly. Initial propellant and recycled
+coolant do not count as production. Five-day shared-bank thermal, electrical
+and inventory recurrence remains to be demonstrated.
 
 The target mission metric ends at circular apogee delivery. Current numerical
 payoffs end in the **operating orbit** because export/return remains unmodeled.
@@ -90,8 +98,9 @@ deployment or repeated-life hardware.
   distinct from the current fixed-finned solid stores.
 - [v1.1](V1_1_FIXED_THERMAL_STORES.md) retains the broader fixed-store research
   directions; downstream ammonia recovery has already moved into v1.0.2.
-- [v2.0](V2_TETHER_HANDOFF.md) separates a propulsion-free scoop from a tether
-  mothership. System payoff must include both craft and retrieval machinery.
+- [v2.0](V2_TETHER_HANDOFF.md) is **paused**. It separates a propulsion-free
+  scoop from a tether mothership; future work should return to first-principles
+  analysis. System payoff must include both craft and retrieval machinery.
 
 Use the [version index](publication/README.md) for publication snapshots and
 [modeling index](../modeling/README.md) for subsystem equations and references.

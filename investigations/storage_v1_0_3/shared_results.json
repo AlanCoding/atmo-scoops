@@ -1,0 +1,846 @@
+{
+  "source": ".local-artifacts/ammonia_fins/orbit_tight10.json.gz",
+  "source_sha256": "5e41408b519bd7ba990db00c7642dcedf7730c5361d24dc5a20a66407fecd2f8",
+  "source_days": 415.40035547987867,
+  "fixed_upstream": true,
+  "settings": {
+    "step_s": 20.0,
+    "maxiter": 35,
+    "min_usable_pressure_Pa": 100000.0,
+    "product_passes": 5,
+    "storage_temperature_limit_K": 500.0,
+    "proof_factor": 1.5,
+    "support_factor": 1.5,
+    "allowable_Pa": 150000000.0,
+    "shell_density_kg_m3": 2700.0,
+    "pressure_rating_margin": 1.1
+  },
+  "cases": [
+    {
+      "mode": "shared",
+      "pressure_bar": 5.0,
+      "solver_success": true,
+      "accepted": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 13,
+      "evaluations": 66,
+      "seconds": 7.979679341020528,
+      "result": {
+        "valid": true,
+        "objective": 2.219507205980991,
+        "constraints": [
+          7.319700401353657e-13,
+          -6.853406731011091e-13,
+          1.0695726842364461,
+          1.345831435196252,
+          0.8205200310408818
+        ],
+        "closure": 1.8985701899509877e-11,
+        "tank": {
+          "valid": true,
+          "final_K": 334.767159039162,
+          "initial_K": 334.7671590389721,
+          "maximum_Pa": 499999.999999634,
+          "minimum_feed_Pa": 99999.99999993146,
+          "min_K": 334.5831435196252,
+          "max_K": 393.0427315763554,
+          "heat_J_per_cycle": 45409818.80431271,
+          "initial_kg": 995.185806928454,
+          "pre_offload_kg": 3005.9362883347258,
+          "post_offload_kg": 995.1858069284597,
+          "produced_kg": 2010.7504814062718,
+          "mass_recurrence_kg": 5.6843418860808015e-12,
+          "energy_balance_max_J": 4.4656917452812195e-07,
+          "closure_K": 1.8985701899509877e-10,
+          "heel_kg": 569.472976018105,
+          "quadrature_in_scale": 0.9979565258108493,
+          "quadrature_out_scale": 0.9999999999999986
+        },
+        "vessel": {
+          "count": 3,
+          "internal_m3": 635.4152886729761,
+          "outer_diameter_m": 7.41603784984408,
+          "wall_m": 0.010169138112955611,
+          "shell_kg": 14192.906046818336,
+          "support_kg": 7096.453023409168,
+          "fittings_kg": 9.0,
+          "mass_kg": 21298.359070227503,
+          "package_m3": 1233.5195295200851,
+          "rated_Pa": 550000.0
+        },
+        "mass_kg": 22195.07205980991,
+        "tank_mass_kg": 21988.55991335705,
+        "booster_mass_kg": 206.51214645286103,
+        "package_m3": 1237.1063814784147,
+        "variables": {
+          "volume_m3": 635.4152886729761,
+          "UA_W_K": 38040.16862590924,
+          "heel_kg": 569.472976018105,
+          "initial_K": 334.7671590389721
+        }
+      },
+      "budget": {
+        "changes_before_margin_kg": {
+          "storage_and_booster": 22195.07205980991,
+          "extra_low_pressure_compressors": 17634.86909293432,
+          "solar": -10841.869716051053,
+          "extra_radiator": 0.0,
+          "extra_thermal_buffer": 0.0,
+          "refrigerator": -17441.666503027758,
+          "product_exchangers": -133.2222631992049,
+          "separator": -310.33014215798863,
+          "liquid_tanks": -710.5187370624261,
+          "reserve_valves": -1351.100535434505
+        },
+        "delta_dry_kg": 11301.54156976412,
+        "dry_kg": 2447208.6604510373,
+        "conditional_payoff_days": 417.32763109279574,
+        "electrical_replay": {
+          "baseline_resized": {
+            "area_m2": 289327.5479977008,
+            "terminal_MJ": -99.99999999991269,
+            "minimum_SOC": 0.3670187247641063,
+            "margin_MJ": 8.731149137020111e-11,
+            "maximum_discharge_MW": 94.38168457957082,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "new": {
+            "area_m2": 282822.4261680702,
+            "terminal_MJ": -99.99999999988358,
+            "minimum_SOC": 0.367170905448563,
+            "margin_MJ": 1.1641532182693481e-10,
+            "maximum_discharge_MW": 94.37902971487875,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "reference_replay": {
+            "terminal_MJ": -99.88382131443359,
+            "minimum_SOC": 0.3670186340131659,
+            "margin_MJ": 0.11617868556641042,
+            "maximum_discharge_MW": 94.38168639354224,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "delta_solar_kg": -10841.869716051053
+        },
+        "discarded_proportional_solar_estimate_kg": -9762.607409676617,
+        "extra_rotor_electric_MJ": 155.28016585036787,
+        "added_heat_if_fully_buffered_K": 0.0,
+        "delta_electric_MJ": -2691.979541721031,
+        "booster_electric_MJ": 243.6127902141194,
+        "extra_low_compression_MJ": 485.0411547452414,
+        "avoided_refrigeration_and_separation_MJ": 3420.6334866803923,
+        "delta_heat_MJ": -2859.334536349167,
+        "product_condition": "mixed compressed gas",
+        "retained_low_pressure_shell_kg": 31769.612346101127,
+        "scope": "Conditional fixed-upstream budget, not a newly closed coupled design; solar is independently resized with the existing battery/deployment laws and added heat receives a cycle-energy radiator allowance with the existing thermal store retained. No battery mass credit."
+      }
+    },
+    {
+      "mode": "shared",
+      "pressure_bar": 10.0,
+      "solver_success": true,
+      "accepted": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 14,
+      "evaluations": 71,
+      "seconds": 7.668879862991162,
+      "result": {
+        "valid": true,
+        "objective": 2.0077221577222004,
+        "constraints": [
+          -3.382405466823002e-12,
+          2.72950551050144e-11,
+          1.06705758167495,
+          1.336589765867008,
+          0.9185703193515149
+        ],
+        "closure": 5.981348749628523e-10,
+        "tank": {
+          "valid": true,
+          "final_K": 333.85338735706426,
+          "initial_K": 333.8533873510829,
+          "maximum_Pa": 1000000.0000033823,
+          "minimum_feed_Pa": 100000.0000027295,
+          "min_K": 333.6589765867008,
+          "max_K": 393.294241832505,
+          "heat_J_per_cycle": 45660593.21800898,
+          "initial_kg": 680.7159935062762,
+          "pre_offload_kg": 2691.4664749125477,
+          "post_offload_kg": 680.7159935062806,
+          "produced_kg": 2010.7504814062718,
+          "mass_recurrence_kg": 4.433786671143025e-12,
+          "energy_balance_max_J": 1.7136335372924805e-06,
+          "closure_K": 5.981348749628523e-09,
+          "heel_kg": 255.00316259592725,
+          "quadrature_in_scale": 0.9979565258108493,
+          "quadrature_out_scale": 0.9999999999999986
+        },
+        "vessel": {
+          "count": 2,
+          "internal_m3": 284.488324410007,
+          "outer_diameter_m": 6.5121950398996225,
+          "wall_m": 0.01781093442877424,
+          "shell_kg": 12744.047111579688,
+          "support_kg": 6372.023555789844,
+          "fittings_kg": 6.0,
+          "mass_kg": 19122.07066736953,
+          "package_m3": 557.4519336593694,
+          "rated_Pa": 1100000.0
+        },
+        "mass_kg": 20077.221577222004,
+        "tank_mass_kg": 19785.053099158748,
+        "booster_mass_kg": 292.1684780632583,
+        "package_m3": 561.2725372987793,
+        "variables": {
+          "volume_m3": 284.488324410007,
+          "UA_W_K": 32596.486357842983,
+          "heel_kg": 255.00316259592725,
+          "initial_K": 333.8533873510829
+        }
+      },
+      "budget": {
+        "changes_before_margin_kg": {
+          "storage_and_booster": 20077.221577222004,
+          "extra_low_pressure_compressors": 17634.86909293432,
+          "solar": -10426.507321435976,
+          "extra_radiator": 0.0,
+          "extra_thermal_buffer": 0.0,
+          "refrigerator": -17441.666503027758,
+          "product_exchangers": -133.2222631992049,
+          "separator": -310.33014215798863,
+          "liquid_tanks": -710.5187370624261,
+          "reserve_valves": -1351.100535434505
+        },
+        "delta_dry_kg": 9173.431459798083,
+        "dry_kg": 2445080.550341071,
+        "conditional_payoff_days": 416.96472000750504,
+        "electrical_replay": {
+          "baseline_resized": {
+            "area_m2": 289327.5479977008,
+            "terminal_MJ": -99.99999999991269,
+            "minimum_SOC": 0.3670187247641063,
+            "margin_MJ": 8.731149137020111e-11,
+            "maximum_discharge_MW": 94.38168457957082,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "new": {
+            "area_m2": 283071.6436048392,
+            "terminal_MJ": -100.00000000209548,
+            "minimum_SOC": 0.3671649793393542,
+            "margin_MJ": -2.0954757928848267e-09,
+            "maximum_discharge_MW": 94.37902971487875,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "reference_replay": {
+            "terminal_MJ": -99.88382131443359,
+            "minimum_SOC": 0.3670186340131659,
+            "margin_MJ": 0.11617868556641042,
+            "maximum_discharge_MW": 94.38168639354224,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "delta_solar_kg": -10426.507321435976
+        },
+        "discarded_proportional_solar_estimate_kg": -9388.312912882118,
+        "extra_rotor_electric_MJ": 155.28449613746324,
+        "added_heat_if_fully_buffered_K": 0.0,
+        "delta_electric_MJ": -2588.7701135767793,
+        "booster_electric_MJ": 346.81788807127595,
+        "extra_low_compression_MJ": 485.04548503233684,
+        "avoided_refrigeration_and_separation_MJ": 3420.6334866803923,
+        "delta_heat_MJ": -2755.429449419282,
+        "product_condition": "mixed compressed gas",
+        "retained_low_pressure_shell_kg": 31769.612346101127,
+        "scope": "Conditional fixed-upstream budget, not a newly closed coupled design; solar is independently resized with the existing battery/deployment laws and added heat receives a cycle-energy radiator allowance with the existing thermal store retained. No battery mass credit."
+      }
+    },
+    {
+      "mode": "shared",
+      "pressure_bar": 20.0,
+      "solver_success": true,
+      "accepted": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 15,
+      "evaluations": 75,
+      "seconds": 7.311064443027135,
+      "result": {
+        "valid": true,
+        "objective": 1.9339927503588503,
+        "constraints": [
+          -1.1093059804068162e-09,
+          -2.1737389666043327e-11,
+          1.0657823828583224,
+          1.331030041540185,
+          0.9602720331484608
+        ],
+        "closure": -7.207135013231892e-08,
+        "tank": {
+          "valid": true,
+          "final_K": 333.35074080983816,
+          "initial_K": 333.35074153055166,
+          "maximum_Pa": 2000000.002218612,
+          "minimum_feed_Pa": 99999.99999782626,
+          "min_K": 333.1030041540185,
+          "max_K": 393.42176171416776,
+          "heat_J_per_cycle": 45636623.948931076,
+          "initial_kg": 547.0637456335367,
+          "pre_offload_kg": 2557.8142270398084,
+          "post_offload_kg": 547.0637456335412,
+          "produced_kg": 2010.7504814062718,
+          "mass_recurrence_kg": 4.547473508864641e-12,
+          "energy_balance_max_J": 2.805609256029129e-06,
+          "closure_K": -7.207135013231891e-07,
+          "heel_kg": 121.35091472318769,
+          "quadrature_in_scale": 0.9979565258108493,
+          "quadrature_out_scale": 0.9999999999999986
+        },
+        "vessel": {
+          "count": 1,
+          "internal_m3": 135.3693888404002,
+          "outer_diameter_m": 6.440587478493513,
+          "wall_m": 0.03504059591964381,
+          "shell_kg": 12195.563746895337,
+          "support_kg": 6097.781873447669,
+          "fittings_kg": 3.0,
+          "mass_kg": 18296.345620343007,
+          "package_m3": 269.6596919413408,
+          "rated_Pa": 2200000.0
+        },
+        "mass_kg": 19339.927503588504,
+        "tank_mass_kg": 18947.779005379383,
+        "booster_mass_kg": 392.148498209121,
+        "package_m3": 273.83401947432276,
+        "variables": {
+          "volume_m3": 135.3693888404002,
+          "UA_W_K": 30286.67700727525,
+          "heel_kg": 121.35091472318769,
+          "initial_K": 333.35074153055166
+        }
+      },
+      "budget": {
+        "changes_before_margin_kg": {
+          "storage_and_booster": 19339.927503588504,
+          "extra_low_pressure_compressors": 17634.86909293432,
+          "solar": -9942.278789460444,
+          "extra_radiator": 0.0,
+          "extra_thermal_buffer": 0.0,
+          "refrigerator": -17441.666503027758,
+          "product_exchangers": -133.2222631992049,
+          "separator": -310.33014215798863,
+          "liquid_tanks": -710.5187370624261,
+          "reserve_valves": -1351.100535434505
+        },
+        "delta_dry_kg": 8857.099532725622,
+        "dry_kg": 2444764.218413999,
+        "conditional_payoff_days": 416.91077525980234,
+        "electrical_replay": {
+          "baseline_resized": {
+            "area_m2": 289327.5479977008,
+            "terminal_MJ": -99.99999999991269,
+            "minimum_SOC": 0.3670187247641063,
+            "margin_MJ": 8.731149137020111e-11,
+            "maximum_discharge_MW": 94.38168457957082,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "new": {
+            "area_m2": 283362.18072402454,
+            "terminal_MJ": -99.99999994010432,
+            "minimum_SOC": 0.36715815513552913,
+            "margin_MJ": 5.989568307995796e-08,
+            "maximum_discharge_MW": 94.37902971487875,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "reference_replay": {
+            "terminal_MJ": -99.88382131443359,
+            "minimum_SOC": 0.3670186340131659,
+            "margin_MJ": 0.11617868556641042,
+            "maximum_discharge_MW": 94.38168639354224,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "delta_solar_kg": -9942.278789460444
+        },
+        "discarded_proportional_solar_estimate_kg": -8951.910041054012,
+        "extra_rotor_electric_MJ": 155.2917971107077,
+        "added_heat_if_fully_buffered_K": 0.0,
+        "delta_electric_MJ": -2468.434679239317,
+        "booster_electric_MJ": 467.146021435494,
+        "extra_low_compression_MJ": 485.05278600558125,
+        "avoided_refrigeration_and_separation_MJ": 3420.6334866803923,
+        "delta_heat_MJ": -2634.2478908887174,
+        "product_condition": "mixed compressed gas",
+        "retained_low_pressure_shell_kg": 31769.612346101127,
+        "scope": "Conditional fixed-upstream budget, not a newly closed coupled design; solar is independently resized with the existing battery/deployment laws and added heat receives a cycle-energy radiator allowance with the existing thermal store retained. No battery mass credit."
+      }
+    },
+    {
+      "mode": "shared",
+      "pressure_bar": 30.0,
+      "solver_success": true,
+      "accepted": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 16,
+      "evaluations": 81,
+      "seconds": 7.595292059006169,
+      "result": {
+        "valid": true,
+        "objective": 1.9213900871984007,
+        "constraints": [
+          4.777289674962049e-13,
+          -2.0334844919034367e-12,
+          1.0655217848684089,
+          1.32940246283904,
+          0.9732132797874108
+        ],
+        "closure": -2.9206148610683155e-11,
+        "tank": {
+          "valid": true,
+          "final_K": 333.2516279772844,
+          "initial_K": 333.25162797757645,
+          "maximum_Pa": 2999999.9999985667,
+          "minimum_feed_Pa": 99999.99999979665,
+          "min_K": 332.940246283904,
+          "max_K": 393.4478215131591,
+          "heat_J_per_cycle": 45458119.78876091,
+          "initial_kg": 505.4319613806678,
+          "pre_offload_kg": 2516.1824427869396,
+          "post_offload_kg": 505.4319613806721,
+          "produced_kg": 2010.7504814062718,
+          "mass_recurrence_kg": 4.263256414560601e-12,
+          "energy_balance_max_J": 4.6477653086185455e-06,
+          "closure_K": -2.920614861068316e-10,
+          "heel_kg": 79.71913047031886,
+          "quadrature_in_scale": 0.9979565258108493,
+          "quadrature_out_scale": 0.9999999999999986
+        },
+        "vessel": {
+          "count": 1,
+          "internal_m3": 88.92922514528023,
+          "outer_diameter_m": 5.629337422713813,
+          "wall_m": 0.045696272534952787,
+          "shell_kg": 12084.789975258444,
+          "support_kg": 6042.394987629222,
+          "fittings_kg": 3.0,
+          "mass_kg": 18130.184962887666,
+          "package_m3": 180.29867907065093,
+          "rated_Pa": 3300000.0000000005
+        },
+        "mass_kg": 19213.900871984006,
+        "tank_mass_kg": 18779.9512182634,
+        "booster_mass_kg": 433.94965372060557,
+        "package_m3": 184.6335427070363,
+        "variables": {
+          "volume_m3": 88.92922514528023,
+          "UA_W_K": 29953.251075146774,
+          "heel_kg": 79.71913047031886,
+          "initial_K": 333.25162797757645
+        }
+      },
+      "budget": {
+        "changes_before_margin_kg": {
+          "storage_and_booster": 19213.900871984006,
+          "extra_low_pressure_compressors": 17634.86909293432,
+          "solar": -9732.1199999284,
+          "extra_radiator": 0.0,
+          "extra_thermal_buffer": 0.0,
+          "refrigerator": -17441.666503027758,
+          "product_exchangers": -133.2222631992049,
+          "separator": -310.33014215798863,
+          "liquid_tanks": -710.5187370624261,
+          "reserve_valves": -1351.100535434505
+        },
+        "delta_dry_kg": 8962.264730135055,
+        "dry_kg": 2444869.383611408,
+        "conditional_payoff_days": 416.92870930172415,
+        "electrical_replay": {
+          "baseline_resized": {
+            "area_m2": 289327.5479977008,
+            "terminal_MJ": -99.99999999991269,
+            "minimum_SOC": 0.3670187247641063,
+            "margin_MJ": 8.731149137020111e-11,
+            "maximum_discharge_MW": 94.38168457957082,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "new": {
+            "area_m2": 283488.27599774377,
+            "terminal_MJ": -100.0000000000291,
+            "minimum_SOC": 0.3671551916748937,
+            "margin_MJ": -2.9103830456733704e-11,
+            "maximum_discharge_MW": 94.37902971487875,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "reference_replay": {
+            "terminal_MJ": -99.88382131443359,
+            "minimum_SOC": 0.3670186340131659,
+            "margin_MJ": 0.11617868556641042,
+            "maximum_discharge_MW": 94.38168639354224,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "delta_solar_kg": -9732.1199999284
+        },
+        "discarded_proportional_solar_estimate_kg": -8762.507403514099,
+        "extra_rotor_electric_MJ": 155.28351577252838,
+        "added_heat_if_fully_buffered_K": 0.0,
+        "delta_electric_MJ": -2416.2080553457786,
+        "booster_electric_MJ": 519.3809266672122,
+        "extra_low_compression_MJ": 485.0445046674019,
+        "avoided_refrigeration_and_separation_MJ": 3420.6334866803923,
+        "delta_heat_MJ": -2581.356199751405,
+        "product_condition": "mixed compressed gas",
+        "retained_low_pressure_shell_kg": 31769.612346101127,
+        "scope": "Conditional fixed-upstream budget, not a newly closed coupled design; solar is independently resized with the existing battery/deployment laws and added heat receives a cycle-energy radiator allowance with the existing thermal store retained. No battery mass credit."
+      }
+    },
+    {
+      "mode": "shared",
+      "pressure_bar": 50.0,
+      "solver_success": true,
+      "accepted": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 15,
+      "evaluations": 76,
+      "seconds": 7.399421332986094,
+      "result": {
+        "valid": true,
+        "objective": 1.9336620502765904,
+        "constraints": [
+          7.770450949351471e-13,
+          7.318368133724107e-12,
+          1.0652732091504094,
+          1.3280575680411157,
+          0.9832267673550652
+        ],
+        "closure": 2.470017079758691e-10,
+        "tank": {
+          "valid": true,
+          "final_K": 333.2459504332105,
+          "initial_K": 333.2459504307405,
+          "maximum_Pa": 4999999.9999961145,
+          "minimum_feed_Pa": 100000.00000073184,
+          "min_K": 332.8057568041116,
+          "max_K": 393.47267908495905,
+          "heat_J_per_cycle": 45072095.81283848,
+          "initial_kg": 473.12727993225826,
+          "pre_offload_kg": 2483.87776133853,
+          "post_offload_kg": 473.12727993226355,
+          "produced_kg": 2010.7504814062718,
+          "mass_recurrence_kg": 5.286437954055145e-12,
+          "energy_balance_max_J": 5.862675607204437e-06,
+          "closure_K": 2.4700170797586907e-09,
+          "heel_kg": 47.41444902190932,
+          "quadrature_in_scale": 0.9979565258108493,
+          "quadrature_out_scale": 0.9999999999999986
+        },
+        "vessel": {
+          "count": 1,
+          "internal_m3": 52.895356497339584,
+          "outer_diameter_m": 4.785499317217577,
+          "wall_m": 0.06407055319430155,
+          "shell_kg": 12115.620215714536,
+          "support_kg": 6057.810107857268,
+          "fittings_kg": 3.0,
+          "mass_kg": 18176.430323571803,
+          "package_m3": 110.97254846424593,
+          "rated_Pa": 5500000.0
+        },
+        "mass_kg": 19336.620502765905,
+        "tank_mass_kg": 18827.0770729382,
+        "booster_mass_kg": 509.5434298277064,
+        "package_m3": 115.61330918102234,
+        "variables": {
+          "volume_m3": 52.895356497339584,
+          "UA_W_K": 30129.34987327933,
+          "heel_kg": 47.41444902190932,
+          "initial_K": 333.2459504307405
+        }
+      },
+      "budget": {
+        "changes_before_margin_kg": {
+          "storage_and_booster": 19336.620502765905,
+          "extra_low_pressure_compressors": 17634.86909293432,
+          "solar": -9368.872010823787,
+          "extra_radiator": 0.0,
+          "extra_thermal_buffer": 0.0,
+          "refrigerator": -17441.666503027758,
+          "product_exchangers": -133.2222631992049,
+          "separator": -310.33014215798863,
+          "liquid_tanks": -710.5187370624261,
+          "reserve_valves": -1351.100535434505
+        },
+        "delta_dry_kg": 9569.724254993196,
+        "dry_kg": 2445476.8431362663,
+        "conditional_payoff_days": 417.0323006499369,
+        "electrical_replay": {
+          "baseline_resized": {
+            "area_m2": 289327.5479977008,
+            "terminal_MJ": -99.99999999991269,
+            "minimum_SOC": 0.3670187247641063,
+            "margin_MJ": 8.731149137020111e-11,
+            "maximum_discharge_MW": 94.38168457957082,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "new": {
+            "area_m2": 283706.22479120654,
+            "terminal_MJ": -100.00000000689761,
+            "minimum_SOC": 0.3671500670637194,
+            "margin_MJ": -6.897607818245888e-09,
+            "maximum_discharge_MW": 94.3792672544156,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "reference_replay": {
+            "terminal_MJ": -99.88382131443359,
+            "minimum_SOC": 0.3670186340131659,
+            "margin_MJ": 0.11617868556641042,
+            "maximum_discharge_MW": 94.38168639354224,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "delta_solar_kg": -9368.872010823787
+        },
+        "discarded_proportional_solar_estimate_kg": -8435.175243705062,
+        "extra_rotor_electric_MJ": 155.29300100700067,
+        "added_heat_if_fully_buffered_K": 0.0,
+        "delta_electric_MJ": -2325.948205638017,
+        "booster_electric_MJ": 609.6312911405008,
+        "extra_low_compression_MJ": 485.05398990187416,
+        "avoided_refrigeration_and_separation_MJ": 3420.6334866803923,
+        "delta_heat_MJ": -2489.876083587285,
+        "product_condition": "mixed compressed gas",
+        "retained_low_pressure_shell_kg": 31769.612346101127,
+        "scope": "Conditional fixed-upstream budget, not a newly closed coupled design; solar is independently resized with the existing battery/deployment laws and added heat receives a cycle-energy radiator allowance with the existing thermal store retained. No battery mass credit."
+      }
+    },
+    {
+      "mode": "shared",
+      "pressure_bar": 100.0,
+      "solver_success": true,
+      "accepted": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 17,
+      "evaluations": 85,
+      "seconds": 7.896739189047366,
+      "result": {
+        "valid": true,
+        "objective": 2.0053982141568305,
+        "constraints": [
+          -4.2836267866164235e-10,
+          1.0062795041676509e-10,
+          1.0654820065162927,
+          1.3278320012985034,
+          0.9904873640835177
+        ],
+        "closure": -2.2069247052058926e-08,
+        "tank": {
+          "valid": true,
+          "final_K": 333.5229720183233,
+          "initial_K": 333.52297223901576,
+          "maximum_Pa": 10000000.004283627,
+          "minimum_feed_Pa": 100000.0000100628,
+          "min_K": 332.78320012985034,
+          "max_K": 393.45179934837074,
+          "heat_J_per_cycle": 44258180.37713523,
+          "initial_kg": 449.5345480096587,
+          "pre_offload_kg": 2460.2850294159307,
+          "post_offload_kg": 449.5345480096637,
+          "produced_kg": 2010.7504814062718,
+          "mass_recurrence_kg": 5.002220859751105e-12,
+          "energy_balance_max_J": 1.1586584150791168e-05,
+          "closure_K": -2.2069247052058927e-07,
+          "heel_kg": 23.821717099309772,
+          "quadrature_in_scale": 0.9979565258108493,
+          "quadrature_out_scale": 0.9999999999999986
+        },
+        "vessel": {
+          "count": 1,
+          "internal_m3": 26.58104158754034,
+          "outer_diameter_m": 3.9068030158231357,
+          "wall_m": 0.10202622260769179,
+          "shell_kg": 12531.062462697602,
+          "support_kg": 6265.531231348801,
+          "fittings_kg": 3.0,
+          "mass_kg": 18799.5936940464,
+          "package_m3": 60.55044616673009,
+          "rated_Pa": 11000000.0
+        },
+        "mass_kg": 20053.982141568307,
+        "tank_mass_kg": 19459.11938400008,
+        "booster_mass_kg": 594.8627575682244,
+        "package_m3": 65.56799995681772,
+        "variables": {
+          "volume_m3": 26.58104158754034,
+          "UA_W_K": 31905.137990735642,
+          "heel_kg": 23.821717099309772,
+          "initial_K": 333.52297223901576
+        }
+      },
+      "budget": {
+        "changes_before_margin_kg": {
+          "storage_and_booster": 20053.982141568307,
+          "extra_low_pressure_compressors": 17634.86909293432,
+          "solar": -8948.109959972013,
+          "extra_radiator": 0.0,
+          "extra_thermal_buffer": 0.0,
+          "refrigerator": -17441.666503027758,
+          "product_exchangers": -133.2222631992049,
+          "separator": -310.33014215798863,
+          "liquid_tanks": -710.5187370624261,
+          "reserve_valves": -1351.100535434505
+        },
+        "delta_dry_kg": 10992.378867060916,
+        "dry_kg": 2446899.497748334,
+        "conditional_payoff_days": 417.27490892797726,
+        "electrical_replay": {
+          "baseline_resized": {
+            "area_m2": 289327.5479977008,
+            "terminal_MJ": -99.99999999991269,
+            "minimum_SOC": 0.3670187247641063,
+            "margin_MJ": 8.731149137020111e-11,
+            "maximum_discharge_MW": 94.38168457957082,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "new": {
+            "area_m2": 283958.6820217176,
+            "terminal_MJ": -100.00000005404581,
+            "minimum_SOC": 0.36714417036569025,
+            "margin_MJ": -5.404581315815449e-08,
+            "maximum_discharge_MW": 94.37993088173194,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "reference_replay": {
+            "terminal_MJ": -99.88382131443359,
+            "minimum_SOC": 0.3670186340131659,
+            "margin_MJ": 0.11617868556641042,
+            "maximum_discharge_MW": 94.38168639354224,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "delta_solar_kg": -8948.109959972013
+        },
+        "discarded_proportional_solar_estimate_kg": -8055.998023760299,
+        "extra_rotor_electric_MJ": 155.288439338906,
+        "added_heat_if_fully_buffered_K": 0.0,
+        "delta_electric_MJ": -2221.392396319473,
+        "booster_electric_MJ": 714.1916621271398,
+        "extra_low_compression_MJ": 485.04942823377957,
+        "avoided_refrigeration_and_separation_MJ": 3420.6334866803923,
+        "delta_heat_MJ": -2382.601403417026,
+        "product_condition": "mixed compressed gas",
+        "retained_low_pressure_shell_kg": 31769.612346101127,
+        "scope": "Conditional fixed-upstream budget, not a newly closed coupled design; solar is independently resized with the existing battery/deployment laws and added heat receives a cycle-energy radiator allowance with the existing thermal store retained. No battery mass credit."
+      }
+    },
+    {
+      "mode": "shared",
+      "pressure_bar": 300.0,
+      "solver_success": true,
+      "accepted": true,
+      "message": "Optimization terminated successfully",
+      "iterations": 17,
+      "evaluations": 86,
+      "seconds": 7.1215174599783495,
+      "result": {
+        "valid": true,
+        "objective": 2.4868761015679532,
+        "constraints": [
+          1.4710455076283324e-13,
+          2.6334490144108713e-13,
+          1.0651695290840302,
+          1.3238939171216293,
+          0.9947760022979883
+        ],
+        "closure": 1.4517809177050367e-11,
+        "tank": {
+          "valid": true,
+          "final_K": 334.18562499943624,
+          "initial_K": 334.18562499929106,
+          "maximum_Pa": 29999999.999995586,
+          "minimum_feed_Pa": 100000.00000002634,
+          "min_K": 332.38939171216293,
+          "max_K": 393.483047091597,
+          "heat_J_per_cycle": 44857453.93376456,
+          "initial_kg": 434.4546793191616,
+          "pre_offload_kg": 2445.2051607254334,
+          "post_offload_kg": 434.45467931916755,
+          "produced_kg": 2010.7504814062718,
+          "mass_recurrence_kg": 5.9685589803848416e-12,
+          "energy_balance_max_J": 1.4559365808963776e-05,
+          "closure_K": 1.4517809177050367e-10,
+          "heel_kg": 8.741848408812647,
+          "quadrature_in_scale": 0.9979565258108493,
+          "quadrature_out_scale": 0.9999999999999986
+        },
+        "vessel": {
+          "count": 1,
+          "internal_m3": 9.759054934807281,
+          "outer_diameter_m": 3.0964074375461386,
+          "wall_m": 0.2225206250887395,
+          "shell_kg": 15620.331641161592,
+          "support_kg": 7810.165820580796,
+          "fittings_kg": 3.0,
+          "mass_kg": 23433.497461742387,
+          "package_m3": 30.26653443866663,
+          "rated_Pa": 33000000.000000004
+        },
+        "mass_kg": 24868.76101567953,
+        "tank_mass_kg": 24120.466563521288,
+        "booster_mass_kg": 748.2944521582432,
+        "package_m3": 36.0075886544152,
+        "variables": {
+          "volume_m3": 9.759054934807281,
+          "UA_W_K": 37393.82035577984,
+          "heel_kg": 8.741848408812647,
+          "initial_K": 334.18562499929106
+        }
+      },
+      "budget": {
+        "changes_before_margin_kg": {
+          "storage_and_booster": 24868.76101567953,
+          "extra_low_pressure_compressors": 17634.86909293432,
+          "solar": -8196.49334883201,
+          "extra_radiator": 0.0,
+          "extra_thermal_buffer": 0.0,
+          "refrigerator": -17441.666503027758,
+          "product_exchangers": -133.2222631992049,
+          "separator": -310.33014215798863,
+          "liquid_tanks": -710.5187370624261,
+          "reserve_valves": -1351.100535434505
+        },
+        "delta_dry_kg": 17950.37322362495,
+        "dry_kg": 2453857.492104898,
+        "conditional_payoff_days": 418.46147031479694,
+        "electrical_replay": {
+          "baseline_resized": {
+            "area_m2": 289327.5479977008,
+            "terminal_MJ": -99.99999999991269,
+            "minimum_SOC": 0.3670187247641063,
+            "margin_MJ": 8.731149137020111e-11,
+            "maximum_discharge_MW": 94.38168457957082,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "new": {
+            "area_m2": 284409.6519884016,
+            "terminal_MJ": -100.0000000152213,
+            "minimum_SOC": 0.3671336284086715,
+            "margin_MJ": -1.5221303328871727e-08,
+            "maximum_discharge_MW": 94.37993088173194,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "reference_replay": {
+            "terminal_MJ": -99.88382131443359,
+            "minimum_SOC": 0.3670186340131659,
+            "margin_MJ": 0.11617868556641042,
+            "maximum_discharge_MW": 94.38168639354224,
+            "maximum_load_MW": 94.46602549578891
+          },
+          "delta_solar_kg": -8196.49334883201
+        },
+        "discarded_proportional_solar_estimate_kg": -7378.692809856313,
+        "extra_rotor_electric_MJ": 155.28780128440505,
+        "added_heat_if_fully_buffered_K": 0.0,
+        "delta_electric_MJ": -2034.629608181205,
+        "booster_electric_MJ": 900.9550883199087,
+        "extra_low_compression_MJ": 485.0487901792786,
+        "avoided_refrigeration_and_separation_MJ": 3420.6334866803923,
+        "delta_heat_MJ": -2187.8442812604194,
+        "product_condition": "mixed compressed gas",
+        "retained_low_pressure_shell_kg": 31769.612346101127,
+        "scope": "Conditional fixed-upstream budget, not a newly closed coupled design; solar is independently resized with the existing battery/deployment laws and added heat receives a cycle-energy radiator allowance with the existing thermal store retained. No battery mass credit."
+      }
+    }
+  ]
+}

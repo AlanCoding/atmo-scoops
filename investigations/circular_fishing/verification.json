@@ -1,0 +1,173 @@
+[
+  {
+    "resonance": "4:5",
+    "lift_to_drag": 0.0,
+    "impulse_mother_altitude_km": 2503.697662120698,
+    "finite_mother_altitude_km": 2503.739371130636,
+    "frozen_phase_error_deg": 0.004290324833068741,
+    "frozen_timing_difference_s": 0.09894118609372526,
+    "frozen_position_refinement_m": 6.613370001349349e-05,
+    "frozen_timing_refinement_s": 3.03334672935307e-08,
+    "retargeted": {
+      "elapsed_s": 33321.769293881036,
+      "orientation_rad": -2.5397318615527396e-07,
+      "collector_state": [
+        8810963.419176942,
+        -2.2377484526659828,
+        0.0015713755426389753,
+        6187.171039936023
+      ],
+      "mother_state": [
+        8881876.37113035,
+        -2.257298490742091,
+        0.0017025536000133891,
+        6699.101006163562
+      ],
+      "passes": [
+        {
+          "energy_work_error_J_kg": 9.502764442004263e-08,
+          "angular_impulse_error_m2_s": 9.440630674362183e-05,
+          "apogee_km": 2489.494468928585,
+          "perigee_km": 83.87799978097715
+        },
+        {
+          "energy_work_error_J_kg": 4.6478453441523015e-07,
+          "angular_impulse_error_m2_s": 0.00039654597640037537,
+          "apogee_km": 2475.2808225768545,
+          "perigee_km": 83.8499475463517
+        },
+        {
+          "energy_work_error_J_kg": 9.693394531495869e-08,
+          "angular_impulse_error_m2_s": 9.280070662498474e-05,
+          "apogee_km": 2461.0983319303095,
+          "perigee_km": 83.82188492283784
+        },
+        {
+          "energy_work_error_J_kg": 1.1903466656804085e-07,
+          "angular_impulse_error_m2_s": 0.00014063715934753418,
+          "apogee_km": 2446.946897248885,
+          "perigee_km": 83.79381190337986
+        },
+        {
+          "energy_work_error_J_kg": -4.246976459398866e-08,
+          "angular_impulse_error_m2_s": -8.650124073028564e-06,
+          "apogee_km": 2432.826419177225,
+          "perigee_km": 83.76572848351486
+        }
+      ],
+      "phase_error_rad": -1.7339019109385845e-10
+    }
+  },
+  {
+    "resonance": "4:5",
+    "lift_to_drag": 1.0,
+    "impulse_mother_altitude_km": 2500.7275082135648,
+    "finite_mother_altitude_km": 2500.772823789101,
+    "frozen_phase_error_deg": 0.004663857366747342,
+    "frozen_timing_difference_s": 0.04129676240700064,
+    "frozen_position_refinement_m": 0.00028364221932142915,
+    "frozen_timing_refinement_s": -1.6504054656252265e-07,
+    "retargeted": {
+      "elapsed_s": 33321.7486110912,
+      "orientation_rad": 0.012580902862648718,
+      "collector_state": [
+        8807344.59526128,
+        110810.1932057197,
+        -77.85845299300532,
+        6188.295546875315
+      ],
+      "mother_state": [
+        8878207.160029354,
+        111701.75729207786,
+        -84.29259528304794,
+        6699.689791115655
+      ],
+      "passes": [
+        {
+          "energy_work_error_J_kg": 2.0806328393518925e-07,
+          "angular_impulse_error_m2_s": 0.00013993680477142334,
+          "apogee_km": 2486.536899908498,
+          "perigee_km": 83.87525496899896
+        },
+        {
+          "energy_work_error_J_kg": -3.5490666050463915e-07,
+          "angular_impulse_error_m2_s": -0.0002929419279098511,
+          "apogee_km": 2472.3322204217484,
+          "perigee_km": 83.84444439172373
+        },
+        {
+          "energy_work_error_J_kg": -1.0471558198332787e-07,
+          "angular_impulse_error_m2_s": -9.684637188911438e-05,
+          "apogee_km": 2458.1586853059584,
+          "perigee_km": 83.81360975915567
+        },
+        {
+          "energy_work_error_J_kg": 1.3555109035223722e-08,
+          "angular_impulse_error_m2_s": 7.4319541454315186e-06,
+          "apogee_km": 2444.016195084341,
+          "perigee_km": 83.78275092981104
+        },
+        {
+          "energy_work_error_J_kg": -1.986409188248217e-07,
+          "angular_impulse_error_m2_s": -0.00014105811715126038,
+          "apogee_km": 2429.9046505938695,
+          "perigee_km": 83.75186776671652
+        }
+      ],
+      "phase_error_rad": 2.256150821722258e-10
+    }
+  },
+  {
+    "resonance": "3:4",
+    "lift_to_drag": 1.0,
+    "impulse_mother_altitude_km": 3494.488009712765,
+    "finite_mother_altitude_km": 3494.5457817564907,
+    "frozen_phase_error_deg": 0.003765613901710001,
+    "frozen_timing_difference_s": 0.06319758576137247,
+    "frozen_position_refinement_m": 0.0001508695945079951,
+    "frozen_timing_refinement_s": 2.282322384417057e-07,
+    "retargeted": {
+      "elapsed_s": 29299.686431676477,
+      "orientation_rad": 0.007725652687952052,
+      "collector_state": [
+        9806643.837249815,
+        75764.23167434156,
+        -43.898576824817,
+        5682.070528129192
+      ],
+      "mother_state": [
+        9872388.154210042,
+        76272.1561535922,
+        -49.0887685159854,
+        6353.870157099903
+      ],
+      "passes": [
+        {
+          "energy_work_error_J_kg": 1.772204996086657e-07,
+          "angular_impulse_error_m2_s": 0.00014123320579528809,
+          "apogee_km": 3478.051208752818,
+          "perigee_km": 83.87657315218914
+        },
+        {
+          "energy_work_error_J_kg": -2.553642843849957e-07,
+          "angular_impulse_error_m2_s": -0.0002193152904510498,
+          "apogee_km": 3461.5953935145867,
+          "perigee_km": 83.84708681462985
+        },
+        {
+          "energy_work_error_J_kg": 2.6302950573153794e-07,
+          "angular_impulse_error_m2_s": 0.00022307038307189941,
+          "apogee_km": 3445.178202440411,
+          "perigee_km": 83.81758255427704
+        },
+        {
+          "energy_work_error_J_kg": 1.7908678273670375e-07,
+          "angular_impulse_error_m2_s": 0.00020775198936462402,
+          "apogee_km": 3428.7995027755237,
+          "perigee_km": 83.78806030278093
+        }
+      ],
+      "phase_error_rad": -3.4287239714103634e-10
+    }
+  }
+]

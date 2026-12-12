@@ -47,7 +47,7 @@ def test_headroom_is_paid_once_as_storage_displacement():
 
 def test_allowance_rejects_unsupported_layout():
     cfg=configured();cfg['design']['propellant_storage']='liquid'
-    with pytest.raises(ValueError,match='explicit valve-reserve packing'):read_config(cfg)
+    with pytest.raises(ValueError,match='explicit gas-reserve packing'):read_config(cfg)
 
 
 def test_column_matched_family_keeps_complete_collection_contract():

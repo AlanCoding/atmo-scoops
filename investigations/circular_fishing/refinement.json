@@ -1,0 +1,502 @@
+{
+  "assumptions": {
+    "collector_kg": 1000000.0,
+    "mother_kg": 9743628.475525092,
+    "drag_impulse_Ns": 6979266.581003511,
+    "peak_drag_N": 32494.137864,
+    "perigee_km": 83.90604162805062,
+    "caveat": "Prescribed inherited drag, fixed dry inertial mass, no new collection/thermal cycle; finite launches reach target perigee but require resonance retargeting. Capture permits recoil; launch actively holds mother circular; massless cable dynamics."
+  },
+  "mass_sensitivity": [
+    {
+      "mass_kg": 2435907.118881273,
+      "mother_altitude_km": 2503.697662120698,
+      "reach_m": 71112.92557103,
+      "body_relative_speed_m_s": 511.773129789638,
+      "radial_tip_velocity_mismatch_m_s": -458.13626219039634,
+      "drag_dv_each_m_s": 2.8651612070532657
+    },
+    {
+      "mass_kg": 847496.6643146229,
+      "mother_altitude_km": 2414.402324562447,
+      "reach_m": 199562.98711545207,
+      "body_relative_speed_m_s": 422.65622697938215,
+      "radial_tip_velocity_mismatch_m_s": -269.8372089293962,
+      "drag_dv_each_m_s": 8.235155222289515
+    },
+    {
+      "mass_kg": 900000.0,
+      "mother_altitude_km": 2422.2399117298237,
+      "reach_m": 188318.4230159372,
+      "body_relative_speed_m_s": 430.64330624141803,
+      "radial_tip_velocity_mismatch_m_s": -286.62762366481456,
+      "drag_dv_each_m_s": 7.754740645559457
+    },
+    {
+      "mass_kg": 1000000.0,
+      "mother_altitude_km": 2434.9525649401153,
+      "reach_m": 170067.3947030753,
+      "body_relative_speed_m_s": 443.529815838393,
+      "radial_tip_velocity_mismatch_m_s": -313.7528336458636,
+      "drag_dv_each_m_s": 6.979266581003511
+    },
+    {
+      "mass_kg": 1100000.0,
+      "mother_altitude_km": 2445.4107295274566,
+      "reach_m": 155041.73621485196,
+      "body_relative_speed_m_s": 454.06779471403297,
+      "radial_tip_velocity_mismatch_m_s": -335.96704567718734,
+      "drag_dv_each_m_s": 6.344787800912283
+    },
+    {
+      "mass_kg": 1200000.0,
+      "mother_altitude_km": 2454.165345979022,
+      "reach_m": 142455.80623853765,
+      "body_relative_speed_m_s": 462.84566166036075,
+      "radial_tip_velocity_mismatch_m_s": -354.4933573454873,
+      "drag_dv_each_m_s": 5.816055484169593
+    }
+  ],
+  "resonant_cases": [
+    {
+      "elapsed_s": 32935.42314132141,
+      "orientation_rad": 0.0,
+      "collector_state": [
+        8643022.17023704,
+        -0.0,
+        0.0,
+        6281.663861216974
+      ],
+      "mother_state": [
+        8813089.564940115,
+        -1.3387587294046908e-07,
+        1.0215953980443044e-10,
+        6725.193677055367
+      ],
+      "passes": [
+        {
+          "pass_number": 1,
+          "perigee_time_s": 3321.3410642455474,
+          "apogee_km": 2400.576638085613,
+          "perigee_km": 83.90604162804875,
+          "time_s": 6631.476669218109,
+          "apo_orientation_rad": 0.0,
+          "period_s": 6620.271209945123
+        },
+        {
+          "pass_number": 2,
+          "perigee_time_s": 9941.612274190671,
+          "apogee_km": 2366.3833445597456,
+          "perigee_km": 83.90604162804969,
+          "time_s": 13240.614482039568,
+          "apo_orientation_rad": 0.0,
+          "period_s": 6598.004415697792
+        },
+        {
+          "pass_number": 3,
+          "perigee_time_s": 16539.616689888462,
+          "apogee_km": 2332.3712676781884,
+          "perigee_km": 83.90604162804783,
+          "time_s": 19827.55691595911,
+          "apo_orientation_rad": 0.0,
+          "period_s": 6575.880452141296
+        },
+        {
+          "pass_number": 4,
+          "perigee_time_s": 23115.49714202976,
+          "apogee_km": 2298.5390054197014,
+          "perigee_km": 83.90604162804689,
+          "time_s": 26392.446162348642,
+          "apo_orientation_rad": 0.0,
+          "period_s": 6553.8980406377705
+        },
+        {
+          "pass_number": 5,
+          "perigee_time_s": 29669.395182667526,
+          "apogee_km": 2264.8851702370403,
+          "perigee_km": 83.90604162804875,
+          "time_s": 32935.42314132141,
+          "apo_orientation_rad": 0.0,
+          "period_s": 6532.055917307758
+        }
+      ],
+      "phase_error_rad": -1.4210854715202004e-14,
+      "release_delta_v_m_s": -539.1608196810421,
+      "resonance_mother_collector": "4:5",
+      "mother_radius_m": 8813089.564940115,
+      "mother_altitude_km": 2434.9525649401153,
+      "mother_period_s": 8233.855785330357,
+      "capture_altitude_km": 2264.8851702370403,
+      "reach_m": 170067.3947030753,
+      "body_relative_speed_m_s": 443.529815838393,
+      "radial_tip_velocity_mismatch_m_s": -313.7528336458636,
+      "lift_to_drag": 0.0,
+      "drag_dv_each_m_s": 6.979266581003511,
+      "radial_hold_acceleration_m_s2": 0.30297937079262116
+    },
+    {
+      "elapsed_s": 32936.818197789646,
+      "orientation_rad": 0.032204148321738145,
+      "collector_state": [
+        8631548.376270251,
+        278067.7995054965,
+        -202.38867849220745,
+        6282.380312720689
+      ],
+      "mother_state": [
+        8801251.84541954,
+        283534.84529851854,
+        -216.63109203740794,
+        6724.4814180144385
+      ],
+      "passes": [
+        {
+          "pass_number": 1,
+          "perigee_time_s": 3318.969627652559,
+          "apogee_km": 2393.3602997683083,
+          "perigee_km": 83.889225622545,
+          "time_s": 6631.569883859062,
+          "apo_orientation_rad": 0.0062876420796660485,
+          "period_s": 6615.558868981214
+        },
+        {
+          "pass_number": 2,
+          "perigee_time_s": 9939.349318349672,
+          "apogee_km": 2359.222330205962,
+          "perigee_km": 83.87219581107702,
+          "time_s": 13240.892576558945,
+          "apo_orientation_rad": 0.012649987890165179,
+          "period_s": 6593.322282498253
+        },
+        {
+          "pass_number": 3,
+          "perigee_time_s": 16537.55371780807,
+          "apogee_km": 2325.2654221947787,
+          "perigee_km": 83.85494687363784,
+          "time_s": 19828.112757967705,
+          "apo_orientation_rad": 0.019088892144640456,
+          "period_s": 6571.228205589447
+        },
+        {
+          "pass_number": 4,
+          "perigee_time_s": 23113.72686076243,
+          "apogee_km": 2291.488182274688,
+          "perigee_km": 83.83747328948603,
+          "time_s": 26393.373882687716,
+          "apo_orientation_rad": 0.025606279540075487,
+          "period_s": 6549.275362896748
+        },
+        {
+          "pass_number": 5,
+          "perigee_time_s": 29668.01156413609,
+          "apogee_km": 2257.8892316076494,
+          "perigee_km": 83.81976932693179,
+          "time_s": 32936.818197789646,
+          "apo_orientation_rad": 0.032204148321738145,
+          "period_s": 6527.462493759873
+        }
+      ],
+      "phase_error_rad": 3.907985046680551e-14,
+      "release_delta_v_m_s": -537.9098081751144,
+      "resonance_mother_collector": "4:5",
+      "mother_radius_m": 8805817.739142645,
+      "mother_altitude_km": 2427.680739142645,
+      "mother_period_s": 8223.667052121302,
+      "capture_altitude_km": 2257.8892316076513,
+      "reach_m": 169791.50753499503,
+      "body_relative_speed_m_s": 442.33045751513345,
+      "radial_tip_velocity_mismatch_m_s": -312.60347578469646,
+      "lift_to_drag": 1.0,
+      "drag_dv_each_m_s": 6.979266581003511,
+      "radial_hold_acceleration_m_s2": 0.30323304956695996
+    },
+    {
+      "elapsed_s": 28987.670801618617,
+      "orientation_rad": 0.0,
+      "collector_state": [
+        9647135.999627113,
+        -0.0,
+        0.0,
+        5757.486180253043
+      ],
+      "mother_state": [
+        9805145.823291827,
+        -7.204704268600425e-09,
+        4.684939226008789e-12,
+        6375.905321260283
+      ],
+      "passes": [
+        {
+          "pass_number": 1,
+          "perigee_time_s": 3650.0999324455315,
+          "apogee_km": 3387.1682088169064,
+          "perigee_km": 83.90604162804875,
+          "time_s": 7286.798672846995,
+          "apo_orientation_rad": 0.0,
+          "period_s": 7273.397480802926
+        },
+        {
+          "pass_number": 2,
+          "perigee_time_s": 10923.497413248459,
+          "apogee_km": 3347.5542903435007,
+          "perigee_km": 83.90604162804783,
+          "time_s": 14546.887516173145,
+          "apo_orientation_rad": 0.0,
+          "period_s": 7246.780205849372
+        },
+        {
+          "pass_number": 3,
+          "perigee_time_s": 18170.27761909783,
+          "apogee_km": 3308.16517717297,
+          "perigee_km": 83.90604162804595,
+          "time_s": 21780.45074573108,
+          "apo_orientation_rad": 0.0,
+          "period_s": 7220.346253266501
+        },
+        {
+          "pass_number": 4,
+          "perigee_time_s": 25390.62387236433,
+          "apogee_km": 3268.9989996271133,
+          "perigee_km": 83.9060416280441,
+          "time_s": 28987.670801618617,
+          "apo_orientation_rad": 0.0,
+          "period_s": 7194.093858508574
+        }
+      ],
+      "phase_error_rad": 0.0,
+      "release_delta_v_m_s": -692.8023378567459,
+      "resonance_mother_collector": "3:4",
+      "mother_radius_m": 9805145.823291827,
+      "mother_altitude_km": 3427.008823291827,
+      "mother_period_s": 9662.556933872873,
+      "capture_altitude_km": 3268.9989996271133,
+      "reach_m": 158009.82366471365,
+      "body_relative_speed_m_s": 618.4191410072399,
+      "radial_tip_velocity_mismatch_m_s": -515.6714926120403,
+      "lift_to_drag": 0.0,
+      "drag_dv_each_m_s": 6.979266581003511,
+      "radial_hold_acceleration_m_s2": 0.2037393013068085
+    },
+    {
+      "elapsed_s": 28979.487225901863,
+      "orientation_rad": 0.019443313088507393,
+      "collector_state": [
+        9636976.650179124,
+        187398.36967588327,
+        -112.01468193146198,
+        5760.364277009298
+      ],
+      "mother_state": [
+        9794713.015434269,
+        190465.67374420978,
+        -124.01519130021157,
+        6377.491463217949
+      ],
+      "passes": [
+        {
+          "pass_number": 1,
+          "perigee_time_s": 3647.212116081619,
+          "apogee_km": 3378.648529304141,
+          "perigee_km": 83.89349181381054,
+          "time_s": 7284.6407674923785,
+          "apo_orientation_rad": 0.004796295713066942,
+          "period_s": 7267.661780536689
+        },
+        {
+          "pass_number": 2,
+          "perigee_time_s": 10918.471657760723,
+          "apogee_km": 3339.095688530622,
+          "perigee_km": 83.88082060393505,
+          "time_s": 14542.646226151459,
+          "apo_orientation_rad": 0.00963508188722684,
+          "period_s": 7241.084009383747
+        },
+        {
+          "pass_number": 3,
+          "perigee_time_s": 18163.188230843327,
+          "apogee_km": 3299.7673096889202,
+          "perigee_km": 83.86802572896146,
+          "time_s": 21774.200816256896,
+          "apo_orientation_rad": 0.014517149803450168,
+          "period_s": 7214.68913707663
+        },
+        {
+          "pass_number": 4,
+          "perigee_time_s": 25381.545384795212,
+          "apogee_km": 3260.6615301620886,
+          "perigee_km": 83.85510485536885,
+          "time_s": 28979.487225901863,
+          "apo_orientation_rad": 0.019443313088507393,
+          "period_s": 7188.475404120699
+        }
+      ],
+      "phase_error_rad": -2.1316282072803006e-14,
+      "release_delta_v_m_s": -691.6054974906656,
+      "resonance_mother_collector": "3:4",
+      "mother_radius_m": 9796564.715633348,
+      "mother_altitude_km": 3418.427715633348,
+      "mother_period_s": 9649.875230968079,
+      "capture_altitude_km": 3260.661530162087,
+      "reach_m": 157766.1854712606,
+      "body_relative_speed_m_s": 617.2438547145819,
+      "radial_tip_velocity_mismatch_m_s": -514.5198137506504,
+      "lift_to_drag": 1.0,
+      "drag_dv_each_m_s": 6.979266581003511,
+      "radial_hold_acceleration_m_s2": 0.20395792567496418
+    }
+  ],
+  "capture": {
+    "g_each": 0.05,
+    "collector_g": 0.05,
+    "mother_g": 0.005131558548809042,
+    "tension_N": 490332.5,
+    "payout_stopped": true,
+    "altitude_floor_reached": false,
+    "elapsed_min": 21.332211763826063,
+    "final_separation_km": 317.1447929797478,
+    "final_relative_speed_m_s": 31.79371000755545,
+    "peak_payout_m_s": 192.36052958077644,
+    "extracted_work_GJ": 72.11682839049287,
+    "peak_reel_power_MW": 94.32061937066607,
+    "energy_plus_work_error_J": 1.21875,
+    "angular_momentum_relative_error": 2.4424906541753444e-15,
+    "work_length_error_J": 0.005157470703125,
+    "fiber_mass_kg": 298572.28647118504
+  },
+  "launch_cases": [
+    {
+      "offset_km": 100.0,
+      "collector_g": 0.1,
+      "stage_min": 69.2002146377587,
+      "staging_push_m_s": 18.942986683759955,
+      "initial_line_km": 257.4923817588863,
+      "pull_min": 67.94708125235906,
+      "total_min": 137.14729589011776,
+      "target_reached": true,
+      "stop": "target",
+      "min_line_km": 5.04818557210972,
+      "max_line_km": 320.3677240072435,
+      "min_reel_rate_m_s": -664.917646423551,
+      "max_reel_rate_m_s": 665.2059208671527,
+      "release_altitude_km": 2284.678762756279,
+      "release_apogee_km": 2354.666187829817,
+      "release_perigee_km": 83.90604162805248,
+      "energy_work_error_J_kg": 1.7709098756313324e-06,
+      "angular_impulse_error_m2_s": 0.0026450157165527344,
+      "release_state": [
+        8662719.408407437,
+        40858.17739164279,
+        298.52274970673136,
+        6282.616978626024
+      ],
+      "shared_launch_capture_fiber_kg": 603212.9550020419
+    },
+    {
+      "offset_km": -100.0,
+      "collector_g": 0.1,
+      "stage_min": 68.03237152753582,
+      "staging_push_m_s": -19.21358375304044,
+      "initial_line_km": 254.4162108519416,
+      "pull_min": 9.854451096289631,
+      "total_min": 77.88682262382545,
+      "target_reached": true,
+      "stop": "target",
+      "min_line_km": 165.46411883653622,
+      "max_line_km": 262.2484746043745,
+      "min_reel_rate_m_s": -372.3791444292189,
+      "max_reel_rate_m_s": 123.96439874484868,
+      "release_altitude_km": 2353.5872457155324,
+      "release_apogee_km": 2353.6622101088296,
+      "release_perigee_km": 83.90604162805155,
+      "energy_work_error_J_kg": 3.771856427192688e-08,
+      "angular_impulse_error_m2_s": 4.3392181396484375e-05,
+      "release_state": [
+        -7896625.047641627,
+        -3726435.4496187605,
+        2669.1662419525655,
+        -5630.82895292435
+      ],
+      "shared_launch_capture_fiber_kg": 597144.5729423701
+    },
+    {
+      "offset_km": -200.0,
+      "collector_g": 0.05,
+      "stage_min": 67.45093930595424,
+      "staging_push_m_s": -38.70384549535265,
+      "initial_line_km": 505.7110444423413,
+      "pull_min": 19.655225020180023,
+      "total_min": 87.10616432613425,
+      "target_reached": true,
+      "stop": "target",
+      "min_line_km": 505.7110444423413,
+      "max_line_km": 569.7652109759904,
+      "min_reel_rate_m_s": -112.17320922181617,
+      "max_reel_rate_m_s": 249.99783347563212,
+      "release_altitude_km": 2189.587223961426,
+      "release_apogee_km": 2225.5697236284036,
+      "release_perigee_km": 83.90604162805342,
+      "energy_work_error_J_kg": 6.239861249923706e-08,
+      "angular_impulse_error_m2_s": 6.222724914550781e-05,
+      "release_state": [
+        -5332592.726411051,
+        -6705919.265252405,
+        5100.457387188295,
+        -3757.3306217603167
+      ],
+      "shared_launch_capture_fiber_kg": 536398.8485968988
+    },
+    {
+      "offset_km": 100.0,
+      "collector_g": 0.05,
+      "stage_min": 69.2002146377587,
+      "staging_push_m_s": 18.942986683759955,
+      "initial_line_km": 257.4923817588863,
+      "pull_min": 44.693276842465245,
+      "total_min": 113.89349148022394,
+      "target_reached": false,
+      "stop": "600 km line limit",
+      "min_line_km": 159.71016307360065,
+      "max_line_km": 600.0000000000001,
+      "min_reel_rate_m_s": -191.00814819669452,
+      "max_reel_rate_m_s": 369.53943187391104,
+      "release_altitude_km": 3027.610999039326,
+      "release_apogee_km": 4975.738858121161,
+      "release_perigee_km": 2911.705511847172,
+      "energy_work_error_J_kg": 6.100162863731384e-08,
+      "angular_impulse_error_m2_s": 8.96453857421875e-05,
+      "release_state": [
+        4443199.578388619,
+        -8290118.993599518,
+        6128.844390500936,
+        2928.6390031564097
+      ]
+    }
+  ],
+  "fixed_station_four_pass_attempts": [
+    {
+      "lift_to_drag": 0.0,
+      "phase_error_deg": 73.92847119975433
+    },
+    {
+      "lift_to_drag": 1.0,
+      "phase_error_deg": 73.32215828804543
+    }
+  ],
+  "ideal_aligned_acceleration": [
+    {
+      "g": 0.02,
+      "acceleration_min": 45.81591910260233,
+      "stroke_km": 741.0644549339816
+    },
+    {
+      "g": 0.05,
+      "acceleration_min": 18.326367641040928,
+      "stroke_km": 296.42578197359256
+    },
+    {
+      "g": 0.1,
+      "acceleration_min": 9.163183820520464,
+      "stroke_km": 148.21289098679628
+    }
+  ]
+}

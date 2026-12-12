@@ -1,6 +1,9 @@
 # Atmospheric Scoop Divers
 
-Published article: [Actively Cooled Atmospheric Scoop Diver Concept](https://medium.com/@alanse/actively-cooled-atmospheric-scoop-diver-concept-8ae047bc5bb7).
+Published articles recorded in this repository:
+
+- [Actively Cooled Atmospheric Scoop Diver Concept](https://medium.com/@alanse/actively-cooled-atmospheric-scoop-diver-concept-8ae047bc5bb7) — the v1.0.1 design article.
+- [Atmosphere orbital scoop diver literature](https://medium.com/@alanse/atmosphere-orbital-scoop-diver-literature-db3aba700a28) — the separate literature review.
 
 **A reusable orbital factory, fed by Earth's atmosphere.**
 
@@ -8,24 +11,27 @@ The concept was first published on AlanCoding's
 [Atmospheric Scoop Divers page](https://alancoding.github.io/concepts/atmospheric-scoop-divers/).
 This repository develops its engineering description and numerical analysis.
 
-**Current named design: [v1.0.2 — 9 m diameter × 540 m length](docs/V1_0_2.md).**
-The main version document combines numerical evidence, budgets, scale images
-and publication material: deployable front SiC, stationary downstream ammonia
-fins, and one shared radiator. The selected length is not a demonstrated optimum.
+**Current architecture: [v1.0.3 — shared compressed-gas storage](docs/V1_0_3.md).**
+The 9 m × 540 m craft uses a constant-radius receiver, aft side tanks and a
+forward shared product/propellant bank sized for five-day deliveries. The main
+document contains calculated pressures, a volume schematic and the current
+Blender handoff. This architecture is accepted; a new integrated payoff is not
+yet established. [v1.0.2](docs/V1_0_2.md) retains its numerical evidence.
 The [published v1.0.1 reference](docs/publication/V1_0_1.md) remains frozen at
 306.4 days; later model corrections and geometry are not retroactively applied.
 
 The concept is a spacecraft that collects air during repeated 7–8 km/s
-atmospheric passes, transfers it into rear tanks, and makes useful cryogenic
-liquids during the coast. A front SiC rack absorbs entry heat and deploys through the mouth to radiate
+atmospheric passes, transfers it into a low-pressure receiver, and compresses
+it into shared product/propellant tanks during coast. A front SiC rack absorbs entry heat and deploys through the mouth to radiate
 during coast. Downstream aluminum fins stay inside their gas volumes; ammonia
 channels recover their stored heat through one shared radiator. The craft unfolds
-solar arrays and runs its separation and liquefaction plant. Recovered nitrogen and oxygen supply electric propulsion for reboost.
+solar arrays and runs its coast compressor train. Recovered molecular air supplies
+electric propulsion for reboost; product leaves as compressed mixed gas.
 
-![v1.0.2 deployed systems and stowed hull at scale](docs/images/v1_0_2_scale.svg)
+![v1.0.3 connected volumes and tank pressures](docs/images/v1_0_3_volumes.svg)
 
 **Mouth → shock/diffuser → solid precooling rack → compressor wall → rear gas
-storage → coast liquefaction.**
+storage → coast compression → common product/propellant bank.**
 
 The ambition is sustained production from repeated passes, with the spacecraft
 and its thermal inventory reused each orbit. This package asks what that takes:
@@ -53,6 +59,44 @@ Circular delivery/return is an open item, so those two metrics remain distinct.
 Dry mass has no imposed ceiling. The numerical results are conditional on the
 stated component capabilities and flow assumptions; this is a living engineering
 model and design specification.
+
+## Unpublished writing and illustrations
+
+[Illustrated version changes — SVG and PNG](docs/DESIGN_VERSIONS.md#illustrated-design-changes).
+
+These are local design documents, article drafts and standalone investigations;
+they are not additional published articles. Some are ready to explain a result,
+while others retain unresolved design questions. Each numerical result keeps
+its own version and assumptions.
+
+| Material | What it contains | Read / view |
+|---|---|---|
+| **v1.0.2 design** | 9 m × 540 m craft, skin friction, fixed ammonia-cooled fins, one shared radiator, numerical budgets and publication figures | [Main document](docs/V1_0_2.md) |
+| **v1.0.3 design** | Shared compressed-gas product/propellant storage, five-day inventory, pressure/volume trade and provisional physical layout | [Main document](docs/V1_0_3.md), [storage investigation](investigations/storage_v1_0_3/README.md) |
+| **v1.0.4 candidate** | Independently selectable particulate quench and first-stage ejector, with source handoff and focused illustrations; not yet integrated | [Candidate document](docs/V1_0_4_CANDIDATE.md) |
+| **Blender models and illustrations** | Stowed, cutaway, forward-detail and deployed scenes; editable geometry and reproducible renders | [Model instructions](docs/V1_0_3.md#first-blender-model), [source and inputs](illustration/v1_0_3/) |
+| **V2 tether concepts — paused** | Circular trawler background, paired elliptical craft, pusher/reel/capture operations and a circular station serving several collectors | [Consolidated publication draft](docs/publication/V2_TETHER_CONCEPTS.md), [paired calculations](investigations/v2_reel_capture/README.md), [circular-station calculations](investigations/circular_fishing/README.md) |
+| **Why a scoop needs compression** | Atmospheric-column length, density cancellation, cooling and receiver-volume requirements | [Illustrated analytical treatment](modeling/primary/ATMOSPHERIC_COLUMN.md) |
+| **Collection versus propulsion** | Attribution of shared solar/battery mass and payoff; collector-only and continuous-thrust paper comparisons | [Subsystem payoff](investigations/subsystem_payoff/README.md), [collector-only metrics](investigations/collector_metrics/README.md) |
+| **Cooling architecture and materials** | Fixed thermal stores and coast coolant recovery; phase-change cores and alternative cooling paths | [Fixed-store concept](docs/V1_1_FIXED_THERMAL_STORES.md), [PCM material survey](docs/PHASE_CHANGE_COOLERS.md), [cooling comparisons](investigations/cooling_options/README.md) |
+| **Earlier concept and abandoned article draft** | Clarified LN₂-mixing/door concept and the original 278-day publication kit; not the current design | [v1.0.0-alpha retrospective](docs/publication/V1_0_0_ALPHA.md), [v1.0.0 draft](docs/publication/V1_0_0_ARCHIVE.md) |
+| **Literature source notes** | Detailed source comparison behind the already-published literature article | [Comparison notes](docs/publication/LITERATURE_COMPARISON.md) |
+
+The complete supporting collections are linked here so the smaller writeups
+remain discoverable without duplicating every technical page in this README:
+
+- [All investigations](investigations/README.md): compressor and cooler studies,
+  orbital/reboost trades, geometry and packing, chemistry, structural screens,
+  numerical stability, optimizer performance and Jacobian caching. This catalog
+  also retains evidence supporting the published v1.0.1 design.
+- [All subsystem modeling dossiers](modeling/README.md): equations, component
+  references, capability assumptions and model-development specifications.
+- [Version/publication index](docs/publication/README.md),
+  [version roadmap](docs/VERSION_ROADMAP.md) and
+  [source bibliography](docs/SOURCES.md).
+
+Generated `.blend` files and large previews are local, ignored outputs; the
+linked Blender instructions identify their folder and reproduction commands.
 
 ## The orbit is part of the machine
 
@@ -212,8 +256,8 @@ The [gas-reserve and rack-spacing study](investigations/feed_pitch/RESULTS.md) a
 - [Staged refinement](investigations/staged_refinement/README.md): active gas bypass first, then gated pressure-loss, pitch and radius releases.
 - [Earlier joint radius/pitch experiment](investigations/rack_radius/RESULTS.md): retained research, not the active reference.
 
-Publication assets for the current snapshot: [v1.0.1 design and publication reference](docs/publication/V1_0_1.md), including selected-reference figures, numerical tables and the valve-only layout.
+Publication assets for the published snapshot: [v1.0.1 design and publication reference](docs/publication/V1_0_1.md), including selected-reference figures, numerical tables and the valve-only layout.
 
-Accepted v1.0.1 publication reference: **306.4 days operating-orbit payoff**, with a 125 m valve-connected reserve. The 46-variable constrained solve completed successfully. See the [results and validation](investigations/valve_reserve/README.md) and [current scale drawing](docs/images/v1_perigee_scale.svg). The 275.7-day boosted-reserve candidate is [rejected and archived](docs/design_archive/v1.0.1_rejected_boosted/README.md). Circular-apogee delivery remains unmodeled.
+Accepted v1.0.1 publication reference: **306.4 days operating-orbit payoff**, with a 125 m valve-connected reserve. The 46-variable constrained solve completed successfully. See the [results and validation](investigations/valve_reserve/README.md) and [v1.0.1 scale drawing](docs/images/v1_perigee_scale.svg). The 275.7-day boosted-reserve candidate is [rejected and archived](docs/design_archive/v1.0.1_rejected_boosted/README.md). Circular-apogee delivery remains unmodeled.
 
 Development work, dependencies and acceptance criteria are tracked in the [GitHub issue queue](https://github.com/AlanCoding/atmo-scoops/issues). The [implemented staged worksheet](investigations/design_worksheet/README.md) and subsequent investigations are development results; the published v1.0.1 snapshot remains frozen.

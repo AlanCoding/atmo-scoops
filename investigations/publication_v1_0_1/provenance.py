@@ -35,6 +35,19 @@ def require_canonical_source(path,manifest_path=MANIFEST,root=ROOT):
 def check(manifest_path=MANIFEST,root=ROOT):
     m=json.loads(Path(manifest_path).read_text())
     errors=verify_records(m['sources']+m['generators']+m['assets']+m['tables'],root)
+    # Retired handoffs must not be silently recreated by a stale generator.
+    # Their replacement remains part of the reviewed publication contract.
+    for retired in m.get('retired_records',[]):
+        if (root/retired['path']).exists():
+            errors.append('Retired asset unexpectedly restored: '+retired['path'])
+        replacement=root/retired['replacement_document']
+        if not replacement.is_file():
+            errors.append('Missing retirement replacement: '+retired['replacement_document'])
+        else:
+            headings=re.findall(r'^#+ (.+)$',replacement.read_text(),re.MULTILINE)
+            anchors=[re.sub(r'[^a-z0-9 -]','',h.lower()).replace(' ','-') for h in headings]
+            if retired['replacement_anchor'] not in anchors:
+                errors.append('Missing retirement replacement anchor: '+retired['replacement_anchor'])
     actual=direct_figures(m['publication_document'],root)
     expected=sorted(x['path'] for x in m['assets'])
     if actual!=expected:errors.append('Publication figure links differ from the reviewed manifest')

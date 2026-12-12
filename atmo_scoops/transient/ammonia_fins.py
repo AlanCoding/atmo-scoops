@@ -130,7 +130,7 @@ class AmmoniaFins:
 
     def prepare(self,d,c,hardware):
         hw=copy.deepcopy(hardware);p=hw['stage_packing'];g=hw['geometry'];s=self.spec
-        if d.propellant_storage!='valve' or d.rack_loss_mode!='power_only' or d.rack_flow_layout!='parallel_plates':raise ValueError('Fin loop requires valve reserve and plate power-loss model')
+        if d.propellant_storage not in ('valve','gas') or d.rack_loss_mode!='power_only' or d.rack_flow_layout!='parallel_plates':raise ValueError('Fin loop requires gas reserve and plate power-loss model')
         if tuple(d.materials[1:])!=('aluminum',)*4:raise ValueError('Four aluminum downstream banks required')
         old=copy.deepcopy(g);shapes=[self.shape(g[i],d,c,i-1) for i in (1,2,3)]
         increments=[0.]+[max(0.,z['depth_m']-g[i]['installed_rack_depth_m']) for i,z in zip((1,2,3),shapes)]
@@ -174,7 +174,7 @@ class AmmoniaFins:
         p.update(aft_required_m3=required,aft_spare_m3=p['aft_displacement_m3']-required,aft_utilization=required/p['aft_displacement_m3'])
         for i in (1,2,3):p['front_mechanisms_m3'][i]=0.
         masses=hw['masses_kg'];masses['rack_mechanisms']-=removed
-        masses['pressure_vessels']=sum(shell(rad,g[i]['depth_m'],d.rated_pressure_Pa[i-1],c.head_depth_m) for i in (1,2,3))+shell(radius,L,d.rated_pressure_Pa[-1],c.head_depth_m)+hw['gas_system']['shell_and_support_kg']+p.get('coast_machinery_bay',{}).get('duct_mass_kg',0.)
+        masses['pressure_vessels']=sum(shell(rad,g[i]['depth_m'],d.rated_pressure_Pa[i-1],c.head_depth_m) for i in (1,2,3))+shell(radius,L,d.rated_pressure_Pa[-1],c.head_depth_m)+(hw['gas_system']['shell_and_support_kg'] if d.propellant_storage=='valve' else 0.)+p.get('coast_machinery_bay',{}).get('duct_mass_kg',0.)
         masses['fixed_cooling_hardware']=sum(z['dry_hardware_kg'] for z in shapes)
         masses['fixed_cooling_inventory']=sum(z['inventory_kg'] for z in shapes)
         masses['margin']=sum(v for k,v in masses.items() if k!='margin')*c.margin;hw['dry_kg']=sum(masses.values())

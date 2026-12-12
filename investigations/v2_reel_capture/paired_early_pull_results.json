@@ -1,0 +1,435 @@
+{
+  "scope": "One finite preparation and encounter; no retrieval or repeating-cycle closure",
+  "source": {
+    "source": "investigations/ammonia_fins/cycles/orbit_tight10.json",
+    "source_sha256": "e6450bcde47da873364d470d03fbcfa908d0d485e7408d4474cf1f29bcb3fce1",
+    "perigee_km": 83.90604162805026,
+    "apogee_km": 1314.3258809420179,
+    "period_s": 5925.268824551243,
+    "collector_mass_kg": 2435907.118881273,
+    "prescribed_drag_impulse_Ns": 6979266.581003511,
+    "force_endpoint_N": 0.9050376604569755,
+    "release_radial_angular_rate_deg_min": 4.306780206731517
+  },
+  "prescribed_drag_impulse_Ns": 4127360.548900089,
+  "solve": {
+    "success": true,
+    "evaluations": 62,
+    "scaled_residual_norm": 6.2571443517121025e-06
+  },
+  "selected": {
+    "inputs": {
+      "x": [
+        151.81196177659731,
+        5.068583977959473,
+        159.23106237482673,
+        3490.9127416653364
+      ],
+      "apogee_km": 10000.0,
+      "drift_s": 600.0,
+      "pusher_nominal_stroke_m": 2000.0,
+      "initial_center_distance_m": 1000.0,
+      "mass_each_kg": 1000000.0,
+      "relative_pull_acceleration_m_s2": 0.05
+    },
+    "service_complete_min": -90.95304919632748,
+    "initial_cm_apogee_min": -100.95304919632748,
+    "events": [
+      {
+        "name": "push",
+        "start_min": -90.95304919632748,
+        "end_min": -90.53437041800133,
+        "duration_s": 25.120726699568877,
+        "start": {
+          "separation_km": 1.0000000000000155,
+          "length_rate_m_s": 4.3414907588411354e-13,
+          "relative_speed_m_s": 0.23065990907411565
+        },
+        "end": {
+          "separation_km": 2.999985126803147,
+          "length_rate_m_s": 159.22913268233984,
+          "relative_speed_m_s": 159.22915241168644
+        },
+        "maximum_separation_km": 2.9999851268031477,
+        "stroke_m": 1999.985126803132,
+        "force_per_craft_N": 3169316.403126995,
+        "acceleration_each_g": 0.32318033203254887,
+        "net_mechanical_work_GJ": 6.338585668347143,
+        "peak_motoring_MW": 504.64750206582414,
+        "peak_regeneration_MW": 0.0,
+        "initial_state": [
+          -16110689.843087403,
+          -2222263.176161384,
+          892.8757625771608,
+          -3663.6231303548843,
+          -16110216.311573965,
+          -2223143.9530376596,
+          893.0789224913573,
+          -3663.5139056190515,
+          0.0
+        ],
+        "final_state": [
+          -16088263.89158554,
+          -2313350.0752398944,
+          892.547411911115,
+          -3588.2896900872865,
+          -16086835.547577884,
+          -2315988.2079425524,
+          968.4288179975106,
+          -3728.275172149162,
+          6338585668.347143
+        ]
+      },
+      {
+        "name": "drift",
+        "start_min": -90.53437041800133,
+        "end_min": -80.53437041800133,
+        "duration_s": 600.0,
+        "start": {
+          "separation_km": 2.999985126803147,
+          "length_rate_m_s": 159.22913268233984,
+          "relative_speed_m_s": 159.22915241168644
+        },
+        "end": {
+          "separation_km": 98.08508268412136,
+          "length_rate_m_s": 156.90203874649376,
+          "relative_speed_m_s": 156.90856554191836
+        },
+        "maximum_separation_km": 98.08508268412136,
+        "stroke_m": 95085.09755731821,
+        "force_per_craft_N": 0.0,
+        "acceleration_each_g": 0.0,
+        "net_mechanical_work_GJ": 0.0,
+        "peak_motoring_MW": 0.0,
+        "peak_regeneration_MW": 0.0,
+        "initial_state": [
+          -16088263.89158554,
+          -2313350.0752398944,
+          892.547411911115,
+          -3588.2896900872865,
+          -16086835.547577884,
+          -2315988.2079425524,
+          968.4288179975106,
+          -3728.275172149162,
+          6338585668.347143
+        ],
+        "final_state": [
+          -15282958.80967772,
+          -4414785.689267848,
+          1793.789145606017,
+          -3394.2989752511285,
+          -15235791.177566033,
+          -4500785.095813053,
+          1870.4957670839094,
+          -3531.1799168093667,
+          6338585668.347143
+        ]
+      },
+      {
+        "name": "pull",
+        "start_min": -80.53437041800133,
+        "end_min": -22.352491390245728,
+        "duration_s": 3490.9127416653364,
+        "start": {
+          "separation_km": 98.08508268412136,
+          "length_rate_m_s": 156.90203874649376,
+          "relative_speed_m_s": 156.90856554191836
+        },
+        "end": {
+          "separation_km": 260.81436280119533,
+          "length_rate_m_s": 78.35337464252106,
+          "relative_speed_m_s": 161.8993771215264
+        },
+        "maximum_separation_km": 271.1203935546889,
+        "stroke_m": 162729.280117074,
+        "force_per_craft_N": 25000.0,
+        "acceleration_each_g": 0.002549290532444821,
+        "net_mechanical_work_GJ": -4.068232002927096,
+        "peak_motoring_MW": 0.7931378023760286,
+        "peak_regeneration_MW": 3.922550968662344,
+        "initial_state": [
+          -15282958.80967772,
+          -4414785.689267848,
+          1793.789145606017,
+          -3394.2989752511285,
+          -15235791.177566033,
+          -4500785.095813053,
+          1870.4957670839094,
+          -3531.1799168093667,
+          6338585668.347143
+        ],
+        "final_state": [
+          319165.7724217933,
+          -9062561.283809895,
+          6599.4373748731905,
+          3080.923196648729,
+          329087.87567076384,
+          -9323186.846083649,
+          6460.844472771062,
+          2997.2367831800657,
+          2270353665.420047
+        ]
+      }
+    ],
+    "release_min": -22.352491390245728,
+    "release_state": [
+      319165.7724217933,
+      -9062561.283809895,
+      6599.4373748731905,
+      3080.923196648729,
+      329087.87567076384,
+      -9323186.846083649,
+      6460.844472771062,
+      2997.2367831800657,
+      2270353665.420047
+    ],
+    "prescribed_drag_impulse_Ns": 4127360.548900089,
+    "collector_actual_perigee_km": 83.90604163148626,
+    "mother_perigee_km": 219.9999999964284,
+    "collector_post_drag_apogee_km": 9972.941832283668,
+    "encounter_min": 101.03200588989311,
+    "encounter_altitude_km": 9972.94183228367,
+    "encounter_separation_m": 1000.0060349999877,
+    "encounter_speed_m_s": 94.95215287710626,
+    "collector_encounter_state": [
+      -16348892.334218515,
+      267391.8915864062,
+      -60.77220300252051,
+      -3715.737967620553
+    ],
+    "mother_encounter_state": [
+      -16348612.51075193,
+      266431.8338289852,
+      -151.93124771637042,
+      -3742.3074972147265
+    ],
+    "checks": {
+      "connected_energy_work_error_J": 0.38088560104370117,
+      "connected_angular_momentum_relative_error": 1.3244474561401955e-14,
+      "closest_epoch_offset_s": 5.57399180252105e-05,
+      "closest_separation_m": 1000.0060350079156,
+      "sampled_clearance_before_last_30s_m": 3019.0945569678247
+    }
+  },
+  "tight": {
+    "inputs": {
+      "x": [
+        151.81196177659731,
+        5.068583977959473,
+        159.23106237482673,
+        3490.9127416653364
+      ],
+      "apogee_km": 10000.0,
+      "drift_s": 600.0,
+      "pusher_nominal_stroke_m": 2000.0,
+      "initial_center_distance_m": 1000.0,
+      "mass_each_kg": 1000000.0,
+      "relative_pull_acceleration_m_s2": 0.05
+    },
+    "service_complete_min": -90.95304919186252,
+    "initial_cm_apogee_min": -100.95304919186252,
+    "events": [
+      {
+        "name": "push",
+        "start_min": -90.95304919186252,
+        "end_min": -90.53437041353638,
+        "duration_s": 25.120726699568877,
+        "start": {
+          "separation_km": 1.0000000000000155,
+          "length_rate_m_s": 4.3414907588411354e-13,
+          "relative_speed_m_s": 0.23065990907411565
+        },
+        "end": {
+          "separation_km": 2.99998512678937,
+          "length_rate_m_s": 159.22913268248394,
+          "relative_speed_m_s": 159.2291524118328
+        },
+        "maximum_separation_km": 2.99998512678937,
+        "stroke_m": 1999.9851267893541,
+        "force_per_craft_N": 3169316.403126995,
+        "acceleration_each_g": 0.32318033203254887,
+        "net_mechanical_work_GJ": 6.338585668350756,
+        "peak_motoring_MW": 504.647502066281,
+        "peak_regeneration_MW": 0.0,
+        "initial_state": [
+          -16110689.843087403,
+          -2222263.176161384,
+          892.8757625771608,
+          -3663.6231303548843,
+          -16110216.311573965,
+          -2223143.9530376596,
+          893.0789224913573,
+          -3663.5139056190515,
+          0.0
+        ],
+        "final_state": [
+          -16088263.891586633,
+          -2313350.075240494,
+          892.5474118509616,
+          -3588.28969011981,
+          -16086835.547576793,
+          -2315988.2079419536,
+          968.4288180576643,
+          -3728.2751721166373,
+          6338585668.350757
+        ]
+      },
+      {
+        "name": "drift",
+        "start_min": -90.53437041353638,
+        "end_min": -80.53437041353638,
+        "duration_s": 600.0,
+        "start": {
+          "separation_km": 2.99998512678937,
+          "length_rate_m_s": 159.22913268248394,
+          "relative_speed_m_s": 159.2291524118328
+        },
+        "end": {
+          "separation_km": 98.08508268501052,
+          "length_rate_m_s": 156.90203875046782,
+          "relative_speed_m_s": 156.90856554593478
+        },
+        "maximum_separation_km": 98.08508268501052,
+        "stroke_m": 95085.09755822115,
+        "force_per_craft_N": 0.0,
+        "acceleration_each_g": 0.0,
+        "net_mechanical_work_GJ": 0.0,
+        "peak_motoring_MW": 0.0,
+        "peak_regeneration_MW": 0.0,
+        "initial_state": [
+          -16088263.891586633,
+          -2313350.075240494,
+          892.5474118509616,
+          -3588.28969011981,
+          -16086835.547576793,
+          -2315988.2079419536,
+          968.4288180576643,
+          -3728.2751721166373,
+          6338585668.350757
+        ],
+        "final_state": [
+          -15282958.80971538,
+          -4414785.689288001,
+          1793.7891455434133,
+          -3394.298975283903,
+          -15235791.177528366,
+          -4500785.095792905,
+          1870.4957671465206,
+          -3531.179916776576,
+          6338585668.350757
+        ]
+      },
+      {
+        "name": "pull",
+        "start_min": -80.53437041353638,
+        "end_min": -22.352491385780773,
+        "duration_s": 3490.9127416653364,
+        "start": {
+          "separation_km": 98.08508268501052,
+          "length_rate_m_s": 156.90203875046782,
+          "relative_speed_m_s": 156.90856554593478
+        },
+        "end": {
+          "separation_km": 260.81436233656234,
+          "length_rate_m_s": 78.35337396070624,
+          "relative_speed_m_s": 161.899376919976
+        },
+        "maximum_separation_km": 271.1203935577147,
+        "stroke_m": 162729.2796515518,
+        "force_per_craft_N": 25000.0,
+        "acceleration_each_g": 0.002549290532444821,
+        "net_mechanical_work_GJ": -4.068231991288744,
+        "peak_motoring_MW": 0.7931378088556215,
+        "peak_regeneration_MW": 3.9225509687616955,
+        "initial_state": [
+          -15282958.80971538,
+          -4414785.689288001,
+          1793.7891455434133,
+          -3394.298975283903,
+          -15235791.177528366,
+          -4500785.095792905,
+          1870.4957671465206,
+          -3531.179916776576,
+          6338585668.350757
+        ],
+        "final_state": [
+          319165.7721956744,
+          -9062561.284052797,
+          6599.437374883775,
+          3080.9231964282762,
+          329087.8758918492,
+          -9323186.845844556,
+          6460.844472758333,
+          2997.2367833881417,
+          2270353677.062012
+        ]
+      }
+    ],
+    "release_min": -22.352491385780773,
+    "release_state": [
+      319165.7721956744,
+      -9062561.284052797,
+      6599.437374883775,
+      3080.9231964282762,
+      329087.8758918492,
+      -9323186.845844556,
+      6460.844472758333,
+      2997.2367833881417,
+      2270353677.062012
+    ],
+    "prescribed_drag_impulse_Ns": 4127360.4106159853,
+    "collector_actual_perigee_km": 83.90604183620401,
+    "mother_perigee_km": 219.99999979249202,
+    "collector_post_drag_apogee_km": 9972.941943709975,
+    "encounter_min": 101.03200662800946,
+    "encounter_altitude_km": 9972.941943709975,
+    "encounter_separation_m": 1000.2065624021396,
+    "encounter_speed_m_s": 94.95209387696525,
+    "collector_encounter_state": [
+      -16348892.445467832,
+      267391.90331898676,
+      -60.772204899742384,
+      -3715.7379458664705
+    ],
+    "mother_encounter_state": [
+      -16348612.517018046,
+      266431.66729046404,
+      -151.93118148694398,
+      -3742.307498350358
+    ],
+    "checks": {
+      "connected_energy_work_error_J": 0.1863422393798828,
+      "connected_angular_momentum_relative_error": 4.458535990966995e-15,
+      "closest_epoch_offset_s": 0.0005271838444969035,
+      "closest_separation_m": 1000.2065610520174,
+      "sampled_clearance_before_last_30s_m": 3019.206944355808
+    }
+  },
+  "capture_payout": {
+    "g_each": 0.01,
+    "collector_g": 0.01,
+    "mother_g": 0.01,
+    "tension_N": 98066.5,
+    "payout_stopped": true,
+    "altitude_floor_reached": false,
+    "elapsed_min": 8.377318120042165,
+    "final_separation_km": 24.196922710557335,
+    "final_relative_speed_m_s": 4.243936946463478,
+    "peak_payout_m_s": 85.44881755249881,
+    "extracted_work_GJ": 2.2748404291643096,
+    "peak_reel_power_MW": 8.379666466512123,
+    "energy_plus_work_error_J": 0.03515625,
+    "angular_momentum_relative_error": 8.881784197001252e-16,
+    "work_length_error_J": 0.008060723543167114
+  },
+  "script_sha256": "3e715c5bce803d9c9c5a562a6380b6f3b3797e3a677acdbb4468dc52d0077ba5",
+  "assumptions": [
+    "Equal constant 1000 t point masses; massless line and ideal axial actuators",
+    "No mother thrust during the calculated arc; later restoration still required",
+    "Ten-minute pre-departure service allowance; not a thermal/service simulation",
+    "Capture/skin drag pulse recomputed on each released osculating orbit with inherited hull/atmosphere assumptions; no feedback from trajectory perturbation inside the pass",
+    "Initial 1 km center spacing is an unresolved service/pusher interface geometry",
+    "The 2 km effective pusher stroke is not a qualified telescopic pole design",
+    "Return is a 1 km close pass, not the separate zero-speed distant lasso example"
+  ]
+}

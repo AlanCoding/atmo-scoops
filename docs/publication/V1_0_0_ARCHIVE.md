@@ -19,6 +19,10 @@ in the post. The tone can be enthusiastic about the machine and exact about
 what the numbers mean. No need to narrate every intermediate design or solver
 problem.
 
+![Design decision detail](../images/version_1_0_0_decision.svg)
+
+[PNG](../images/version_1_0_0_decision.png)
+
 ## Pictures to use, in reading order
 
 - **Opening: [dive/coast overview SVG](../images/v1_overview.svg).** Caption:

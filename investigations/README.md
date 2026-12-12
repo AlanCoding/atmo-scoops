@@ -1,8 +1,13 @@
 # Design investigations
 
+- [v2 paired release and retrieval](v2_reel_capture/README.md): late-return and distant-lasso orbital screens, pusher separation sensitivity, and the earlier 260 km /15-minute catch/load comparison. Current direction uses module exchange; a controlled service-to-service cycle remains unsolved.
+- [Circular-station fishing](circular_fishing/README.md): direct launch, four collectors, 4:5 and 3:4 phase closure, L/D = 1, ideal capture payout and Kevlar mass. Consolidated narrative in the [v2 publication draft](../docs/publication/V2_TETHER_CONCEPTS.md).
+
 - [v1.0.2 ammonia-fin calculation and validation](ammonia_fins/README.md): fresh-Jacobian constrained search, finite coast recovery, one shared radiator and discrete packing at the selected 9 m × 540 m dimensions. [Main design/publication document](../docs/V1_0_2.md).
 
 - [Cycle performance](cycle_performance/README.md): measured RHS/Jacobian costs and an exact-trajectory reporting cleanup.
+
+- [Persisted response Jacobians](jacobian_reuse/README.md): exact-point restart caching, matched constrained-search comparison, and the distinction from reusing derivatives after a design change.
 
 - [Turbulent skin-friction comparison](turbulent_skin/RESULTS.md): 9 m Reynolds numbers, corrected constrained length search and a separate uncorrected stress diagnostic.
 
@@ -16,7 +21,7 @@
 
 - [Inlet angular momentum and attitude error](attitude_flux/README.md): exact capture conservation, saved-admission moment coefficient and corrective-torque scale; no assumed aerodynamic or controlled-flight stability.
 
-- [Discrete packaging and deployment analysis](packaged_geometry/README.md): collision checks, mass/inertia and the rejected radial solar fan. Scene construction uses the [v1.0.2 Blender handoff](../docs/V1_0_2.md#blender-handoff).
+- [Discrete packaging and deployment analysis](packaged_geometry/README.md): collision checks, mass/inertia and the rejected radial solar fan. New scene construction uses the [v1.0.3 Blender handoff](../docs/V1_0_3.md#blender-handoff).
 
 - [Retained cooling options](cooling_options/README.md): current-cycle LN2 mass/energy accounting, stage-temperature matching, and separate PCM/once-through/v1.1 model boundaries.
 - [Radial PCM accessibility](pcm_accessibility/README.md): conserved moving-front conduction, sensible and Stefan limits, finite pulse access and recovery; no new spacecraft payoff.
@@ -162,3 +167,5 @@ General component calculations and annotated references live in
 - [Finite-thrust circularization and return attempt](apogee_departure/TRANSFER.md): repeatable outbound integration, exhausted return fuel and a retained bounded failure; no delivered payoff.
 
 - [Capacity-scaled length and equipment headroom](length_survey/README.md): existing physical architecture, variable length and matched perigee, complete-cycle validation before payoff reporting.
+
+- [High-pressure product/propellant storage and compressor sizing](storage_v1_0_3/README.md): five-pass product/shared storage studies plus a coupled, constrained comparison of compact high-pressure and valve-only reserves, with matched compressor sizing and independent cycle/packing checks.

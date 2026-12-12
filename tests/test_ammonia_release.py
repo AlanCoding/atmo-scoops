@@ -9,7 +9,7 @@ from investigations.ammonia_fins.release import Forward,STEPS
 def synthetic_forward():
     # No integration or multiprocessing: nonlinear response whose local slope
     # is known, plus an unrelated trial that must not mutate the active matrix.
-    f=Forward.__new__(Forward);f.jac_key=None;f.jac_value=None;f.jacobians=[]
+    f=Forward.__new__(Forward);f.jac_key=None;f.jac_value=None;f.jacobians=[];f.persisted=None
     f.save=lambda:None
     f.records=lambda points,kind:[dict(x=np.asarray(x)) for x in points]
     f.values=lambda r:np.r_[np.dot(r['x'],r['x']),np.sin(r['x'])]

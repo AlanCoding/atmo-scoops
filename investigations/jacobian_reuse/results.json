@@ -1,0 +1,224 @@
+{
+  "scope": "Single matched eight-variable exact-point restart experiment, not nearby-point transport or a design-change speedup",
+  "date": "2026-12-05",
+  "model_sha256": "c221c9a1a10f07b623e211a05fadc7e746d3cd55b8458d2047f9485c77f3e0ab",
+  "implementation_context_at_benchmark": {
+    "sources_sha256": "dea7d07435250bad8671a6fe81bf7797078f619c233b147695430df8c05b1837",
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "CoolProp": "8.0.0",
+    "CoolProp_revision": "ae81610e7d23efc57f9d051c8e70a4d66e87537f",
+    "platform": "x86_64"
+  },
+  "dimensions": {
+    "coordinates": 8,
+    "outputs": 135
+  },
+  "start_x": [
+    60.0,
+    5.278564769889179,
+    0.7516103380314543,
+    0.867542174142087,
+    1.0909362681417019,
+    333.48036129959615,
+    0.9732332938949726,
+    -0.08983487367199283,
+    1316.662971010458
+  ],
+  "selected_x": [
+    60.0,
+    5.2793976361282695,
+    0.7493745764216757,
+    0.870100994277134,
+    1.091836600062667,
+    333.31449002437455,
+    0.9756929250834347,
+    -0.09010449443003954,
+    1314.3258809420179
+  ],
+  "setup": {
+    "start_x": [
+      60.0,
+      5.278564769889179,
+      0.7516103380314543,
+      0.867542174142087,
+      1.0909362681417019,
+      333.48036129959615,
+      0.9732332938949726,
+      -0.08983487367199283,
+      1316.662971010458
+    ],
+    "start_days": 415.54766336406027,
+    "model_sha256": "c221c9a1a10f07b623e211a05fadc7e746d3cd55b8458d2047f9485c77f3e0ab",
+    "imported_J_exactly_matches_archived": true,
+    "imported_anchors": 1,
+    "common_cached_points": 142,
+    "removed_full_step_probes": 16,
+    "common_cache_sha256": "04b6c053534720f67b4537973cdaaea0d689cc336278cef9697f3bd0eb8786b9",
+    "setup": "Restart with accepted/trial/half-step records retained; full-step derivative probes pruned in BOTH arms. Only the first exact anchor matrix is imported.",
+    "nearby_transport_screen": {
+      "objective_error_days": 4.7419926147540536e-05,
+      "equality_errors": [
+        -0.00036097440902869917,
+        1.4921775484021782e-05,
+        -2.1681811523090533e-05
+      ],
+      "maximum_inequality_error": 0.009971752472921924,
+      "largest_error_output": "constraint:battery_MJ:0:upper",
+      "actual_min_inequality": -0.00997175247292037
+    }
+  },
+  "runs": {
+    "fresh": {
+      "wall_seconds": 508.13448185194284,
+      "invocation_seconds": 508.2281328730169,
+      "new_integrations": 16,
+      "evaluated_points": 22,
+      "solver_iterations": 2,
+      "success": true,
+      "solver_message": "Optimization terminated successfully",
+      "payoff_days": 415.39972944091255,
+      "equalities": [
+        -0.00044034583520594875,
+        2.1827849843761183e-05,
+        -3.317627754988368e-05
+      ],
+      "minimum_inequality": 9.999999999988719e-09,
+      "numerical_step_bound_hits": [],
+      "half_step_checks": [
+        {
+          "variable": "downstream mass factor",
+          "thermal_relative_slope_change": 0.003623100887786978
+        },
+        {
+          "variable": "cold radiator factor",
+          "thermal_relative_slope_change": 0.018732578817357345
+        },
+        {
+          "variable": "apogee km",
+          "thermal_relative_slope_change": 0.001904160161896712
+        }
+      ],
+      "matrix_requests": 2,
+      "reused_matrices": 0,
+      "fresh_matrices": 2,
+      "capture_fraction": 0.9998484535516451,
+      "packing_utilization": 0.7424841605760814,
+      "package_collisions": 0,
+      "algorithm_sha256": "2f96d9a134f99b29c4659fd56c6fd8fe1a3b121cad1a0d5fddceb484d8353bf4",
+      "derivative_matrices_sha256": "439559e5e2c704a39d22497ea2f05fd2612c89e704d65e7b217508dcc1190431"
+    },
+    "reuse": {
+      "wall_seconds": 274.6380164519651,
+      "invocation_seconds": 274.68918468401534,
+      "new_integrations": 8,
+      "evaluated_points": 14,
+      "solver_iterations": 2,
+      "success": true,
+      "solver_message": "Optimization terminated successfully",
+      "payoff_days": 415.39972944091255,
+      "equalities": [
+        -0.00044034583520594875,
+        2.1827849843761183e-05,
+        -3.317627754988368e-05
+      ],
+      "minimum_inequality": 9.999999999988719e-09,
+      "numerical_step_bound_hits": [],
+      "half_step_checks": [
+        {
+          "variable": "downstream mass factor",
+          "thermal_relative_slope_change": 0.003623100887786978
+        },
+        {
+          "variable": "cold radiator factor",
+          "thermal_relative_slope_change": 0.018732578817357345
+        },
+        {
+          "variable": "apogee km",
+          "thermal_relative_slope_change": 0.001904160161896712
+        }
+      ],
+      "matrix_requests": 2,
+      "reused_matrices": 1,
+      "fresh_matrices": 1,
+      "capture_fraction": 0.9998484535516451,
+      "packing_utilization": 0.7424841605760814,
+      "package_collisions": 0,
+      "algorithm_sha256": "2f96d9a134f99b29c4659fd56c6fd8fe1a3b121cad1a0d5fddceb484d8353bf4",
+      "derivative_matrices_sha256": "439559e5e2c704a39d22497ea2f05fd2612c89e704d65e7b217508dcc1190431"
+    },
+    "warm": {
+      "wall_seconds": 17.837572352029383,
+      "invocation_seconds": 17.942688894981984,
+      "new_integrations": 0,
+      "evaluated_points": 22,
+      "solver_iterations": 2,
+      "success": true,
+      "solver_message": "Optimization terminated successfully",
+      "payoff_days": 415.39972944091255,
+      "equalities": [
+        -0.00044034583520594875,
+        2.1827849843761183e-05,
+        -3.317627754988368e-05
+      ],
+      "minimum_inequality": 9.999999999988719e-09,
+      "numerical_step_bound_hits": [],
+      "half_step_checks": [
+        {
+          "variable": "downstream mass factor",
+          "thermal_relative_slope_change": 0.003623100887786978
+        },
+        {
+          "variable": "cold radiator factor",
+          "thermal_relative_slope_change": 0.018732578817357345
+        },
+        {
+          "variable": "apogee km",
+          "thermal_relative_slope_change": 0.001904160161896712
+        }
+      ],
+      "matrix_requests": 2,
+      "reused_matrices": 0,
+      "fresh_matrices": 2,
+      "capture_fraction": 0.9998484535516451,
+      "packing_utilization": 0.7424841605760814,
+      "package_collisions": 0,
+      "algorithm_sha256": "2f96d9a134f99b29c4659fd56c6fd8fe1a3b121cad1a0d5fddceb484d8353bf4",
+      "derivative_matrices_sha256": "439559e5e2c704a39d22497ea2f05fd2612c89e704d65e7b217508dcc1190431"
+    }
+  },
+  "comparison": {
+    "all_endpoints_identical": true,
+    "all_response_matrices_identical": true,
+    "wall_time_reduction_fraction": 0.4595170643585895,
+    "speed_ratio": 1.8501971737798977,
+    "saved_integrations": 8,
+    "note": "Fresh/reuse both lack full-step probe records; warm retains them. Initial matrix construction and tighter validation are excluded from search time. No concurrent simulation/test campaigns were launched during timed searches; one pair, not a statistical timing study."
+  },
+  "tighter_replay": {
+    "nodes": 10,
+    "rtol": 1e-09,
+    "max_step_s": 2.5,
+    "feasible": true,
+    "payoff_days": 415.40035547987867,
+    "payoff_difference_days": 0.0006260389661179033,
+    "equalities": [
+      -0.0016616604877794528,
+      0.00013425910266015681,
+      -0.00011407498220512705
+    ],
+    "minimum_inequality": -0.0017592829348762606,
+    "capture_fraction": 0.99984843984293,
+    "maximum_solid_recurrence_K": 0.45079167732069436,
+    "maximum_coolant_recurrence_K": 0.08848126043773163,
+    "input_sha256": "5da3746e4f3954623ce12092c324934d89974e4a7734c2aad9a8e830ae2a6417",
+    "validation": "One fresh tighter replay serves all three exactly identical endpoint inputs; it is not reused from the archived campaign."
+  },
+  "limitations": [
+    "Exact-point cache invalidates after equation/property/geometry/output-schema changes.",
+    "An existing complete evaluation cache is faster still; matrix caching mainly supports compact restarts.",
+    "No nearby derivative transport, selective refresh, or pressure-storage optimization is claimed.",
+    "Numerical convergence and replay do not qualify the engineering assumptions."
+  ]
+}

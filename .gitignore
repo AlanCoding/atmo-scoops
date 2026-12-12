@@ -108,3 +108,7 @@ results/transient/fixed_stores/coupled/**/curves.npz
 /investigations/**/task_*.json
 /investigations/**/trajectory_*.json
 /investigations/**/trajectory_*.json.gz
+
+# Regenerable Blender scenes/backups; retain scripts and compact scene inputs.
+*.blend
+*.blend[0-9]

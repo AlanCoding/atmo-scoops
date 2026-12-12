@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+<title>v1.0.0-alpha · Cooling by adding nitrogen</title>
+<desc>Original retention concept: the coolant becomes part of the stored gas. Not a solved cycle.</desc>
+<rect width="1200" height="640" fill="#fcfcf8"/>
+<defs>
+<marker id="a243e4b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0 0L9 4.5L0 9Z" fill="#243e4b"/></marker>
+<marker id="a287d9b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0 0L9 4.5L0 9Z" fill="#287d9b"/></marker>
+<marker id="aac6e25" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0 0L9 4.5L0 9Z" fill="#ac6e25"/></marker>
+<marker id="a357b66" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0 0L9 4.5L0 9Z" fill="#357b66"/></marker>
+<marker id="ab24f46" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0 0L9 4.5L0 9Z" fill="#b24f46"/></marker>
+</defs>
+<text x="40" y="49" font-family="DejaVu Sans,sans-serif" font-size="28" fill="#243e4b" text-anchor="start" font-weight="bold">v1.0.0-alpha · Cooling by adding nitrogen</text>
+<text x="40" y="82" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#243e4b" text-anchor="start">Original retention concept: the coolant becomes part of the stored gas. Not a solved cycle.</text>
+<rect x="340" y="200" width="670" height="205" rx="55" fill="#e5eff2" stroke="#287d9b" stroke-width="2.5"/>
+<text x="565" y="245" font-family="DejaVu Sans,sans-serif" font-size="25" fill="#243e4b" text-anchor="start" font-weight="bold">Air + vaporized coolant</text>
+<rect x="90" y="130" width="200" height="80" rx="16" fill="#e5f1ea" stroke="#357b66" stroke-width="2.5"/>
+<text x="190.0" y="177.0" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#243e4b" text-anchor="middle">Liquid N₂</text>
+<path d="M290 170 H380 V270" fill="none" stroke="#357b66" stroke-width="3" marker-end="url(#a357b66)"/>
+<path d="M75 305 H330" fill="none" stroke="#287d9b" stroke-width="3" marker-end="url(#a287d9b)"/>
+<text x="75" y="280" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#243e4b" text-anchor="start">Incoming air</text>
+<circle cx="440" cy="285" r="7" fill="#287d9b"/>
+<circle cx="525" cy="285" r="7" fill="#287d9b"/>
+<circle cx="610" cy="285" r="7" fill="#287d9b"/>
+<circle cx="695" cy="285" r="7" fill="#287d9b"/>
+<circle cx="780" cy="285" r="7" fill="#287d9b"/>
+<circle cx="865" cy="285" r="7" fill="#287d9b"/>
+<circle cx="440" cy="350" r="7" fill="#287d9b"/>
+<circle cx="525" cy="350" r="7" fill="#287d9b"/>
+<circle cx="610" cy="350" r="7" fill="#287d9b"/>
+<circle cx="695" cy="350" r="7" fill="#287d9b"/>
+<circle cx="780" cy="350" r="7" fill="#287d9b"/>
+<circle cx="865" cy="350" r="7" fill="#287d9b"/>
+<circle cx="460" cy="310" r="5" fill="#357b66"/>
+<circle cx="560" cy="310" r="5" fill="#357b66"/>
+<circle cx="660" cy="310" r="5" fill="#357b66"/>
+<circle cx="760" cy="310" r="5" fill="#357b66"/>
+<circle cx="860" cy="310" r="5" fill="#357b66"/>
+<circle cx="460" cy="340" r="5" fill="#357b66"/>
+<circle cx="560" cy="340" r="5" fill="#357b66"/>
+<circle cx="660" cy="340" r="5" fill="#357b66"/>
+<circle cx="760" cy="340" r="5" fill="#357b66"/>
+<circle cx="860" cy="340" r="5" fill="#357b66"/>
+<circle cx="460" cy="370" r="5" fill="#357b66"/>
+<circle cx="560" cy="370" r="5" fill="#357b66"/>
+<circle cx="660" cy="370" r="5" fill="#357b66"/>
+<circle cx="760" cy="370" r="5" fill="#357b66"/>
+<circle cx="860" cy="370" r="5" fill="#357b66"/>
+<path d="M340 200 V405" fill="none" stroke="#b24f46" stroke-width="5" stroke-dasharray="8 6"/>
+<text x="60" y="445" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#b24f46" text-anchor="start">Mouth closes to retain the batch</text>
+<path d="M260 430 L340 388" fill="none" stroke="#b24f46" stroke-width="3"/>
+<text x="500" y="465" font-family="DejaVu Sans,sans-serif" font-size="23" fill="#243e4b" text-anchor="start" font-weight="bold">Cooling lowers temperature.</text>
+<text x="500" y="500" font-family="DejaVu Sans,sans-serif" font-size="21" fill="#243e4b" text-anchor="start">Injected N₂ also occupies tank volume.</text>
+<path d="M40 579 H1160" fill="none" stroke="#243e4b" stroke-width="1"/>
+<text x="40" y="613" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243e4b" text-anchor="start">Design pivot: solid coolers absorb heat without adding coolant molecules to the stored gas.</text>
+</svg>

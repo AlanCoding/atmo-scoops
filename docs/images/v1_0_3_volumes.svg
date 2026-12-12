@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="980" viewBox="0 0 1800 980">
+<title>v1.0.3 connected gas volumes and shared product/propellant bank</title>
+<desc>Four cooled inlet volumes feed a long constant-radius receiver. Aft side tanks share receiver pressure. Coast compressors fill one high-pressure product and propulsion bank, forward of the rear thrusters.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9" fill="context-stroke"/></marker></defs>
+<rect width="1800" height="980" fill="#fffdf8"/>
+<style>text{font-family:DejaVu Sans,sans-serif;fill:#183042} .small{font-size:18px} .label{font-size:23px} .pressure{font-size:28px;font-weight:600}</style>
+<text x="45" y="53" class="pressure" text-anchor="start">v1.0.3 · One product and propellant bank</text>
+<text x="45" y="88" class="small" text-anchor="start">Connected volumes · not to scale</text>
+<rect x="40" y="200" width="1610" height="540" rx="65" fill="#f6f7f6" stroke="#b6c1c5" stroke-width="2" stroke-dasharray="10 8"/>
+<rect x="70" y="420" width="120" height="160" rx="40" fill="#eee9d6" stroke="#426a80" stroke-width="3"/>
+<text x="130" y="398" class="small" text-anchor="middle">SiC</text>
+<text x="130" y="458" class="pressure" text-anchor="middle">0.49</text>
+<text x="130" y="486" class="small" text-anchor="middle">kPa*</text>
+<path d="M90 510 H160" fill="none" stroke="#8a7659" stroke-width="4"/>
+<path d="M90 522 H160" fill="none" stroke="#8a7659" stroke-width="4"/>
+<path d="M90 534 H160" fill="none" stroke="#8a7659" stroke-width="4"/>
+<path d="M90 546 H160" fill="none" stroke="#8a7659" stroke-width="4"/>
+<path d="M190 500 H213" fill="none" stroke="#426a80" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="202" y="608" class="small" text-anchor="middle">C1</text>
+<rect x="220" y="420" width="120" height="160" rx="40" fill="#e1eef6" stroke="#426a80" stroke-width="3"/>
+<text x="280" y="398" class="small" text-anchor="middle">Volume 2</text>
+<text x="280" y="458" class="pressure" text-anchor="middle">0.70</text>
+<text x="280" y="486" class="small" text-anchor="middle">kPa*</text>
+<path d="M240 510 H310" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M240 522 H310" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M240 534 H310" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M240 546 H310" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M340 500 H363" fill="none" stroke="#426a80" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="352" y="608" class="small" text-anchor="middle">C2</text>
+<rect x="370" y="420" width="120" height="160" rx="40" fill="#e1eef6" stroke="#426a80" stroke-width="3"/>
+<text x="430" y="398" class="small" text-anchor="middle">Volume 3</text>
+<text x="430" y="458" class="pressure" text-anchor="middle">2.92</text>
+<text x="430" y="486" class="small" text-anchor="middle">kPa*</text>
+<path d="M390 510 H460" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M390 522 H460" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M390 534 H460" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M390 546 H460" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M490 500 H513" fill="none" stroke="#426a80" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="502" y="608" class="small" text-anchor="middle">C3</text>
+<rect x="520" y="420" width="120" height="160" rx="40" fill="#e1eef6" stroke="#426a80" stroke-width="3"/>
+<text x="580" y="398" class="small" text-anchor="middle">Volume 4</text>
+<text x="580" y="458" class="pressure" text-anchor="middle">6.77</text>
+<text x="580" y="486" class="small" text-anchor="middle">kPa*</text>
+<path d="M540 510 H610" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M540 522 H610" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M540 534 H610" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M540 546 H610" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M640 500 H663" fill="none" stroke="#426a80" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="652" y="608" class="small" text-anchor="middle">C4</text>
+<path d="M10 500 H65" fill="none" stroke="#426a80" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="80" y="650" class="small" text-anchor="middle">Open mouth</text>
+<rect x="670" y="415" width="910" height="170" rx="40" fill="#e1eef6" stroke="#426a80" stroke-width="3"/>
+<path d="M710 455 H810" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M710 470 H810" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M710 485 H810" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M710 500 H810" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<path d="M710 515 H810" fill="none" stroke="#8ca4b1" stroke-width="4"/>
+<text x="760" y="553" class="small" text-anchor="middle">Al fins</text>
+<text x="1125" y="472" class="label" text-anchor="middle">Main receiver</text>
+<text x="1125" y="516" class="pressure" text-anchor="middle">4.45 kPa</text>
+<text x="1125" y="550" class="small" text-anchor="middle">Constant-radius central tank</text>
+<rect x="1155" y="275" width="425" height="70" rx="35.0" fill="#e1eef6" stroke="#426a80" stroke-width="3"/>
+<path d="M1540 345 V415" fill="none" stroke="#426a80" stroke-width="4"/>
+<text x="1367" y="318" class="small" text-anchor="middle">Aft side tanks · same pressure</text>
+<rect x="1155" y="635" width="425" height="70" rx="35.0" fill="#e1eef6" stroke="#426a80" stroke-width="3"/>
+<path d="M1540 635 V585" fill="none" stroke="#426a80" stroke-width="4"/>
+<text x="1367" y="678" class="small" text-anchor="middle">Aft side tanks · same pressure</text>
+<rect x="700" y="250" width="315" height="34" rx="17.0" fill="#f5dfba" stroke="#976123" stroke-width="3"/>
+<rect x="700" y="300" width="315" height="34" rx="17.0" fill="#f5dfba" stroke="#976123" stroke-width="3"/>
+<rect x="700" y="350" width="315" height="34" rx="17.0" fill="#f5dfba" stroke="#976123" stroke-width="3"/>
+<text x="855" y="232" class="label" text-anchor="middle">Shared product + propellant</text>
+<path d="M710 267 H680 V367 H710" fill="none" stroke="#976123" stroke-width="4"/>
+<path d="M1005 267 H1030 V367 H1005" fill="none" stroke="#976123" stroke-width="4"/>
+<path d="M680 317 H700 M1015 317 H1030" fill="none" stroke="#976123" stroke-width="4"/>
+<text x="1130" y="165" class="pressure" text-anchor="middle">Example: 75 bar full · 90 bar rated</text>
+<text x="1130" y="193" class="small" text-anchor="middle">402 m³ total · 2 bar minimum</text>
+<path d="M1030 300 V215 H1690 V470" fill="none" stroke="#976123" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M1070 203 L1085 215 L1070 227 L1055 215 Z" fill="#fffdf8" stroke="#976123" stroke-width="3"/>
+<text x="1410" y="242" class="small" text-anchor="middle">Regulator → aft feed line</text>
+<path d="M680 300 H640 V150 H760" fill="none" stroke="#976123" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="630" y="130" class="small" text-anchor="middle">5-day offload</text>
+<path d="M1660 480 h40 v25 h-40 z" fill="#b0bcc5" stroke="#426a80" stroke-width="2"/>
+<path d="M1700 492 H1765" fill="none" stroke="#bf7132" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M1660 530 h40 v25 h-40 z" fill="#b0bcc5" stroke="#426a80" stroke-width="2"/>
+<path d="M1700 542 H1765" fill="none" stroke="#bf7132" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M1690 470 V545" fill="none" stroke="#976123" stroke-width="4"/>
+<text x="1690" y="600" class="small" text-anchor="middle">Thrusters</text>
+<path d="M1000 585 V800 H940" fill="none" stroke="#426a80" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="705" y="765" width="235" height="70" rx="35.0" fill="#dfe9df" stroke="#4f7856" stroke-width="3"/>
+<text x="822" y="808" class="label" text-anchor="middle">Coast compressors</text>
+<path d="M705 800 H660 V367 H680" fill="none" stroke="#4f7856" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="1090" y="805" class="small" text-anchor="middle">Receiver drawdown</text>
+<rect x="80" y="770" width="240" height="70" rx="35.0" fill="#e0eee7" stroke="#4f7856" stroke-width="3"/>
+<text x="200" y="798" class="small" text-anchor="middle">NH₃ buffers</text>
+<text x="200" y="826" class="small" text-anchor="middle">50 bar · four loops</text>
+<rect x="370" y="770" width="240" height="70" rx="35.0" fill="#eee9df" stroke="#8a7659" stroke-width="3"/>
+<text x="490" y="798" class="small" text-anchor="middle">Thermal buffer</text>
+<text x="490" y="826" class="small" text-anchor="middle">10 bar initially</text>
+<text x="45" y="910" class="small" text-anchor="start">* Inlet-volume labels: separate saved-cycle peaks. Receiver: inventory calculation. HP bank: 340 K, five-day stock.</text>
+<text x="45" y="942" class="small" text-anchor="start">At 360 K the full bank reaches 80 bar. Pressure ratings and transient closure are distinct.</text>
+</svg>

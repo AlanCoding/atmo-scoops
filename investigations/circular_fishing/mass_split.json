@@ -1,0 +1,161 @@
+{
+  "source_dry_kg": 2435907.118881273,
+  "power_audit": {
+    "delivered_load_MWh": 33.534213573226275,
+    "thrust_load_MWh": 31.115796569393673,
+    "collection_load_MWh": 2.418417003832601,
+    "thrust_share_delivered": 0.9278821017063162,
+    "battery_delivered_MWh": 31.76988579056702,
+    "propulsion_battery_delivered_MWh": 30.924887085558552,
+    "collection_peak_battery_MW": 3.6894904217965494,
+    "battery_installed_MWh": 56.59795446683213,
+    "battery_installed_MW": 104.67636849434085,
+    "battery_endpoint_change_MWh": -0.027756764989385944,
+    "solar_fraction_with_proportional_endpoint_credit": 0.9321154296560529,
+    "battery_mass_from_energy_kg": 377319.69644554757,
+    "battery_mass_from_power_kg": 69784.2456628939,
+    "battery_energy_limited": true,
+    "solar_source_propulsion_MWh": 34.45547275323647,
+    "solar_source_collection_MWh": 2.4803542406163075,
+    "combined_array_battery_propulsion_fraction": 0.9506499944568936
+  },
+  "allocation": [
+    {
+      "component": "racks",
+      "total_kg": 45844.069119237545,
+      "propulsion_kg": 0.0,
+      "collection_kg": 45844.069119237545
+    },
+    {
+      "component": "rack_mechanisms",
+      "total_kg": 7262.757009654899,
+      "propulsion_kg": 0.0,
+      "collection_kg": 7262.757009654899
+    },
+    {
+      "component": "dive_compressors",
+      "total_kg": 355266.1777303542,
+      "propulsion_kg": 0.0,
+      "collection_kg": 355266.1777303542
+    },
+    {
+      "component": "coast_compressors",
+      "total_kg": 16658.798581347746,
+      "propulsion_kg": 0.0,
+      "collection_kg": 16658.798581347746
+    },
+    {
+      "component": "refrigerator",
+      "total_kg": 17441.666503027758,
+      "propulsion_kg": 0.0,
+      "collection_kg": 17441.666503027758
+    },
+    {
+      "component": "external_exchangers",
+      "total_kg": 266.4445263984098,
+      "propulsion_kg": 0.0,
+      "collection_kg": 266.4445263984098
+    },
+    {
+      "component": "separator",
+      "total_kg": 310.33014215798863,
+      "propulsion_kg": 0.0,
+      "collection_kg": 310.33014215798863
+    },
+    {
+      "component": "solar",
+      "total_kg": 482219.08886569046,
+      "propulsion_kg": 449836.5957872707,
+      "collection_kg": 32382.49307841974
+    },
+    {
+      "component": "battery",
+      "total_kg": 377319.69644554757,
+      "propulsion_kg": 367283.94570434274,
+      "collection_kg": 10035.750741204818
+    },
+    {
+      "component": "bus",
+      "total_kg": 104676.36849434084,
+      "propulsion_kg": 90692.19602671471,
+      "collection_kg": 13984.172467626133
+    },
+    {
+      "component": "thrusters",
+      "total_kg": 181384.39205342942,
+      "propulsion_kg": 181384.39205342942,
+      "collection_kg": 0.0
+    },
+    {
+      "component": "warm_store",
+      "total_kg": 147669.4589867361,
+      "propulsion_kg": 104554.32287214341,
+      "collection_kg": 43115.1361145927
+    },
+    {
+      "component": "warm_radiator",
+      "total_kg": 61941.20819101042,
+      "propulsion_kg": 43856.1983278835,
+      "collection_kg": 18085.009863126917
+    },
+    {
+      "component": "liquid_tanks",
+      "total_kg": 710.5187370624261,
+      "propulsion_kg": 0.0,
+      "collection_kg": 710.5187370624261
+    },
+    {
+      "component": "auxiliary",
+      "total_kg": 5000.0,
+      "propulsion_kg": 0.0,
+      "collection_kg": 5000.0
+    },
+    {
+      "component": "gas_reserve_system",
+      "total_kg": 1351.100535434505,
+      "propulsion_kg": 1351.100535434505,
+      "collection_kg": 0.0
+    },
+    {
+      "component": "pressure_vessels",
+      "total_kg": 60722.95188595103,
+      "propulsion_kg": 31769.612346101123,
+      "collection_kg": 28953.339539849905
+    },
+    {
+      "component": "hull",
+      "total_kg": 61072.56118578558,
+      "propulsion_kg": 0.0,
+      "collection_kg": 61072.56118578558
+    },
+    {
+      "component": "fixed_cooling_hardware",
+      "total_kg": 15539.370751773542,
+      "propulsion_kg": 0.0,
+      "collection_kg": 15539.370751773542
+    },
+    {
+      "component": "fixed_cooling_inventory",
+      "total_kg": 6068.735360078033,
+      "propulsion_kg": 0.0,
+      "collection_kg": 6068.735360078033
+    },
+    {
+      "component": "margin",
+      "total_kg": 487181.4237762546,
+      "propulsion_kg": 317682.09091333003,
+      "collection_kg": 169499.33286292458
+    }
+  ],
+  "propulsion_kg": 1588410.45456665,
+  "collection_kg": 847496.6643146229,
+  "propulsion_fraction": 0.652081699771932,
+  "collection_fraction": 0.34791830022806797,
+  "collector_retaining_all_shared_heat_kg": 1033009.8158146564,
+  "product_processing_factor": 2.0585918910550602,
+  "extra_product_machinery_screen_kg": 46826.49272515358,
+  "collection_plus_extra_product_machinery_kg": 894323.1570397764,
+  "all_heat_plus_extra_product_machinery_kg": 1079836.3085398101,
+  "selected_speculative_collector_kg": 1000000.0,
+  "qualification": "Attribution plus a linear coast/product capital screen. Extra collection-side power, thermal peaks, structure and 5-pass storage require resizing. No new payoff."
+}

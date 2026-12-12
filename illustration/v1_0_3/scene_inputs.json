@@ -1,0 +1,228 @@
+{
+  "units": "metres",
+  "status": "Provisional 40-bar layout; not a new integrated numerical release",
+  "source_sha256": "21e062d031b77e6337562326ba9b74cf851c541cb64e7426a88ce6cf4ab5b894",
+  "hull": {
+    "length_m": 540.0,
+    "diameter_m": 9.0,
+    "bore_m": 8.517350157728707
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "gas_start_m": 0.0,
+      "gas_end_m": 13.888465896231486,
+      "rack_start_m": 10.0,
+      "rack_end_m": 13.888465896231486,
+      "compressor_start_m": 13.888465896231486,
+      "compressor_end_m": 15.786107548550468,
+      "hatch_start_m": 15.786107548550468,
+      "hatch_end_m": 16.78610754855047,
+      "modules": 181,
+      "module_diameter_m": 0.4990510591239931,
+      "material": "sic",
+      "plate_thickness_m": 0.0014318142281229283,
+      "plate_gap_m": 0.028955835213208308
+    },
+    {
+      "stage": 2,
+      "gas_start_m": 16.78610754855047,
+      "gas_end_m": 20.801107548550466,
+      "rack_start_m": 18.28610754855047,
+      "rack_end_m": 19.30110754855047,
+      "compressor_start_m": 20.801107548550466,
+      "compressor_end_m": 24.719974056266285,
+      "hatch_start_m": 24.719974056266285,
+      "hatch_end_m": 25.719974056266285,
+      "modules": 53,
+      "module_diameter_m": 0.4962160820152984,
+      "material": "aluminum",
+      "plate_thickness_m": 0.0009893192614688086,
+      "plate_gap_m": 0.028968058361303013
+    },
+    {
+      "stage": 3,
+      "gas_start_m": 25.719974056266285,
+      "gas_end_m": 29.734974056266285,
+      "rack_start_m": 27.219974056266285,
+      "rack_end_m": 28.234974056266285,
+      "compressor_start_m": 29.734974056266285,
+      "compressor_end_m": 34.61071585056473,
+      "hatch_start_m": 34.61071585056473,
+      "hatch_end_m": 35.61071585056473,
+      "modules": 11,
+      "module_diameter_m": 0.4902706681044192,
+      "material": "aluminum",
+      "plate_thickness_m": 0.001047308918593281,
+      "plate_gap_m": 0.04448767243644983
+    },
+    {
+      "stage": 4,
+      "gas_start_m": 35.61071585056473,
+      "gas_end_m": 39.62571585056473,
+      "rack_start_m": 37.11071585056473,
+      "rack_end_m": 38.12571585056473,
+      "compressor_start_m": 39.62571585056473,
+      "compressor_end_m": 43.6606463063393,
+      "hatch_start_m": 43.6606463063393,
+      "hatch_end_m": 44.6606463063393,
+      "modules": 5,
+      "module_diameter_m": 0.4598211345612049,
+      "material": "aluminum",
+      "plate_thickness_m": 0.0013794060086907342,
+      "plate_gap_m": 0.05764247658111626
+    }
+  ],
+  "receiver": {
+    "core_inner_diameter_m": 6.8,
+    "core_axial_range_m": [
+      55.0,
+      535.0
+    ],
+    "head_depth_m": 1.5,
+    "core_internal_m3": 17395.752505163542,
+    "flank_count": 12,
+    "flank_inner_diameter_m": 0.65,
+    "flank_axial_range_m": [
+      420.0,
+      535.0
+    ],
+    "flank_internal_m3": 457.0636392863901,
+    "solid_displacement_m3": 1.4547965478054283,
+    "net_gas_m3": 17851.361347902126,
+    "inventory_screen_pressure_kPa": 4.449174622141556,
+    "reference_inventory_kg": 822.3182254021111,
+    "reference_temperature_K": 336.44832853750125,
+    "inherited_rating_kPa": 7.9929681905074546
+  },
+  "bank": {
+    "full_pressure_bar": 40,
+    "internal_m3": 770.3890034777556,
+    "warm_pressure_bar": 42.51287759536715,
+    "rated_bar": 46.764165354903874,
+    "count": 30,
+    "inner_diameter_m": 0.6,
+    "outer_diameter_m": 0.6287463741817297,
+    "bank_length_m": 91.02312444972162,
+    "axial_envelope_m": 91.15187082390335,
+    "bank_envelope_start_m": 64.8,
+    "shell_tonnes": 204.56958790294547,
+    "heel_tonnes": 1.7900661046029145,
+    "minimum_feed_bar": 2.0,
+    "allowable_MPa": 150.0,
+    "annular_outer_edge_m": 4.148746374181729,
+    "neighbor_clearance_m": 0.1624030531741104,
+    "equipment_start_m": 160,
+    "equipment_utilization": 0.7903717505752292,
+    "static_layout_fits": true,
+    "rounded_rating": false
+  },
+  "collection_duct": {
+    "start_m": 44.6606463063393,
+    "end_m": 52.789918171439936,
+    "length_m": 8.129271865100634,
+    "duct_radius_m": 0.8904397981948732,
+    "duct_wall_m": 0.001,
+    "duct_gas_m3": 20.24932941791152,
+    "duct_mass_kg": 229.68226210858046,
+    "end_clearance_m": 0.25,
+    "note": "Parallel coast modules and axial gas duct; discrete module fit checked separately"
+  },
+  "ammonia_geometry": {
+    "reach_m": 0.12,
+    "tube_outer_m": 0.01,
+    "tube_inner_m": 0.008,
+    "rows": 4
+  },
+  "packages_m3": {
+    "solar": 1806.5257072416373,
+    "battery": 209.62205358085976,
+    "electrical_bus": 418.7054739773634,
+    "thermal_buffer": 184.58682373342015,
+    "shared_radiator": 123.06709503768,
+    "coolant_service": 22.73523984997,
+    "auxiliary": 20.0,
+    "added_compression_and_plumbing_allowance": 100.0
+  },
+  "solar_area_m2": 289044.113158662,
+  "solar_root_x_m": 52.789918171439936,
+  "solar_inner_y_m": 100.0,
+  "radiator": {
+    "x_m": [
+      30.0,
+      108.44332190750201
+    ],
+    "y_m": [
+      8.0,
+      86.44332190750201
+    ],
+    "physical_m2": 6153.354751883986,
+    "zones": [
+      {
+        "component": "cold_radiator_2",
+        "x_m": [
+          30.0,
+          41.28964083808449
+        ],
+        "y_m": [
+          8.0,
+          47.876594728178084
+        ]
+      },
+      {
+        "component": "cold_radiator_3",
+        "x_m": [
+          30.0,
+          41.28964083808449
+        ],
+        "y_m": [
+          47.876594728178084,
+          64.77444755942741
+        ]
+      },
+      {
+        "component": "cold_radiator_4",
+        "x_m": [
+          30.0,
+          41.28964083808449
+        ],
+        "y_m": [
+          64.77444755942741,
+          77.13822858325707
+        ]
+      },
+      {
+        "component": "cold_radiator_5",
+        "x_m": [
+          30.0,
+          41.28964083808449
+        ],
+        "y_m": [
+          77.13822858325707,
+          86.443321907502
+        ]
+      },
+      {
+        "component": "warm_radiator",
+        "x_m": [
+          41.28964083808449,
+          108.44332190750201
+        ],
+        "y_m": [
+          8.0,
+          86.44332190750201
+        ]
+      }
+    ]
+  },
+  "sic_physical_m2": 7262.757009654899,
+  "visual_assumptions": [
+    "Compressed-gas layout is provisional; 40 bar / 30 rails chosen for illustration.",
+    "Equipment boxes are stowed envelopes, not fabricated machine details.",
+    "Rotor fronts and coolant fins are simplified; the module counts and stage extents come from the saved hardware.",
+    "SiC deployment is an area-equivalent sheet field; extraction/retraction mechanism is not qualified.",
+    "Solar and radiator areas are inherited numerical-reference allowances, not resized shared-gas hardware.",
+    "Deployment booms, feed piping, nozzles and aft stabilizers are illustrative, not mass/stability-qualified.",
+    "All principal lengths/diameters and deployed areas use the same metre scale."
+  ]
+}

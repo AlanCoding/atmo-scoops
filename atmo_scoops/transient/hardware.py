@@ -84,7 +84,7 @@ def compile_hardware(d,c):
   battery=max(d.battery_MWh*1e6/280000,masses['battery']/1800),warm_store=warm_hardware['package_m3'],
   machines=sum(masses[k] for k in ['dive_compressors','coast_compressors','refrigerator','external_exchangers','separator','bus','thrusters','rack_mechanisms','auxiliary'])/c.machinery_kg_m3,
   liquid_tanks=d.liquid_tank_m3*1.2)
- if d.propellant_storage=='valve':packages['machines']-=masses['thrusters']/c.machinery_kg_m3
+ if d.propellant_storage=='valve' or (d.propellant_storage=='gas' and d.coast_machinery_bay):packages['machines']-=masses['thrusters']/c.machinery_kg_m3
  if gas_system['enabled']:packages['gas_reserve_system']=gas_system['package_m3']
  bay=sum(packages.values())/c.fill_fraction/A;outside=d.bore_m+2*d.clearance_m;length=outside*d.length_diameter
  hd=c.head_depth_m;rad=d.bore_m/2;headV=math.pi*hd*(3*rad**2+hd**2)/6
@@ -104,6 +104,10 @@ def compile_hardware(d,c):
   # All other existing hardware is still charged by volume in the aft region.
   # The next checkpoint assigns actual radial sectors and narrows the tank.
   other=dict(packages)
+  if d.propellant_storage=='gas' and d.coast_machinery_bay:
+   # The sphere has its own full-bore axial bay; only services occupy
+   # the annulus. Remove its envelope before checking the annular budget.
+   other['gas_reserve_system']-=d.gas_tank_count*(gas_system['outer_diameter_m']+.2)**3
   front_mechanisms=footprint[:4]*c.rack_mechanism_kg_m2
   other['machines']-=(masses['dive_compressors']+float(sum(front_mechanisms)))/c.machinery_kg_m3
   coast_bay=None
@@ -138,9 +142,24 @@ def compile_hardware(d,c):
   packing.update(aft_required_m3=required,aft_displacement_m3=allocated,
                  aft_spare_m3=max(0.,allocated-required),
                  aft_utilization=required/allocated)
- depths.append(length-bay-sum(depths)-(d.reserve_depth_m if d.propellant_storage=='valve' else 0.))
+ packed_gas=d.propellant_storage=='gas' and bool(d.coast_machinery_bay)
+ reserve_depth=d.reserve_depth_m if d.propellant_storage=='valve' else 0.
+ if packed_gas:
+  # Intact spherical tanks in an axial full-bore bay. Only their service
+  # hardware stays in the annular package budget; no double volume charge.
+  diameter=gas_system['outer_diameter_m']
+  if diameter+.2>d.bore_m:raise ValueError('Gas reserve sphere exceeds hull bore')
+  reserve_depth=d.gas_tank_count*(diameter+.2)
+  required=sum(packing['aft_packages_m3'].values())/c.fill_fraction
+  allocated=d.aft_equipment_allowance_m3 or required
+  if required>allocated*(1+1e-12):raise ValueError('Gas reserve services exceed equipment allowance')
+  packing.update(aft_required_m3=required,aft_displacement_m3=allocated,
+   aft_spare_m3=max(0.,allocated-required),aft_utilization=required/allocated,
+   gas_reserve_bay=dict(start_m=length-reserve_depth,end_m=length,
+    length_m=reserve_depth,sphere_count=d.gas_tank_count,outer_diameter_m=diameter))
+ depths.append(length-bay-sum(depths)-reserve_depth)
  receiver_rad=rad
- if d.propellant_storage=='valve':
+ if d.propellant_storage=='valve' or packed_gas:
   L=depths[-1];displacement=packing['aft_displacement_m3']
   # Rounded heads: V=pi*r²*(L-hd)+pi*hd³/3. Packages occupy annulus once.
   r2=rad**2-displacement/(math.pi*(L-hd))
@@ -150,11 +169,14 @@ def compile_hardware(d,c):
   g['rack_depth_m']*=ratio
   g['installed_rack_depth_m']=g['rack_depth_m']+(g['row_count']-1)*d.plate_row_clearance_m
   g['frontal_m2']=area;rack_depths[-1]=g['installed_rack_depth_m']
-  reserve_volume=A*(d.reserve_depth_m-hd)+math.pi*hd**3/3
-  gas_system.update(usable_internal_m3=reserve_volume,depth_m=d.reserve_depth_m,
+  if d.propellant_storage=='valve':
+   reserve_volume=A*(d.reserve_depth_m-hd)+math.pi*hd**3/3
+   gas_system.update(usable_internal_m3=reserve_volume,depth_m=d.reserve_depth_m,
                     start_m=length-d.reserve_depth_m,end_m=length,internal_radius_m=rad)
-  packing.update(receiver_end_m=length-d.reserve_depth_m,receiver_radius_m=receiver_rad,
-                 reserve_start_m=length-d.reserve_depth_m,reserve_end_m=length,
+  else:
+   gas_system.update(depth_m=reserve_depth,start_m=length-reserve_depth,end_m=length)
+  packing.update(receiver_end_m=length-reserve_depth,receiver_radius_m=receiver_rad,
+                 reserve_start_m=length-reserve_depth,reserve_end_m=length,
                  note='All aft packages ahead of reserve; annular displacement charged once')
  if depths[-1]<rack_depths[-1]+2*hd:raise ValueError('Installed hardware/racks exceed fixed hull length')
  vessel=0
@@ -162,7 +184,7 @@ def compile_hardware(d,c):
   vr=receiver_rad if i==4 else rad;va=math.pi*vr**2
   gross=va*L if i==0 else va*(L-hd)+math.pi*hd**3/3
   displacement=packing['aft_displacement_m3'] if packing and i==4 else 0.
-  gas_volume=gross-g['solid_m3']-(0. if d.propellant_storage=='valve' and i==4 else displacement)
+  gas_volume=gross-g['solid_m3']-(0. if (d.propellant_storage=='valve' or packed_gas) and i==4 else displacement)
   if i==4 and d.coast_machinery_bay:
    gas_volume+=packing['coast_machinery_bay']['duct_gas_m3']
   if gas_volume<=0 or (i==4 and gas_volume<g['envelope_m3']-g['solid_m3']):raise ValueError('Aft equipment/rack displacement exceeds receiver')

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+<title>v1.0.4-candidate · A circulating solid heat sink</title>
+<desc>Proposal A: particulate quench. It can be tested without a jet compressor. Geometry is schematic.</desc>
+<rect width="1200" height="640" fill="#fcfcf8"/>
+<defs>
+<marker id="a243e4b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0 0L9 4.5L0 9Z" fill="#243e4b"/></marker>
+<marker id="a287d9b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0 0L9 4.5L0 9Z" fill="#287d9b"/></marker>
+<marker id="aac6e25" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0 0L9 4.5L0 9Z" fill="#ac6e25"/></marker>
+<marker id="a357b66" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0 0L9 4.5L0 9Z" fill="#357b66"/></marker>
+<marker id="ab24f46" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0 0L9 4.5L0 9Z" fill="#b24f46"/></marker>
+</defs>
+<text x="40" y="49" font-family="DejaVu Sans,sans-serif" font-size="28" fill="#243e4b" text-anchor="start" font-weight="bold">v1.0.4-candidate · A circulating solid heat sink</text>
+<text x="40" y="82" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#243e4b" text-anchor="start">Proposal A: particulate quench. It can be tested without a jet compressor. Geometry is schematic.</text>
+<rect x="220" y="205" width="450" height="150" rx="16" fill="#f4eadb" stroke="#ac6e25" stroke-width="2.5"/>
+<text x="340" y="193" font-family="DejaVu Sans,sans-serif" font-size="21" fill="#243e4b" text-anchor="start" font-weight="bold">Quench → mixture diffuser</text>
+<path d="M45 285 H210" fill="none" stroke="#287d9b" stroke-width="3" marker-end="url(#a287d9b)"/>
+<text x="45" y="255" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#243e4b" text-anchor="start">Hot air</text>
+<rect x="85" y="115" width="225" height="65" rx="16" fill="#e5f1ea" stroke="#357b66" stroke-width="2.5"/>
+<text x="197.5" y="154.5" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#243e4b" text-anchor="middle">Cold particles</text>
+<path d="M280 180 V255" fill="none" stroke="#357b66" stroke-width="3" marker-end="url(#a357b66)"/>
+<circle cx="260" cy="265" r="4" fill="#ac6e25"/>
+<circle cx="308" cy="265" r="4" fill="#ac6e25"/>
+<circle cx="356" cy="265" r="4" fill="#ac6e25"/>
+<circle cx="404" cy="265" r="4" fill="#ac6e25"/>
+<circle cx="452" cy="265" r="4" fill="#ac6e25"/>
+<circle cx="500" cy="265" r="4" fill="#ac6e25"/>
+<circle cx="548" cy="265" r="4" fill="#ac6e25"/>
+<circle cx="596" cy="265" r="4" fill="#ac6e25"/>
+<circle cx="260" cy="293" r="4" fill="#ac6e25"/>
+<circle cx="308" cy="293" r="4" fill="#ac6e25"/>
+<circle cx="356" cy="293" r="4" fill="#ac6e25"/>
+<circle cx="404" cy="293" r="4" fill="#ac6e25"/>
+<circle cx="452" cy="293" r="4" fill="#ac6e25"/>
+<circle cx="500" cy="293" r="4" fill="#ac6e25"/>
+<circle cx="548" cy="293" r="4" fill="#ac6e25"/>
+<circle cx="596" cy="293" r="4" fill="#ac6e25"/>
+<circle cx="260" cy="321" r="4" fill="#ac6e25"/>
+<circle cx="308" cy="321" r="4" fill="#ac6e25"/>
+<circle cx="356" cy="321" r="4" fill="#ac6e25"/>
+<circle cx="404" cy="321" r="4" fill="#ac6e25"/>
+<circle cx="452" cy="321" r="4" fill="#ac6e25"/>
+<circle cx="500" cy="321" r="4" fill="#ac6e25"/>
+<circle cx="548" cy="321" r="4" fill="#ac6e25"/>
+<circle cx="596" cy="321" r="4" fill="#ac6e25"/>
+<path d="M670 280 H735" fill="none" stroke="#287d9b" stroke-width="3" marker-end="url(#a287d9b)"/>
+<rect x="735" y="205" width="180" height="150" rx="16" fill="#e5eff2" stroke="#287d9b" stroke-width="2.5"/>
+<text x="825.0" y="287.0" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#243e4b" text-anchor="middle">Bulk separator</text>
+<path d="M915 280 H1125" fill="none" stroke="#287d9b" stroke-width="3" marker-end="url(#a287d9b)"/>
+<text x="940" y="225" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#243e4b" text-anchor="start">Plate cooling</text>
+<text x="940" y="250" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#243e4b" text-anchor="start">+ compression</text>
+<rect x="685" y="415" width="265" height="65" rx="16" fill="#f4eadb" stroke="#ac6e25" stroke-width="2.5"/>
+<text x="817.5" y="454.5" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#243e4b" text-anchor="middle">Hot powder pockets</text>
+<path d="M825 355 V410" fill="none" stroke="#ac6e25" stroke-width="3" marker-end="url(#aac6e25)"/>
+<path d="M685 448 H170 V180" fill="none" stroke="#357b66" stroke-width="3" marker-end="url(#a357b66)" stroke-dasharray="8 6"/>
+<text x="230" y="430" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#357b66" text-anchor="start">Coast: recover + cool</text>
+<text x="75" y="535" font-family="DejaVu Sans,sans-serif" font-size="21" fill="#243e4b" text-anchor="start">10–30 μm starting range · 30 kg solids / kg air screening loading</text>
+<path d="M40 579 H1160" fill="none" stroke="#243e4b" stroke-width="1"/>
+<text x="40" y="613" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#243e4b" text-anchor="start">Recover mixture momentum before trapping particles. Powder losses, erosion and separation remain unverified.</text>
+</svg>
